@@ -73,8 +73,40 @@ __all__ = [
 SCHEMA_VERSION = "tv-manual-1"
 
 #: V-8：人工输入禁止出现的结论字段。
+#:
+#: **键名必须与 ``models.py`` 中真实存在的字段一致**，否则拒绝逻辑会被绕过。
+#: 旧集合只写了 ``claim_level`` / ``element_level``，但 ``Claim`` 的真实字段是
+#: ``level`` / ``element_level_summary``（``models.py:1082`` / ``:1084``），
+#: 于是 ``{"level": "E0"}`` 既不被 V-8 拦截、也不被 ``_build_claim`` 读取，
+#: 安全性只能靠「构造器恰好不读该键」这种隐式行为。本集合把真实字段名补齐，
+#: 让「人工不得声明等级 / 发布结论」从隐式约定变成显式拒绝。
+#:
+#: 分类原则：只收系统内部计算、核验、发布控制三类字段。**不收**人工输入
+#: 合法拥有的业务字段（``claim_id`` / ``claim_text`` / ``claim_evidence_model`` /
+#: ``required_elements`` / ``derived_from_claim_id`` / ``claim_kind`` /
+#: ``created_at``），也不收跨模型合法的通用字段 ``conflicts``（
+#: ``_build_conflict`` 会读取）与 ``superseded_by``（版本管理，不属于上述三类）。
 FORBIDDEN_CONCLUSION_FIELDS: frozenset[str] = frozenset(
-    {"claim_level", "element_level", "gate", "publishable_subset"}
+    {
+        # -- 等级：由系统按证据强度计算，人工不得声明 -------------------
+        "level",  # Claim.level：主张等级
+        "level_basis",  # Claim.level_basis：等级依据
+        "level_reasons",  # Claim.level_reasons：等级理由
+        "element_level_summary",  # Claim.element_level_summary：要素等级汇总
+        # -- 核验计数：由系统遍历证据链计算 -----------------------------
+        "independent_support_count_by_element",  # 每要素独立支持数
+        "counts",  # Claim.counts：ClaimCounts 汇总
+        # -- 发布控制：决定「能不能发、发哪一部分」---------------------
+        "publishable_subset",  # 可发布子集
+        "publish_constraint",  # 发布约束
+        "blocking_elements",  # 阻断发布的要素
+        "output_class",  # 输出分类，决定是否可发布
+        "reduced_claim_text",  # 降级后的可发布文本
+        "gate",  # 发布闸门结论
+        # -- 历史别名：模型中不存在，保留拒绝以防用旧名绕过 ------------
+        "claim_level",
+        "element_level",
+    }
 )
 
 

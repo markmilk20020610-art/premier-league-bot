@@ -14,7 +14,18 @@
 **本阶段不做的事**：不抓取网页、不调用 Google News RSS、不调用 AI Provider、
 不做 E0–E4 定级、不做发布闸门。URL 只被记录与规范化，不会被访问。
 
-退出码：``0`` 成功，``2`` 输入/校验失败，``3`` 用法错误。
+``ok`` 与 ``partial`` 是两个**不同**的维度，不得互相替代：
+
+* ``ok`` = **流程是否成功完成**。只要 ``run()`` 没有抛异常就为 ``true``，
+  即使有条目被拒绝（V-10 条目级拒绝）也仍是 ``true``。
+* ``partial`` = **结果是否含被拒绝条目或孤立 Claim**。任一成立即为 ``true``。
+
+``partial=true`` **不代表可以发布**，只表示这份输出不完整、下游必须显式处理
+缺口。判定依据是当前图里真实的关联关系（``TopicGraph.orphan_claim_ids``），
+不是输入 JSON 里声明的 link 数量。
+
+退出码：``0`` 成功，``2`` 输入/校验失败，``3`` 用法错误。``partial`` 不改变
+退出码：条目级拒绝属于「成功完成但结果不完整」，仍返回 ``0``。
 """
 
 from __future__ import annotations
@@ -73,16 +84,33 @@ def _result_payload(
     rejected: list[dict[str, Any]] | None = None,
     warnings: list[str] | None = None,
     db: str | None = None,
+    orphan_claim_ids: Sequence[str] | None = None,
 ) -> dict[str, Any]:
+    """组装成功输出。
+
+    ``ok`` 保持 T1 以来的语义（流程是否成功完成），**不因为存在拒绝项或
+    孤立 Claim 而改成 ``false``**——那是 ``partial`` 的职责。两者并存，
+    下游可以先看 ``ok`` 判断「有没有跑挂」，再看 ``partial`` 判断「结果
+    完不完整」。
+    """
+    rejected_list = list(rejected or ())
+    orphan_list = [str(cid) for cid in (orphan_claim_ids or ())]
+    stats_map = stats or {}
+    # 缺口 = 被拒绝的条目 或 没有任何有效 Evidence Link 的 Claim。
+    partial = bool(rejected_list) or bool(orphan_list)
     return {
         "ok": True,
+        "partial": partial,
         "stage": STAGE,
         "version": __version__,
         "mode": mode,
         "topic_count": len(topics),
         "topics": topics,
-        "stats": stats or {},
-        "rejected_items": rejected or [],
+        "stats": stats_map,
+        "rejected_items": rejected_list,
+        "rejected_count": len(rejected_list),
+        "orphan_claim_ids": orphan_list,
+        "orphan_claim_count": len(orphan_list),
         "warnings": warnings or [],
         "db": db,
         "not_implemented": list(NOT_IMPLEMENTED_IN_T1),
@@ -116,6 +144,7 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
             rejected=[r.to_dict() for r in bundle.rejected_items],
             warnings=bundle.warnings,
             db=args.db,
+            orphan_claim_ids=bundle.graph.orphan_claim_ids,
         )
 
     topics_in = parse_input(

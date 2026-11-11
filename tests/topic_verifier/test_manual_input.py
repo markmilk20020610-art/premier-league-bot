@@ -5,6 +5,7 @@
 
 from __future__ import annotations
 
+import dataclasses
 import time
 import unittest
 
@@ -16,6 +17,7 @@ from tools.topic_verifier.manual_input import (
     load_manual_bundle,
     scan_forbidden_fields,
 )
+from tools.topic_verifier.models import Claim
 
 
 class TestBasePayload(unittest.TestCase):
@@ -256,8 +258,107 @@ class TestV8ForbiddenFields(unittest.TestCase):
         self.assertIn("element_level", str(ctx.exception))
 
     def test_similar_but_legal_field_not_flagged(self):
-        """``element_level_summary`` 不是禁用字段，不得误报。"""
-        self.assertEqual(scan_forbidden_fields({"element_level_summary": {}}), [])
+        """合法业务字段不得被误报（P1 修订）。
+
+        原断言 ``{"element_level_summary": {}} -> []`` 已失效：P1 把
+        ``element_level_summary`` 列入 V-8，因为它就是 ``Claim`` 的**真实**
+        要素等级汇总字段。这里改为验证真正的合法字段不被误伤，避免
+        「黑名单扩表」演变成「禁止一切人工输入」。
+        """
+        legal = {
+            "claim_id": "c1",
+            "claim_text": "曼城被指控 115 项违规",
+            "claim_evidence_model": "FACT_ABOUT_WORLD",
+            "claim_kind": "FACTUAL",
+            "derived_from_claim_id": "c0",
+            "created_at": "2026-11-09T00:00:00+08:00",
+            "conflicts": [],  # _build_conflict 会读取，属合法业务字段
+            "superseded_by": None,  # 版本管理字段，不属于禁止的三类
+        }
+        self.assertEqual(scan_forbidden_fields(legal), [])
+
+    def test_element_level_summary_now_rejected(self):
+        """P1 新契约：``element_level_summary`` 是真实字段，必须被拦截。"""
+        self.assertEqual(
+            scan_forbidden_fields({"element_level_summary": {"e1": "E1"}}),
+            ["$.element_level_summary"],
+        )
+        payload = fixtures.payload_copy()
+        payload["claims"][0]["element_level_summary"] = {"e1": "E1"}
+        with self.assertRaises(ManualInputError) as ctx:
+            load_manual_bundle(payload)
+        self.assertIn("element_level_summary", str(ctx.exception))
+        self.assertIn("V-8", str(ctx.exception))
+
+    def test_claim_level_field_rejected_explicitly(self):
+        """P1 核心回归：``"level": "E0"`` 必须被**明确拒绝**，不得静默忽略。
+
+        修改前 ``FORBIDDEN_CONCLUSION_FIELDS`` 写的是 ``claim_level``（模型中
+        不存在），而 ``Claim`` 的真实字段是 ``level``（``models.py:1082``）。
+        于是 ``level`` 既不被 V-8 拦截、也不被 ``_build_claim`` 读取，安全性
+        只靠「构造器恰好不读该键」。本测试把这一隐式行为钉成显式契约。
+        """
+        payload = fixtures.payload_copy()
+        payload["claims"][0]["level"] = "E0"
+        with self.assertRaises(ManualInputError) as ctx:
+            load_manual_bundle(payload)
+        message = str(ctx.exception)
+        self.assertIn("level", message)
+        self.assertIn("V-8", message)
+        self.assertIn("$.claims[0].level", message)
+
+    def test_each_forbidden_field_rejected_individually(self):
+        """P1：每个被禁字段各有一条独立负向断言（14 个字段逐一验证）。
+
+        与 ``test_each_forbidden_field_rejects_whole_file`` 的区别：那条只断言
+        「字段名出现在错误信息里」，本条额外断言**命中路径**精确指向注入位置，
+        确保拒绝不是因为其它字段顺带触发。
+        """
+        for field in sorted(FORBIDDEN_CONCLUSION_FIELDS):
+            with self.subTest(field=field):
+                payload = fixtures.payload_copy()
+                payload["claims"][0][field] = "E0"
+                with self.assertRaises(ManualInputError) as ctx:
+                    load_manual_bundle(payload)
+                message = str(ctx.exception)
+                self.assertIn("V-8", message)
+                self.assertIn(f"$.claims[0].{field}", message)
+
+    def test_forbidden_set_covers_real_model_fields(self):
+        """P1：黑名单键名必须与 ``Claim`` 的真实字段对齐，不能只有历史别名。"""
+        claim_fields = {f.name for f in dataclasses.fields(Claim)}
+        # 系统内部计算 / 核验 / 发布控制三类，必须在黑名单里。
+        for field in (
+            "level",
+            "level_basis",
+            "level_reasons",
+            "element_level_summary",
+            "independent_support_count_by_element",
+            "counts",
+            "publishable_subset",
+            "publish_constraint",
+            "blocking_elements",
+            "output_class",
+            "reduced_claim_text",
+        ):
+            with self.subTest(field=field):
+                self.assertIn(field, claim_fields, f"{field} 不是 Claim 的真实字段")
+                self.assertIn(field, FORBIDDEN_CONCLUSION_FIELDS)
+
+        # 合法业务字段不得进黑名单。
+        for field in (
+            "claim_id",
+            "claim_text",
+            "claim_evidence_model",
+            "required_elements",
+            "derived_from_claim_id",
+            "claim_kind",
+            "created_at",
+            "conflicts",
+            "superseded_by",
+        ):
+            with self.subTest(legal=field):
+                self.assertNotIn(field, FORBIDDEN_CONCLUSION_FIELDS)
 
     def test_gate_field_rejected(self):
         payload = fixtures.payload_copy()
@@ -265,6 +366,119 @@ class TestV8ForbiddenFields(unittest.TestCase):
         with self.assertRaises(ManualInputError) as ctx:
             load_manual_bundle(payload)
         self.assertIn("gate", str(ctx.exception))
+
+
+class TestLinkUeRecordOwnershipInManualInput(unittest.TestCase):
+    """R-N1 / P0-D：人工输入显式指定错误 ``record_id`` 的处理。
+
+    ``load_manual_bundle`` 在 ``add_link`` 处捕获 ``ModelValidationError`` 并转为
+    ``RejectedItem``（V-10 条目级拒绝），因此错误的 UE↔Record 关联不会进入有效
+    图，也不会让相关 Claim 被错误标记为非孤立。
+    """
+
+    def _payload_with_single_link(self, ue_id: str, record_id: str, span: str) -> dict:
+        payload = fixtures.payload_copy()
+        payload["links"] = [
+            {
+                "claim_id": "c1",
+                "ue_id": ue_id,
+                "record_id": record_id,
+                "element_id": "e1",
+                "supporting_evidence_span": span,
+            }
+        ]
+        return payload
+
+    def test_explicit_foreign_record_id_is_rejected(self):
+        """u2 的 record_ids=[r2]，link 显式写 r1 → 该 link 被拒绝。"""
+        payload = self._payload_with_single_link(
+            "u2", "r1", "charged with 115 breaches"
+        )
+        bundle = load_manual_bundle(payload)
+
+        self.assertEqual(len(bundle.rejected_items), 1)
+        rejected = bundle.rejected_items[0]
+        self.assertEqual(rejected.kind, "link")
+        # V-10：link 按 element 粒度记录路径（_build_links 逐 element 展开）
+        self.assertTrue(
+            rejected.path.startswith("$.links[0]"), rejected.path
+        )
+        self.assertIn("不属于 ue", rejected.reason)
+        self.assertIn("u2", rejected.reason)
+
+        # 错误关联不得进入有效图
+        self.assertEqual(bundle.graph.stats()["link_count"], 0)
+        self.assertEqual(bundle.graph.links, {})
+
+    def test_claim_is_orphan_after_foreign_record_rejected(self):
+        """错误 link 被拒后，唯一 Claim 必须被识别为孤立。"""
+        payload = self._payload_with_single_link(
+            "u2", "r1", "charged with 115 breaches"
+        )
+        bundle = load_manual_bundle(payload)
+
+        self.assertEqual(bundle.graph.stats()["claim_count"], 1)
+        self.assertEqual(bundle.graph.stats()["link_count"], 0)
+        self.assertEqual(bundle.graph.orphan_claim_ids, ["c1"])
+        self.assertEqual(bundle.graph.stats()["orphan_claim_count"], 1)
+        # Claim 未被删除（不得用删除掩盖错误）
+        self.assertIn("c1", bundle.graph.claims)
+
+    def test_record_id_not_silently_rewritten(self):
+        """不得把错误的 record_id 静默替换成 UE 的其它 record。"""
+        payload = self._payload_with_single_link(
+            "u2", "r1", "charged with 115 breaches"
+        )
+        bundle = load_manual_bundle(payload)
+
+        # 若被静默替换为 r2，则 link 会成功入库（span 也需在 r2 中；
+        # 这里 span 只存在于 r1，双重保险：既无 link，也无任何替换痕迹）
+        self.assertEqual(bundle.graph.stats()["link_count"], 0)
+        self.assertEqual(bundle.graph.orphan_claim_ids, ["c1"])
+
+    def test_owned_record_still_accepted(self):
+        """归属正确时照常接受（u1 的 record_ids 含 r2）。"""
+        payload = self._payload_with_single_link(
+            "u1", "r2", "City face 115 charges"
+        )
+        bundle = load_manual_bundle(payload)
+
+        self.assertEqual(bundle.rejected_items, [])
+        self.assertEqual(bundle.graph.stats()["link_count"], 1)
+        self.assertEqual(bundle.graph.orphan_claim_ids, [])
+        link = next(iter(bundle.graph.links.values()))
+        self.assertEqual(link.ue_id, "u1")
+        self.assertEqual(link.record_id, "r2")
+
+    def test_derived_record_id_from_ue_is_owned(self):
+        """省略 record_id 时由 ue 推导，推导结果必然满足归属。"""
+        payload = fixtures.payload_copy()
+        payload["links"] = [
+            {
+                "claim_id": "c1",
+                "ue_id": "u2",
+                "element_id": "e1",
+                "supporting_evidence_span": "City face 115 charges",
+            }
+        ]
+        bundle = load_manual_bundle(payload)
+
+        self.assertEqual(bundle.rejected_items, [])
+        link = next(iter(bundle.graph.links.values()))
+        self.assertEqual(link.record_id, "r2")
+        self.assertEqual(bundle.graph.orphan_claim_ids, [])
+
+    def test_missing_record_id_still_rejected(self):
+        """原有「record 不存在」校验继续生效，且优先于归属校验。"""
+        payload = self._payload_with_single_link(
+            "u2", "r_ghost", "charged with 115 breaches"
+        )
+        bundle = load_manual_bundle(payload)
+
+        self.assertEqual(len(bundle.rejected_items), 1)
+        self.assertIn("不存在的 record", bundle.rejected_items[0].reason)
+        self.assertEqual(bundle.graph.stats()["link_count"], 0)
+        self.assertEqual(bundle.graph.orphan_claim_ids, ["c1"])
 
 
 class TestQ3EmptyElementIds(unittest.TestCase):

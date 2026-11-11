@@ -294,5 +294,129 @@ class TestSpanCannotBeBypassedViaCli(CliTestCase):
         self.assertEqual(json.loads(out)["stats"]["link_count"], 3)
 
 
+class TestPartialFlag(CliTestCase):
+    """P2：CLI 新增 ``partial`` / ``orphan_claim_ids`` / ``orphan_claim_count``
+    / ``rejected_count``。
+
+    契约要点（不得互相替代）：
+
+    * ``ok`` = 流程是否成功完成，**保留 T1 语义**，不因拒绝项改成 ``false``；
+    * ``partial`` = 结果是否含拒绝项或孤立 Claim；
+    * ``partial=true`` 不代表可发布，也不改变退出码（仍为 ``EXIT_OK``）。
+    """
+
+    # -- 1. 完整正常：无 rejected、无孤立 Claim -------------------------
+
+    def test_full_normal_payload_is_not_partial(self):
+        code, out, _ = _run(["--mode", "json", "--input", self._json_case()])
+        self.assertEqual(code, EXIT_OK)
+        data = json.loads(out)
+        self.assertTrue(data["ok"], "ok 语义不得被 partial 改写")
+        self.assertFalse(data["partial"])
+        self.assertEqual(data["rejected_count"], 0)
+        self.assertEqual(data["rejected_items"], [])
+        self.assertEqual(data["orphan_claim_ids"], [])
+        self.assertEqual(data["orphan_claim_count"], 0)
+        self.assertEqual(data["stats"]["orphan_claim_count"], 0)
+        self.assertEqual(data["stats"]["link_count"], 3)
+
+    # -- 2. 有 rejected（同时产生孤立 Claim）---------------------------
+
+    def test_rejected_items_set_partial(self):
+        payload = fixtures.manual_payload()
+        for link in payload["links"]:
+            link.pop("supporting_evidence_span", None)
+        path = self._write("nospan.json", json.dumps(payload, ensure_ascii=False))
+        code, out, _ = _run(["--mode", "json", "--input", path])
+        self.assertEqual(code, EXIT_OK, "条目级拒绝不得改变退出码")
+        data = json.loads(out)
+        self.assertTrue(data["ok"], "ok 仍表示流程成功完成")
+        self.assertTrue(data["partial"])
+        self.assertEqual(data["rejected_count"], 3)
+        self.assertEqual(len(data["rejected_items"]), 3)
+        self.assertEqual(data["stats"]["link_count"], 0)
+        # 三条 link 全被拒 → c1 没有任何有效关联 → 孤立。
+        self.assertEqual(data["orphan_claim_ids"], ["c1"])
+        self.assertEqual(data["orphan_claim_count"], 1)
+        self.assertEqual(data["stats"]["orphan_claim_count"], 1)
+
+    # -- 3. 无 rejected 但有孤立 Claim ---------------------------------
+
+    def test_orphan_claim_without_rejections_sets_partial(self):
+        payload = fixtures.manual_payload()
+        payload["links"] = []  # 人工根本没提供证据，不属于「被拒绝」
+        path = self._write("nolinks.json", json.dumps(payload, ensure_ascii=False))
+        code, out, _ = _run(["--mode", "json", "--input", path])
+        self.assertEqual(code, EXIT_OK)
+        data = json.loads(out)
+        self.assertTrue(data["ok"])
+        self.assertTrue(data["partial"], "只有孤立 Claim 也必须标记 partial")
+        self.assertEqual(data["rejected_count"], 0, "无拒绝项")
+        self.assertEqual(data["rejected_items"], [])
+        self.assertEqual(data["orphan_claim_ids"], ["c1"])
+        self.assertEqual(data["orphan_claim_count"], 1)
+
+    # -- 4. 两者兼有 ---------------------------------------------------
+
+    def test_rejected_and_orphan_together(self):
+        payload = fixtures.manual_payload()
+        # c2：完全没有任何 link 的第二个 Claim。
+        payload["claims"].append(
+            {
+                "claim_id": "c2",
+                "claim_text": "另一条没有证据支撑的主张",
+                "claim_evidence_model": "FACT_ABOUT_WORLD",
+                "elements": [
+                    {
+                        "element_id": "e3",
+                        "element_type": "ACTION",
+                        "value": "无证据动作",
+                    }
+                ],
+            }
+        )
+        # 只留一条 link，并把它的 span 改成原文中不存在的字符串 → 被拒绝。
+        payload["links"] = [payload["links"][0]]
+        payload["links"][0]["supporting_evidence_span"] = "这段话并不存在于原文之中"
+        path = self._write("mixed.json", json.dumps(payload, ensure_ascii=False))
+        code, out, _ = _run(["--mode", "json", "--input", path])
+        self.assertEqual(code, EXIT_OK)
+        data = json.loads(out)
+        self.assertTrue(data["ok"])
+        self.assertTrue(data["partial"])
+        self.assertEqual(data["rejected_count"], 1)
+        self.assertIn("V-1", data["rejected_items"][0]["reason"])
+        # c1 因唯一 link 被拒而孤立；c2 从未有 link。按 ID 升序输出。
+        self.assertEqual(data["orphan_claim_ids"], ["c1", "c2"])
+        self.assertEqual(data["orphan_claim_count"], 2)
+        self.assertEqual(data["stats"]["claim_count"], 2)
+        self.assertEqual(data["stats"]["link_count"], 0)
+
+    # -- 5. 非 JSON 模式没有图，partial 恒为 false ----------------------
+
+    def test_non_graph_mode_is_not_partial(self):
+        code, out, _ = _run(
+            ["--mode", "title", "--title", "曼城 115 项指控", "--as-of", "2026-11-09"]
+        )
+        self.assertEqual(code, EXIT_OK)
+        data = json.loads(out)
+        self.assertTrue(data["ok"])
+        self.assertFalse(data["partial"])
+        self.assertEqual(data["rejected_count"], 0)
+        self.assertEqual(data["orphan_claim_ids"], [])
+        self.assertEqual(data["orphan_claim_count"], 0)
+
+    # -- 6. 被整份拒绝时不产生 partial 载荷 -----------------------------
+
+    def test_whole_file_rejection_keeps_exit_code_2(self):
+        payload = fixtures.manual_payload()
+        payload["claims"][0]["level"] = "E0"
+        path = self._write("forbidden.json", json.dumps(payload, ensure_ascii=False))
+        code, out, err = _run(["--mode", "json", "--input", path])
+        self.assertEqual(code, EXIT_VALIDATION)
+        self.assertEqual(out, "", "整份拒绝不写成功载荷")
+        self.assertIn("V-8", err)
+
+
 if __name__ == "__main__":  # pragma: no cover
     unittest.main()

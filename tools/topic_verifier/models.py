@@ -1403,11 +1403,30 @@ class TopicGraph:
                 f"{record.record_id} 原文的严格子串"
             )
 
-    def add_link(self, link: ClaimEvidenceLink) -> None:
-        """加入一条要素级证据关联（P-1 / G-2）。
+    def _check_link_ue_record(self, link: ClaimEvidenceLink) -> None:
+        """R-N1：``link.record_id`` 必须属于该 link 所指 UE 的 ``record_ids``。
 
-        **校验顺序保持不变**：引用存在性 → 严格子串 → 身份冲突。非法 link
-        先被前两步拒绝，不会被当成「幂等重复」而静默接受。
+        「Claim / UE / Record 三个对象都存在」**不等于**「关联有效」：一条
+        ``ue_id=u2``（其 ``record_ids=[r2]``）却声明 ``record_id=r1`` 的 link，
+        等于用 r1 的原文去支撑一份并不来自 r1 的底层证据——这是内部矛盾的
+        证据链，必须拒绝。
+
+        调用方必须先确认 ``link.ue_id`` 已在图中存在（本方法直接索引）。
+        **不得**把错误的 ``record_id`` 静默替换成 UE 的其它 record：那会把
+        「人工填错」变成「系统替人编证据」。
+        """
+        ue = self.underlying_evidences[link.ue_id]
+        if link.record_id not in ue.record_ids:
+            raise ModelValidationError(
+                f"link {link.link_id} 的 record {link.record_id} 不属于 ue "
+                f"{link.ue_id} 的 record_ids {list(ue.record_ids)}"
+            )
+
+    def add_link(self, link: ClaimEvidenceLink) -> None:
+        """加入一条要素级证据关联（P-1 / G-2 / R-N1）。
+
+        **校验顺序**：引用存在性 → UE↔Record 归属 → 严格子串 → 身份冲突。
+        非法 link 先被前几步拒绝，不会被当成「幂等重复」而静默接受。
         """
         claim = self.claims.get(link.claim_id)
         if claim is None:
@@ -1421,6 +1440,8 @@ class TopicGraph:
         record = self.records.get(link.record_id)
         if record is None:
             raise ModelValidationError(f"link 引用了不存在的 record：{link.record_id}")
+        # R-N1：三者都存在还不够，record 必须属于该 UE。
+        self._check_link_ue_record(link)
         # G-2：入图前就完成严格子串校验，不把问题留到 validate() 才暴露。
         self._check_link_span(link, record)
         self._register_entity(self.links, link, "link_id", "link")
@@ -1557,6 +1578,9 @@ class TopicGraph:
                 raise ModelValidationError(f"link {lid} 引用缺失 ue {link.ue_id}")
             if link.record_id not in self.records:
                 raise ModelValidationError(f"link {lid} 引用缺失 record {link.record_id}")
+            # R-N1：即使绕过 add_link() 直接注入，也必须在此检出 UE↔Record 错配。
+            # 三者分别存在不等于关联有效。
+            self._check_link_ue_record(link)
             # G-2：**每一个** link 都必须完成严格子串校验。
             # 不允许用 ``if link.supporting_evidence_span:`` 让空值跳过校验。
             self._check_link_span(link, self.records[link.record_id])
@@ -1582,6 +1606,42 @@ class TopicGraph:
                         f"conflict {cfid} 作用域含缺失要素 {eid}"
                     )
 
+    # -- 孤立 Claim 识别（P0 安全加固）----------------------------------
+
+    @property
+    def orphan_claim_ids(self) -> list[str]:
+        """没有任何**有效** ``ClaimEvidenceLink`` 关联的 Claim ID（升序）。
+
+        定义（与负责人 2026-11-11 裁决一致）：
+
+        * **孤立 Claim** = 当前图中存在、但没有任何有效 Evidence Link 的 Claim；
+        * **有效** = 该 link 的 ``claim_id`` / ``ue_id`` / ``record_id`` 都能在
+          **当前图里**解析到真实实体，**且** ``link.record_id`` 属于该 ``ue_id``
+          的 ``record_ids``（R-N1：三个对象分别存在不等于关联有效——UE 来自 r2
+          却用 r1 的原文支撑，是内部矛盾的证据链，不构成有效关联）。
+          判定完全依据图内真实关联关系，**不读取**输入 JSON 里声明的 link
+          数量，也不信任被拒绝的 link；
+        * **只读**：不修改 ``claims`` / ``links`` / ``elements``，不补造证据，
+          也不因为「无证据」删除任何实体（删除会丢失「人工声明了但没证据」
+          这一信号）。
+
+        ``verification_status`` **不参与**本判定：一个全部为 ``UNVERIFIED``
+        的 link 仍然算「存在关联」，因为孤立与否是**结构**问题，不是核验状态
+        问题。本属性**不提供任何「已核验」含义**，也不得被用来把孤立 Claim
+        标记成已核验事实。
+        """
+        linked = {
+            link.claim_id
+            for link in self.links.values()
+            if link.claim_id in self.claims
+            and link.ue_id in self.underlying_evidences
+            and link.record_id in self.records
+            # R-N1：record 必须属于该 UE。条件顺序保证索引安全（先判存在）。
+            and link.record_id
+            in self.underlying_evidences[link.ue_id].record_ids
+        }
+        return sorted(cid for cid in self.claims if cid not in linked)
+
     def stats(self) -> dict[str, int]:
         return {
             "record_count": len(self.records),
@@ -1593,6 +1653,9 @@ class TopicGraph:
             "relation_count": len(self.relations),
             "proof_count": len(self.proofs),
             "conflict_count": len(self.conflicts),
+            # P0：无任何有效 Evidence Link 的 Claim 数量（只读派生值）。
+            # 追加在末尾，不改变既有键的顺序与语义；旧调用方按 key 取值不受影响。
+            "orphan_claim_count": len(self.orphan_claim_ids),
         }
 
     def to_dict(self) -> dict[str, Any]:

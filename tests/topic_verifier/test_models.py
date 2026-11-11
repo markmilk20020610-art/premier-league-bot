@@ -14,12 +14,14 @@ from tools.topic_verifier.models import (
     LEVEL_ORDER,
     NOT_VERIFIABLE,
     Claim,
+    ClaimEvidenceLink,
     Element,
     IndependenceProof,
     ModelValidationError,
     Record,
     Relation,
     ReviewRecord,
+    TopicGraph,
     UnderlyingEvidence,
     min_level,
     sha256_text,
@@ -121,6 +123,320 @@ class TestMultiplicity(unittest.TestCase):
         self.assertEqual(stats["underlying_evidence_count"], 2)
         self.assertEqual(stats["element_count"], 2)
         self.assertEqual(stats["link_count"], 3)
+        # P0 新契约：孤立 Claim 计数随 stats 一并输出，基准图无孤立 Claim。
+        self.assertEqual(stats["orphan_claim_count"], 0)
+        self.assertEqual(self.graph.orphan_claim_ids, [])
+
+
+class TestOrphanClaimDetection(unittest.TestCase):
+    """P0：``TopicGraph.orphan_claim_ids`` 与 ``stats()["orphan_claim_count"]``。
+
+    定义：孤立 Claim = 当前图中存在、但没有任何**有效** Evidence Link 的 Claim。
+    「有效」= link 的 claim_id / ue_id / record_id 都能在当前图里解析到真实实体，
+    判定只依据图内真实关联，不读输入 JSON 里声明的数量。
+    """
+
+    def test_normal_graph_has_no_orphan(self):
+        """正常图：每个 Claim 至少有一条有效 link。"""
+        graph = fixtures.build_graph()
+        self.assertEqual(graph.orphan_claim_ids, [])
+        self.assertEqual(graph.stats()["orphan_claim_count"], 0)
+
+    def test_empty_graph_has_no_orphan(self):
+        """空图：没有 Claim，也就没有孤立 Claim，不得抛异常。"""
+        graph = TopicGraph()
+        self.assertEqual(graph.orphan_claim_ids, [])
+        self.assertEqual(graph.stats()["orphan_claim_count"], 0)
+
+    def test_claim_without_any_link_is_orphan(self):
+        """孤立：图中有 Claim，但一条 link 都没有。"""
+        graph = TopicGraph()
+        for record in fixtures.build_graph().records.values():
+            graph.add_record(record)
+        claim = fixtures.build_graph().claims["c1"]
+        graph.add_claim(claim)
+        self.assertEqual(graph.stats()["claim_count"], 1)
+        self.assertEqual(graph.stats()["link_count"], 0)
+        self.assertEqual(graph.orphan_claim_ids, ["c1"])
+        self.assertEqual(graph.stats()["orphan_claim_count"], 1)
+
+    def test_mixed_graph_reports_only_orphans(self):
+        """混合：c1 有 link，c2 无 link → 只报 c2。"""
+        base = fixtures.build_graph()
+        graph = TopicGraph()
+        for record in base.records.values():
+            graph.add_record(record)
+        for ue in base.underlying_evidences.values():
+            graph.add_underlying_evidence(ue)
+        graph.add_claim(base.claims["c1"])
+        graph.add_link(next(iter(base.links.values())))
+        orphan = Claim(
+            claim_id="c2",
+            claim_text="另一条没有证据的主张",
+            claim_evidence_model=base.claims["c1"].claim_evidence_model,
+            required_elements=(
+                Element.create(
+                    element_id="e9",
+                    claim_id="c2",
+                    element_type="ACTION",
+                    value="无证据动作",
+                ),
+            ),
+        )
+        graph.add_claim(orphan)
+        self.assertEqual(graph.stats()["claim_count"], 2)
+        self.assertEqual(graph.orphan_claim_ids, ["c2"])
+        self.assertEqual(graph.stats()["orphan_claim_count"], 1)
+
+    def test_orphan_ids_are_sorted(self):
+        """多个孤立 Claim 时按 ID 升序，保证输出稳定可比对。"""
+        base = fixtures.build_graph()
+        graph = TopicGraph()
+        for record in base.records.values():
+            graph.add_record(record)
+        for idx, cid in enumerate(("c3", "c1", "c2")):
+            graph.add_claim(
+                Claim(
+                    claim_id=cid,
+                    claim_text=f"孤立主张 {cid}",
+                    claim_evidence_model=base.claims["c1"].claim_evidence_model,
+                    required_elements=(
+                        Element.create(
+                            element_id=f"ex{idx}",
+                            claim_id=cid,
+                            element_type="ACTION",
+                            value=f"动作 {cid}",
+                        ),
+                    ),
+                )
+            )
+        self.assertEqual(graph.orphan_claim_ids, ["c1", "c2", "c3"])
+
+    def test_read_only_and_idempotent(self):
+        """只读：多次调用结果一致，且不改变任何实体集合。"""
+        base = fixtures.build_graph()
+        graph = TopicGraph()
+        for record in base.records.values():
+            graph.add_record(record)
+        graph.add_claim(base.claims["c1"])
+
+        before = (
+            set(graph.claims),
+            set(graph.links),
+            set(graph.records),
+            set(graph.underlying_evidences),
+            len(base.claims["c1"].required_elements),
+        )
+        first = graph.orphan_claim_ids
+        second = graph.orphan_claim_ids
+        third = graph.stats()["orphan_claim_count"]
+        after = (
+            set(graph.claims),
+            set(graph.links),
+            set(graph.records),
+            set(graph.underlying_evidences),
+            len(graph.claims["c1"].required_elements),
+        )
+        self.assertEqual(first, second)
+        self.assertEqual(len(first), third)
+        self.assertEqual(before, after, "orphan_claim_ids 不得增删任何实体")
+
+    def test_unverified_link_still_counts_as_linked(self):
+        """``verification_status`` 不参与判定：UNVERIFIED 的 link 也算存在关联。
+
+        孤立与否是**结构**问题，不是核验状态问题。本测试同时防止把
+        ``orphan_claim_count`` 误读成「已核验 Claim 数」。
+        """
+        base = fixtures.build_graph()
+        link = next(iter(base.links.values()))
+        self.assertEqual(link.verification_status, "UNVERIFIED")
+        graph = TopicGraph()
+        for record in base.records.values():
+            graph.add_record(record)
+        for ue in base.underlying_evidences.values():
+            graph.add_underlying_evidence(ue)
+        graph.add_claim(base.claims["c1"])
+        graph.add_link(link)
+        self.assertEqual(graph.orphan_claim_ids, [])
+
+    def test_dangling_link_does_not_count_as_valid(self):
+        """只有 claim 侧存在、ue 侧缺失的 link 不构成有效关联（按真实图判定）。"""
+        base = fixtures.build_graph()
+        graph = TopicGraph()
+        for record in base.records.values():
+            graph.add_record(record)
+        graph.add_claim(base.claims["c1"])
+        # 直接塞一条 ue 不存在的 link，绕过 add_link 的引用检查，
+        # 用于证明判定依据是图内真实关联而非 link 数量。
+        dangling = next(iter(base.links.values()))
+        graph.links[dangling.link_id] = dangling
+        self.assertEqual(graph.stats()["link_count"], 1)
+        self.assertEqual(graph.orphan_claim_ids, ["c1"])
+
+
+class TestLinkUeRecordOwnership(unittest.TestCase):
+    """R-N1：``link.record_id`` 必须属于该 link 所指 UE 的 ``record_ids``。
+
+    三个对象分别存在，**不等于**关联有效。UE 来自 r2 却用 r1 的原文支撑，
+    是内部矛盾的证据链。本类覆盖：入图约束、全图防御、孤立判定、多 record
+    UE、缺失 record、UNVERIFIED 语义。
+    """
+
+    def _graph_without_links(self) -> TopicGraph:
+        base = fixtures.build_graph()
+        graph = TopicGraph()
+        for record in base.records.values():
+            graph.add_record(record)
+        for ue in base.underlying_evidences.values():
+            graph.add_underlying_evidence(ue)
+        graph.add_claim(base.claims["c1"])
+        return graph
+
+    def _link(self, **overrides) -> ClaimEvidenceLink:
+        """以 u1（record_ids=[r1, r2]）为基准构造 link，默认指向 r1。"""
+        kwargs = dict(
+            link_id="lnk_test",
+            claim_id="c1",
+            element_id="e1",
+            ue_id="u1",
+            record_id="r1",
+            support_type="direct",
+            supporting_evidence_span="charged with 115 breaches",
+            verification_status="UNVERIFIED",
+        )
+        kwargs.update(overrides)
+        return ClaimEvidenceLink(**kwargs)
+
+    # -- 场景 1：正常关联 ------------------------------------------------
+    def test_owned_record_link_accepted_and_not_orphan(self):
+        """record_id 属于 UE.record_ids → link 建立，Claim 非孤立。"""
+        graph = self._graph_without_links()
+        ue = graph.underlying_evidences["u1"]
+        self.assertIn("r1", ue.record_ids)
+        graph.add_link(self._link())
+        self.assertEqual(graph.stats()["link_count"], 1)
+        self.assertEqual(graph.orphan_claim_ids, [])
+        self.assertEqual(graph.stats()["orphan_claim_count"], 0)
+
+    # -- 场景 2：错误归属 ------------------------------------------------
+    def test_foreign_record_link_rejected_by_add_link(self):
+        """UE 属于 r2，link 显式指定 r1 → 拒绝，不得静默换 record。"""
+        graph = self._graph_without_links()
+        ue2 = graph.underlying_evidences["u2"]
+        self.assertEqual(list(ue2.record_ids), ["r2"])
+        # span 取自 r1 原文，确保失败原因只能是归属而非 span
+        bad = self._link(
+            link_id="lnk_bad",
+            ue_id="u2",
+            record_id="r1",
+            supporting_evidence_span="charged with 115 breaches",
+        )
+        with self.assertRaises(ModelValidationError) as ctx:
+            graph.add_link(bad)
+        message = str(ctx.exception)
+        self.assertIn("不属于 ue", message)
+        self.assertIn("u2", message)
+        # 未被静默替换成 r2，也未入库
+        self.assertEqual(graph.stats()["link_count"], 0)
+        self.assertEqual(graph.links, {})
+
+    # -- 场景 3：错误 link 被拒后 Claim 变孤立 ---------------------------
+    def test_claim_becomes_orphan_after_bad_link_rejected(self):
+        """唯一 link 因归属错误被拒 → Claim 识别为孤立。"""
+        graph = self._graph_without_links()
+        with self.assertRaises(ModelValidationError):
+            graph.add_link(self._link(ue_id="u2", record_id="r1"))
+        self.assertEqual(graph.stats()["link_count"], 0)
+        self.assertEqual(graph.orphan_claim_ids, ["c1"])
+        self.assertEqual(graph.stats()["orphan_claim_count"], 1)
+
+    # -- 场景 4：全图防御（绕过 add_link）--------------------------------
+    def test_validate_detects_bypassed_foreign_record_link(self):
+        """直接注入错误归属 link：validate() 必须失败，且不得消除孤立。"""
+        graph = self._graph_without_links()
+        forged = self._link(
+            link_id="lnk_forged",
+            ue_id="u2",
+            record_id="r1",
+            supporting_evidence_span="charged with 115 breaches",
+        )
+        # 绕过 add_link，直接写内部字典
+        graph.links[forged.link_id] = forged
+
+        # orphan 判定不把错配 link 当作有效关联
+        self.assertEqual(graph.stats()["link_count"], 1)
+        self.assertEqual(graph.orphan_claim_ids, ["c1"])
+
+        # validate() 必须检出
+        with self.assertRaises(ModelValidationError) as ctx:
+            graph.validate()
+        message = str(ctx.exception)
+        self.assertIn("不属于 ue", message)
+        self.assertIn("lnk_forged", message)
+
+    # -- 场景 5：多 Record UE -------------------------------------------
+    def test_multi_record_ue_accepts_each_member(self):
+        """UE.record_ids=[r1,r2]，link 指向 r2 也应通过。"""
+        graph = self._graph_without_links()
+        ue1 = graph.underlying_evidences["u1"]
+        self.assertEqual(set(ue1.record_ids), {"r1", "r2"})
+        graph.add_link(
+            self._link(
+                link_id="lnk_r2",
+                ue_id="u1",
+                record_id="r2",
+                supporting_evidence_span="City face 115 charges",
+            )
+        )
+        self.assertEqual(graph.stats()["link_count"], 1)
+        self.assertEqual(graph.orphan_claim_ids, [])
+
+    # -- 场景 6：缺失 Record 的原有校验仍然有效 -------------------------
+    def test_missing_record_still_rejected(self):
+        """record 根本不存在时，原有存在性校验先于归属校验生效。"""
+        graph = self._graph_without_links()
+        with self.assertRaises(ModelValidationError) as ctx:
+            graph.add_link(
+                self._link(
+                    link_id="lnk_missing",
+                    record_id="r_does_not_exist",
+                    supporting_evidence_span="charged with 115 breaches",
+                )
+            )
+        self.assertIn("不存在的 record", str(ctx.exception))
+        self.assertEqual(graph.stats()["link_count"], 0)
+        self.assertEqual(graph.orphan_claim_ids, ["c1"])
+
+    # -- 场景 7：UNVERIFIED 不影响结构关联 ------------------------------
+    def test_unverified_with_correct_ownership_is_linked(self):
+        """归属正确时 UNVERIFIED 仍算结构关联，且不提供「已核验」含义。"""
+        graph = self._graph_without_links()
+        link = self._link(verification_status="UNVERIFIED")
+        graph.add_link(link)
+        self.assertEqual(link.verification_status, "UNVERIFIED")
+        self.assertEqual(graph.orphan_claim_ids, [])
+        # 结构关联 ≠ 已核验：属性不提供核验结论
+        self.assertEqual(graph.orphan_claim_ids, [])
+        self.assertFalse(hasattr(graph, "verified_claim_ids"))
+
+    # -- 边界：错误归属的 link 不因「同 ID 幂等」而被接受 ----------------
+    def test_foreign_record_link_not_silently_idempotent(self):
+        """先入一条合法 link，再以同 ID 换错 record → 必须拒绝而非幂等放行。"""
+        graph = self._graph_without_links()
+        good = self._link(link_id="lnk_same", ue_id="u1", record_id="r1")
+        graph.add_link(good)
+        bad = self._link(
+            link_id="lnk_same",
+            ue_id="u2",
+            record_id="r1",
+            supporting_evidence_span="charged with 115 breaches",
+        )
+        with self.assertRaises(ModelValidationError) as ctx:
+            graph.add_link(bad)
+        self.assertIn("不属于 ue", str(ctx.exception))
+        # 原有的合法 link 未被覆盖
+        self.assertEqual(len(graph.links), 1)
+        self.assertEqual(graph.links["lnk_same"].ue_id, "u1")
 
 
 class TestRelationStructure(unittest.TestCase):
