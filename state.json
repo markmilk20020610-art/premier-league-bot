@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2026-11-29",
     "errors": 0,
-    "input_tokens": 18294,
-    "output_tokens": 1792,
-    "requests": 3
+    "input_tokens": 23520,
+    "output_tokens": 2457,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1872,41 +1872,6 @@
       "telegram_message_id": 216,
       "title": "利物浦4-0大胜十人曼联，恩古莫哈闪耀",
       "updated_at": "2026-11-23T03:01:08.480439+00:00"
-    },
-    "4116e6d3a07d": {
-      "article_title": "Aston Villa to initiate legal action against Jamie Carragher for ‘unacceptable insults’ - The New York Times",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "b3f287f31db812c2",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 24
-        }
-      ],
-      "created_at": "2026-10-31T07:00:54.101396+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "1da836daad7f80e2",
-      "event_id": "4116e6d3a07d",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T07:00:54.101396+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Aston Villa to initiate legal action against Jamie Carragher for ‘unacceptable insults’ - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZk1QQzJXQV93V2Nha1RrbHNDRy1XYWJ5WmNBa0VIcmh4TGI4QmNPUHIyNGI5dzRULUdMLXE0SmNfd3E1dGhNb2pRRjN1S2hHVXdoSVZ3WFdIX1JwN1RHTDRSbWFJTVBlSlY0Z2N2bXVleEhvbXRuOFNLV3lwWFBaUmZHOHFFbmNQOTZNa3JwNTRKcllFRmp4Zw"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZk1QQzJXQV93V2Nha1RrbHNDRy1XYWJ5WmNBa0VIcmh4TGI4QmNPUHIyNGI5dzRULUdMLXE0SmNfd3E1dGhNb2pRRjN1S2hHVXdoSVZ3WFdIX1JwN1RHTDRSbWFJTVBlSlY0Z2N2bXVleEhvbXRuOFNLV3lwWFBaUmZHOHFFbmNQOTZNa3JwNTRKcllFRmp4Zw",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 24,
-      "title": "阿斯顿维拉拟对卡拉格提起法律诉讼，指控其言论构成“不可接受的侮辱”",
-      "updated_at": "2026-10-31T07:00:54.836824+00:00"
     },
     "419f6bd5560a": {
       "article_title": "Man United FURIOUS with Howard Webb after he backed decision to send off Leny Yoro at Anfield: Club to take fight to Premier League as red c",
@@ -4638,6 +4603,41 @@
       "title": "西汉姆中场绍切克与朴茨茅斯球员相撞后血流满面，铁锤帮0-1告负",
       "updated_at": "2026-11-25T04:00:52.545149+00:00"
     },
+    "a1d2700ce77b": {
+      "article_title": "Desperate, dispirited Man United are thumped 4-0 by Brentford at Old Trafford: Mauricio Pochettino's welcome party ends in disaster and it's",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "e5abfb2d363b039b",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 269
+        }
+      ],
+      "created_at": "2026-11-28T19:01:02.136223+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "1a6d24518ea81718",
+      "event_id": "a1d2700ce77b",
+      "evidence_refs": [
+        {
+          "added_at": "2026-11-28T19:01:02.136223+00:00",
+          "origin": "created",
+          "title": "Desperate, dispirited Man United are thumped 4-0 by Brentford at Old Trafford: Mauricio Pochettino's welcome party ends in disaster and it's",
+          "url": "https://www.dailymail.com/sport/football/article-16324545/Desperate-dispirited-Man-United-thumped-4-0-Brentford-Old-Trafford-Mauricio-Pochettinos-welcome-party-ends-disaster-delusional-think-writes-CHRIS-WHEELER.html"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16324545/Desperate-dispirited-Man-United-thumped-4-0-Brentford-Old-Trafford-Mauricio-Pochettinos-welcome-party-ends-disaster-delusional-think-writes-CHRIS-WHEELER.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 269,
+      "title": "曼联主场0-4惨败布伦特福德，波切蒂诺执教首秀遭羞辱",
+      "updated_at": "2026-11-28T19:01:02.878787+00:00"
+    },
     "a27433cef50d": {
       "article_title": "Cole Palmer is ‘better than some of the other guys’ in England squad, says Chelsea legend who tells star to step up",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-11-28",
-  "last_scan_at": "2026-11-28T18:00:47.986073+00:00",
+  "last_scan_at": "2026-11-28T19:00:56.383443+00:00",
   "last_summary_sent_at": "2026-11-27T22:01:25.037601+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,76 @@
     "updated_at": "2026-11-27T22:01:25.011859+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-11-28T19:00:56.386839+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T18:51:44+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "From jeers to European dreams - how Farke transformed Leeds"
+    },
+    {
+      "desc": "MANCHESTER UNITED'S season hit a new low as they were thrashed 4-0 by Brentford in new manager Mauricio Pochettino's fir",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-28T19:00:56.386897+00:00",
+      "link": "https://www.thesun.co.uk/sport/41192397/man-utd-brentford-mauricio-pochettino-omar-berrada/",
+      "published": "2026-11-28T18:36:27+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Three things learned from Man Utd’s horrific defeat to Brentford, including Mauricio Pochettino’s poor player picks"
+    },
+    {
+      "desc": "EUROPEAN Champions Paris Saint-Germain have turned their eyes to Chelsea benchwarmer Estevao amid injury problems, accor",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-28T19:00:56.386927+00:00",
+      "link": "https://www.thesun.co.uk/sport/41188638/psg-target-chelsea-flop-estevao-khvicha-kvaratskhelia-desire-doue/",
+      "published": "2026-11-28T18:33:12+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Chelsea misfit Estevao ‘lined up by PSG for January transfer’ after being left on bench in Nottingham Forest defeat"
+    },
+    {
+      "desc": "FPL GW13 template team: Haaland 75.4% and three Arsenal players in one fixture The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-28T19:00:56.386957+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IMFNQTzJzQl9JUThENDYxdmZZOHUyTzl5TFRfOVlQQTFGUzVLYy16ZVFyckFGMmt4Tnh2Tjl3NHlvZUpqZ3JCNzJTVXpzanNIWUdPNHhESGlOaWFXLU93cVhsNE5EUnVn?oc=5",
+      "published": "2026-11-28T18:21:45+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "FPL GW13 template team: Haaland 75.4% and three Arsenal players in one fixture - The False 9"
+    },
+    {
+      "desc": "Bayern Munich captain Joshua Kimmich was sent off for pulling an opponent's hair, days after the star criticised the Ger",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-11-28T19:00:56.386992+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16329025/Joshua-Kimmich-sent-pulling-opponents-hair-Bayern-Munich-unacceptable-treatment-Jamal-Musiala.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-11-28T18:13:30+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Joshua Kimmich in tears after sending off for pulling opponent's hair - just days after blasting Bayern Munich's 'unacceptable' treatment of"
+    },
+    {
+      "desc": "HARRY MAGUIRE will miss Manchester United's crunch clash against Newcastle after picking up a ban. The 33-year-old Unite",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-28T19:00:56.387019+00:00",
+      "link": "https://www.thesun.co.uk/sport/41193498/harry-maguire-ban-man-utd-newcastle-poch/",
+      "published": "2026-11-28T18:08:46+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Harry Maguire hands Mauricio Pochettino another headache as Man Utd star receives BAN for crunch Newcastle clash"
+    },
+    {
+      "desc": "THE first Merseyside derby of the season comes at lunchtime on Sunday when Liverpool make the short trip across the city",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-28T19:00:56.387044+00:00",
+      "link": "https://www.thesun.co.uk/sport/41143484/everton-liverpool-merseyside-derby-predictions/",
+      "published": "2026-11-28T18:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Everton vs Liverpool | Premier League predictions, preview and free bets for Merseyside derby"
+    },
     {
       "desc": "MAURICIO POCHETTINO forced his Manchester United flops to face a furious Old Trafford crowd after an embarrassing 4-0 de",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7220,6 +7290,26 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Leeds climb into top six with dominant Coventry win"
+    },
+    {
+      "desc": "Kilmarnock eased their relegation fears with a big 4-1 win over fellow strugglers St Mirren in Paisley.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-11-28T19:00:56.387450+00:00",
+      "link": "https://www.skysports.com/football/st-mirren-vs-kilmarnock/report/558422",
+      "published": "2026-11-28T16:50:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Kilmarnock ease fears with thumping win at fellow strugglers St Mirren"
+    },
+    {
+      "desc": "New Aberdeen boss Mario Frick made a winning Pittodrie debut as they beat Dundee 2-0 in an entertaining game played in a",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-11-28T19:00:56.387472+00:00",
+      "link": "https://www.skysports.com/football/aberdeen-vs-dundee/report/558417",
+      "published": "2026-11-28T16:50:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Frick wins first match at Pittodrie as Aberdeen beat Dundee"
     },
     {
       "desc": "Jaydon Banel's deflected shot gave Burnley just their second victory of the season in the Sky Bet Championship as they w",
@@ -8450,100 +8540,9 @@
       "publisher": "https://www.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "PL Highlights: Nottingham Forest 3-2 Chelsea | Video | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Man Utd open talks for Calvin Bassey as Romano says Nico Paz will stay at Como 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T07:00:49.120238+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EVF9hc1lYcWxNMXpwcUlpMzlqX1VESXd3cWlTcWdHVzV4ZW5BSUpndkxYekFYV3BtWTM2bHBubTFjZWx0aC1VM3JIS0JvNEU?oc=5",
-      "published": "2026-11-27T23:46:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Man Utd open talks for Calvin Bassey as Romano says Nico Paz will stay at Como - 懂球帝"
-    },
-    {
-      "desc": "Xabi Alonso called for his Chelsea side to get back to the fundamentals before kick-off - and then watched on as they we",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-11-28T01:00:50.770136+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13617391/xabi-alonso-called-for-chelsea-to-get-back-to-fundamentals-before-slipping-to-new-low-at-nottingham-forest",
-      "published": "2026-11-27T23:40:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "What went wrong for Alonso's Chelsea at Forest?"
-    },
-    {
-      "desc": "Emirates Arsenal A380 1-200 Scale Aircraft Model Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T01:00:50.770164+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYUl4T1Z3Z2NiUHBjWnhRM0tMWU1pMXZHMVFtSTZkUnFGaGcwTzZCTXFBTUpoSWhDeC1jRlA1X241R2ltdWpBdktZTm5JcU8xUjhxdGpBTkJpNElkMUdua0IxeENCUWt4YzNfM0hoa082ZHpqeDN5MHItb0NrZHFqSTFGY2RGa0licHl1WVYybFFDcmY2SVBBZDhoWWprWmRtUURXYg?oc=5",
-      "published": "2026-11-27T23:30:26+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Emirates Arsenal A380 1-200 Scale Aircraft Model - Arsenal Direct"
-    },
-    {
-      "desc": "WESLEY FOFANA was booed and jeered by his own fans as he endured a night to forget just days after embarrassing himself ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-28T00:00:57.108791+00:00",
-      "link": "https://www.thesun.co.uk/sport/41176575/chelsea-fans-abuse-fofana-interview-penalty-nottingham-forest/",
-      "published": "2026-11-27T23:14:59+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Fofana endures Chelsea DISASTER after shock interview as he’s hooked and fans chant ‘f*** off’ after penalty gaffe"
-    },
-    {
-      "desc": "Romano confirms “serious possibility” of Liverpool player leaving the club in 2027 LiveScore",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T02:00:46.773604+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY0gxR2hTQlhXWHAzRnBLNEpwVTFZQjlaQ3psOUJMVGJKbEE0elVpQkd2QzUyOWZkbnpUSWdMMmhENkhIOFV2V1ZPczhUZmNZeUt5TFptQlJZVFM5c1h4aW1JcHUwTEhobV9WWWpLNWVWdHhRbUprR29URFFySWM3blRJbjYzbjhmeVRuUHFqTm03Y1hkbnM5Z0VXMFhRQUdhb1ZaMDViTklGcVhELXl1cmxST3hSTktDdHFXWDJiS3N3ZWlKbVhBTW5Hb0x0RGFPYUtUbGhmNnFyUW5RTlQ1eXB5YkJlc2Fv?oc=5",
-      "published": "2026-11-27T23:05:13+00:00",
-      "publisher": "https://www.livescore.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano confirms “serious possibility” of Liverpool player leaving the club in 2027 - LiveScore"
-    },
-    {
-      "desc": "Eighteen years after making their Premier League debuts two minutes apart, Jack Wilshere and Aaron Ramsey meet as manage",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-11-28T00:00:57.108810+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm1dvn9w1px4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T22:58:49+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Wilshere v Ramsey - Arsenal legends treading similar managerial paths"
-    },
-    {
-      "desc": "Nfonkeu delighted to get his first goal as EDS extend winning streak Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T01:00:50.770288+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDdsZmJCSnFkdmJYTi1abzFHbXpiZlNDYlBpT1BjakJMUWxCOHc2WEp0YjZPaFRKSHZFdE9XZjNzTDFINkE1NVd6RTEzcFZLT1JMZHdXZ0VaTTB3em1YeThkT2c4TjNqVDNYUm9wb3JhNXhjZTh3ekYwbHhIWUZVU0FnLVJyeVdrdmZaYTA5b1dVT19LdHJvcVVncw?oc=5",
-      "published": "2026-11-27T22:45:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Nfonkeu delighted to get his first goal as EDS extend winning streak - Manchester City FC"
-    },
-    {
-      "desc": "FRANK LAMPARD admits he was ‘an inch’ away from signing for Leeds United 25 years ago. The Coventry boss expects a hosti",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-27T23:00:59.657366+00:00",
-      "link": "https://www.thesun.co.uk/sport/41174597/frank-lampard-almost-joined-leeds/",
-      "published": "2026-11-27T22:31:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Frank Lampard reveals he was ‘within an inch’ of joining Leeds before £11m Chelsea move changed football history"
-    },
-    {
-      "desc": "Igor Jesus' stunning volley and two goals from Morgan Gibbs-White help Nottingham Forest beat a struggling Chelsea side,",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-11-27T23:00:59.657391+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T22:30:22+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Gibbs-White scores twice as Forest beat struggling Chelsea"
     }
   ],
   "processed_urls": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZk1QQzJXQV93V2Nha1RrbHNDRy1XYWJ5WmNBa0VIcmh4TGI4QmNPUHIyNGI5dzRULUdMLXE0SmNfd3E1dGhNb2pRRjN1S2hHVXdoSVZ3WFdIX1JwN1RHTDRSbWFJTVBlSlY0Z2N2bXVleEhvbXRuOFNLV3lwWFBaUmZHOHFFbmNQOTZNa3JwNTRKcllFRmp4Zw",
     "https://www.thesun.co.uk/sport/40844914/man-city-brighton-predictions-etihad",
     "https://www.skysports.com/f1/news/12040/13605836/max-verstappen-liam-lawson-receive-grid-penalties-for-unacceptable-practice-collision-at-mexico-city-grand-prix",
     "https://www.thesun.co.uk/sport/40850634/sunsport-premier-league-efl-betting-picks",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41178806/chelsea-nottingham-forest-records-xabi-alonso",
     "https://www.dailymail.com/sport/football/article-16324535/xabi-alonso-wesley-fofana-chelsea.html",
     "https://www.thesun.co.uk/sport/41179599/chelsea-xabi-alonso-nottingham-forest",
-    "https://www.thesun.co.uk/sport/41183728/man-utd-ratings-maguire-pochettino-brentford"
+    "https://www.thesun.co.uk/sport/41183728/man-utd-ratings-maguire-pochettino-brentford",
+    "https://www.dailymail.com/sport/football/article-16324545/Desperate-dispirited-Man-United-thumped-4-0-Brentford-Old-Trafford-Mauricio-Pochettinos-welcome-party-ends-disaster-delusional-think-writes-CHRIS-WHEELER.html"
   ],
   "s_overflow": {},
   "schema_version": 4
