@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 4,
+        "calls": 5,
         "errors": 0,
-        "requests": 4
+        "requests": 5
       }
     },
-    "calls": 4,
+    "calls": 5,
     "date": "2026-11-29",
     "errors": 0,
-    "input_tokens": 23520,
-    "output_tokens": 2457,
-    "requests": 4
+    "input_tokens": 28766,
+    "output_tokens": 3137,
+    "requests": 5
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1312,6 +1312,41 @@
       "telegram_message_id": 210,
       "title": "利物浦球迷开场14分钟高唱嘲讽波切蒂诺，曼联新帅首秀噩梦开局",
       "updated_at": "2026-11-22T17:01:05.554056+00:00"
+    },
+    "324656a30d46": {
+      "article_title": "Man Utd 0 Brentford 4: Woeful United humiliated in Pochettino’s first home game in charge with relegation serious threat",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "6a27fa8d87115833",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 270
+        }
+      ],
+      "created_at": "2026-11-28T20:00:55.150216+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "1a6d24518ea81718",
+      "event_id": "324656a30d46",
+      "evidence_refs": [
+        {
+          "added_at": "2026-11-28T20:00:55.150216+00:00",
+          "origin": "created",
+          "title": "Man Utd 0 Brentford 4: Woeful United humiliated in Pochettino’s first home game in charge with relegation serious threat",
+          "url": "https://www.thesun.co.uk/sport/41191033/man-utd-brentford-record-fans-leave-early"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41191033/man-utd-brentford-record-fans-leave-early",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 270,
+      "title": "曼联主场0-4惨败布伦特福德，波切蒂诺执教首秀遭羞辱",
+      "updated_at": "2026-11-28T20:00:55.813591+00:00"
     },
     "328b8bfb8327": {
       "article_title": "Bizarre moment Emery goes completely silent and gives reporter death stare in explosive interview after Man Utd draw",
@@ -5093,41 +5128,6 @@
       "title": "莱斯特城回应主赞助商任命成人影星为大使",
       "updated_at": "2026-11-06T01:38:36.129009+00:00"
     },
-    "b5dff2d4b83f": {
-      "article_title": "Man City vs Brighton | Premier League predictions, preview and free bets for Etihad clash",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "6f290a321db374af",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 25
-        }
-      ],
-      "created_at": "2026-10-31T07:25:30.549238+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "8a9fe80dfe994354",
-      "event_id": "b5dff2d4b83f",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T07:25:30.549238+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Man City vs Brighton | Premier League predictions, preview and free bets for Etihad clash",
-          "url": "https://www.thesun.co.uk/sport/40844914/man-city-brighton-predictions-etihad"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40844914/man-city-brighton-predictions-etihad",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 25,
-      "title": "曼城主场再战布莱顿：四天内二番战，两队均欲止颓",
-      "updated_at": "2026-10-31T07:25:31.214794+00:00"
-    },
     "b7b11d23f83c": {
       "article_title": "Tottenham ‘turned down chance to sign James Trafford in cut-price transfer’ despite ‘loving’ England goalkeeper",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-11-28",
-  "last_scan_at": "2026-11-28T19:00:56.383443+00:00",
+  "last_scan_at": "2026-11-28T20:00:50.010312+00:00",
   "last_summary_sent_at": "2026-11-27T22:01:25.037601+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,96 @@
     "updated_at": "2026-11-27T22:01:25.011859+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Abdallah Sima becomes the first the first player to score five goals in a game in Europe’s big five leagues since 2018 a",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-11-28T20:00:50.012784+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T19:56:58+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Lens striker Sima scores five goals in 38 minutes"
+    },
+    {
+      "desc": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-11-28T20:00:50.012812+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T19:39:15+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait"
+    },
+    {
+      "desc": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-11-28T20:00:50.012835+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T19:36:59+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "A defence with relegation written all over it - no Man Utd honeymoon for Pochettino"
+    },
+    {
+      "desc": "FREE TO WATCH: Highlights from the Premier League match between Ipswich Town and Aston Villa.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-11-28T20:00:50.012852+00:00",
+      "link": "https://www.skysports.com/watch/video/13617794/ipswich-town-2-2-aston-villa-premier-league-highlights",
+      "published": "2026-11-28T19:35:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Ipswich come from behind TWICE to share points with Villa"
+    },
+    {
+      "desc": "Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-11-28T20:00:50.012867+00:00",
+      "link": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559",
+      "published": "2026-11-28T19:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Villa held by Ipswich in exciting stalemate"
+    },
+    {
+      "desc": "ASSESSING Aston Villa right now depends on if you are glass half-full or half-empty. The optimist would note how this th",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-28T20:00:50.012887+00:00",
+      "link": "https://www.thesun.co.uk/sport/41194459/ipswich-aston-villa-unai-emery-alysson-joao-gomes/",
+      "published": "2026-11-28T19:25:33+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Ipswich 2 Aston Villa 2: Unai Emery’s men held to another draw as winless streak continues despite star’s wonder strike"
+    },
+    {
+      "desc": "Mauricio Pochettino warned his wounded Manchester United players that 'you cannot win only with the badge' on the shirt ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-11-28T20:00:50.012955+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16329337/Mauricio-Pochettino-warns-Man-United-stars-rely-badge-history-bail-relegation-fight-insisting-club-blame-plight-4-0-defeat.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-11-28T19:09:57+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Mauricio Pochettino warns Man United stars cannot rely on the 'badge' and 'history' to bail them out of relegation fight - insisting 'the wh"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-11-28T20:00:50.012971+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+      "published": "2026-11-28T19:01:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Bayern struggle without Kane as Kimmich sent off in Hamburg draw"
+    },
+    {
+      "desc": "Manchester United boss Mauricio Pochettino has admitted the job he faces at Old Trafford is \"tougher than expected\" afte",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-11-28T20:00:50.012986+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing",
+      "published": "2026-11-28T19:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Pochettino admits Man Utd job is tougher than he expected"
+    },
     {
       "desc": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -7090,6 +7180,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Joshua Kimmich in tears after sending off for pulling opponent's hair - just days after blasting Bayern Munich's 'unacceptable' treatment of"
+    },
+    {
+      "desc": "Pochettino: Confidence dropped after Brentford's first goal Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-28T20:00:50.013099+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc1llUEQyZG0zb2h2aUJmQ0dqQjVhUkdVNkVyTFp2enp3ZGxsaWloUlFSejhmVUV6ZGlUWXZ0YTFWZTdOWXVjYXlUcUlSZVdxdkNDQnJGVUNMUHNaajJ4MVl3ME1MMlYwcnpVd1pCendIYkI3YW01aEQ2dW84NklBSGVlWlh6TE9FaDFSQ0Nna21kVXp0WG42OTNkM2Nub3FmRk8zN25B?oc=5",
+      "published": "2026-11-28T18:13:14+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Pochettino: Confidence dropped after Brentford's first goal - Manchester United"
     },
     {
       "desc": "HARRY MAGUIRE will miss Manchester United's crunch clash against Newcastle after picking up a ban. The 33-year-old Unite",
@@ -7310,6 +7410,16 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Frick wins first match at Pittodrie as Aberdeen beat Dundee"
+    },
+    {
+      "desc": "St Johnstone ran riot against Dundee United, hitting a magnificent seven goals to set a new record for their highest-eve",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-11-28T20:00:50.013331+00:00",
+      "link": "https://www.skysports.com/football/dundee-united-vs-st-johnstone/report/558418",
+      "published": "2026-11-28T16:50:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Campbell gets hat-trick as St Johnstone rout Dundee Utd"
     },
     {
       "desc": "Jaydon Banel's deflected shot gave Burnley just their second victory of the season in the Sky Bet Championship as they w",
@@ -8430,120 +8540,9 @@
       "publisher": "https://fantasy.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Top 1% 25/26 League - Fantasy Premier League"
-    },
-    {
-      "desc": "Queens Park Rangers Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T07:00:49.120197+00:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QTW1XSG5qbE1MNlJYOTZIUGFPcURMY1dYNXFWSWV2aHhLNkNad0RiX0I4cmVlOVR2Z1E4VWdvOXhDdWpEWFZHSU13TVF1M3dwekRiVjdoZ2VQTlM1VEJBQXdZNU9rVEhlLXdrMVM4TTYzazA?oc=5",
-      "published": "2026-11-28T04:08:51+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Queens Park Rangers - Premier League"
-    },
-    {
-      "desc": "Forest Green Rovers Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T05:00:58.683658+00:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VOXVPWmpwWDZ2YzBJVGlZYklackhidDUyem14ZmF1TXU0b0pBaVRSV0s0d2JzRXhVT2NlQjJ1emlKc3dTSHVKeHJkMlFwZnNaZ3d5X2dVMkV2TnNvMHJLQ29pcG50RHBqOUVCOWZReVpLcDQ?oc=5",
-      "published": "2026-11-28T04:08:49+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Forest Green Rovers - Premier League"
-    },
-    {
-      "desc": "Everton v Liverpool: Merseyside derby TV channels, how to follow and highlights guide Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T11:00:52.588795+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV2oySjhRek1QbW5PZ21GTl9fTUtZRXpoRWp3LUxEN1Q4emdBM2doaS1Ddk1uejhXUm0ySE15M1pzZ2ZnXy1mUTI2ZXJEb0J6UE5tVlM2Z0o2emFMX2tDdHhsdzlOeEFfSy1RcmgyV2s0VzdUZVRST2MtXzF1YmFMbG93a2lEUUtwdGpnT2Vha2VVdW5KX0VxR1pteWhwUGE0SGlGRHU3QVM5ZTJmLXR1bkFfXzM5WFU?oc=5",
-      "published": "2026-11-28T03:48:39+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Everton v Liverpool: Merseyside derby TV channels, how to follow and highlights guide - Liverpool FC"
-    },
-    {
-      "desc": "LEWIS STEELE: The first sign that Andoni Iraola was different came in Chicago during Liverpool's pre-season tour. Iraola",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-11-28T09:00:53.883497+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16324915/Andoni-Iraola-Liverpool.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-11-28T02:00:59+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "How Andoni Iraola made Liverpool's fans - and players - fall in love with him: 'There's a connection building. He gets the club'"
-    },
-    {
-      "desc": "Stoke City have been here before. They know how it feels to be among the pace-setters, striding towards the place where ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-11-28T09:00:53.883540+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16324225/stoke-city-mark-robins-turnaround.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-11-28T02:00:56+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Inside Stoke City's turnaround under Mark Robins: How they cleansed 'toxic' dressing room, the medical guru who stopped their injury crisis,"
-    },
-    {
-      "desc": "Aston Villa coach handed four-match ban after furious reaction to Manchester United equaliser Howl.Link",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T02:00:46.773481+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBGcmw0NUlVbXdxR0YzRUp4Z2ZwWEtKQjFfQm4wOXlHbk5RZVZQNko3Z2hDeERvSmUxOUZz?oc=5",
-      "published": "2026-11-28T01:45:11+00:00",
-      "publisher": "https://t.co",
-      "source": "https://www.thefa.com/rss",
-      "title": "Aston Villa coach handed four-match ban after furious reaction to Manchester United equaliser - Howl.Link"
-    },
-    {
-      "desc": "'Not many things are going our way' | Video | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T02:00:46.773502+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmR4VVhjQWNYTEZaenRnV3pMTUxTd1F3SzVQLXEyOHdpeG5odGlkX1p3NEZuaW1MMkw0bHRWa2piUHdvMUstZmZHQVg1aFJOc1dHbXpKcEJhOC1qMHkydzFwM0VMcHpFTlhNN21FY2V5TkpzV2FhQTFIMHlCNVNzVHFyVEVYRi1YTWVwMmpUazBEOUdGTE1zVzZtMXo4SFJG?oc=5",
-      "published": "2026-11-28T01:00:38+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "'Not many things are going our way' | Video | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Archie Brown Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T05:00:58.683732+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBieURZaXp4Sm9aa0hzNGJFOFN1czdGZ0FCbzVYNU8tTm90d3JrV0xuM01jNFI5azZFak95bzV2WVpCTlh1NFlxMjhjZm1LSFdVNXVaZU9LYURXVTczQ0E?oc=5",
-      "published": "2026-11-28T00:55:19+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Archie Brown - Liverpool FC"
-    },
-    {
-      "desc": "Hinshelwood: 'We need to show a good reaction' Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T02:00:46.773519+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUk9sSnNSaU9KVklkOFlZbkE3bVRHbHRNajdOTDVNTnMtenRxX0xDNWFEbmVmdjkxc2o5UFd1dHhnRkFVckZBa0RrTmduRFpjLUltZVl3SkxQRlhIc0xlczdjd3otSDh2RlphQUtGSUFVV3V3Vm9RQjdGYktxQldZa2JCaWYtZHlZSDhRQjBLWXYzeDQ?oc=5",
-      "published": "2026-11-28T00:16:41+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Hinshelwood: 'We need to show a good reaction' - Premier League"
-    },
-    {
-      "desc": "TONDA ECKERT angrily cleared away a box of tissues left on the press conference table to goad Middlesbrough boss Kim Hel",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-28T01:00:50.770074+00:00",
-      "link": "https://www.thesun.co.uk/sport/41178557/southampton-middlesbrough-eckert-azaz-spygate/",
-      "published": "2026-11-28T00:15:26+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Furious Eckert not impressed with Southampton mocking as Middlesbrough boss confronts Azaz in fiery Spygate clash"
-    },
-    {
-      "desc": "PL Highlights: Nottingham Forest 3-2 Chelsea | Video | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T01:00:50.770111+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTmdVQXpUdko2cGM2M0pXVU5JUEttUjMzdm9qazdkNS1COGRXZGJSdkZTd0tZc2tlemoxcjc2VVRENGcxalJkLVNQMWZyVlBTd0ZBamxBdVRQYUFNVnVReDlnTmo2MEsxc3B5TmVVMlU5MGxKazdLcW85UHdrVFA1bF8xclhqNy1xZTdZMEN5M2VJbzZ6R2RWei1DNkVMME5FWVQyRnRMNEJ0TWs?oc=5",
-      "published": "2026-11-28T00:00:24+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "PL Highlights: Nottingham Forest 3-2 Chelsea | Video | Official Site - Chelsea Football Club"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40844914/man-city-brighton-predictions-etihad",
     "https://www.skysports.com/f1/news/12040/13605836/max-verstappen-liam-lawson-receive-grid-penalties-for-unacceptable-practice-collision-at-mexico-city-grand-prix",
     "https://www.thesun.co.uk/sport/40850634/sunsport-premier-league-efl-betting-picks",
     "https://www.thesun.co.uk/sport/39471356/chelsea-ticket-deal-price-hotel-premier-league-stamford-bridge",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16324535/xabi-alonso-wesley-fofana-chelsea.html",
     "https://www.thesun.co.uk/sport/41179599/chelsea-xabi-alonso-nottingham-forest",
     "https://www.thesun.co.uk/sport/41183728/man-utd-ratings-maguire-pochettino-brentford",
-    "https://www.dailymail.com/sport/football/article-16324545/Desperate-dispirited-Man-United-thumped-4-0-Brentford-Old-Trafford-Mauricio-Pochettinos-welcome-party-ends-disaster-delusional-think-writes-CHRIS-WHEELER.html"
+    "https://www.dailymail.com/sport/football/article-16324545/Desperate-dispirited-Man-United-thumped-4-0-Brentford-Old-Trafford-Mauricio-Pochettinos-welcome-party-ends-disaster-delusional-think-writes-CHRIS-WHEELER.html",
+    "https://www.thesun.co.uk/sport/41191033/man-utd-brentford-record-fans-leave-early"
   ],
   "s_overflow": {},
   "schema_version": 4
