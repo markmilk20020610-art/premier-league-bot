@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 1,
+        "calls": 2,
         "errors": 0,
-        "requests": 1
+        "requests": 2
       }
     },
-    "calls": 1,
+    "calls": 2,
     "date": "2026-11-29",
     "errors": 0,
-    "input_tokens": 6562,
-    "output_tokens": 694,
-    "requests": 1
+    "input_tokens": 12916,
+    "output_tokens": 1322,
+    "requests": 2
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -122,28 +122,6 @@
       "telegram_message_id": 245,
       "title": "曼联客场2-2葡萄牙体育，门将拉门斯两次低级失误葬送胜局",
       "updated_at": "2026-11-25T22:00:58.664304+00:00"
-    },
-    "057fb4ed1242": {
-      "attempts": 1,
-      "chunks": [],
-      "created_at": "2026-10-31T00:39:06.452857+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "0307a3bf98e63301",
-      "event_id": "057fb4ed1242",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T00:39:06.452857+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "",
-          "url": "https://www.dailymail.com/sport/football/article-16252479/Gary-Neville-Michael-Carrick-Man-United.html"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16252479/Gary-Neville-Michael-Carrick-Man-United.html",
-      "last_error": "",
-      "telegram_message_id": 22,
-      "title": "曼联帅位与转会传闻齐飞：卡里克回击内维尔，费尔明·洛佩斯进入引援名单",
-      "updated_at": "2026-10-31T00:39:07.009865+00:00"
     },
     "07108e930de1": {
       "article_title": "Crystal Palace ‘ready to sack Pierre Sage’ after woeful start to season with two immediate frontrunners to replace him",
@@ -3014,6 +2992,41 @@
       "telegram_message_id": 74,
       "title": "西汉姆联官方任命斯科特·帕克为主教练",
       "updated_at": "2026-11-04T11:16:11.835287+00:00"
+    },
+    "69753a6bd32d": {
+      "article_title": "Man Utd ratings: Dismal Maguire plays himself OUT of new contract vs Brentford but Lacey shows his talent",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "ea624dd9e13db628",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 268
+        }
+      ],
+      "created_at": "2026-11-28T17:00:54.808841+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "8d40b868e4fb5f3d",
+      "event_id": "69753a6bd32d",
+      "evidence_refs": [
+        {
+          "added_at": "2026-11-28T17:00:54.808841+00:00",
+          "origin": "created",
+          "title": "Man Utd ratings: Dismal Maguire plays himself OUT of new contract vs Brentford but Lacey shows his talent",
+          "url": "https://www.thesun.co.uk/sport/41183728/man-utd-ratings-maguire-pochettino-brentford"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41183728/man-utd-ratings-maguire-pochettino-brentford",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 268,
+      "title": "曼联0-4惨败布伦特福德，创36年耻辱纪录",
+      "updated_at": "2026-11-28T17:00:55.448292+00:00"
     },
     "69be58bb03d8": {
       "article_title": "Sheepish Man United stars roll into Carrington after 4-0 trouncing at Liverpool as Mauricio Pochettino brutally scraps Michael Carrick's day",
@@ -7007,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-11-28",
-  "last_scan_at": "2026-11-28T16:01:08.990965+00:00",
+  "last_scan_at": "2026-11-28T17:00:50.910506+00:00",
   "last_summary_sent_at": "2026-11-27T22:01:25.037601+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7029,6 +7042,86 @@
   },
   "news_pool": [
     {
+      "desc": "MANCHESTER UNITED went 10 games without a Premier League win for the first time in 36 years as Mauricio Pochettino suffe",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-28T17:00:50.913081+00:00",
+      "link": "https://www.thesun.co.uk/sport/41183728/man-utd-ratings-maguire-pochettino-brentford/",
+      "published": "2026-11-28T16:59:39+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd ratings: Dismal Maguire plays himself OUT of new contract vs Brentford but Lacey shows his talent"
+    },
+    {
+      "desc": "Manchester United / Brentford - Premier League - Old Trafford, Manchester Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-28T17:00:50.913109+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdXIxX0JyeFB6TWRwVWZJakp2NkJHaS1EeTdqeW1yaDRpbVBZMTVET1NYSVVlM29OeERnME1rUkxQYkpFcFZ0RFFaMmN6Wk1QbWZQMTctZS1SNkdjVTVRaFV5OFl5ZnIwS3VZMEZPaG9zTjRiNmVzU3BFMTREYXVfdTJqaUZ0cFFMakdTM2pIdUxoLW9JcXdNX2M5QXgydw?oc=5",
+      "published": "2026-11-28T16:58:55+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Manchester United / Brentford - Premier League - Old Trafford, Manchester - Manchester United"
+    },
+    {
+      "desc": "WELCOME to Manchester. The famous poster was initially created for another Argentine – Carlos Tevez – when he moved from",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-28T17:00:50.913152+00:00",
+      "link": "https://www.thesun.co.uk/sport/41191033/man-utd-brentford-record-fans-leave-early/",
+      "published": "2026-11-28T16:56:41+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd 0 Brentford 4: Furious fans leave Old Trafford early as woeful United COLLAPSE and set another unwanted record"
+    },
+    {
+      "desc": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester Unite",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-11-28T17:00:50.913176+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T16:55:01+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Whose Man Utd days look numbered? Player ratings"
+    },
+    {
+      "desc": "MANCHESTER UNITED have set a disastrous Premier League record after enduring a miserable first half against Brentford at",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-28T17:00:50.913194+00:00",
+      "link": "https://www.thesun.co.uk/sport/41189346/man-utd-set-disastrous-new-premier-league-record/",
+      "published": "2026-11-28T16:40:21+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd set disastrous new Premier League record during first-half hammering against Brentford"
+    },
+    {
+      "desc": "MANCHESTER UNITED fans have all made the same joke about the club's new away kit after it was leaked. According to Footy",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-28T17:00:50.913213+00:00",
+      "link": "https://www.thesun.co.uk/sport/41187651/man-utd-away-kit-leaked-fans-joke-championship/",
+      "published": "2026-11-28T16:36:15+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Fans all make same joke after Man Utd’s 2027/28 away kit is ‘leaked’ with broken horizontal pinstripes running across it"
+    },
+    {
+      "desc": "FANS have been left baffled as Brentford weren't awarded a penalty, following a very dubious challenge by Leny Yoro. Fol",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-28T17:00:50.913230+00:00",
+      "link": "https://www.thesun.co.uk/sport/41189452/fans-rage-leny-yoro-escapes-red-card-brentford-man-utd/",
+      "published": "2026-11-28T16:27:19+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Fans convinced Leny Yoro should have been sent off AGAIN as Man Utd ace controversially escapes red card vs Brentford"
+    },
+    {
+      "desc": "LUKE LITTLER left AngryGinge furious after almost ruining his LEGOS in a video of them playing indoor football. Littler,",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-28T17:00:50.913246+00:00",
+      "link": "https://www.thesun.co.uk/sport/41183431/angryginge-luke-littler-football-darts-world-cup-legos/",
+      "published": "2026-11-28T16:11:16+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "AngryGinge almost loses it with Luke Littler as stream takes near-disastrous turn with indoor football game"
+    },
+    {
       "desc": "Predicted line-ups for Premier League teams in Matchweek 12 Premier League",
       "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-11-28T16:01:08.993079+00:00",
@@ -7037,6 +7130,16 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Predicted line-ups for Premier League teams in Matchweek 12 - Premier League"
+    },
+    {
+      "desc": "Renée Slegers Leaves Arsenal: Six Home Draws, Clarke-Reed In The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-28T17:00:50.913279+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb1BFeVFqbmpJWDR1TkZfMWN0X1BlX0NfTVVKNlBPWjlpN0tzbTFpSEJzanM4SmRqc0trc2FOZUI5N0MwZjh6UHdTZ3FKekU1dlQ5aXhMMXFXYm5UZklYOGZrcW5QNWpmd3dibXhmZXRkRmFIcFdfaDZ2S1hIVVVkNE5KRVBleEpOejlYeXFlRmpwTnFVb1ZZQ2czd0k?oc=5",
+      "published": "2026-11-28T15:50:38+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Renée Slegers Leaves Arsenal: Six Home Draws, Clarke-Reed In - The False 9"
     },
     {
       "desc": "PRESTON fans were left fuming after they saw a goal disallowed for a \"mental decision\". The LilyWhites were hosting Norw",
@@ -7077,6 +7180,16 @@
       "publisher": "https://utdreport.co.uk",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Just in: Romano confirms dropped Man Utd star will leave in January - utdreport"
+    },
+    {
+      "desc": "Smith delighted with emphatic win over Bournemouth Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-28T17:00:50.913365+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU3R4cjBscUFVU1RMSEVNM1h6NmNXM2hsZkZTNEtvS3JONDNuM2pPenlBNnkwdFp0RlloZ2pXaUpSTjAxOFJYb05OSEdJVEV2Z3cxWTIxczIyYVFYSElqYVF3RXhoZXJsNW1vZzg2ckdoM3dvNjFoMXZKT0xwdVp0ZDR5SzlxS2VXZDhLcWlvQTkzVng4MGpB?oc=5",
+      "published": "2026-11-28T15:32:17+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Smith delighted with emphatic win over Bournemouth - Arsenal.com"
     },
     {
       "desc": "Manchester United",
@@ -7357,6 +7470,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Jamie Vardy ‘gets permission to have match day OFF’ despite Burnley facing Millwall with club in drop zone"
+    },
+    {
+      "desc": "Gallery: Final steps for Champions Cup semi-final Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-28T17:00:50.913623+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV1Q5YlI2blFrRTlRY0dsNjRIcXRRVk9seWxqUnJCR1p0NFhBZGd1Q0gwWmFWS1Q0NDF4MjFyVy1EYUVjcXZBeFJ0VTVlX0F3S1NBajZMQ2pianMzSUFveS1xYUs1SWt0UXZWR2dRakVwLWFhZURodEg2eldnOTZOajRrSGVUbmZ1d1FNanI0R1pYZnVaalIxUzlB?oc=5",
+      "published": "2026-11-28T13:12:44+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Gallery: Final steps for Champions Cup semi-final - Premier League"
     },
     {
       "desc": "U18s match report: Liverpool come back to beat Everton in mini-Merseyside derby Liverpool FC",
@@ -8417,120 +8540,9 @@
       "publisher": "https://milanreports.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Fabrizio Romano: “Bruno Fernandes? Keep an eye on Milan…” - Milanreports.com"
-    },
-    {
-      "desc": "CHELSEA fans were left fuming with manager Xabi Alonso, who started star midfielder Moises Caicedo at centre-back agains",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-27T21:00:52.956123+00:00",
-      "link": "https://www.thesun.co.uk/sport/41176685/chelsea-caicedo-centre-back-nottingham-forest-xabi-alonso/",
-      "published": "2026-11-27T20:40:48+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "‘Alonso has lost the plot’ – Chelsea fans can’t believe where Moises Caicedo ended up playing in Nottingham Forest clash"
-    },
-    {
-      "desc": "Luca Williams-Barnett Men's Stadium Premier League Tottenham Hotspur Home Shirt 2026/27 Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-27T21:00:52.956155+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdk5LQTJxS25CeUswUW1fRXYwS05NSzIwaHNqQlppSFo3ZHVmNVZjZ1lTbkZsalp6Y19tcDlHc2lsUkJHamF4cWZkay1uWUJxTkVEemRuclQ5RkxLX0pONmdsUGJPems4c2hPVkotNGg1LUpWTlpIbTgyRVJyN2RGOWhPQlJEaUpyVEcxdzZzYklobWtIMmlIRTc0cFlXZzZlVzBjZUV2X1p3a1NQM1k0eW04MHR3LW9HOGZSMDNwMU5CdHJVX1ZYaWt3TlpfaW43eXZucDJBWGMtYXhlWVhj?oc=5",
-      "published": "2026-11-27T20:28:32+00:00",
-      "publisher": "https://shop.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Luca Williams-Barnett Men's Stadium Premier League Tottenham Hotspur Home Shirt 2026/27 - Tottenham Hotspur"
-    },
-    {
-      "desc": "Ornstein on Fernandes contract, Newcastle owners NBC Sports",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-27T21:00:52.956182+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUVhrQmpNWXh6Yk92NUZCekdLdW9DUTNlY0NlRURHaGZPdF84R1BDRi1sUElFbVdFcmJDak9MTjkwaFFsU2k0dU9FM2k4OG8tX3U1bGJfOWQzVzBuYkRXUXRQcGNiSHU1VVZGSkhUb09TN0hZRXhZR0tIcFVFWDJRSmNlQjExRU4xeVoxNlFobDIxUk1hUDE1bzRnX1YyeG9KZmE0MDZsb2RRUTBXWG80aW5xYVZKTEY0cDE5MWNEbHU?oc=5",
-      "published": "2026-11-27T20:26:21+00:00",
-      "publisher": "https://www.nbcsports.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Ornstein on Fernandes contract, Newcastle owners - NBC Sports"
-    },
-    {
-      "desc": "Fantasy Show: Experts reveal GW12 captain picks Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-27T21:40:49.019114+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSEVmTWptTXhndGxnYXNiU09tbVp2QXFnMDdtM0ZaclNXOVFDTUxXamJzS3BkTjNCNkkydTY1bDViY24zSHBRaFZJX1hMb1RKeFpNZHhSd20tTEJQczVxSmxYOGZaU0VWWkNQdWNDQV9qemFjLV9qOHhPRGdXTENJMnFIUU5XX0pPS3Rfc2g2ckRiVXJyc3VwQQ?oc=5",
-      "published": "2026-11-27T20:22:52+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Fantasy Show: Experts reveal GW12 captain picks - Premier League"
-    },
-    {
-      "desc": "Late Stamford Bridge winners: vote for your favourite on the Chelsea Official App! | News | Official Site Chelsea Footba",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T00:00:57.109085+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDQ5WU5hV2J3SVp1UDFiYmozekQ1cGVyVTdvQjc1RGpiVWZsQ0xaSENQUXJ2WjZPMXpKN0lzcldmUzJ1TFJuQmJncHctLXRUWlBWOGozX2hjcjI5UVoyZkJJVW93R05Id2VBRk1tZFNadHBqQWI2Yl9KcF9vLS1ocXBTNlN4QngyMm1nRjZ6eGplYkJZQ19HeFVHZjNQSTZoanpGOTkzQm9ncXEwdVE?oc=5",
-      "published": "2026-11-27T20:12:36+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Late Stamford Bridge winners: vote for your favourite on the Chelsea Official App! | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "WESLEY FOFANA was booed and jeered by his own fans as Chelsea made the journey to Nottingham Forest. The French defender",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-27T21:00:52.956208+00:00",
-      "link": "https://www.thesun.co.uk/sport/41176575/chelsea-fans-abuse-fofana-interview/",
-      "published": "2026-11-27T20:09:58+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Chelsea fans sing ‘f*** off Fofana, you’re not welcome here’ after defender’s shock interview"
-    },
-    {
-      "desc": "Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-27T23:00:59.657763+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
-      "published": "2026-11-27T20:00:53+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "- Arsenal Direct"
-    },
-    {
-      "desc": "STOCKPORT have brought back their popular Christmas Dinner in a Cup scran ahead of the holidays. The Hatters will serve ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-27T21:00:52.956234+00:00",
-      "link": "https://www.thesun.co.uk/sport/41176096/efl-christmas-scran-stockport-leyton-orient-league-one/",
-      "published": "2026-11-27T20:00:52+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "EFL club bring back viral ‘Christmas Dinner in a Cup’ and confirm it’ll be bigger and better than ever this year"
-    },
-    {
-      "desc": "https://www.premierleague.com/es/sitemap/videos-7.xml Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-27T20:00:58.807080+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2eHVTUHJ6U0JRZkF4WEk0V3FlZjFNWlN3RUpWX2RmUk1PcDAtSnhzZTB4S2lOWVJjTmk1WWwyQk16T3pCZWhoVlM5TlRuWUluV1ltM0FiX3ZsWW9pcjVMOWhWbw?oc=5",
-      "published": "2026-11-27T19:55:13+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "https://www.premierleague.com/es/sitemap/videos-7.xml - Premier League"
-    },
-    {
-      "desc": "https://www.premierleague.com/es/sitemap/videos-1.xml Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-27T20:00:58.807114+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HQmY4aXNCUnZ1dC03RkRYUFdJYmd1S2lkUWxsWG10NVB5QmhPNi1RclFqSnI4MDVhaEhrSkVLbzRSbGwtMUR3MzVRTjVCT2xEcUkwQkN5RWVQa2tqYnJieEZvQQ?oc=5",
-      "published": "2026-11-27T19:55:12+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "https://www.premierleague.com/es/sitemap/videos-1.xml - Premier League"
-    },
-    {
-      "desc": "ISAAN KHAN: David Raya didn't take part in Arsenal's training session today, plunging into doubt his availability for Su",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-11-27T21:00:52.956271+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16327561/david-raya-misses-training-arsenal-man-city.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-11-27T19:53:49+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "David Raya MISSES training ahead of Arsenal's crunch clash with Man City in blow for Mikel Arteta"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16252479/Gary-Neville-Michael-Carrick-Man-United.html",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZk1QQzJXQV93V2Nha1RrbHNDRy1XYWJ5WmNBa0VIcmh4TGI4QmNPUHIyNGI5dzRULUdMLXE0SmNfd3E1dGhNb2pRRjN1S2hHVXdoSVZ3WFdIX1JwN1RHTDRSbWFJTVBlSlY0Z2N2bXVleEhvbXRuOFNLV3lwWFBaUmZHOHFFbmNQOTZNa3JwNTRKcllFRmp4Zw",
     "https://www.thesun.co.uk/sport/40844914/man-city-brighton-predictions-etihad",
     "https://www.skysports.com/f1/news/12040/13605836/max-verstappen-liam-lawson-receive-grid-penalties-for-unacceptable-practice-collision-at-mexico-city-grand-prix",
@@ -8729,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41178557/southampton-middlesbrough-eckert-azaz-spygate",
     "https://www.thesun.co.uk/sport/41178806/chelsea-nottingham-forest-records-xabi-alonso",
     "https://www.dailymail.com/sport/football/article-16324535/xabi-alonso-wesley-fofana-chelsea.html",
-    "https://www.thesun.co.uk/sport/41179599/chelsea-xabi-alonso-nottingham-forest"
+    "https://www.thesun.co.uk/sport/41179599/chelsea-xabi-alonso-nottingham-forest",
+    "https://www.thesun.co.uk/sport/41183728/man-utd-ratings-maguire-pochettino-brentford"
   ],
   "s_overflow": {},
   "schema_version": 4
