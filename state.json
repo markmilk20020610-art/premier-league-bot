@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 25,
+        "calls": 26,
         "errors": 0,
-        "requests": 25
+        "requests": 26
       }
     },
-    "calls": 25,
+    "calls": 26,
     "date": "2026-11-29",
     "errors": 0,
-    "input_tokens": 150956,
-    "output_tokens": 18342,
-    "requests": 25
+    "input_tokens": 156864,
+    "output_tokens": 18937,
+    "requests": 26
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3237,6 +3237,41 @@
       "telegram_message_id": 201,
       "title": "帕尔默赛后与若昂·佩德罗冷脸交流，切尔西工作人员被激怒",
       "updated_at": "2026-11-22T00:01:14.418697+00:00"
+    },
+    "6d111cfe611a": {
+      "article_title": "Everton 1 Liverpool 1: Jeremie Frimpong’s own goal costs Reds bragging rights in fiery Merseyside derby",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "1605cc9f7240fa4b",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 279
+        }
+      ],
+      "created_at": "2026-11-29T14:01:02.567149+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "b3de0fc4f45d01bc",
+      "event_id": "6d111cfe611a",
+      "evidence_refs": [
+        {
+          "added_at": "2026-11-29T14:01:02.567149+00:00",
+          "origin": "created",
+          "title": "Everton 1 Liverpool 1: Jeremie Frimpong’s own goal costs Reds bragging rights in fiery Merseyside derby",
+          "url": "https://www.thesun.co.uk/sport/41198744/everton-liverpool-jeremie-frimpong-dominik-szoboszlai"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41198744/everton-liverpool-jeremie-frimpong-dominik-szoboszlai",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 279,
+      "title": "默西塞德德比：弗林蓬乌龙送礼，利物浦1-1埃弗顿",
+      "updated_at": "2026-11-29T14:01:03.133637+00:00"
     },
     "6e05ef100179": {
       "article_title": "Fifa lose US court battle and forced to hand over ALL documents on World Cup sell-off plan in major blow to Infantino",
@@ -6773,41 +6808,6 @@
       "title": "太阳报炮轰曼联：再这样踢下去将滑向降级区",
       "updated_at": "2026-11-23T22:00:55.173104+00:00"
     },
-    "f336c2fdca18": {
-      "article_title": "Revealed: SIX Man United stars named in combined XI with Chelsea despite Michael Carrick's side's nightmare start - as stats boffins pick Ko",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "4fd2b79e109d19b8",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 30
-        }
-      ],
-      "created_at": "2026-10-31T11:20:37.518390+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "707b916204a946c1",
-      "event_id": "f336c2fdca18",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T11:20:37.518390+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Revealed: SIX Man United stars named in combined XI with Chelsea despite Michael Carrick's side's nightmare start - as stats boffins pick Ko",
-          "url": "https://www.dailymail.com/sport/football/article-16248543/manchester-united-chelsea-combined-xi-carrick.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16248543/manchester-united-chelsea-combined-xi-carrick.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 30,
-      "title": "曼联切尔西联合最佳阵：红魔6人入选引争议",
-      "updated_at": "2026-10-31T11:20:38.057660+00:00"
-    },
     "f5d4b81c220f": {
       "article_title": "Argentina midfielder Paredes collapses during TV interview",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-11-29",
-  "last_scan_at": "2026-11-29T13:01:00.037619+00:00",
+  "last_scan_at": "2026-11-29T14:00:57.938541+00:00",
   "last_summary_sent_at": "2026-11-28T22:01:42.567575+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,56 @@
     "updated_at": "2026-11-28T22:01:42.545571+00:00"
   },
   "news_pool": [
+    {
+      "desc": "How Everton and Liverpool's players rated in their Premier League match",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-11-29T14:00:57.941110+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T13:53:50+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Who had a game to forget? - player ratings for Everton v Liverpool"
+    },
+    {
+      "desc": "LIVERPOOL were forced to settle for a draw after a horror own goal from Jeremie Frimpong gifted Everton a point. Dominik",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-29T14:00:57.941135+00:00",
+      "link": "https://www.thesun.co.uk/sport/41198744/everton-liverpool-jeremie-frimpong-dominik-szoboszlai/",
+      "published": "2026-11-29T13:53:19+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Everton 1 Liverpool 1: Jeremie Frimpong’s own goal costs Reds bragging rights in fiery Merseyside derby"
+    },
+    {
+      "desc": "ERIC MAXIM CHOUPO-MOTING is keen to replace Harry Kane at Bayern Munich. The veteran striker, 37, played for Bayern betw",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-29T14:00:57.941155+00:00",
+      "link": "https://www.thesun.co.uk/sport/41198200/bayern-munich-harry-kane-choupo-moting-transfer/",
+      "published": "2026-11-29T13:51:13+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Former Bayern Munich striker ‘open to transfer return’ to replace Harry Kane after England star’s injury"
+    },
+    {
+      "desc": "MIDDLESBROUGH owner Steve Gibson was involved in an angry altercation at St Mary’s having been provoked by a foul-mouthe",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-29T14:00:57.941173+00:00",
+      "link": "https://www.thesun.co.uk/sport/41198632/middlesbrough-steve-gibson-altercation-with-southampton-fan-security/",
+      "published": "2026-11-29T13:31:55+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Middlesbrough owner Steve Gibson in furious altercation with Southampton fan with security forced to step in"
+    },
+    {
+      "desc": "BOURNEMOUTH travel to Fulham this afternoon as they look to continue to extend their incredible winning streak to 10 gam",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-29T14:00:57.941189+00:00",
+      "link": "https://www.thesun.co.uk/sport/41128133/fulham-bournemouth-tv-channel-live-stream-premier-league/",
+      "published": "2026-11-29T13:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "What TV channel is Fulham vs Bournemouth on and can it be live streamed?"
+    },
     {
       "desc": "LEE DIXON believes Arsenal’s current defence still has a way to go to match the famous back-four he played in. The right",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7292,6 +7342,16 @@
       "title": "Fabrizio Romano hints major INEOS change at Man Utd coming after spotting ‘problems’ - Football365"
     },
     {
+      "desc": "Pierre-Emerick Aubameyang set to face Barcelona – the club that gave his career a second life Tribuna.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-29T14:00:57.941498+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMFlneFVPam9MeUo0YjltQnBmYV80YnBObE9RQ2s4REthNVk4LXlxUUJXaXFFXzNMTzktalZXeHltN0stcUdVOW83RWY4TmFkRlpnYjYtNXVwcWFYUUN1WFY1Y2tsV1R4eU5waWYwdmhId0hVMHYteFVVUlhPOF84bjd3c0o0MmJTSHllSVd1LVo5VzlWb2NnTVlR0gGaAUFVX3lxTE0wWWd4VU9qb0x5SjRiOW1CcGZhXzRicE5sT1FDazhES2E1WTgteXFRQldpcUVfM0xPOS1qVld4eW03Sy1xR1U5bzdFZjhOYWRGWmdiNi01dXBxYVhRQ3VYVjVja2xXVHh5TnBpZjB2aEh3SFUwdi14VVVSWE84XzhuN3dzSjQyYlNIeWVJV3UtWjlXOVZvY2dNWVE?oc=5",
+      "published": "2026-11-29T10:11:00+00:00",
+      "publisher": "https://tribuna.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Pierre-Emerick Aubameyang set to face Barcelona – the club that gave his career a second life - Tribuna.com"
+    },
+    {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-11-29T11:00:59.326847+00:00",
@@ -7540,6 +7600,16 @@
       "publisher": "https://arsenaldirect.arsenal.com",
       "source": "https://rsshub.app/twitter/user/Arsenal",
       "title": "- Arsenal Direct"
+    },
+    {
+      "desc": "Romano: Barcelona still interested in Bastoni, but a January transfer is almost impossible AllFootball",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-29T14:00:57.941709+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZTdOaGVrRmg1a1Q3TWxMUUNlM05jazdxY1djLXV2Wm5tVVJiTjAwem01dTN5bmVGV3ozTHZhWlpXVUliTndQQjBvVk9waEJqOHVQbGk4OXRoN1o3T29sdlpMMkl3Yl8tZzBCeXktdkt0LVNsTUtXMUM5SmxNeDAxN3FHTERIakpBWGdnUG5Qd1g5ZjdFR0NoQjdlWGRCQQ?oc=5",
+      "published": "2026-11-29T06:31:34+00:00",
+      "publisher": "https://www.allfootballapp.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano: Barcelona still interested in Bastoni, but a January transfer is almost impossible - AllFootball"
     },
     {
       "desc": "Quiz | Wolves' Premier League scorers by squad number Premier League",
@@ -8470,80 +8540,9 @@
       "publisher": "https://www.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Tielemans: We need to be together - Manchester United"
-    },
-    {
-      "desc": "19 Laura Blindkilde Brown Man City Shop",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T20:21:15.136348+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORGJDT2JvaXZ6ci1xYWEzTVJJUXBGN0dHdG1uUW9XUk1vWDN5OFRBeWxrYWNzUFZ5cWwxRF9RRExlRVZzSFB1bFlyN2Z2cGtmajM3c09xRlVGZTJaVXNrdV9zcmpuaUFzMXZBUW9DTGRvN3lZc3lqSk5KcV8xSDJMYlpsWVl0NkZNT0ljZ3hfaFFheWliNzJBVWtpeXRqWkd0Y2x1YUg1b1U4aVdPYUt5YzFUVjJfUjdSQVE?oc=5",
-      "published": "2026-11-28T18:13:37+00:00",
-      "publisher": "https://shop.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "19 Laura Blindkilde Brown - Man City Shop"
-    },
-    {
-      "desc": "Bayern Munich captain Joshua Kimmich was sent off for pulling an opponent's hair, days after the star criticised the Ger",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-11-28T19:00:56.386992+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16329025/Joshua-Kimmich-sent-pulling-opponents-hair-Bayern-Munich-unacceptable-treatment-Jamal-Musiala.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-11-28T18:13:30+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Joshua Kimmich in tears after sending off for pulling opponent's hair - just days after blasting Bayern Munich's 'unacceptable' treatment of"
-    },
-    {
-      "desc": "Pochettino: Confidence dropped after Brentford's first goal Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-28T20:00:50.013099+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc1llUEQyZG0zb2h2aUJmQ0dqQjVhUkdVNkVyTFp2enp3ZGxsaWloUlFSejhmVUV6ZGlUWXZ0YTFWZTdOWXVjYXlUcUlSZVdxdkNDQnJGVUNMUHNaajJ4MVl3ME1MMlYwcnpVd1pCendIYkI3YW01aEQ2dW84NklBSGVlWlh6TE9FaDFSQ0Nna21kVXp0WG42OTNkM2Nub3FmRk8zN25B?oc=5",
-      "published": "2026-11-28T18:13:14+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Pochettino: Confidence dropped after Brentford's first goal - Manchester United"
-    },
-    {
-      "desc": "HARRY MAGUIRE will miss Manchester United's crunch clash against Newcastle after picking up a ban. The 33-year-old Unite",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-28T19:00:56.387019+00:00",
-      "link": "https://www.thesun.co.uk/sport/41193498/harry-maguire-ban-man-utd-newcastle-poch/",
-      "published": "2026-11-28T18:08:46+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Harry Maguire hands Mauricio Pochettino another headache as Man Utd star receives BAN for crunch Newcastle clash"
-    },
-    {
-      "desc": "THE first Merseyside derby of the season comes at lunchtime on Sunday when Liverpool make the short trip across the city",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-28T19:00:56.387044+00:00",
-      "link": "https://www.thesun.co.uk/sport/41143484/everton-liverpool-merseyside-derby-predictions/",
-      "published": "2026-11-28T18:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Everton vs Liverpool | Premier League predictions, preview and free bets for Merseyside derby"
-    },
-    {
-      "desc": "MAURICIO POCHETTINO forced his Manchester United flops to face a furious Old Trafford crowd after an embarrassing 4-0 de",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-28T18:00:47.987854+00:00",
-      "link": "https://www.thesun.co.uk/sport/41193425/mauricio-pochettino-man-utd-fans-brentford-liverpool/",
-      "published": "2026-11-28T17:56:05+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Mauricio Pochettino forces Man Utd flops to face furious Old Trafford crowd as fans sing ‘not fit to wear the shirt’"
-    },
-    {
-      "desc": "MO SALAH was left red-faced after accidentally boarding the opposition's team bus following Trabzonspor's dramatic Europ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-28T18:00:47.987888+00:00",
-      "link": "https://www.thesun.co.uk/sport/41193035/mo-salah-left-red-faced-after-boarding-wrong-bus/",
-      "published": "2026-11-28T17:52:55+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Brilliant moment Mo Salah is left red-faced as Liverpool legend accidentally boards opposition team’s BUS after game"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16248543/manchester-united-chelsea-combined-xi-carrick.html",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNmt2dWI3dnZMY2VvU2pHQmpHTE1jR1hmQ3ZqUzVPbGk5WXQxSm5CaXpyUVBZUjdLQVh0M2VJODhJRVFoRHhEZGdPanpzNEgwbWJNWkFqbTlhMXIwYjRXUEExLXFxcTVBZzlUTWFnMWxRWGZCV0ZwZmt5RVFwMHkyNU9kUjQ4ZDRXZWJPRnpoYzd5Y0ZEZzJCSUptdWNhZ1o3a0l2VlpaQkJIaGw3NjctVEFMQTFhQzBKVUtpVdIBwgFBVV95cUxNNDRsVW9yWHJHUmdtU3FHMnlVRkpkM3J3YmFJMWRJWmRvNV9Ycl9mWGl1c1RSYWNyYlNGTktWc1h2Z1ZnbENUMTJMMEFEN0JIc2ZUTG9rNjM2V3l3S3hPb2E4dGJRWVNZVnU2c1p1UVhmZkpnM0YzYldpU1hzZ0ZzdkR0MENyOHpsd1lualdiNmFCSVpOUDcta01lOUpVc1loSzdHc050LXBsYktTRWpXTnE0UXNZemR5N0g3NWxEMk9VZw",
     "https://www.dailymail.com/sport/football/article-16249173/Chelsea-vs-Manchester-United-Premier-League-LIVE.html",
     "https://www.thesun.co.uk/sport/40867752/man-utd-julian-nagelsmann-juventus-job-michael-carrick",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41192397/man-utd-brentford-mauricio-pochettino-omar-berrada",
     "https://www.thesun.co.uk/sport/41194223/bayern-munich-joshua-kimmich-harry-kane-vincent-kompany",
     "https://www.dailymail.com/sport/football/article-16324547/Manchester-United-0-4-Brentford-PLAYER-RATINGS-place-player-failed-repay-Mauricio-Pochettinos-faith-did-manager-fare.html",
-    "https://www.thesun.co.uk/sport/41198361/bristol-rovers-steve-evans-sacked-ashley-cole"
+    "https://www.thesun.co.uk/sport/41198361/bristol-rovers-steve-evans-sacked-ashley-cole",
+    "https://www.thesun.co.uk/sport/41198744/everton-liverpool-jeremie-frimpong-dominik-szoboszlai"
   ],
   "s_overflow": {},
   "schema_version": 4
