@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 2,
+        "calls": 3,
         "errors": 0,
-        "requests": 2
+        "requests": 3
       }
     },
-    "calls": 2,
+    "calls": 3,
     "date": "2026-11-30",
     "errors": 0,
-    "input_tokens": 11280,
-    "output_tokens": 1540,
-    "requests": 2
+    "input_tokens": 16802,
+    "output_tokens": 2176,
+    "requests": 3
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -367,6 +367,41 @@
       "telegram_message_id": 165,
       "title": "波切蒂诺告别美国队，飞抵曼联上任",
       "updated_at": "2026-11-18T08:00:57.569404+00:00"
+    },
+    "10ac37e1f9b5": {
+      "article_title": "Mikel Arteta slapped with touchline BAN just 14 minutes into Arsenal’s clash against Man City",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "f3a78dcf76564af5",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 284
+        }
+      ],
+      "created_at": "2026-11-29T17:59:30.135573+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "9ede347b78c3e885",
+      "event_id": "10ac37e1f9b5",
+      "evidence_refs": [
+        {
+          "added_at": "2026-11-29T17:59:30.135573+00:00",
+          "origin": "created",
+          "title": "Mikel Arteta slapped with touchline BAN just 14 minutes into Arsenal’s clash against Man City",
+          "url": "https://www.thesun.co.uk/sport/41201799/mikel-arteta-touchline-ban-arsenal-man-city-brentford"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41201799/mikel-arteta-touchline-ban-arsenal-man-city-brentford",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 284,
+      "title": "阿森纳对曼城焦点战开场14分钟，阿尔特塔被出示黄牌并遭禁赛",
+      "updated_at": "2026-11-29T17:59:30.760155+00:00"
     },
     "117220f68938": {
       "article_title": "Erling Haaland sparks fear among fans after concerning TV interview as he admits he is 'questioning everything' after Man City's draw with N",
@@ -1417,41 +1452,6 @@
       "telegram_message_id": 42,
       "title": "曼城大幅轮换10人，哈兰德领衔首发",
       "updated_at": "2026-10-31T15:14:32.621594+00:00"
-    },
-    "34a5d6e7932f": {
-      "article_title": "Chelsea vs Manchester United - Premier League: Estevao and Matheus Cunha have goals ruled out for offside in a lively first half - with Red",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "37fd51c11755bd1f",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 32
-        }
-      ],
-      "created_at": "2026-10-31T13:40:35.723852+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "3e0ca28f8c2b07ce",
-      "event_id": "34a5d6e7932f",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T13:40:35.723852+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Chelsea vs Manchester United - Premier League: Estevao and Matheus Cunha have goals ruled out for offside in a lively first half - with Red",
-          "url": "https://www.dailymail.com/sport/football/article-16249173/Chelsea-vs-Manchester-United-Premier-League-LIVE.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16249173/Chelsea-vs-Manchester-United-Premier-League-LIVE.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 32,
-      "title": "切尔西vs曼联上半场两粒进球因越位被吹",
-      "updated_at": "2026-10-31T13:40:36.304706+00:00"
     },
     "35028ee43162": {
       "article_title": "Granit Xhaka forced off after just THREE MINUTES in Sunderland vs Chelsea clash and heads straight down tunnel",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-11-29",
-  "last_scan_at": "2026-11-29T17:00:49.321763+00:00",
+  "last_scan_at": "2026-11-29T17:59:24.560734+00:00",
   "last_summary_sent_at": "2026-11-28T22:01:42.567575+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,86 @@
     "updated_at": "2026-11-28T22:01:42.545571+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Manchester City were furious when Jurrien Timber escaped a red card for pulling Jeremy Doku's hair. Were they right?",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-11-29T17:59:24.562708+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T17:52:23+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "When is a hair pull not a hair pull? Why Timber didn't see red for Arsenal"
+    },
+    {
+      "desc": "GETHIN HICKS AT CRAVEN COTTAGE: Forget the Premier League, is there a better side in Europe at the moment than Marco Ros",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-11-29T17:59:24.562745+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16324595/Is-better-Europe-Bournemouth-right.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-11-29T17:48:49+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Is there a better side in Europe than Bournemouth right now? Eleventh straight win makes Champions League dream appear more feasible by the "
+    },
+    {
+      "desc": "MATT BARLOW AT THE AMEX STADIUM: Hurzeler has won none of a dozen games in the festive month since his arrival in Sussex",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-11-29T17:59:24.562765+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16324591/Brightons-December-curse-strikes-early-left-frustrated-Newcastle-suffer-home-defeat-season-Matthias-Jaissles-digging-crucial-victory.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-11-29T17:46:51+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Brighton's December curse strikes early as they suffer first home defeat of season - with Newcastle proving they will damage those who will "
+    },
+    {
+      "desc": "ROY KEANE brutally mocked Manchester United transfer target Calvin Bassey after making a costly mistake in Fulham's loss",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-29T17:59:24.562780+00:00",
+      "link": "https://www.thesun.co.uk/sport/41201948/roy-keane-man-utd-transfer-target-calvin-bassey-howler/",
+      "published": "2026-11-29T17:37:16+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Roy Keane jokes Man Utd transfer target ‘is off to Old Trafford’ after his howler leads to goal"
+    },
+    {
+      "desc": "It never rains but it pours for Sunderland – and that's not just a comment on winter in the north east of England.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-11-29T17:59:24.562797+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T17:33:55+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Wasteful, ill-disciplined Sunderland are own worst enemies"
+    },
+    {
+      "desc": "From dugout to Guinness: Heybridge boss enjoys unlikely FA Vase starring role Maldon & Burnham Standard",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-29T17:59:24.562827+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQzNmTUlldWVXN2hfX2JGb2hScENQT3J4M1JqSi1QMm05Q1NPalVDdUNVNExzQ3VIUUlBZmZ6Wm1NWHRLSDRaMXF2WUt5STN2MExkdlF0N1NyRkpfcXFqMGZFbFIzWFVmVm4wLUhodVExRDVLNVQ3OGcwTHdQVWV6YmYyeHFkd1BTNTZHMWtVWmhvaXNzbWs3UW1SSHUzLWRCZUw5Z3hlbmpqMHNxVXhvQWhvbzU?oc=5",
+      "published": "2026-11-29T17:21:20+00:00",
+      "publisher": "https://www.maldonandburnhamstandard.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "From dugout to Guinness: Heybridge boss enjoys unlikely FA Vase starring role - Maldon & Burnham Standard"
+    },
+    {
+      "desc": "Neville, 51, revealed during the Liverpool-City clash in October that he wanted to be removed from their games until a v",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-11-29T17:59:24.562846+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16330959/gary-neville-man-city-sky-sports.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-11-29T17:19:03+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Gary Neville returns to Man City co-commentary for first time since asking Sky Sports to 'take him off' after guilty verdict"
+    },
+    {
+      "desc": "CELTIC winger Yang Hyun-jun appeared to be targeted with sick racist abuse from a Hearts fan during today's clash at Tyn",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-29T17:59:24.562860+00:00",
+      "link": "https://www.thesun.co.uk/sport/41202185/celtic-yang-hyun-jun-racist-abuse-hearts-fan-tynecastle/",
+      "published": "2026-11-29T17:16:49+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Shocking moment Celtic star Yang Hyun-jun targeted with sick racist abuse from Hearts fan during Tynecastle clash"
+    },
     {
       "desc": "JURRIEN TIMBER avoided a red card after Jeremy Doku claimed that his hair was pulled. The Manchester City winger fell to",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7220,6 +7300,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Jude Bellingham releases statement on red card and shares new angle of challenge that ‘proves’ he didn’t dive"
+    },
+    {
+      "desc": "Checkout - Man City Shop Man City Shop",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-29T17:59:24.563019+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10TDdxMTJKcW1xSWxBWGdNd2ZlVTRaeXpoWjc4V3pZeTlZaFhsSTcxdmtFdkJuXzAtbUVPc1gyeGNTWWVyNlppdW5vamRCUQ?oc=5",
+      "published": "2026-11-29T15:50:28+00:00",
+      "publisher": "https://shop.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Checkout - Man City Shop - Man City Shop"
     },
     {
       "desc": "Cardiff City's lack of depth is exposed and their defending labelled \"pathetic\" as they are beaten 3-0 by Swansea City.",
@@ -7592,6 +7682,16 @@
       "title": "What TV channel is Fulham vs Bournemouth on and can it be live streamed?"
     },
     {
+      "desc": "Iconic moments: Arsenal v City Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-29T17:59:24.563230+00:00",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qdnB2MVh0OTBrd0Q0ZkJ5eU01c1YyZk1abnVpUThCOE9pc3ZtNFNxcnRtMUVrMU56bGVsVmNRTVMxUE51MHMxYmRvdk5VcXBMaTFlSXYza3IxN055d1JSNDNRTjFOTk90dmItZjBWRURmN01tQU1tYk9QQTVlWnc?oc=5",
+      "published": "2026-11-29T13:00:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Iconic moments: Arsenal v City - Manchester City FC"
+    },
+    {
       "desc": "LEE DIXON believes Arsenal’s current defence still has a way to go to match the famous back-four he played in. The right",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-11-29T13:01:00.039658+00:00",
@@ -7710,6 +7810,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Bristol Rovers sack Evans after latest home defeat"
+    },
+    {
+      "desc": "Every word from Pochettino's press conference Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-29T17:59:24.563264+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMHZmcmhXN3NhNTktNEtJZnUyODliVi1wbG5IMlMyV0lvNGJ6aFZhanc5ODh1SDdiN2ZCdFg5clNDNVd0T2dObF9OUUFPdFVTZzI4SkVYVFdoQ0UxTkpiRGRIeEg0NVlXb0kyZWwxdUV3YXFQWTFCb3NHY3REUmdpY3Flcmo1bkIyRllRNk8tWE1XSlRsSUM3SHVRWTFtZw?oc=5",
+      "published": "2026-11-29T12:00:16+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Every word from Pochettino's press conference - Manchester United"
     },
     {
       "desc": "Follow Daily Mail Sport's live blog for all of Sunday's Premier League action, kicking off with Everton vs Liverpool in ",
@@ -8430,120 +8540,9 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "THIS WEEK ON TRENTSIDE | EUROPEAN NIGHTS RETURN - Premier League"
-    },
-    {
-      "desc": "Meeting scheduled: Romano confirms sought-after Man Utd star will hold talks with Pochettino to discuss January exit Liv",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T01:27:19.905635+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNYndGeHB0bUV6YVNweWRGTkx2dEVBZTN3Vmp3UWtzMFl2Z2hLTUx6S2R5eEx2bERJVmFBQ0ZXOVRLYmlQbGlPamZaVEZaTlRNZkhsYzhickhhcXFBTWc5bVU2NWVtM3hiczExRFh0UWZzWXdqT2tITUtEVXZhcFlTTE1vS1BadndkOGcyemlHVUIzdW5tWlhqeDN4NHY1QkFrM1dzSlZiaEktTUJXZ2FHQ3Z0OFpvamZjWGVnRHo2OWdBd2h6Mm9qVWp0aE1COFlBWktqV2M3MXBHd2pyMmp0WDFVZjl5Uk1oOUktVkpGODVHal83MUNVREZFdFV6Z1JhWTVJc09qWGZJaDJtbS1VcnFn?oc=5",
-      "published": "2026-11-29T00:31:57+00:00",
-      "publisher": "https://www.livescore.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Meeting scheduled: Romano confirms sought-after Man Utd star will hold talks with Pochettino to discuss January exit - LiveScore"
-    },
-    {
-      "desc": "The Scout's guide to Blank and Double Gameweeks in 2024/25 Fantasy Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T03:00:57.805799+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZnp3S1k1Tm9nWFRkOFQ2QTN0b0pZRHI4R3Y4U281eVRJMEtHLWdyem9sY0pvbkQzeEdWbUJycEtTanFLYUhFOHROeUVhcFhWaUFmdVNnNUUwSDJZWm5WNkx1VzFka1dZeVVOb1ZNXzFQMUQ3elFNQmFUb0Y2dm5ORjRYR05EU1dISFZxcXFaQnlFNUNUZnhOSjJGVmVuM016ZDdNM18yTXJVdDAtTFNJ?oc=5",
-      "published": "2026-11-29T00:31:36+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "The Scout's guide to Blank and Double Gameweeks in 2024/25 Fantasy - Premier League"
-    },
-    {
-      "desc": "عرض نقاط الجولة الأخيرة Fantasy Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T03:00:57.805833+00:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCLXVWZ0MwYzc3RG5qR240NHp6Z0dqcERMQkljb2pUQmZWbHJ6cHV4MjBXOXJXY1BmSTVNa0g5cFQtVlpxMlZrajdHanE4R2p2THB4TFJwSXA0NWpsSnBWcFJITmtGVkNRczM0?oc=5",
-      "published": "2026-11-29T00:25:53+00:00",
-      "publisher": "https://fantasy.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "عرض نقاط الجولة الأخيرة - Fantasy Premier League"
-    },
-    {
-      "desc": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another ",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-11-29T01:00:47.755922+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T00:02:04+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "What Farke is doing right at Leeds United"
-    },
-    {
-      "desc": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win a",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-11-29T01:00:47.755949+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T00:02:01+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "How 'clever' Damsgaard picked apart Man Utd"
-    },
-    {
-      "desc": "Luca Williams-Barnett Men's Stadium Premier League Tottenham Hotspur Home Shirt 2026/27 Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T00:00:53.571791+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdk5LQTJxS25CeUswUW1fRXYwS05NSzIwaHNqQlppSFo3ZHVmNVZjZ1lTbkZsalp6Y19tcDlHc2lsUkJHamF4cWZkay1uWUJxTkVEemRuclQ5RkxLX0pONmdsUGJPems4c2hPVkotNGg1LUpWTlpIbTgyRVJyN2RGOWhPQlJEaUpyVEcxdzZzYklobWtIMmlIRTc0cFlXZzZlVzBjZUV2X1p3a1NQM1k0eW04MHR3LW9HOGZSMDNwMU5CdHJVX1ZYaWt3TlpfaW43eXZucDJBWGMtYXhlWVhj?oc=5",
-      "published": "2026-11-28T23:54:30+00:00",
-      "publisher": "https://shop.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Luca Williams-Barnett Men's Stadium Premier League Tottenham Hotspur Home Shirt 2026/27 - Tottenham Hotspur"
-    },
-    {
-      "desc": "My Account | Tickets - Man City Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T06:00:51.993139+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
-      "published": "2026-11-28T23:43:17+00:00",
-      "publisher": "https://tickets.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "My Account | Tickets - Man City - Manchester City FC"
-    },
-    {
-      "desc": "Sitting across the table at Finch Farm, this is a candid, rare and at times harrowing interview that also traverses the ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-11-29T01:27:19.905751+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16328683/Evertons-Vitalii-Mykolenko-opens-heartbreaking-daily-calls-parents-war-torn-Ukraine-father-joining-army-inspired-boxing-great-Oleksandr-Usyk-ahead-Merseyside-derby.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-11-28T23:40:57+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Everton's Vitalii Mykolenko opens up on heartbreaking daily calls to his parents in war-torn Ukraine, his father joining the army - and bein"
-    },
-    {
-      "desc": "NATHAN SALT AT OLD TRAFFORD: Manchester United risk entering December rock bottom of the Premier League after Brentford ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-11-29T01:27:19.905814+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16324547/Manchester-United-0-4-Brentford-PLAYER-RATINGS-place-player-failed-repay-Mauricio-Pochettinos-faith-did-manager-fare.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-11-28T23:31:49+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Manchester United 0-4 Brentford PLAYER RATINGS: Who was all over the place? Which players scored just 3/10? And how did Mauricio Pochettino "
-    },
-    {
-      "desc": "Wolverhampton Wanderers Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T00:00:53.571880+00:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oOEpreUtrNFpaSk5hR05Mcm0wXzFqYnFGZ2FmU2d6Yy1WSElkQkI5LVk4QlJOWmtoUVQxZWRyZGp1UlF4R1h6VUlEWW9VQXNLV084WHkyWXVnOXhLNVN3cHdCN1QtQ1BhdFcxWl9NZVlKSElUN2l5TQ?oc=5",
-      "published": "2026-11-28T23:14:11+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Wolverhampton Wanderers - Premier League"
-    },
-    {
-      "desc": "It leaves the Red Devils second bottom in the top flight, and they have now conceded at least two goals in their last se",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-11-28T23:00:47.997154+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16329671/Fresh-footage-shows-humiliated-Man-United-stars-awkward-reaction-Mauricio-Pochettino-forcing-lap-dishonour-furious-fans-4-0-Old-Trafford-hammering.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-11-28T22:49:05+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Fresh footage shows humiliated Man United stars' awkward reaction to Mauricio Pochettino forcing them into 'lap of dishonour' in front of fu"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16249173/Chelsea-vs-Manchester-United-Premier-League-LIVE.html",
     "https://www.thesun.co.uk/sport/40867752/man-utd-julian-nagelsmann-juventus-job-michael-carrick",
     "https://www.thesun.co.uk/sport/40868203/lisandro-martinez-red-card-chelsea",
     "https://www.thesun.co.uk/sport/40868315/man-utd-fans-chelsea-michael-carrick-lisandro-martinez",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16324547/Manchester-United-0-4-Brentford-PLAYER-RATINGS-place-player-failed-repay-Mauricio-Pochettinos-faith-did-manager-fare.html",
     "https://www.thesun.co.uk/sport/41198361/bristol-rovers-steve-evans-sacked-ashley-cole",
     "https://www.thesun.co.uk/sport/41198744/everton-liverpool-jeremie-frimpong-dominik-szoboszlai",
-    "https://www.thesun.co.uk/sport/41201870/arsenal-vs-man-city-controversy-timber-hair-pull-doku"
+    "https://www.thesun.co.uk/sport/41201870/arsenal-vs-man-city-controversy-timber-hair-pull-doku",
+    "https://www.thesun.co.uk/sport/41201799/mikel-arteta-touchline-ban-arsenal-man-city-brentford"
   ],
   "s_overflow": {},
   "schema_version": 4
