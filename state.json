@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 8,
+        "calls": 9,
         "errors": 0,
-        "requests": 8
+        "requests": 9
       }
     },
-    "calls": 8,
+    "calls": 9,
     "date": "2026-11-30",
     "errors": 0,
-    "input_tokens": 53783,
-    "output_tokens": 6121,
-    "requests": 8
+    "input_tokens": 60311,
+    "output_tokens": 6680,
+    "requests": 9
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1697,41 +1697,6 @@
       "telegram_message_id": 249,
       "title": "布鲁诺·费尔南德斯被换下后在曼联替补席激烈抱怨",
       "updated_at": "2026-11-26T02:00:57.678882+00:00"
-    },
-    "3d668757665a": {
-      "article_title": "Man Utd target Julian Nagelsmann ‘considering taking over at European giants after being approached’",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "b7273c3eed38380a",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 33
-        }
-      ],
-      "created_at": "2026-10-31T13:47:28.978634+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "1fb6e82f623975db",
-      "event_id": "3d668757665a",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T13:47:28.978634+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Man Utd target Julian Nagelsmann ‘considering taking over at European giants after being approached’",
-          "url": "https://www.thesun.co.uk/sport/40867752/man-utd-julian-nagelsmann-juventus-job-michael-carrick"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40867752/man-utd-julian-nagelsmann-juventus-job-michael-carrick",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 33,
-      "title": "纳格尔斯曼被曝考虑接掌尤文，曼联目标或落空",
-      "updated_at": "2026-10-31T13:47:29.610142+00:00"
     },
     "3dfc7e7a4251": {
       "article_title": "Man Utd risk having to hire CARETAKER manager for Liverpool clash amid farcical delay to sacking doomed Michael Carrick",
@@ -5758,6 +5723,41 @@
       "title": "利物浦客战水晶宫首发名单官方确认",
       "updated_at": "2026-11-08T13:05:35.638314+00:00"
     },
+    "cc6b3d5d1944": {
+      "article_title": "Man Utd ‘plotting shock January transfer for banished Tottenham forward Richarlison’ in relegation battle",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "307542c8dae00a61",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 286
+        }
+      ],
+      "created_at": "2026-11-29T23:00:57.054391+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "fa3a1659798b181e",
+      "event_id": "cc6b3d5d1944",
+      "evidence_refs": [
+        {
+          "added_at": "2026-11-29T23:00:57.054391+00:00",
+          "origin": "created",
+          "title": "Man Utd ‘plotting shock January transfer for banished Tottenham forward Richarlison’ in relegation battle",
+          "url": "https://www.thesun.co.uk/sport/41204151/man-utd-target-tottenham-richarlison"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41204151/man-utd-target-tottenham-richarlison",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 286,
+      "title": "曼联酝酿一月突袭热刺弃将理查利森",
+      "updated_at": "2026-11-29T23:00:57.673660+00:00"
+    },
     "cf9dc3bb8487": {
       "article_title": "Furious Matthias Jaissle accuses his Newcastle stars of IGNORING his gameplan against Everton... and relying on long balls against his wishe",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-11-30",
-  "last_scan_at": "2026-11-29T22:00:49.710022+00:00",
+  "last_scan_at": "2026-11-29T23:00:52.102962+00:00",
   "last_summary_sent_at": "2026-11-29T22:01:22.736316+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,56 @@
     "updated_at": "2026-11-29T22:01:22.713433+00:00"
   },
   "news_pool": [
+    {
+      "desc": "MANCHESTER UNITED are contemplating a January move for Tottenham outcast Richarlison, according to surprise reports. The",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-29T23:00:52.104857+00:00",
+      "link": "https://www.thesun.co.uk/sport/41204151/man-utd-target-tottenham-richarlison/",
+      "published": "2026-11-29T22:52:25+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd ‘plotting shock January transfer for banished Tottenham forward Richarlison’ in relegation battle"
+    },
+    {
+      "desc": "Man City Winless Run: Five Games, Worst Since 2009 The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-29T23:00:52.104877+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNrTHg5VjFYVUNvdWFmYzlBNWJlb1BWdjYzMnpwTVNQZG1HQ09UR2lnYmJnb2NaVXo4UjJqaVh3M3BVYmtuNEt0Z1RFVmR4cUpfVm5KclRXZk1jWFNPeW1senpzYXBlOGF2Y2JaQ0RCNU9hRjRMMTBOOHM1M21mS29xSGlPMjItelVFcUtYcElCYTg?oc=5",
+      "published": "2026-11-29T22:46:06+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Man City Winless Run: Five Games, Worst Since 2009 - The False 9"
+    },
+    {
+      "desc": "SOUTHAMPTON had every right to celebrate beating Championship leaders Middlesbrough in a cracking game of football at St",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-29T23:00:52.104989+00:00",
+      "link": "https://www.thesun.co.uk/sport/41183060/southampton-petty-wind-ups-stun-tonda-eckert/",
+      "published": "2026-11-29T22:28:25+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Southampton crossed the line with petty Middlesbrough wind-ups that stunned even their boss Tonda Eckert"
+    },
+    {
+      "desc": "MANCHESTER CITY have released an official statement after several controversial decisions in their 2-2 draw with Arsenal",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-29T23:00:52.105012+00:00",
+      "link": "https://www.thesun.co.uk/sport/41203906/man-city-statement-decisions-officials-arsenal-draw/",
+      "published": "2026-11-29T22:04:28+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Furious Man City release statement over ‘a number of decisions made by the officials’ during controversial Arsenal draw"
+    },
+    {
+      "desc": "A HOOVER was switched on in an adjacent room while Mauricio Pochettino’s press conference was ongoing. Pochettino has a ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-29T23:00:52.105026+00:00",
+      "link": "https://www.thesun.co.uk/sport/41194908/mauricio-pochettino-manchester-united-sir-alex-ferguson/",
+      "published": "2026-11-29T22:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Mauricio Pochettino needs to end pointless Manchester United ritual that Sir Alex Ferguson avoided"
+    },
     {
       "desc": "ARSENAL nicked a point from Manchester City on Sunday's prime-time slot in an action-packed clash. Enzo Maresca's men we",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7070,6 +7120,26 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Richarlison on Man Utd's radar for January - Monday's gossip"
+    },
+    {
+      "desc": "Man United expected to prioritize centre-back signing in January transfer window - Fabrizio Romano Tribuna.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-29T23:00:52.105091+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY01Kckp6QUNaSE1QTDZFMmJPeFUteFMyYkszVE13MDIwQ3RXOFlSZ1ZlZEp6VS1BWjNSanNlYnhYYzkxenVUcmgzM3pVeFd4ajZCSzE2ekxTU2thSUM3Y1JDWF9XUzNXR2MtdGZ1UENHSDBIclc0TW9GclZNMG9rRnZhNXduSzVMaGc4d2FWWURvZUVrZ3paOGFJZWlhSmFVQ041MlhNZHdpSTMxNU1GN3JnM2hfUm9vanEycUdwMmZWd2YzYjg00gHMAUFVX3lxTE5uMU1ZcG9BNXpFejZ1V1BWaHUyMEVmaDc3Vjlka0kwTmlka2g3VTZBdWowQ2k5Q2lUdE1uMm1VVGMyQ21Oa2pLVlFRbFpjaDlUZ01tUVg2Y2hmWUxWcHFBMlI3alRuRk9XMXRISlFwbTMzSVFkekdfbkt4Y0VsaC13ZkVORnE5VTVPZURSSVdiYWJoQWs4RjNkWnQ2V3FYUWJrc3FuTkpEYlpacGV4ZzJlUTBpUGNldC03ajVFaGxoWFo4QXZpc2FVR25FNg?oc=5",
+      "published": "2026-11-29T20:58:07+00:00",
+      "publisher": "https://tribuna.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Man United expected to prioritize centre-back signing in January transfer window - Fabrizio Romano - Tribuna.com"
+    },
+    {
+      "desc": "Milan confident of Cissè renewal despite Premier League interest Yahoo Sports",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-29T23:00:52.105106+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZFNVSFRyRFdCbGxxNkpOWEE2WlFHeHg1cUVZWGhxcnRuYmZ0ck53UGt0SEhQYWF5SVV2U1JUV3dxb3VFM3dkU2x1NWx5ZzVoY21VUGE0UDl5Z3RRNnFPSHYtVWZlNUNGcVZiYWU3VkQtdW51Vk0wT1owVVhpMzF4YjhaQmhMUG93ZjN6ekZwazhDZmZzempr?oc=5",
+      "published": "2026-11-29T20:54:45+00:00",
+      "publisher": "https://sports.yahoo.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Milan confident of Cissè renewal despite Premier League interest - Yahoo Sports"
     },
     {
       "desc": "Egypt FA-50 talks and the world No. 2 ranking explained Envanter Medya",
@@ -7310,6 +7380,16 @@
       "publisher": "https://www.sportbible.com",
       "source": "https://www.thefa.com/rss",
       "title": "Erling Haaland takes to social media with telling response after controversial Arsenal match - SPORTbible"
+    },
+    {
+      "desc": "Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-29T23:00:52.105334+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FdFB2MFRTczRGb2NVelpLa3p0OVlaNjVTd3hCblBvUjBUVWlnaG1IdEQ4bDB5dTc4Z1ViUzd5UzFHaGFaZGhYdUlNbWR1UU9vSE5pcWs0cktnczhrYnlZX2pMSnZCNjg?oc=5",
+      "published": "2026-11-29T19:55:14+00:00",
+      "publisher": "https://tickets.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "- Manchester United"
     },
     {
       "desc": "Club statement on Arsenal game Manchester City FC",
@@ -7720,6 +7800,26 @@
       "publisher": "https://www.arsenal.com",
       "source": "https://rsshub.app/twitter/user/Arsenal",
       "title": "How to watch Arsenal v Manchester City live on TV - Arsenal.com"
+    },
+    {
+      "desc": "Bruno Fernandes’ United deal runs to 2028—but the exit door isn’t shut Digg",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-29T23:00:52.105554+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5wd2dNN0FBN2d4MGtYQmNlVHowX2NNOFhXVmkyMjRrazVQbnUydTRNQWZZYzZTQ21CdUhpS0FzR09hNWdNeFU4?oc=5",
+      "published": "2026-11-29T16:36:13+00:00",
+      "publisher": "https://digg.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Bruno Fernandes’ United deal runs to 2028—but the exit door isn’t shut - Digg"
+    },
+    {
+      "desc": "Tielemans: We need to be together Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-29T23:00:52.105566+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSF9mVmJpd3pUV1oxMDlUZHpVYUg4UEp0M0Z2cnJlS0dVNFZzTlZpYzgzMElPaWpTampORGdmQVJwR1hGVkxLcnlUSE1obERUSVBQUXdwaHNlT0NVUlJYVUxTNHZqRmxaQ29MdmdxLTZrckNHN3B5U0JtT0xRVDAwZXpLT25RMWdPblZ5dXhZa0ZKdzVFel9nV3NpVQ?oc=5",
+      "published": "2026-11-29T16:33:40+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Tielemans: We need to be together - Manchester United"
     },
     {
       "desc": "FREE TO WATCH: Highlights from the Premier League match between Crystal Palace and Hull City.",
@@ -8440,110 +8540,9 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Bristol Rovers sack Evans after latest home defeat"
-    },
-    {
-      "desc": "Every word from Pochettino's press conference Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T17:59:24.563264+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMHZmcmhXN3NhNTktNEtJZnUyODliVi1wbG5IMlMyV0lvNGJ6aFZhanc5ODh1SDdiN2ZCdFg5clNDNVd0T2dObF9OUUFPdFVTZzI4SkVYVFdoQ0UxTkpiRGRIeEg0NVlXb0kyZWwxdUV3YXFQWTFCb3NHY3REUmdpY3Flcmo1bkIyRllRNk8tWE1XSlRsSUM3SHVRWTFtZw?oc=5",
-      "published": "2026-11-29T12:00:16+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Every word from Pochettino's press conference - Manchester United"
-    },
-    {
-      "desc": "Follow Daily Mail Sport's live blog for all of Sunday's Premier League action, kicking off with Everton vs Liverpool in ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-11-29T12:00:52.973671+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16324585/Everton-vs-Liverpool-Premier-League-live.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-11-29T11:57:54+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Everton vs Liverpool - Premier League: Jack Grealish STARTS for the Toffees in Merseyside derby as Andoni Iraola's side look to build on 4-0"
-    },
-    {
-      "desc": "Arsenal hope David Raya will be fit to face Manchester City as medical staff prepare to test his injured shoulder.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-11-29T12:00:52.973699+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwdd1mvgv188o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T11:54:40+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Arsenal keeper Raya awaits medical clearance to face Man City"
-    },
-    {
-      "desc": "Confirmed line-ups: Sunderland vs Spurs Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T13:01:00.039888+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTQ5WVk0aUUzb2c4ZVhKeGNYX2dnS29GcEUxOXFFQy05ZGNyUjVWVlFSRDF1aTYtaUlpTW5Wa3BBSVpRRHBFbkREOHJIcmRuUS1iX1pKUXFCOXVSUUZmS2tzclA4Y2lWdE85M1Q4NXI5VnREeXdjbnFfa1MtOGF6QVA5Ny1hNTFFSVBwcGV6NHJoMi1TSzVCU05ZSEZFaTZ4ZVVrbU5PR2hnd0pJcDhwV2JQWQ?oc=5",
-      "published": "2026-11-29T11:47:21+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Confirmed line-ups: Sunderland vs Spurs - Tottenham Hotspur"
-    },
-    {
-      "desc": "Arsenal, Man United face another Nico Paz transfer obstacle beyond Real Madrid's £68m buy-back clause Sports Mole",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T13:01:00.039906+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSVFqaks2d1FUejA2d0E3VmNaUUEyV3BtbDZFR1R4LXVGMmdWckFQaEJnbW9BTk5zY09QZWNuWWtqQ1ljb2NYUlNZNC1qRnN1OUczWkt2MUwyVVpDSzFIOXhoUV9ndXNvdC1lclZUQzZfc2FVZ3JxNGt6ZURqNV84cmcxVkVTVDFfc083d0IyRUFIM1VRZXVqeEVGdmxlazlQRFIxYmQ1X1MxS050M19wZ1RwN0dTUjh6TWdlSG9rR2o0V3J1Q0JhRm9QbE1acS1ya3c?oc=5",
-      "published": "2026-11-29T11:34:08+00:00",
-      "publisher": "https://www.sportsmole.co.uk",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Arsenal, Man United face another Nico Paz transfer obstacle beyond Real Madrid's £68m buy-back clause - Sports Mole"
-    },
-    {
-      "desc": "Major changes coming at Manchester United after another humiliating Brentford defeat Read Man Utd",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T12:00:52.973721+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLS1yWkpLS25menVNTUFrNGhjcWVORk5kWUp2Y0hqODlJX2wxYjZxemtXRU9PX3dueFJwa1I2ZENXYzhaMEVBT0RyVE11eEVyQzlpZmY1bk1UM0ttQ3hOTG56TDhRWDdPM1gzYjZ0SjJQaDJQdEFvYmhPOERNWkRNT3FPS1l6MHRsNXc?oc=5",
-      "published": "2026-11-29T11:30:00+00:00",
-      "publisher": "https://readmanutd.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Major changes coming at Manchester United after another humiliating Brentford defeat - Read Man Utd"
-    },
-    {
-      "desc": "Watch Newcastle United face Brighton today in the English Premier League for free today MassLive",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T19:00:59.167111+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORFVIa3FtUW44ellUalpZX200aU9rUGdzN3hlWWR6OU9zd2xWeHRqMldYVW5KZ1hCVUw4QU5maVZzeS01NTJvQ3JRS2NkRnVTUElxaDVtZnBZNm05aUdoc0hkbHBkZV9DN0FRQ1F2bk1aVHNxMnhJWDVmcDZmTHRnMUNjRXQ4WjQ0Wk9DSW5ZTG0yZjJDMFJNa3g4Y0RkTXN6MEgtOVZBbEJvcGlGanRRb1cwQWRPQ0dTYzEwNHlzWWR0T0xnSEZR?oc=5",
-      "published": "2026-11-29T11:15:00+00:00",
-      "publisher": "https://www.masslive.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Watch Newcastle United face Brighton today in the English Premier League for free today - MassLive"
-    },
-    {
-      "desc": "View Latest Gameweek Points Fantasy Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T15:00:53.226433+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MY21RdS1pNnhPTk9iUzduNGdrM3pHblZVdVpDZElmODJGcDZvZzA2RUFaWDJTYXZ2VHU4RFdDR2ZGYWJ2WS1nLWRJLTFVVXdaZWJFVVk3RFdKVlZXQXYwUldkX3lzeU5zMVE?oc=5",
-      "published": "2026-11-29T10:53:31+00:00",
-      "publisher": "https://fantasy.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "View Latest Gameweek Points - Fantasy Premier League"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-11-29T12:00:52.973747+00:00",
-      "link": "https://www.skysports.com/football/swansea-city-vs-cardiff-city/live/560710",
-      "published": "2026-11-29T10:52:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Swansea vs Cardiff team news LIVE!"
-    },
-    {
-      "desc": "Team news: Confirmed Liverpool line-up v Everton Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T12:00:52.973774+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTEJPZFJSRDg4dHRHa21qMXMtVXcwdmVkWHhRQ05sbXFSeUo3dEdWVndZTEZyMWhock9vc1BOUVJIRWJzSWoxQW85NEVVRTdHbmNtQlU1N1lHX1pFeXBiY1NIZXg1RTY5STBsc2F6bElZbUx3R2ZwTUhFLVNZREpITmNFWWg3dHc?oc=5",
-      "published": "2026-11-29T10:45:25+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Team news: Confirmed Liverpool line-up v Everton - Liverpool FC"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40867752/man-utd-julian-nagelsmann-juventus-job-michael-carrick",
     "https://www.thesun.co.uk/sport/40868203/lisandro-martinez-red-card-chelsea",
     "https://www.thesun.co.uk/sport/40868315/man-utd-fans-chelsea-michael-carrick-lisandro-martinez",
     "https://www.thesun.co.uk/sport/40867594/man-utd-ratings-fernandes-martinez-fail-carrick",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41198361/bristol-rovers-steve-evans-sacked-ashley-cole",
     "https://www.thesun.co.uk/sport/41198744/everton-liverpool-jeremie-frimpong-dominik-szoboszlai",
     "https://www.thesun.co.uk/sport/41201870/arsenal-vs-man-city-controversy-timber-hair-pull-doku",
-    "https://www.thesun.co.uk/sport/41201799/mikel-arteta-touchline-ban-arsenal-man-city-brentford"
+    "https://www.thesun.co.uk/sport/41201799/mikel-arteta-touchline-ban-arsenal-man-city-brentford",
+    "https://www.thesun.co.uk/sport/41204151/man-utd-target-tottenham-richarlison"
   ],
   "s_overflow": {},
   "schema_version": 4
