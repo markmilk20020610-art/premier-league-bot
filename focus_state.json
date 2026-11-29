@@ -3,7 +3,7 @@
   "circuit_breakers": {},
   "events": {},
   "focus": {
-    "last_tick_at": "2026-11-29T15:10:50Z",
+    "last_tick_at": "2026-11-29T15:26:23Z",
     "matches": {
       "epl-20261031-bournemouth-leeds": {
         "appointment_seen_at": "2026-10-31T14:14:00Z",
@@ -120,28 +120,36 @@
         "referee_pushed": true
       },
       "epl-20261129-arsenal-mancity": {
-        "appointment_seen_at": "",
-        "appointment_seen_lead_minutes": null,
+        "appointment_seen_at": "2026-11-29T15:20:52Z",
+        "appointment_seen_lead_minutes": 69,
         "competitor": {
           "all_sources": [
+            "dongqiudi",
+            "hupu",
             "zhibo8"
           ],
           "competitor_source": "zhibo8",
           "competitor_title": "好消息，记者：阿森纳门将拉亚有望首发出战曼城",
           "competitor_url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0c1e477825enative.htm",
           "competitors_seen_at": "2026-11-29T12:47:27Z",
-          "evidence_count": 1,
-          "note": "最早由 直播吧 于 2026-11-29T12:47:27Z 发布（共 1 条匹配）",
-          "time_corrected": 0
+          "evidence_count": 6,
+          "note": "最早由 直播吧 于 2026-11-29T12:47:27Z 发布（共 6 条匹配）",
+          "time_corrected": 1
         },
-        "competitor_at": "2026-11-29T15:10:50Z",
-        "first_seen": {},
-        "lineup_pushed": {},
+        "competitor_at": "2026-11-29T15:24:52Z",
+        "first_seen": {
+          "Arsenal": "2026-11-29T15:20:52Z",
+          "Man City": "2026-11-29T15:20:52Z"
+        },
+        "lineup_pushed": {
+          "Arsenal": "06d532f0a0c4f35c",
+          "Man City": "4614b38f073da5ed"
+        },
         "official_published_at": {},
-        "referee_pushed": false
+        "referee_pushed": true
       }
     },
-    "ticks": 5117
+    "ticks": 5143
   },
   "last_morning_report_date": "",
   "last_scan_at": "",
