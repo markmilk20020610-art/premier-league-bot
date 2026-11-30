@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 2,
+        "calls": 3,
         "errors": 0,
-        "requests": 2
+        "requests": 3
       }
     },
-    "calls": 2,
+    "calls": 3,
     "date": "2026-12-01",
     "errors": 0,
-    "input_tokens": 13070,
-    "output_tokens": 1108,
-    "requests": 2
+    "input_tokens": 19062,
+    "output_tokens": 1827,
+    "requests": 3
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1872,6 +1872,41 @@
       "telegram_message_id": 216,
       "title": "利物浦4-0大胜十人曼联，恩古莫哈闪耀",
       "updated_at": "2026-11-23T03:01:08.480439+00:00"
+    },
+    "4183ab2c68ae": {
+      "article_title": "Manchester City contact Pro Ref seeking clarity over five incidents vs. Arsenal - The New York Times",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "766c68dacd49cb8d",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 293
+        }
+      ],
+      "created_at": "2026-11-30T18:01:09.783476+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "76245bfc458d1661",
+      "event_id": "4183ab2c68ae",
+      "evidence_refs": [
+        {
+          "added_at": "2026-11-30T18:01:09.783476+00:00",
+          "origin": "created",
+          "title": "Manchester City contact Pro Ref seeking clarity over five incidents vs. Arsenal - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjZKYzlWZmNJbFVpX2NXVWxXRzZqUVdSc2c1eXV1OG5QdzluMDJOQ0tJRUlRa00yMWE0d2Y2SnJSMHBVNVY3NkEyZ0d3ZmxkeGE3eXlGX2owTE52Rk1CNks0LWZPN1ZGeUZQdXJNOEhNUWlFeEpUaFBnb2sxVkU1QzQxbjRNRmVUTzQtWEJTWQ"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjZKYzlWZmNJbFVpX2NXVWxXRzZqUVdSc2c1eXV1OG5QdzluMDJOQ0tJRUlRa00yMWE0d2Y2SnJSMHBVNVY3NkEyZ0d3ZmxkeGE3eXlGX2owTE52Rk1CNks0LWZPN1ZGeUZQdXJNOEhNUWlFeEpUaFBnb2sxVkU1QzQxbjRNRmVUTzQtWEJTWQ",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 293,
+      "title": "曼城就对阵阿森纳五次争议判罚联系Pro Ref寻求澄清",
+      "updated_at": "2026-11-30T18:01:10.538894+00:00"
     },
     "419f6bd5560a": {
       "article_title": "Man United FURIOUS with Howard Webb after he backed decision to send off Leny Yoro at Anfield: Club to take fight to Premier League as red c",
@@ -4287,41 +4322,6 @@
       "telegram_message_id": 197,
       "title": "热刺17岁小将威廉姆斯-巴内特创队史第三年轻英超进球纪录",
       "updated_at": "2026-11-21T19:00:55.988725+00:00"
-    },
-    "92e81b710610": {
-      "article_title": "Confirmed line-ups: Spurs vs Crystal Palace - Tottenham Hotspur",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "5bd7346bb2771009",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 45
-        }
-      ],
-      "created_at": "2026-10-31T16:24:29.196403+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "5bc57fcc0616c74e",
-      "event_id": "92e81b710610",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T16:24:29.196403+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Confirmed line-ups: Spurs vs Crystal Palace - Tottenham Hotspur",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSlN3WjBQbmdvMDNGdEtYSU5fNU5UWHhOUXBuMmx0UnAwX1lzSlpyNFNCZFY5V3RWZkVTQzc4N25PdG4tU1ZYajc1VEwwSkZUVUJaX3NTSldwSVlLMzdrWjBrd0FyaDRFc3RfcEZZUlBocGZZdURPV3pfRTJNdnN0Z3Fla3JVb2VkYTgtTG1DYU5ZSzdkNVFwQWNCbGRZMDhSUjBnSmpDQkhBWDFCRUVCUExDVEU4dw"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSlN3WjBQbmdvMDNGdEtYSU5fNU5UWHhOUXBuMmx0UnAwX1lzSlpyNFNCZFY5V3RWZkVTQzc4N25PdG4tU1ZYajc1VEwwSkZUVUJaX3NTSldwSVlLMzdrWjBrd0FyaDRFc3RfcEZZUlBocGZZdURPV3pfRTJNdnN0Z3Fla3JVb2VkYTgtTG1DYU5ZSzdkNVFwQWNCbGRZMDhSUjBnSmpDQkhBWDFCRUVCUExDVEU4dw",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 45,
-      "title": "热刺对阵水晶宫首发名单确认",
-      "updated_at": "2026-10-31T16:24:29.982064+00:00"
     },
     "9342c8ee0be4": {
       "article_title": "Aston Villa 1 Fulham 1: Zion Suzuki makes huge blunder and John McGinn misses penalty as Emery train halted by Arbeola",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-11-30",
-  "last_scan_at": "2026-11-30T17:00:57.496666+00:00",
+  "last_scan_at": "2026-11-30T18:01:03.840620+00:00",
   "last_summary_sent_at": "2026-11-29T22:01:22.736316+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,66 @@
   },
   "news_pool": [
     {
+      "desc": "Our Ask Me Anything team tell you how to follow the Women's World Cup play-off qualifiers on the BBC.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-11-30T18:01:03.842765+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T17:54:33+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "How to follow Women's World Cup play-off qualifiers on BBC"
+    },
+    {
+      "desc": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier ",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-11-30T18:01:03.842791+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T17:53:49+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Man City contact Pro Ref over five incidents in Arsenal draw"
+    },
+    {
+      "desc": "MIKEL ARTETA could be forgiven if he wanted to rush Declan Rice back for Arsenal’s trip to Brentford. The England star m",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-30T18:01:03.842811+00:00",
+      "link": "https://www.thesun.co.uk/sport/41211731/mikel-arteta-declan-rice-brentford-dilemma/",
+      "published": "2026-11-30T17:41:07+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Mikel Arteta faces major Declan Rice dilemma vs Brentford after Man City exposed Arsenal with ‘The Horse’ missing"
+    },
+    {
+      "desc": "Manchester City have escalated their complaints with the referees' body by asking why no swift statement was forthcoming",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-11-30T18:01:03.842837+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16333583/Furious-Man-City-escalate-row-refs-chiefs-claim-victim-FIVE-big-mistakes-pulsating-2-2-draw-Arsenal-ask-met-wall-silence.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-11-30T17:40:10+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Furious Man City escalate row with refs' chiefs as they claim they were victim of FIVE big mistakes in pulsating 2-2 draw with Arsenal... an"
+    },
+    {
+      "desc": "Manchester City contact Pro Ref seeking clarity over five incidents vs. Arsenal The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T18:01:03.842857+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjZKYzlWZmNJbFVpX2NXVWxXRzZqUVdSc2c1eXV1OG5QdzluMDJOQ0tJRUlRa00yMWE0d2Y2SnJSMHBVNVY3NkEyZ0d3ZmxkeGE3eXlGX2owTE52Rk1CNks0LWZPN1ZGeUZQdXJNOEhNUWlFeEpUaFBnb2sxVkU1QzQxbjRNRmVUTzQtWEJTWQ?oc=5",
+      "published": "2026-11-30T17:24:12+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Manchester City contact Pro Ref seeking clarity over five incidents vs. Arsenal - The New York Times"
+    },
+    {
+      "desc": "The idea that City are being discriminated against by shadowy forces is garbage. The idea that they are victims or under",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-11-30T18:01:03.842914+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16332337/Manchester-City-referees-VAR-cheating-Oliver-Holt.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-11-30T17:00:46+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "OLIVER HOLT: Now Man City, the biggest cheats in English sporting history, know what it's like to be on the wrong side of injustice - and th"
+    },
+    {
       "desc": "ARSENAL Under-21's clash against Blackburn Rovers has been postponed less than three hours before kick-off. The Young Gu",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-11-30T17:00:57.500188+00:00",
@@ -7050,6 +7110,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Arsenal U21s clash POSTPONED less than three hours before kick-off following pitch inspection"
+    },
+    {
+      "desc": "Maddison up for Premier League's Player of the Matchweek Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T18:01:03.842945+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2d5dUNBTTRmcmZVZG9LWk5IOV82YkR6RVFGSG9yUDN5NlBrd09LN3BmSGFfRjhLd3RqV3I0cU52cFcweHNHOExzeHJieVo4MmFEM0NUXzRYTE1PRnVFUzFNbHlKeHZTNmVmMzBpSFNrcTdDY25iWDhyZDRwaGt1dFVWcW16QkNrOVpySHZNcTNocy1FRV9uWkZBMmlkaS1fUVc0?oc=5",
+      "published": "2026-11-30T16:47:45+00:00",
+      "publisher": "https://www.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Maddison up for Premier League's Player of the Matchweek - Tottenham Hotspur"
     },
     {
       "desc": "Gemma Grainger came agonisingly close to taking Wales to their first Women's World Cup. Now, as Norway boss, she wants t",
@@ -8470,80 +8540,9 @@
       "publisher": "https://m.dongqiudi.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Man Utd consider January move for Tottenham striker Richarlison - 懂球帝"
-    },
-    {
-      "desc": "Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T23:58:11.552846+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ySUZybDBnVUp5OUt5MFpyX1IwRUZvS3pTalNKOEFVbEhhRnJlUEF4RHE1NWNFLXR0Y2tGelRfclFSS2hCYkRVdGZUWk9ZZnVPU21UUWxxQmJlS3RMVEE?oc=5",
-      "published": "2026-11-29T21:23:59+00:00",
-      "publisher": "https://ticketing.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "- Liverpool FC"
-    },
-    {
-      "desc": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and t",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-11-29T22:00:49.712591+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T21:16:24+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Richarlison on Man Utd's radar for January - Monday's gossip"
-    },
-    {
-      "desc": "Manchester United make approach for Nico Paz move, Real Madrid remain a factor TheHardTackle.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T23:58:11.552898+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeEplOTNTeTVIalMxSXpnQ09PbWxTNEkwY3VwV0dOZmh2TDVEWm1Mb2l2ZnVDLU1YUXl3NHNvSThRcUFLT1g5T0N2REVHei1JM3g4a3h3aDJJblNoSWR3clQzaHhKOVM5d21kRmFDeUNFQXU1NHhRRHlSMXcybkhDVTVKVGtqQnA5LWhyVldERzFYQmhQbTlxZmhkcWlENHVhR1VnVXN4ZEdzamI2aFNudmN3S3Z5UXRoT3U0R3RicnFWLUY3NHNtZtIBzgFBVV95cUxOUFQ3eThkRW4xZFgyblQ5MnpFVVNLOWR0eldZZlN0Mm9aZkFURUxyekVRTW5rdDlwZC1aSUNjMDNhNTVEeWlhT2c4NkRfOVRpX1plWnhJbWE2TUYwaWsyX28wa2pTT0trZnBPSnVfNVViN2JxRTN1UGhGRGxpTkxZTjZJYUVNMTYtcVNGTUEyb1FQSENOUTl5cW5qcmNJOUUtUGdBV2Z6ZUh3U2g1cE4yenRiZUhHclVjUkVDb2pyN3lCR3dOb3dKbU8yWjc2UQ?oc=5",
-      "published": "2026-11-29T21:14:59+00:00",
-      "publisher": "https://thehardtackle.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Manchester United make approach for Nico Paz move, Real Madrid remain a factor - TheHardTackle.com"
-    },
-    {
-      "desc": "Preview: Aston Villa v Arsenal Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-30T02:00:49.895957+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb3dER3lmdHo2QV9zbUNlb2JYbzVHNTN2VDRDV1ZWU1kwRzEzNlBON2ppNzU1RW80WTRwZ2tCblJIc1Z3RzhEUGs3VS1TMTdnS1hNcjVXS3hWYVVkbFZmV2FpVTBPNXc2WmFaRlFqbi1SdVc2ZHBENHdLRzVmMlVHeQ?oc=5",
-      "published": "2026-11-29T21:09:06+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Preview: Aston Villa v Arsenal - Premier League"
-    },
-    {
-      "desc": "Man United expected to prioritize centre-back signing in January transfer window - Fabrizio Romano Tribuna.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T23:00:52.105091+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY01Kckp6QUNaSE1QTDZFMmJPeFUteFMyYkszVE13MDIwQ3RXOFlSZ1ZlZEp6VS1BWjNSanNlYnhYYzkxenVUcmgzM3pVeFd4ajZCSzE2ekxTU2thSUM3Y1JDWF9XUzNXR2MtdGZ1UENHSDBIclc0TW9GclZNMG9rRnZhNXduSzVMaGc4d2FWWURvZUVrZ3paOGFJZWlhSmFVQ041MlhNZHdpSTMxNU1GN3JnM2hfUm9vanEycUdwMmZWd2YzYjg00gHMAUFVX3lxTE5uMU1ZcG9BNXpFejZ1V1BWaHUyMEVmaDc3Vjlka0kwTmlka2g3VTZBdWowQ2k5Q2lUdE1uMm1VVGMyQ21Oa2pLVlFRbFpjaDlUZ01tUVg2Y2hmWUxWcHFBMlI3alRuRk9XMXRISlFwbTMzSVFkekdfbkt4Y0VsaC13ZkVORnE5VTVPZURSSVdiYWJoQWs4RjNkWnQ2V3FYUWJrc3FuTkpEYlpacGV4ZzJlUTBpUGNldC03ajVFaGxoWFo4QXZpc2FVR25FNg?oc=5",
-      "published": "2026-11-29T20:58:07+00:00",
-      "publisher": "https://tribuna.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Man United expected to prioritize centre-back signing in January transfer window - Fabrizio Romano - Tribuna.com"
-    },
-    {
-      "desc": "Milan confident of Cissè renewal despite Premier League interest Yahoo Sports",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T23:00:52.105106+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZFNVSFRyRFdCbGxxNkpOWEE2WlFHeHg1cUVZWGhxcnRuYmZ0ck53UGt0SEhQYWF5SVV2U1JUV3dxb3VFM3dkU2x1NWx5ZzVoY21VUGE0UDl5Z3RRNnFPSHYtVWZlNUNGcVZiYWU3VkQtdW51Vk0wT1owVVhpMzF4YjhaQmhMUG93ZjN6ekZwazhDZmZzempr?oc=5",
-      "published": "2026-11-29T20:54:45+00:00",
-      "publisher": "https://sports.yahoo.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Milan confident of Cissè renewal despite Premier League interest - Yahoo Sports"
-    },
-    {
-      "desc": "Egypt FA-50 talks and the world No. 2 ranking explained Envanter Medya",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T22:00:49.712609+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52ZmVFWUNzbXVyekVPYW5nMEE0YWhSNTQtU29BcXJTcmRZdGxONDhDYzdsd2RndjZCOHkxdkNuN2NzcEYxSkd2ZmxiUVlrQ0xvTWh4UTlvTXVRdm9xYVI0NVcyQTB1am1heEE?oc=5",
-      "published": "2026-11-29T20:53:14+00:00",
-      "publisher": "https://envantermedya.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Egypt FA-50 talks and the world No. 2 ranking explained - Envanter Medya"
     }
   ],
   "processed_urls": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSlN3WjBQbmdvMDNGdEtYSU5fNU5UWHhOUXBuMmx0UnAwX1lzSlpyNFNCZFY5V3RWZkVTQzc4N25PdG4tU1ZYajc1VEwwSkZUVUJaX3NTSldwSVlLMzdrWjBrd0FyaDRFc3RfcEZZUlBocGZZdURPV3pfRTJNdnN0Z3Fla3JVb2VkYTgtTG1DYU5ZSzdkNVFwQWNCbGRZMDhSUjBnSmpDQkhBWDFCRUVCUExDVEU4dw",
     "https://www.skysports.com/football/news/12040/13606140/man-utd-boss-michael-carrick-expects-to-remain-in-charge-vs-roma-despite-winless-run-stretching-to-nine-matches",
     "https://www.thesun.co.uk/sport/40870231/enzo-maresca-frustrated-arsenal-brighton-city",
     "https://www.thesun.co.uk/sport/40869821/nilson-angulo-escapes-red-card-hair-pull-sunderland-coventry",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3Zuc1k1QlVQNC12MFM4R3JJTGZILUNpbkZ0TWk0ejljdVYzVTJLWFRrVUVtdXJQOFVIWFZKYzBfUlpqc0NBOGVna2k4VDduN190SGRGRjNoRGxoRHA0cEJ5dUJLSXRSNUNESGFoQUFqUTZaeGJCRFViZzFuRUM5bnN5SUwzQXdsUWxYaHVVUUJENGRIVklr",
     "https://www.thesun.co.uk/sport/41204948/manuel-neuer-cake-injury-bayern-munich",
     "https://www.skysports.com/football/news/12040/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window",
-    "https://www.thesun.co.uk/sport/41208420/premier-league-leuven-champions-league-dirk-kuyt"
+    "https://www.thesun.co.uk/sport/41208420/premier-league-leuven-champions-league-dirk-kuyt",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjZKYzlWZmNJbFVpX2NXVWxXRzZqUVdSc2c1eXV1OG5QdzluMDJOQ0tJRUlRa00yMWE0d2Y2SnJSMHBVNVY3NkEyZ0d3ZmxkeGE3eXlGX2owTE52Rk1CNks0LWZPN1ZGeUZQdXJNOEhNUWlFeEpUaFBnb2sxVkU1QzQxbjRNRmVUTzQtWEJTWQ"
   ],
   "s_overflow": {},
   "schema_version": 4
