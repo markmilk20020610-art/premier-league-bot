@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 11,
+        "calls": 12,
         "errors": 0,
-        "requests": 11
+        "requests": 12
       }
     },
-    "calls": 11,
+    "calls": 12,
     "date": "2026-11-30",
     "errors": 0,
-    "input_tokens": 74207,
-    "output_tokens": 8249,
-    "requests": 11
+    "input_tokens": 81077,
+    "output_tokens": 8983,
+    "requests": 12
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -297,6 +297,41 @@
       "telegram_message_id": 117,
       "title": "古斯托愿冬窗离开切尔西，标价7500万镑",
       "updated_at": "2026-11-11T18:36:03.221167+00:00"
+    },
+    "0cee4c20dc3b": {
+      "article_title": "Man City will take action and demand 'full explanation' as boss Enzo Maresca hits out after side are denied 'blatant' last-minute penalty ag",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "179075561b9b266e",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 288
+        }
+      ],
+      "created_at": "2026-11-30T01:00:57.916066+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "d69287b789dec8af",
+      "event_id": "0cee4c20dc3b",
+      "evidence_refs": [
+        {
+          "added_at": "2026-11-30T01:00:57.916066+00:00",
+          "origin": "created",
+          "title": "Man City will take action and demand 'full explanation' as boss Enzo Maresca hits out after side are denied 'blatant' last-minute penalty ag",
+          "url": "https://www.dailymail.com/sport/football/article-16331123/man-city-penalty-gyokeres-anderson-arsenal-gvardiol.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16331123/man-city-penalty-gyokeres-anderson-arsenal-gvardiol.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 288,
+      "title": "曼城就绝杀点球被漏判向裁判机构发函讨要说法",
+      "updated_at": "2026-11-30T01:00:58.582874+00:00"
     },
     "0f14991e7d49": {
       "article_title": "‘Absolute disgrace’ – Peter Schmeichel savages Martinez over Chelsea red card as Man Utd legend gasps ‘I have no words’",
@@ -2117,41 +2152,6 @@
       "telegram_message_id": 168,
       "title": "英超单轮出现六次裁判误判，追平历史纪录",
       "updated_at": "2026-11-18T13:01:15.375823+00:00"
-    },
-    "4817db9d90ca": {
-      "article_title": "Fuming Man Utd fans storm out of Stamford Bridge early after second half COLLAPSE against Chelsea",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "3747f9d6a13420d6",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 35
-        }
-      ],
-      "created_at": "2026-10-31T14:13:25.793204+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "c3ffd5fc7025bef1",
-      "event_id": "4817db9d90ca",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T14:13:25.793204+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Fuming Man Utd fans storm out of Stamford Bridge early after second half COLLAPSE against Chelsea",
-          "url": "https://www.thesun.co.uk/sport/40868315/man-utd-fans-chelsea-michael-carrick-lisandro-martinez"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40868315/man-utd-fans-chelsea-michael-carrick-lisandro-martinez",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 35,
-      "title": "曼联球迷客场惨败切尔西提前大规模离场",
-      "updated_at": "2026-10-31T14:13:26.440427+00:00"
     },
     "4acaf5bb3b9e": {
       "article_title": "Palace consider replacing Sage with Frank among contenders",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-11-30",
-  "last_scan_at": "2026-11-30T00:00:53.372307+00:00",
+  "last_scan_at": "2026-11-30T01:00:50.573409+00:00",
   "last_summary_sent_at": "2026-11-29T22:01:22.736316+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,26 @@
   },
   "news_pool": [
     {
+      "desc": "OLIVER HOLT: Arsenal's showdown with Manchester City was decided by a refereeing call that was both incomprehensible and",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-11-30T01:00:50.575879+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16331225/Viktor-Gyokeres-handball-obvious-penalty-Dithering-officials-confused-decision-processes-leaving-football-waiting-apology-writes-OLIVER-HOLT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-11-30T00:26:54+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Viktor Gyokeres' handball was an obvious penalty. Dithering officials are confused by their own decision processes, leaving football waiting"
+    },
+    {
+      "desc": "Timber brings us back level against City again Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T01:00:50.575903+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFZGZVF3cldPazJTbHg0bVpCZ2lfWVZENEpMUWNnTjluVjFocDRLSU9fOGZoWVZmX1JBY1kyUVl0Ym9HS1Nwa0tsSHpJT3Bzd21aLTVVTEtBM0pfWkNBNkNvT3dya000a0JDSzE3ZGFEcjBCbWVLT1AwSDF6cXRDN1JpYmFNemxQTnA1a0hlTG1UTmM?oc=5",
+      "published": "2026-11-30T00:02:00+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Timber brings us back level against City again - Arsenal.com"
+    },
+    {
       "desc": "On a big Sunday of Premier League action, Arsenal face Manchester City.",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "first_seen": "2026-11-29T23:58:11.552286+00:00",
@@ -7052,6 +7072,16 @@
       "title": "Watch: Match of the Day"
     },
     {
+      "desc": "Havertz heads home against Man City Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T01:00:50.575920+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaHdrdVltZzFTQ1hTeGRLQXE2XzFWWVRNTGxndG4zUndnYUNlcW1HS1pZWkRrd1kxV0VMLW1RWmxhQmtTbC1kZ3NoT2hCTGN3bHF5ZkViZXVfV2w4RlhmM1FkclpHd0xXOEV4eGhQeW5sQmxWNlZ6VElGN1g1anlfcDN4OVA?oc=5",
+      "published": "2026-11-30T00:01:00+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Havertz heads home against Man City - Arsenal.com"
+    },
+    {
       "desc": "FPL GW13 Captain Picks: Isak Over Haaland vs Leeds thefalse9.com",
       "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-11-29T23:58:11.552319+00:00",
@@ -7060,6 +7090,16 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "FPL GW13 Captain Picks: Isak Over Haaland vs Leeds - thefalse9.com"
+    },
+    {
+      "desc": "The run-in: Mohamed Salah aiming for second Premier League Playmaker award Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T01:00:50.575979+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaEw2aDVwWGg5NUNESC02WDFPM2ZSTENfeUIwOTFKVkVsckRwalJBRzRHNFA2c1MxWjBlREEyV3BSVnRSMXZkNURtMl9IZ0ZFUXV1U2lScmtXelZtb09HcWpuLW1xemZCd01xMGQxMXd0bm5xYlRKa3FfTXJDbE92QWRKRUZHdUlWU0xOZEpjbkJhUThyUG15MWQyTjloTFFYelRHLVlVU1ZVT0tTNzVzeDlVSEc3c2NrYjBr?oc=5",
+      "published": "2026-11-29T23:36:54+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "The run-in: Mohamed Salah aiming for second Premier League Playmaker award - Premier League"
     },
     {
       "desc": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we ha",
@@ -7170,6 +7210,16 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Man City Statement: Pro Ref Letter Over Gyokeres Handball (29 November) - The False 9"
+    },
+    {
+      "desc": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with hi",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-11-30T01:00:50.576335+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T21:32:07+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Who has made Troy's Premier League team of the week?"
     },
     {
       "desc": "Man Utd consider January move for Tottenham striker Richarlison 懂球帝",
@@ -7310,6 +7360,16 @@
       "publisher": "https://www.arsenal.com",
       "source": "https://rsshub.app/twitter/user/Arsenal",
       "title": "Goalscorer Timber on \"crazy, chaotic game\" against City - Arsenal.com"
+    },
+    {
+      "desc": "Arteta's mixed emotions after battling back against City Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T01:00:50.576536+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTVVxS1E5NHo0aUpsTV8xQ3A1Z1UtQUxoOW5zcVR5bGRTUEI0OFRSTDNIWHJYVHY4bXZEdFY1d3JpcVItV1BIcG82ZXVncm1Ub09yZFNaS0Z6R01TaDFLRGh4cmVRNTB2YU00LWJHWjQyMDdJQWx1Nm9GODBORllMVFpJbmYxbnB2R1ZYSExEX3g5UUFWdHRWdVFKVzd6Zw?oc=5",
+      "published": "2026-11-29T20:34:42+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Arteta's mixed emotions after battling back against City - Arsenal.com"
     },
     {
       "desc": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
@@ -8480,70 +8540,9 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Who had a game to forget? - player ratings for Everton v Liverpool"
-    },
-    {
-      "desc": "LIVERPOOL were forced to settle for a draw after a horror own goal from Jeremie Frimpong gifted Everton a point. Dominik",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-29T14:00:57.941135+00:00",
-      "link": "https://www.thesun.co.uk/sport/41198744/everton-liverpool-jeremie-frimpong-dominik-szoboszlai/",
-      "published": "2026-11-29T13:53:19+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Everton 1 Liverpool 1: Jeremie Frimpong’s own goal costs Reds bragging rights in fiery Merseyside derby"
-    },
-    {
-      "desc": "ERIC MAXIM CHOUPO-MOTING is keen to replace Harry Kane at Bayern Munich. The veteran striker, 37, played for Bayern betw",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-29T14:00:57.941155+00:00",
-      "link": "https://www.thesun.co.uk/sport/41198200/bayern-munich-harry-kane-choupo-moting-transfer/",
-      "published": "2026-11-29T13:51:13+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Former Bayern Munich striker ‘open to transfer return’ to replace Harry Kane after England star’s injury"
-    },
-    {
-      "desc": "Swansea claimed the South Wales derby bragging rights with a 3-0 win over Cardiff to return to the Championship play-off",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-11-29T15:00:53.226137+00:00",
-      "link": "https://www.skysports.com/football/swansea-city-vs-cardiff-city/report/560710",
-      "published": "2026-11-29T13:50:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Swansea thrash Cardiff in South Wales derby"
-    },
-    {
-      "desc": "MIDDLESBROUGH owner Steve Gibson was involved in an angry altercation at St Mary’s having been provoked by a foul-mouthe",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-29T14:00:57.941173+00:00",
-      "link": "https://www.thesun.co.uk/sport/41198632/middlesbrough-steve-gibson-altercation-with-southampton-fan-security/",
-      "published": "2026-11-29T13:31:55+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Middlesbrough owner Steve Gibson in furious altercation with Southampton fan with security forced to step in"
-    },
-    {
-      "desc": "Official Spurs Website Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T16:00:49.445823+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVV2tRX05NNzAxd29Ha1NQRkJlUVNyX2t5SWtaRmxkeGVmMGlZWHE0WVVoUVZ3VjVxUjBMVERQeXlnVzVGVkp0QU9VUlBIb2NVRENwRGgxMnZyOG51bVY1aVk3SHU?oc=5",
-      "published": "2026-11-29T13:11:59+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Official Spurs Website - Tottenham Hotspur"
-    },
-    {
-      "desc": "BOURNEMOUTH travel to Fulham this afternoon as they look to continue to extend their incredible winning streak to 10 gam",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-29T14:00:57.941189+00:00",
-      "link": "https://www.thesun.co.uk/sport/41128133/fulham-bournemouth-tv-channel-live-stream-premier-league/",
-      "published": "2026-11-29T13:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "What TV channel is Fulham vs Bournemouth on and can it be live streamed?"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40868315/man-utd-fans-chelsea-michael-carrick-lisandro-martinez",
     "https://www.thesun.co.uk/sport/40867594/man-utd-ratings-fernandes-martinez-fail-carrick",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlYtZkdCcDRCZ19ZYVpnU0dzUFRydHNsZmgwVE1iY1hMdThWNkVGLVNCT3dQcXhvUEVaZ1NEcHBkcGVtYUhQQ096N2NqZmQ1dW96SU5CSDh2N2VWS2JGYTFQQ0NHc0k5ZXU1dEN5bTh3azloSi1wWHVfMEpmVEF5d0pvQU1WYWxVVnQ2S3ZpWGk1MUZjUWtfZ0xXcUZRYTY2LVRF",
     "https://www.bbc.co.uk/sport/football/articles/c6073yeg52xeo",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41201870/arsenal-vs-man-city-controversy-timber-hair-pull-doku",
     "https://www.thesun.co.uk/sport/41201799/mikel-arteta-touchline-ban-arsenal-man-city-brentford",
     "https://www.thesun.co.uk/sport/41204151/man-utd-target-tottenham-richarlison",
-    "https://www.thesun.co.uk/sport/41203906/man-city-statement-decisions-officials-arsenal-draw"
+    "https://www.thesun.co.uk/sport/41203906/man-city-statement-decisions-officials-arsenal-draw",
+    "https://www.dailymail.com/sport/football/article-16331123/man-city-penalty-gyokeres-anderson-arsenal-gvardiol.html"
   ],
   "s_overflow": {},
   "schema_version": 4
