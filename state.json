@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 16,
+        "calls": 17,
         "errors": 0,
-        "requests": 16
+        "requests": 17
       }
     },
-    "calls": 16,
+    "calls": 17,
     "date": "2026-11-30",
     "errors": 0,
-    "input_tokens": 108024,
-    "output_tokens": 12441,
-    "requests": 16
+    "input_tokens": 114111,
+    "output_tokens": 13252,
+    "requests": 17
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -542,6 +542,41 @@
       "telegram_message_id": 75,
       "title": "曼联16岁新星JJ·加布里埃尔接近加盟皇马",
       "updated_at": "2026-11-04T16:01:13.114786+00:00"
+    },
+    "12a6b92c4e3c": {
+      "article_title": "Just Now: Manchester United Sack Michael Carrick With Immediate Effect - LEADERSHIP Newspapers",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "7c36d4b98330c8d4",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 289
+        }
+      ],
+      "created_at": "2026-11-30T06:00:58.341231+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "78b19c180318b2c2",
+      "event_id": "12a6b92c4e3c",
+      "evidence_refs": [
+        {
+          "added_at": "2026-11-30T06:00:58.341231+00:00",
+          "origin": "created",
+          "title": "Just Now: Manchester United Sack Michael Carrick With Immediate Effect - LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3Zuc1k1QlVQNC12MFM4R3JJTGZILUNpbkZ0TWk0ejljdVYzVTJLWFRrVUVtdXJQOFVIWFZKYzBfUlpqc0NBOGVna2k4VDduN190SGRGRjNoRGxoRHA0cEJ5dUJLSXRSNUNESGFoQUFqUTZaeGJCRFViZzFuRUM5bnN5SUwzQXdsUWxYaHVVUUJENGRIVklr"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3Zuc1k1QlVQNC12MFM4R3JJTGZILUNpbkZ0TWk0ejljdVYzVTJLWFRrVUVtdXJQOFVIWFZKYzBfUlpqc0NBOGVna2k4VDduN190SGRGRjNoRGxoRHA0cEJ5dUJLSXRSNUNESGFoQUFqUTZaeGJCRFViZzFuRUM5bnN5SUwzQXdsUWxYaHVVUUJENGRIVklr",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 289,
+      "title": "有报道称曼联立即解雇主帅迈克尔·卡里克",
+      "updated_at": "2026-11-30T06:00:59.081672+00:00"
     },
     "12a9b9c38515": {
       "article_title": "Arsenal Women sack manager Renee Slegers after Gunners’ dismal run of results under Champions League-winning boss",
@@ -6353,41 +6388,6 @@
       "title": "利物浦点球争议持续发酵：范戴克开炮，卡拉格怒批麦卡利斯特假摔",
       "updated_at": "2026-11-02T05:36:26.746165+00:00"
     },
-    "e3b9ea7b7cd5": {
-      "article_title": "Man Utd player ratings: Fernandes fails to repay Carrick faith after returning to side with Martinez also disastrous",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "b8908ac9eb79c08e",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 41
-        }
-      ],
-      "created_at": "2026-10-31T14:35:34.618218+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "2f815c6b63aada6b",
-      "event_id": "e3b9ea7b7cd5",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T14:35:34.618218+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Man Utd player ratings: Fernandes fails to repay Carrick faith after returning to side with Martinez also disastrous",
-          "url": "https://www.thesun.co.uk/sport/40867594/man-utd-ratings-fernandes-martinez-fail-carrick"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40867594/man-utd-ratings-fernandes-martinez-fail-carrick",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 41,
-      "title": "曼联37年来首次九场不胜，卡里克帅位岌岌可危",
-      "updated_at": "2026-10-31T14:35:35.341938+00:00"
-    },
     "e57ccde27d62": {
       "article_title": "Tony Mowbray steps down as Blackburn Rovers manager with immediate effect due to health reasons - two years after bowel cancer battle forced",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-11-30",
-  "last_scan_at": "2026-11-30T05:00:50.403854+00:00",
+  "last_scan_at": "2026-11-30T06:00:51.058442+00:00",
   "last_summary_sent_at": "2026-11-29T22:01:22.736316+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,16 @@
   },
   "news_pool": [
     {
+      "desc": "Haaland’s Instagram and Anderson’s anger: Reaction to VAR call shows Man City are still fighting The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T06:00:51.061905+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY0lUUnktdGFiQVdFZDljVm04Y3BhWG9mMUJoZTlLRVdIbVM5TTk2WFF5RHZfVXhyNDZnY01STHc1ZllEeDRoWnBHQnRZWk5SUEFHeWlJV2FNc1NHNXVVUEltdE5pREhnZ2YybExIcDRCZFRNVWMwWmJmc0QtZ2RzVFpWNFd2ekc3Wmgxb25PSzlXWTF0M3lSSw?oc=5",
+      "published": "2026-11-30T05:07:22+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Haaland’s Instagram and Anderson’s anger: Reaction to VAR call shows Man City are still fighting - The New York Times"
+    },
+    {
       "desc": "Haiya v Kuyera: FA Malawi bosses in bust-up at Salima meeting Nyasa Times",
       "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-11-30T05:00:50.406401+00:00",
@@ -7050,6 +7060,36 @@
       "publisher": "https://www.nyasatimes.com",
       "source": "https://www.thefa.com/rss",
       "title": "Haiya v Kuyera: FA Malawi bosses in bust-up at Salima meeting - Nyasa Times"
+    },
+    {
+      "desc": "Just Now: Manchester United Sack Michael Carrick With Immediate Effect LEADERSHIP Newspapers",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T06:00:51.062025+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3Zuc1k1QlVQNC12MFM4R3JJTGZILUNpbkZ0TWk0ejljdVYzVTJLWFRrVUVtdXJQOFVIWFZKYzBfUlpqc0NBOGVna2k4VDduN190SGRGRjNoRGxoRHA0cEJ5dUJLSXRSNUNESGFoQUFqUTZaeGJCRFViZzFuRUM5bnN5SUwzQXdsUWxYaHVVUUJENGRIVklr?oc=5",
+      "published": "2026-11-30T03:33:13+00:00",
+      "publisher": "https://leadership.ng",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Just Now: Manchester United Sack Michael Carrick With Immediate Effect - LEADERSHIP Newspapers"
+    },
+    {
+      "desc": "Man City to seek refereeing body explanation over controversial decisions against Arsenal AllFootball",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T06:00:51.062056+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOXJyd2hYdUZUbzl4c3h4ZmJ3dnplNjlvV2NaNUk2Q3c4amljZjU0MEdDRERRbFZsblJGaS0wS2kyNVZybHFCQnExdnlwRFNCTE5sZG55YlN4SHJIbGFHOG9uSHlTWElQWUVITTJ0ZWxleVg2U3pXTGJyMWlEUlY1R3ZrWlF1Y0xhckR3WDF2VC1DZGs?oc=5",
+      "published": "2026-11-30T02:40:16+00:00",
+      "publisher": "https://www.allfootballapp.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Man City to seek refereeing body explanation over controversial decisions against Arsenal - AllFootball"
+    },
+    {
+      "desc": "Ticketing Account - Tickets - Liverpool FC Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T06:00:51.062082+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FR2xESk1GeVdyRWxnbTJDcFZxcUowREJXQzJkN1JRSVdleDJwd3M3LWNTVFFTd3YtNUxVeXRzR2R5TERISFJrT0d6UWFxcE1URjdyeTVkVQ?oc=5",
+      "published": "2026-11-30T02:36:35+00:00",
+      "publisher": "https://ticketing.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Ticketing Account - Tickets - Liverpool FC - Liverpool FC"
     },
     {
       "desc": "Cristiano Ronaldo set for historic moment as son Cristiano Jr prepares to train with Al-Nassr first team Business Upturn",
@@ -8500,50 +8540,9 @@
       "publisher": "https://milanreports.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Fabrizio Romano: Napoli have André on their radar after Milan came close to signing Corinthians midfielder - Milanreports.com"
-    },
-    {
-      "desc": "Match report: Liverpool and Everton play out Merseyside derby draw Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T20:00:49.460786+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVU95eGNZYndzNlNuQnBCMGNUWkVHZ3VRVFJFQWY2ZkVsV2hTUFM4cjNRUG56ck0tLVFLeXlQOG82ZFpnb3M5S2FhanJoUE83Y3VoeUZ0aXZnUTU1TXNpenJOTE10RjFWa3gza1kzZFlIbHFzZWZPQ1ZXV1NUN1o0clB2SUVUTVdIOFE?oc=5",
-      "published": "2026-11-29T14:33:42+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Match report: Liverpool and Everton play out Merseyside derby draw - Liverpool FC"
-    },
-    {
-      "desc": "POLICE OFFICERS were called to the Manchester United training ground on Sunday amid an attempted protest by supporters. ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-29T16:00:49.445692+00:00",
-      "link": "https://www.thesun.co.uk/sport/41199566/police-called-man-utd-carrington-fan-protest/",
-      "published": "2026-11-29T14:16:58+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Police called to Carrington over fan protest just hours after Man Utd’s woeful 4-0 defeat to Brentford"
-    },
-    {
-      "desc": "Everton / Liverpool - Premier League - Hill Dickinson Stadium, Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T15:00:53.225983+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb3cyWWdVMUJ6VjlSenFKenFKMHRqT2p1c2RFYTkzVGJVMENWdV9JaVJwczU0T0tyeUdiZ01nVngxZjJEdGVtQ3pSUm1HbGhKaEh5V045N2daZXphTkgweHM2TlV2VXJyeDVlVklYR1RoNnlFZVBZMDcyR2JMY2hDNjZxSlRrWFE3UXlkU0Y5Z3pMWXdRSkl4dHFZYmdDQQ?oc=5",
-      "published": "2026-11-29T14:16:46+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Everton / Liverpool - Premier League - Hill Dickinson Stadium, Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "Liverpool had their recent winning momentum halted by rivals Everton in a lively 1-1 draw at the Hill Dickinson Stadium.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-11-29T15:00:53.226009+00:00",
-      "link": "https://www.skysports.com/football/everton-vs-liverpool/report/559557",
-      "published": "2026-11-29T14:15:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Liverpool held by Everton in lively derby as Szoboszlai scores stunner"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40867594/man-utd-ratings-fernandes-martinez-fail-carrick",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlYtZkdCcDRCZ19ZYVpnU0dzUFRydHNsZmgwVE1iY1hMdThWNkVGLVNCT3dQcXhvUEVaZ1NEcHBkcGVtYUhQQ096N2NqZmQ1dW96SU5CSDh2N2VWS2JGYTFQQ0NHc0k5ZXU1dEN5bTh3azloSi1wWHVfMEpmVEF5d0pvQU1WYWxVVnQ2S3ZpWGk1MUZjUWtfZ0xXcUZRYTY2LVRF",
     "https://www.bbc.co.uk/sport/football/articles/c6073yeg52xeo",
     "https://www.thesun.co.uk/sport/40869380/peter-schmeichel-savages-martinez-red-card-chelsea",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41201799/mikel-arteta-touchline-ban-arsenal-man-city-brentford",
     "https://www.thesun.co.uk/sport/41204151/man-utd-target-tottenham-richarlison",
     "https://www.thesun.co.uk/sport/41203906/man-city-statement-decisions-officials-arsenal-draw",
-    "https://www.dailymail.com/sport/football/article-16331123/man-city-penalty-gyokeres-anderson-arsenal-gvardiol.html"
+    "https://www.dailymail.com/sport/football/article-16331123/man-city-penalty-gyokeres-anderson-arsenal-gvardiol.html",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3Zuc1k1QlVQNC12MFM4R3JJTGZILUNpbkZ0TWk0ejljdVYzVTJLWFRrVUVtdXJQOFVIWFZKYzBfUlpqc0NBOGVna2k4VDduN190SGRGRjNoRGxoRHA0cEJ5dUJLSXRSNUNESGFoQUFqUTZaeGJCRFViZzFuRUM5bnN5SUwzQXdsUWxYaHVVUUJENGRIVklr"
   ],
   "s_overflow": {},
   "schema_version": 4
