@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 4,
+        "calls": 5,
         "errors": 0,
-        "requests": 4
+        "requests": 5
       }
     },
-    "calls": 4,
+    "calls": 5,
     "date": "2026-12-01",
     "errors": 0,
-    "input_tokens": 25414,
-    "output_tokens": 2478,
-    "requests": 4
+    "input_tokens": 31548,
+    "output_tokens": 3064,
+    "requests": 5
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1977,41 +1977,6 @@
       "telegram_message_id": 186,
       "title": "曼联CEO贝拉达公开为格雷泽家族辩护，称部分球迷批评“越界”",
       "updated_at": "2026-11-20T20:00:59.092118+00:00"
-    },
-    "432fd43bba3d": {
-      "article_title": "Worst run for 42 years but Carrick not expecting Man Utd sack before Roma",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "5caed614a9a3f59a",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 46
-        }
-      ],
-      "created_at": "2026-10-31T16:45:37.750474+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "b28c4729ef9c7bb8",
-      "event_id": "432fd43bba3d",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T16:45:37.750474+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Worst run for 42 years but Carrick not expecting Man Utd sack before Roma",
-          "url": "https://www.skysports.com/football/news/12040/13606140/man-utd-boss-michael-carrick-expects-to-remain-in-charge-vs-roma-despite-winless-run-stretching-to-nine-matches"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.skysports.com/football/news/12040/13606140/man-utd-boss-michael-carrick-expects-to-remain-in-charge-vs-roma-despite-winless-run-stretching-to-nine-matches",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 46,
-      "title": "曼联42年最差无胜绩，卡里克仍不下课？罗马诺曝新帅目标",
-      "updated_at": "2026-10-31T16:45:38.303518+00:00"
     },
     "443b6d938bd5": {
       "article_title": "Mauricio Pochettino ‘to be handed tiny January transfer budget’ as Man Utd target three positions in need of fixing",
@@ -6948,6 +6913,41 @@
       "title": "曼联关注巴锡，富勒姆启动续约谈判",
       "updated_at": "2026-11-20T14:01:15.157301+00:00"
     },
+    "fb357cb6a5d6": {
+      "article_title": "Man City demand explanations over FIVE key calls vs Arsenal with club frustrated they didn’t get Man Utd treatment",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "3ec60428c8b18b64",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 294
+        }
+      ],
+      "created_at": "2026-11-30T20:00:57.499488+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "03a79a8a17b43792",
+      "event_id": "fb357cb6a5d6",
+      "evidence_refs": [
+        {
+          "added_at": "2026-11-30T20:00:57.499488+00:00",
+          "origin": "created",
+          "title": "Man City demand explanations over FIVE key calls vs Arsenal with club frustrated they didn’t get Man Utd treatment",
+          "url": "https://www.thesun.co.uk/sport/41212146/man-city-demand-answers-arsenal-calls-proref"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41212146/man-city-demand-answers-arsenal-calls-proref",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 294,
+      "title": "曼城就战平阿森纳五次关键判罚向裁判机构讨要说法",
+      "updated_at": "2026-11-30T20:00:58.259091+00:00"
+    },
     "fcfbd39949b4": {
       "article_title": "Goalkeeper involved in fatal collision gets 12-game ban",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-11-30",
-  "last_scan_at": "2026-11-30T19:00:54.605060+00:00",
+  "last_scan_at": "2026-11-30T20:00:51.880461+00:00",
   "last_summary_sent_at": "2026-11-29T22:01:22.736316+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,36 @@
   },
   "news_pool": [
     {
+      "desc": "Liverpool launch 'Forever 20' youth league in honour of Diogo Jota and Andre Silva after fans raise more than £460,000 Y",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T20:00:51.882449+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOakQ0U1lydEY0M3E4N05tZnVGSW9KSWtieVlQM2VoMEdKdktEWkdRbW5KRVozd0U4dkkyRFo1cGJpd1hJQUZvMkNUTUdrUFRtWnEwMVVEOHBJNkRucG5TM2NyVEwzSFRtem9odEphdU55TnFVTl9pRTdveGcwN2tpazlwN19yU1ht?oc=5",
+      "published": "2026-11-30T19:09:05+00:00",
+      "publisher": "https://ca.sports.yahoo.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Liverpool launch 'Forever 20' youth league in honour of Diogo Jota and Andre Silva after fans raise more than £460,000 - Yahoo"
+    },
+    {
+      "desc": "Romano: Chelsea believe they have “very good squad” and that Alonso is still the right man Talk Chelsea",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T20:00:51.882470+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsSFpqZ0RKOExPcXI4dEZZRGtQRDc5OE1wWWppczdhc2wxc3VlZldvcTFZc3IwRmk0Z0RJNDJGZ0Y1aHA2Q0llZ2Vnb3lSMkdOVVlacGFBWC1yNjUwV3Bpa21oMmFPYjNSNlNJNk8zOTVrbms1NXkwOGcwRHPSAYIBQVVfeXFMTnRsYzFHVHc1SnowbXVlMVJINjJaMXdaODlNQVpmTk83NXBUcVBNZk5nSW50VXJVc3VDRmhTQ2VSNnZLRzYzT0VQb2xEZnlpVDBfc08zN3F2OWhJR0g2X1EtRWU3QkREV3BJcWFTTWhZWERMV0VGc0FhU1pIVnE0ajJfZw?oc=5",
+      "published": "2026-11-30T19:00:00+00:00",
+      "publisher": "https://www.talkchelsea.net",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano: Chelsea believe they have “very good squad” and that Alonso is still the right man - Talk Chelsea"
+    },
+    {
+      "desc": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-11-30T20:00:51.882488+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T18:59:27+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "VAR-style manager challenges set for EFL Trophy trial"
+    },
+    {
       "desc": "MAURICIO POCHETTINO has refused to rule out dropping Manchester United goalkeeper Senne Lammens. Lammens, 24, was culpab",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-11-30T19:00:54.608605+00:00",
@@ -7050,6 +7080,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Pochettino refuses to rule out DROPPING Senne Lammens after blunder-prone keeper’s errors cost Man Utd"
+    },
+    {
+      "desc": "Manchester City have complained about five separate incidents from their 2-2 draw at Arsenal in a formal letter written ",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-11-30T20:00:51.882513+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw",
+      "published": "2026-11-30T18:51:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Man City complain about five incidents in draw at Arsenal"
     },
     {
       "desc": "Man City Pro Ref Letter: Five Incidents Listed, No Apology Yet (30 November) The False 9",
@@ -7172,6 +7212,16 @@
       "title": "Man City contact Pro Ref over five incidents in Arsenal draw"
     },
     {
+      "desc": "Greenwood amplía su contrato hasta el 2029 Manchester City: web oficial",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T20:00:51.882645+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONHBnOG1lQ052OFhEczBFeUY5TFplWG5DNjF6bURjd1g4N1QwU1M2Tng2V3lYLUI4VmpDREV5X1k4R05HZ2JlWi0tMXRHMFh5b1pYdHpST3hBRzFLSkFWRklNTXllNEt1N0g0QXF1ODN0aHBPNnNTWnpZSjNCNVlmRHB6RE8yZ3JrQ0pj?oc=5",
+      "published": "2026-11-30T17:47:59+00:00",
+      "publisher": "https://es.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Greenwood amplía su contrato hasta el 2029 - Manchester City: web oficial"
+    },
+    {
       "desc": "MIKEL ARTETA could be forgiven if he wanted to rush Declan Rice back for Arsenal’s trip to Brentford. The England star m",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-11-30T18:01:03.842811+00:00",
@@ -7222,6 +7272,16 @@
       "title": "WSL news, transfers, rumours, gossip and women's football latest - Sky Sports"
     },
     {
+      "desc": "Gifts worth waiting all season for Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T20:00:51.882721+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHQ3VmbHlyUXFRX2gtYlZLYmc3VW14bUVyVG10Z0dzXzgzRlFOU01oS1ZadkdZWGlGX3U3c2NaSHhuZzJWQTBYdzJxQUE?oc=5",
+      "published": "2026-11-30T16:53:43+00:00",
+      "publisher": "https://link.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Gifts worth waiting all season for - Arsenal.com"
+    },
+    {
       "desc": "ARSENAL Under-21's clash against Blackburn Rovers has been postponed less than three hours before kick-off. The Young Gu",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-11-30T17:00:57.500188+00:00",
@@ -7260,6 +7320,16 @@
       "publisher": "https://www.tottenhamhotspur.com",
       "source": "https://rsshub.app/twitter/user/SpursOfficial",
       "title": "Fan Advisory Board meets | November 2026 - Tottenham Hotspur"
+    },
+    {
+      "desc": "SCORE PREDICTOR: Can you predict the Matchweek 13 results? Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T20:00:51.882772+00:00",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4MU9FMUczMGpNN1RPOWxxdHpheS1VVEZoYmFiZTVBY0dUcGZqNTJFVWd2Q1hkLUpacWNUN2tGLVczOVMwMTNLV1pqcTdUUFZMa1B6UlcxaUxQWTBBMDNrOTVHb3U3RDlITnp5Y1VYOUx1Vk1qSVg5MnlGUGt5c2c?oc=5",
+      "published": "2026-11-30T16:34:42+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "SCORE PREDICTOR: Can you predict the Matchweek 13 results? - Premier League"
     },
     {
       "desc": "Scout Selection: Best Fantasy team for Gameweek 13 Premier League",
@@ -7612,6 +7682,16 @@
       "title": "Arsenal 2 Man City 2: Should it have been a late penalty? Was Timber equaliser handball? - The Athletic - The New York Times"
     },
     {
+      "desc": "Collections 구매 Manchester United Store",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T20:00:51.882986+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92U0lyYVJEbEtEZE9NR28wRExpWWlFYy1zRW95RTdfb0wwZ0g1VHN6NnZLZFJ3NlkxR1Z4bHVCTWpPRmMyMEhTQThad2hkMmRxWE1PT2tZNzltOUdFZVY2U0RuLWM3VUl6?oc=5",
+      "published": "2026-11-30T13:57:23+00:00",
+      "publisher": "https://store.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Collections 구매 - Manchester United Store"
+    },
+    {
       "desc": "BBC Sport football expert Chris Sutton takes on Radio 1 DJ Jack Saunders, plus the BBC readers and AI, with his predicti",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "first_seen": "2026-11-30T14:00:50.531349+00:00",
@@ -7810,6 +7890,16 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Man Utd to boost transfer funds in January to avoid relegation fight"
+    },
+    {
+      "desc": "Father and son to play together? Romano: Cristiano Júnior completes Al Nassr FC first-team training 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T20:00:51.883089+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43WDcyTEl6UDhyS2tUMDVILXFCMlN5SmYzcEVHZFhaak5fQnJ0ZTVHaVVOVGhHcnRySzdLdGNnYW8zeTgzSGdKWmNEUUpKWnBKY0FiLWhWRQ?oc=5",
+      "published": "2026-11-30T12:21:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Father and son to play together? Romano: Cristiano Júnior completes Al Nassr FC first-team training - 懂球帝"
     },
     {
       "desc": "A Manchester United protest group has accused the club of 'staggering hypocrisy and dictatorship' over its response to d",
@@ -8450,100 +8540,9 @@
       "publisher": "https://eustore.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Chelsea 90's Oversized Pants - Navy - Chelsea Football Club"
-    },
-    {
-      "desc": "Nico Paz continues to dazzle Serie A amidst strong interest from the Premier League Yahoo Sports",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-30T02:00:49.895249+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDU3UHpLeF8wU3JqTVo0S2RMWnhKbHgydjBhM1BUeEpRbkQ2SmdTR1dmV2VMTWh1RE1PZUlBWUJDVTdtQ1FYNGFNeEI3SnZENkZSTkhDb2Z1cWtUa1lpYjBlV3R4LWM1czVMYUMzYWZYb3pER0RRcGpxNUdFV1l5cXpFaGpyVFFocFo3UjRxQ1A?oc=5",
-      "published": "2026-11-30T01:20:00+00:00",
-      "publisher": "https://sports.yahoo.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Nico Paz continues to dazzle Serie A amidst strong interest from the Premier League - Yahoo Sports"
-    },
-    {
-      "desc": "Chelsea Nike Home Aero-FIT Match Shirt 2026-27 - Womens with Welbeck 18 printing Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-30T09:00:57.459836+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOWER3RVdLU20zZ1Z5MlFMbWZsdU9TMVRxaE40SUd1MVI5UmZtQzRqUkhFNjNXMzZQS1BSZEViWUJ0SllVd1pkeEtOWDVuNVdDX2YwUTZaUEl2RFJMUFRlTEZ0blZwUW1yMkhkSGVIYXlBeXVsZmtpZU9IWjROckNiZVJLMXJqaGw2RmVUZG1ZaFMxa2FKUk9QNGNQSXZzVG5IMng1cl9NZWZUd1lSZkVIWlRYZHRtZkVTcXk1akdvemw5djQzenN4UmdLbmNFVm1XaWZlVEdTcGtENDRQM21zUjJIUy1yTXZKY1p1OUZMQktHZzctd2Izel9SR3BwMWNtSlpnUzg3ckJ1eHFRLXZzQkJGT3ZzdW83czQ4Vw?oc=5",
-      "published": "2026-11-30T01:06:45+00:00",
-      "publisher": "https://eustore.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea Nike Home Aero-FIT Match Shirt 2026-27 - Womens with Welbeck 18 printing - Chelsea Football Club"
-    },
-    {
-      "desc": "OLIVER HOLT: Arsenal's showdown with Manchester City was decided by a refereeing call that was both incomprehensible and",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-11-30T01:00:50.575879+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16331225/Viktor-Gyokeres-handball-obvious-penalty-Dithering-officials-confused-decision-processes-leaving-football-waiting-apology-writes-OLIVER-HOLT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-11-30T00:26:54+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Viktor Gyokeres' handball was an obvious penalty. Dithering officials are confused by their own decision processes, leaving football waiting"
-    },
-    {
-      "desc": "Timber brings us back level against City again Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-30T01:00:50.575903+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFZGZVF3cldPazJTbHg0bVpCZ2lfWVZENEpMUWNnTjluVjFocDRLSU9fOGZoWVZmX1JBY1kyUVl0Ym9HS1Nwa0tsSHpJT3Bzd21aLTVVTEtBM0pfWkNBNkNvT3dya000a0JDSzE3ZGFEcjBCbWVLT1AwSDF6cXRDN1JpYmFNemxQTnA1a0hlTG1UTmM?oc=5",
-      "published": "2026-11-30T00:02:00+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Timber brings us back level against City again - Arsenal.com"
-    },
-    {
-      "desc": "On a big Sunday of Premier League action, Arsenal face Manchester City.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-11-29T23:58:11.552286+00:00",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035186?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T00:01:59+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Watch: Match of the Day"
-    },
-    {
-      "desc": "Havertz heads home against Man City Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-30T01:00:50.575920+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaHdrdVltZzFTQ1hTeGRLQXE2XzFWWVRNTGxndG4zUndnYUNlcW1HS1pZWkRrd1kxV0VMLW1RWmxhQmtTbC1kZ3NoT2hCTGN3bHF5ZkViZXVfV2w4RlhmM1FkclpHd0xXOEV4eGhQeW5sQmxWNlZ6VElGN1g1anlfcDN4OVA?oc=5",
-      "published": "2026-11-30T00:01:00+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Havertz heads home against Man City - Arsenal.com"
-    },
-    {
-      "desc": "Arsenal 2-2 City: Eight-minute highlights Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-30T05:00:50.406554+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ0pYeVhEZXdvS0lHQzVqUzR6bW1lQ1JSMklBdDBKeTY4VlNIRUF2clJUZ3dhNjZxeGMyX0F6QXVsQWl4VWQ2S2hTc2JGZTAzZnFEdGZzVTh6TkRuM1ZqZThxenFoZmIwUTg2cWlTOE8zbEs5Q0U2ZjBPMWV5dU9vc0RXb2lkU1RBNnNnWGk3cUhRQ0Jjdi1ZTThyWTBoS3lRWXc?oc=5",
-      "published": "2026-11-30T00:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Arsenal 2-2 City: Eight-minute highlights - Manchester City FC"
-    },
-    {
-      "desc": "FPL GW13 Captain Picks: Isak Over Haaland vs Leeds thefalse9.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T23:58:11.552319+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXUtZ1NpV3phdFRWWlJmVEF3VHRoNVJPOTRyeWpmMS11Sm9Pak9mNUVLbG5JaUl3enZKZEM3MDItSW9JaHRwMkZPMDJnOTJiXzlocllhMUVySGV1YTU4UWtjR0d2ZVRXMmZPMTJZYTlFNTZzSlhlTUxJRVJVNDVSQUJR?oc=5",
-      "published": "2026-11-29T23:47:39+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "FPL GW13 Captain Picks: Isak Over Haaland vs Leeds - thefalse9.com"
-    },
-    {
-      "desc": "Isaac Holland: The Gtech experience Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-30T04:00:49.450302+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUDRxLVpKWVhFWXk5WmJNQUlxaktUYi1sck9fRm5uSC14Y20yY0pmdFYwVjlwS0N6MThfbVdSbEs3RTNYcV96dDJ6ZTZpRFluaXh0SHV6bGJfWlFER2pDZ2ZiUUVjcFNfakN6ZVI4TnQ4OXh4ekYtTUtxU3lGWlFZSG83bVdGek0?oc=5",
-      "published": "2026-11-29T23:40:17+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Isaac Holland: The Gtech experience - Premier League"
     }
   ],
   "processed_urls": [
-    "https://www.skysports.com/football/news/12040/13606140/man-utd-boss-michael-carrick-expects-to-remain-in-charge-vs-roma-despite-winless-run-stretching-to-nine-matches",
     "https://www.thesun.co.uk/sport/40870231/enzo-maresca-frustrated-arsenal-brighton-city",
     "https://www.thesun.co.uk/sport/40869821/nilson-angulo-escapes-red-card-hair-pull-sunderland-coventry",
     "https://www.thesun.co.uk/sport/40870435/james-trafford-horror-error-bournemouth-defeat",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41204948/manuel-neuer-cake-injury-bayern-munich",
     "https://www.skysports.com/football/news/12040/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window",
     "https://www.thesun.co.uk/sport/41208420/premier-league-leuven-champions-league-dirk-kuyt",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjZKYzlWZmNJbFVpX2NXVWxXRzZqUVdSc2c1eXV1OG5QdzluMDJOQ0tJRUlRa00yMWE0d2Y2SnJSMHBVNVY3NkEyZ0d3ZmxkeGE3eXlGX2owTE52Rk1CNks0LWZPN1ZGeUZQdXJNOEhNUWlFeEpUaFBnb2sxVkU1QzQxbjRNRmVUTzQtWEJTWQ"
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjZKYzlWZmNJbFVpX2NXVWxXRzZqUVdSc2c1eXV1OG5QdzluMDJOQ0tJRUlRa00yMWE0d2Y2SnJSMHBVNVY3NkEyZ0d3ZmxkeGE3eXlGX2owTE52Rk1CNks0LWZPN1ZGeUZQdXJNOEhNUWlFeEpUaFBnb2sxVkU1QzQxbjRNRmVUTzQtWEJTWQ",
+    "https://www.thesun.co.uk/sport/41212146/man-city-demand-answers-arsenal-calls-proref"
   ],
   "s_overflow": {},
   "schema_version": 4
