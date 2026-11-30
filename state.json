@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 19,
+        "calls": 20,
         "errors": 0,
-        "requests": 19
+        "requests": 20
       }
     },
-    "calls": 19,
+    "calls": 20,
     "date": "2026-11-30",
     "errors": 0,
-    "input_tokens": 124401,
-    "output_tokens": 14757,
-    "requests": 19
+    "input_tokens": 129907,
+    "output_tokens": 15389,
+    "requests": 20
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1522,41 +1522,6 @@
       "telegram_message_id": 274,
       "title": "曼联主场0-4惨败布伦特福德，波切蒂诺帅位告急",
       "updated_at": "2026-11-29T03:01:04.812390+00:00"
-    },
-    "3330481a2341": {
-      "article_title": "City make 10 changes - Haaland, Bouaddi and Nunes all start - Manchester City FC",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "e4f06a02b8d1f623",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 42
-        }
-      ],
-      "created_at": "2026-10-31T15:14:31.987804+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "cb173d06d763fff1",
-      "event_id": "3330481a2341",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T15:14:31.987804+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "City make 10 changes - Haaland, Bouaddi and Nunes all start - Manchester City FC",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlYtZkdCcDRCZ19ZYVpnU0dzUFRydHNsZmgwVE1iY1hMdThWNkVGLVNCT3dQcXhvUEVaZ1NEcHBkcGVtYUhQQ096N2NqZmQ1dW96SU5CSDh2N2VWS2JGYTFQQ0NHc0k5ZXU1dEN5bTh3azloSi1wWHVfMEpmVEF5d0pvQU1WYWxVVnQ2S3ZpWGk1MUZjUWtfZ0xXcUZRYTY2LVRF"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlYtZkdCcDRCZ19ZYVpnU0dzUFRydHNsZmgwVE1iY1hMdThWNkVGLVNCT3dQcXhvUEVaZ1NEcHBkcGVtYUhQQ096N2NqZmQ1dW96SU5CSDh2N2VWS2JGYTFQQ0NHc0k5ZXU1dEN5bTh3azloSi1wWHVfMEpmVEF5d0pvQU1WYWxVVnQ2S3ZpWGk1MUZjUWtfZ0xXcUZRYTY2LVRF",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 42,
-      "title": "曼城大幅轮换10人，哈兰德领衔首发",
-      "updated_at": "2026-10-31T15:14:32.621594+00:00"
     },
     "35028ee43162": {
       "article_title": "Granit Xhaka forced off after just THREE MINUTES in Sunderland vs Chelsea clash and heads straight down tunnel",
@@ -3692,6 +3657,41 @@
       "telegram_message_id": 151,
       "title": "赖斯同意与阿森纳续约五年，周薪超35万镑跻身顶薪",
       "updated_at": "2026-11-17T03:01:11.546592+00:00"
+    },
+    "7d1923ae5ee1": {
+      "article_title": "Moment Bayern legend Manuel Neuer injures himself in freak accident cutting a CAKE",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "67aef48965b4b4a3",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 290
+        }
+      ],
+      "created_at": "2026-11-30T08:00:57.719198+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "89cd78d8de1f567c",
+      "event_id": "7d1923ae5ee1",
+      "evidence_refs": [
+        {
+          "added_at": "2026-11-30T08:00:57.719198+00:00",
+          "origin": "created",
+          "title": "Moment Bayern legend Manuel Neuer injures himself in freak accident cutting a CAKE",
+          "url": "https://www.thesun.co.uk/sport/41204948/manuel-neuer-cake-injury-bayern-munich"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41204948/manuel-neuer-cake-injury-bayern-munich",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 290,
+      "title": "拜仁传奇诺伊尔切蛋糕意外割伤手指，暗示赛季末或退役",
+      "updated_at": "2026-11-30T08:00:58.373390+00:00"
     },
     "7df17ef8b703": {
       "article_title": "Jude Bellingham’s brother Jobe has goal vs Bayern disallowed as ex-Chelsea star boots goalie in the FACE",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-11-30",
-  "last_scan_at": "2026-11-30T07:54:03.260726+00:00",
+  "last_scan_at": "2026-11-30T08:00:48.921029+00:00",
   "last_summary_sent_at": "2026-11-29T22:01:22.736316+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,16 @@
     "updated_at": "2026-11-29T22:01:22.713433+00:00"
   },
   "news_pool": [
+    {
+      "desc": "MANUEL NEUER suffered a bizarre injury after cutting his finger while slicing a CAKE. The Bayern Munich icon has hinted ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-11-30T08:00:48.924428+00:00",
+      "link": "https://www.thesun.co.uk/sport/41204948/manuel-neuer-cake-injury-bayern-munich/",
+      "published": "2026-11-30T07:58:28+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Moment Bayern legend Manuel Neuer injures himself in freak accident cutting a CAKE"
+    },
     {
       "desc": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising c",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -7070,6 +7080,16 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Papers: Man City rivals want owners forced to sell club"
+    },
+    {
+      "desc": "Fabrizio Romano Transfer News: Chelsea back Alonso, Man Utd player gone, Barca target gem FootballTransfers.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-11-30T08:00:48.924566+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNb0djWEQ5VmZuTkczNW41NzUxQ3ROaW9CaUJ5T2hremNxZTZRYXRKNXdkblBmQTdxc25TOU5ZSDlpdkdZSnF6V3QxZnVXQUhnQ2EwS1BCUWFSWnVOVWtZcXRJVkxiZ001Z011NnJob1dxVXplR3N5emUxcGc3TXJoYl9uMFVNSzduWXBfNmQ5TzB5VFh0LTdNY2tVbUJrTDcyTWJRVTY4UWlWbThuODEwSS1ZbWlOQTlZLV9oQTNiNlVjd0wzdEFsczNXbDZDOHpVRF81VkM1UkJac3FmWXZjSzRUQW9sYTdtd1duMVBQMGEtLUUxbUE?oc=5",
+      "published": "2026-11-30T06:58:00+00:00",
+      "publisher": "https://www.footballtransfers.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano Transfer News: Chelsea back Alonso, Man Utd player gone, Barca target gem - FootballTransfers.com"
     },
     {
       "desc": "Cristiano Ronaldo's dream of playing alongside his son moves a step closer Gulf News",
@@ -8520,30 +8540,9 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "'100% sure there was contact' - Bellingham denies diving"
-    },
-    {
-      "desc": "Andoni Iraola press conference: Every word on Everton 1-1 Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-29T17:00:49.326061+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeHJuOW1BSmJlUmhoWkhTQkpaZVZjMnNqTFQtdXladU9DRXpuRXYwUGJ3ME5DMFJuMjZweGQyUUtnT0ZtZ0IzNUVtZ2c4dWk1aWVWZ2JxcnFkakJxdUlaOTZNUmZLbXBCazdoMm1mSWMyVUIwSm0weG5xQnl4WkJnbEllQjh3STZxeUlxdE13?oc=5",
-      "published": "2026-11-29T15:11:10+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Andoni Iraola press conference: Every word on Everton 1-1 Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "HULL CITY fans were left fuming after a commentator repeatedly suggested that Sergej Jakirovic was playing against Cryst",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-29T16:00:49.445566+00:00",
-      "link": "https://www.thesun.co.uk/sport/41199809/hull-fans-fume-at-commentator/",
-      "published": "2026-11-29T15:04:58+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Hull fans fume at Sky Sports commentator for repeatedly claiming their MANAGER is playing in match"
     }
   ],
   "processed_urls": [
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlYtZkdCcDRCZ19ZYVpnU0dzUFRydHNsZmgwVE1iY1hMdThWNkVGLVNCT3dQcXhvUEVaZ1NEcHBkcGVtYUhQQ096N2NqZmQ1dW96SU5CSDh2N2VWS2JGYTFQQ0NHc0k5ZXU1dEN5bTh3azloSi1wWHVfMEpmVEF5d0pvQU1WYWxVVnQ2S3ZpWGk1MUZjUWtfZ0xXcUZRYTY2LVRF",
     "https://www.bbc.co.uk/sport/football/articles/c6073yeg52xeo",
     "https://www.thesun.co.uk/sport/40869380/peter-schmeichel-savages-martinez-red-card-chelsea",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSlN3WjBQbmdvMDNGdEtYSU5fNU5UWHhOUXBuMmx0UnAwX1lzSlpyNFNCZFY5V3RWZkVTQzc4N25PdG4tU1ZYajc1VEwwSkZUVUJaX3NTSldwSVlLMzdrWjBrd0FyaDRFc3RfcEZZUlBocGZZdURPV3pfRTJNdnN0Z3Fla3JVb2VkYTgtTG1DYU5ZSzdkNVFwQWNCbGRZMDhSUjBnSmpDQkhBWDFCRUVCUExDVEU4dw",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41204151/man-utd-target-tottenham-richarlison",
     "https://www.thesun.co.uk/sport/41203906/man-city-statement-decisions-officials-arsenal-draw",
     "https://www.dailymail.com/sport/football/article-16331123/man-city-penalty-gyokeres-anderson-arsenal-gvardiol.html",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3Zuc1k1QlVQNC12MFM4R3JJTGZILUNpbkZ0TWk0ejljdVYzVTJLWFRrVUVtdXJQOFVIWFZKYzBfUlpqc0NBOGVna2k4VDduN190SGRGRjNoRGxoRHA0cEJ5dUJLSXRSNUNESGFoQUFqUTZaeGJCRFViZzFuRUM5bnN5SUwzQXdsUWxYaHVVUUJENGRIVklr"
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3Zuc1k1QlVQNC12MFM4R3JJTGZILUNpbkZ0TWk0ejljdVYzVTJLWFRrVUVtdXJQOFVIWFZKYzBfUlpqc0NBOGVna2k4VDduN190SGRGRjNoRGxoRHA0cEJ5dUJLSXRSNUNESGFoQUFqUTZaeGJCRFViZzFuRUM5bnN5SUwzQXdsUWxYaHVVUUJENGRIVklr",
+    "https://www.thesun.co.uk/sport/41204948/manuel-neuer-cake-injury-bayern-munich"
   ],
   "s_overflow": {},
   "schema_version": 4
