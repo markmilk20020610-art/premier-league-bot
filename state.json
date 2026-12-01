@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2026-12-02",
     "errors": 0,
-    "input_tokens": 18793,
-    "output_tokens": 2041,
-    "requests": 3
+    "input_tokens": 24909,
+    "output_tokens": 2589,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3658,41 +3658,6 @@
       "title": "拜仁传奇诺伊尔切蛋糕意外割伤手指，暗示赛季末或退役",
       "updated_at": "2026-11-30T08:00:58.373390+00:00"
     },
-    "7df17ef8b703": {
-      "article_title": "Jude Bellingham’s brother Jobe has goal vs Bayern disallowed as ex-Chelsea star boots goalie in the FACE",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "28c21cad7c9feef5",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 53
-        }
-      ],
-      "created_at": "2026-10-31T19:37:29.295826+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "b59f5ef3d71ce18f",
-      "event_id": "7df17ef8b703",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T19:37:29.295826+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Jude Bellingham’s brother Jobe has goal vs Bayern disallowed as ex-Chelsea star boots goalie in the FACE",
-          "url": "https://www.thesun.co.uk/sport/40871382/jude-bellingham-jobe-bayern-dortmund-carney-chukwuemeka"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40871382/jude-bellingham-jobe-bayern-dortmund-carney-chukwuemeka",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 53,
-      "title": "贝林厄姆弟弟进球被吹，因前切尔西球员踢中门将面部",
-      "updated_at": "2026-10-31T19:37:30.014681+00:00"
-    },
     "7fefb60e423a": {
       "article_title": "Raya injury 'not too serious' says relieved Arteta",
       "attempts": 1,
@@ -5968,6 +5933,41 @@
       "title": "切尔西2-3负诺丁汉森林，创三项不光彩纪录，阿隆索执教败场数已追平罗塞尼尔",
       "updated_at": "2026-11-28T08:00:54.965132+00:00"
     },
+    "d87fff69bda7": {
+      "article_title": "Jason Wilcox SACKED by Man United as director of football: New details emerge on damning performance reviews - with Omar Berrada on 'THIN IC",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "af4108aa952cafb6",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 303
+        }
+      ],
+      "created_at": "2026-12-01T19:00:58.718344+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "5ad3f1e16f778858",
+      "event_id": "d87fff69bda7",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-01T19:00:58.718344+00:00",
+          "origin": "created",
+          "title": "Jason Wilcox SACKED by Man United as director of football: New details emerge on damning performance reviews - with Omar Berrada on 'THIN IC",
+          "url": "https://www.dailymail.com/sport/football/article-16335691/Man-United-chief-Jason-Wilcox-position-threat-scrutiny-rises-director-football.html"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16335691/Man-United-chief-Jason-Wilcox-position-threat-scrutiny-rises-director-football.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 303,
+      "title": "曼联足球总监杰森·威尔科克斯被解雇",
+      "updated_at": "2026-12-01T19:00:59.592447+00:00"
+    },
     "d9e32e069409": {
       "article_title": "Man Utd want Paz, Chelsea target Kounde - Saturday's gossip",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-01",
-  "last_scan_at": "2026-12-01T18:01:00.865255+00:00",
+  "last_scan_at": "2026-12-01T19:00:53.873841+00:00",
   "last_summary_sent_at": "2026-11-30T22:01:35.426212+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,36 @@
     "updated_at": "2026-11-30T22:01:35.408059+00:00"
   },
   "news_pool": [
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-01T19:00:53.877381+00:00",
+      "link": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/live/559568",
+      "published": "2026-12-01T18:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Grimes starts for Coventry as Ipswich bring in Philogene LIVE!"
+    },
+    {
+      "desc": "FORMER Match of the Day commentator Jacqui Oatley has posted on social media after having her new iPhone robbed. Her ang",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-01T19:00:53.877418+00:00",
+      "link": "https://www.thesun.co.uk/sport/41223633/jacqui-oatley-mugged-iphone-london-pub/",
+      "published": "2026-12-01T18:26:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Former BBC MOTD star Jacqui Oatley reveals she was mugged for her iPhone in London pub and warns fans about con trick"
+    },
+    {
+      "desc": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-01T19:00:53.877454+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T18:08:58+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Former Man Utd coach Binnion named Blackpool boss"
+    },
     {
       "desc": "Saka Injury Update: Still Weeks From Team Training, United Too Soon (1 December) thefalse9.com",
       "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7082,6 +7112,16 @@
       "title": "'Bellingham would never lie' - Mourinho defends red card"
     },
     {
+      "desc": "FA officially confirm Manchester United star withdraws from England squad with injury Yardbarker",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T19:00:53.877572+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaXVRQW5XcGREUDYwMGZ5alR4bURBeEc2SE9LUzhKUng0TW9nc0s5cXJaUjV1UFluTzY1SkZPUW9FM3Itay1sVjA5eTN3Y3NWNzlqVjM3N1ZBbEt2Wl9PemFKOHEzc3F0VmNfWGNUTi04elBuaS0wakVPODFNWmNUeVBpNWNRaVJYX0NiS29OaE9aUWRLdjJKdUFrY0pLZGhaX1V5bHl5bmE2cGFCTWJJT2h5eGFCcE90QkdtUHo3cXRFMTB6V2M4aDFRcERiSHJCZWNHTHFKeGF5azNkN3dz?oc=5",
+      "published": "2026-12-01T17:21:06+00:00",
+      "publisher": "https://www.yardbarker.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "FA officially confirm Manchester United star withdraws from England squad with injury - Yardbarker"
+    },
+    {
       "desc": "Chelsea manager Xabi Alonso says their fans are \"entitled to those reactions\" after booing Wesley Fofana during Friday's",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "first_seen": "2026-12-01T18:01:00.867367+00:00",
@@ -7112,6 +7152,16 @@
       "title": "Scottish Premiership news, transfers, rumours, gossip and more - Sky Sports"
     },
     {
+      "desc": "13 contenders for Liverpool's Goal of the Month in November - cast your vote Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T19:00:53.877641+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLU5UdGR5RUI0SG9IRFUzY28ybENCYVE0aU1kZEVIRnA5aVVINjNoU3d3czhxU3dtQm82OVVfZ25Jakw1ejRLUTZwS21JWnZpN0gyekpvT1liakNtWlVheWZ2MjdqaTZpRmdKNnJnTXUzLW1IOVp4N0lJa1VPbHdqRndhRFpxbnlQdjdPY1o3Y0NFU0wydDVEcjlvREFlMDQ?oc=5",
+      "published": "2026-12-01T17:05:12+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "13 contenders for Liverpool's Goal of the Month in November - cast your vote - Liverpool FC"
+    },
+    {
       "desc": "REINILDO MANDAVA would happily take a fluke off Virgil van Dijk’s backside if it sparks a dream week for depleted Sunder",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-01T18:01:00.867418+00:00",
@@ -7122,6 +7172,16 @@
       "title": "Reinildo Mandava would take an own goal off Virgil van Dijk’s backside to end Sunderland’s goal drought at Liverpool"
     },
     {
+      "desc": "City's Academy: The month ahead Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T19:00:53.877688+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT21FbU0zVmhtOW9sMTcybzlGM2dDbkZBeW5hNlpLVHNXMWxiS0RTRjRDV0tHdHlDbGxoTFlhN3VFQUl0ak02OVhybF8tTUZkLU9aQTk3RHl0MGFBUV9DZHRNZlF5cmtNMkRfRjZGN1VLQmlLNlE0RUJ4UjN6djY2dzd0LS0?oc=5",
+      "published": "2026-12-01T17:00:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "City's Academy: The month ahead - Manchester City FC"
+    },
+    {
       "desc": "Liverpool v Sunderland: Team news Liverpool FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-01T18:01:00.867433+00:00",
@@ -7130,6 +7190,26 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "Liverpool v Sunderland: Team news - Liverpool FC"
+    },
+    {
+      "desc": "How Florian Wirtz is closing in on a Luis Suarez Anfield record Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T19:00:53.877732+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcjNtcDhMX3N3YkZ0ajhwTF8xSDI4VmVEcjhSY3RZMEFQZXZmZkViOVZLeGhTWVpaYUhqbzRxOW9ZY0pRc1RGZEVaMmJJVWtGcTNuaUhzdHp5TEZ6enhqSXZFenp1YW92Y2s4U0RxNzlnam1WZFRoSDRrRzN2eXZSbEtScE1TMnBaZkNYMlEyZVJLWklscHZ2VUZ3?oc=5",
+      "published": "2026-12-01T16:56:17+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "How Florian Wirtz is closing in on a Luis Suarez Anfield record - Liverpool FC"
+    },
+    {
+      "desc": "How to watch and follow Newcastle v United Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T19:00:53.877757+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5admtXV0o1cV9BTFNCUTJmT2p2MG0yTDB0NHJMdFRMdkRNY3pJaFlYeVBuX3N6Z3dXSFZFbWNsTVM0T0NydUtnczllUm51M09IMC1vV3UzOEhrVnFiaV9uM1ZtaG40VmhJakZtZHRFYkl0ei1ZMlZBS2ZBZVR0QQ?oc=5",
+      "published": "2026-12-01T16:55:46+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "How to watch and follow Newcastle v United - Manchester United"
     },
     {
       "desc": "Youth Cup tie live on MUTV in UK and Ireland Manchester United",
@@ -7150,6 +7230,16 @@
       "publisher": "https://m.dongqiudi.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Milan Make Adrien Rabiot Renewal a Priority as Cardinale Says \"I Want Him to Stay a Long Time\" - 懂球帝"
+    },
+    {
+      "desc": "Next Man United director of football odds as clear bookies' favourite emerges Manchester Evening News",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T19:00:53.877837+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGFSMjR1RnBOeHFxakJrRk9Cdkp2T29ROGhVeHdCYUdMVFM0eGNlakNKbGxaQUYtR05xbGtqTU9ycldRVHhTU1U5elRRZXhuSmZHaEhiM295YjFWMkFCNFJUM3BPb0RsaUlkUXNZREU1TWwyWXZfbVFMcnhQQzlYM0wtRkYxdWYyc0pMQm1jZUxUYmtOekNkX2RZYWhTMTVObTZUeDktaTNwQ05aa3lRVXdlbXlzOTFrcG56bNIBwgFBVV95cUxON1pfMTY2WldIRXUwb3UtdWdJUzBWVERyaTFCNlJ0dHhZVUpBYlBuZTk2YUhKZnBQUldBYnZXcVRjVk8yRllVNVIxa244Zjl5TFRzVjBnQk40NVp4RTNtNFFhanhkX3RVVEpTbHZLdENPeHNqZ0UxZ0ZMdEtEVUdodXpNVi01cDJrbFNiNW1vTmZ4aGxMWjhqaGdEMTI2VEZWMWp2ZXN1Q1J4a3BSWGVvdnRYdE1ac1lMZHhTVTFhcFhNQQ?oc=5",
+      "published": "2026-12-01T16:45:00+00:00",
+      "publisher": "https://www.manchestereveningnews.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Next Man United director of football odds as clear bookies' favourite emerges - Manchester Evening News"
     },
     {
       "desc": "MANCHESTER UNITED will make new additions to their football leadership structure to support new head coach Mauricio Poch",
@@ -7192,6 +7282,16 @@
       "title": "Jason Wilcox blames Sir Jim Ratcliffe for Man Utd exit and believes INEOS chief killed certain transfers"
     },
     {
+      "desc": "Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T19:00:53.877972+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FdFB2MFRTczRGb2NVelpLa3p0OVlaNjVTd3hCblBvUjBUVWlnaG1IdEQ4bDB5dTc4Z1ViUzd5UzFHaGFaZGhYdUlNbWR1UU9vSE5pcWs0cktnczhrYnlZX2pMSnZCNjg?oc=5",
+      "published": "2026-12-01T16:14:52+00:00",
+      "publisher": "https://tickets.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "- Manchester United"
+    },
+    {
       "desc": "CAPE VERDE went on a sensational run to the World Cup last-32 during the summer - but some heroes have now gone on strik",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-01T17:01:05.917106+00:00",
@@ -7230,6 +7330,16 @@
       "publisher": "https://tickets.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Under-21 Tickets - Manchester United - Manchester United"
+    },
+    {
+      "desc": "Club statement - Jason Wilcox Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T19:00:53.878072+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSTloUjJmTXAwaFE0YkotSEZsLVhLdXFUVFBSajdFOVQxN1NyUmQ3QkV6dGFLM292eHJxTjdEQ1lxN0Z2S3BKNFZXeURoSmk0d2hvRW9UUy1saUFZOGVpLTlKYS1RU01iN1dVWUlVeHdqUHFZQjg1YTVBU20yaE5yOUNiRUFvWUEtT2twRi13?oc=5",
+      "published": "2026-12-01T15:55:19+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Club statement - Jason Wilcox - Manchester United"
     },
     {
       "desc": "MIKEL ARTETA reckons Arsenal are still getting lots of decisions going AGAINST them compared to other Premier League clu",
@@ -7602,6 +7712,16 @@
       "title": "Man Utd’s horror record since Jason Wilcox arrived revealed as ex-England star leaves Old Trafford after woeful spiral"
     },
     {
+      "desc": "Hall of Fame inductee Sol Campbell: In his own words Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T19:00:53.878537+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZW1YblE0Umg1ZF9HU1NrTm1sTUtEdGY0d3B4Nm5FdXU5dTdaVlFhd3RXcExtQXc5N21OaV9YTEQ1MWJGc1pCVGFubk41UDZsQ0FfNGJGTFdDcUZpaXk1Z3RKZDhIdlhrOFZ3dG5mZVdxZUowNmtDTW1wSVJzbWZXQmdtTkstMGtuV185ZndVQVJWMTBBeWtjQnY3RHZ4dw?oc=5",
+      "published": "2026-12-01T13:18:45+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Hall of Fame inductee Sol Campbell: In his own words - Premier League"
+    },
+    {
       "desc": "NEWCASTLE UNITED are looking to pile more misery on Mauricio Pochettino's Manchester United in a St James' Park clash in",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-01T14:01:05.183446+00:00",
@@ -7630,6 +7750,16 @@
       "publisher": "https://m.dongqiudi.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Rabiot decisive again for Milan as Romano says renewal is 'absolute priority' - 懂球帝"
+    },
+    {
+      "desc": "'Contact made' for next Garnacho transfer as Romano gives Chelsea 'guarantee' on Aston Villa escape TEAMtalk",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T19:00:53.878662+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUURuUG5zUDBhRGUwMWdKV2VlbENnM0hSM0k1dTVEUXdjMjE1bE5CbEpTd1pKOFVnYW5udmRKdXR6QUpEMEhxb2h3bHh2UFVvRUlwN25HTV81a21JOGNrQUNvMTFmVkE4X1N5RzM3dWwzaVR4TTFvYXdfcUE4Mlh0QU53dzB5VWpKblhvblEtdmFRTHNnMjF2LXdMYlRjY29sM2VSTFQ0MDJsdnE3Yjh5dUlQcnVMajlX?oc=5",
+      "published": "2026-12-01T13:04:43+00:00",
+      "publisher": "https://www.teamtalk.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "'Contact made' for next Garnacho transfer as Romano gives Chelsea 'guarantee' on Aston Villa escape - TEAMtalk"
     },
     {
       "desc": "Manchester United’s shake-up moves upstairs as Jason Wilcox reportedly leaves Digg",
@@ -8410,140 +8540,9 @@
       "publisher": "https://arsenaldirect.arsenal.com",
       "source": "https://www.arsenal.com/rss/news",
       "title": "Arsenal adidas 26/27 Graphic T-Shirt - Arsenal Direct"
-    },
-    {
-      "desc": "Arsenal adidas 26/27 Rain Jacket Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T16:00:52.808816+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS0dWYlMzaUJGUUJuQW03TXlGMWxfZF8yTmpzREFpdjFuTHp6V2RXblNldUxxaGRjTkQtZzJBUjd5OFAtVW9lajNNcGZqbTdtSExheU50aVZmMncwMkhRUHpyNUlhRFVpcDVQR085Q2F4aWNoal9lRlFib1B0dElJZ1FhMVNHTE9vbG5UeEp1UVphVFBxeTN5bktucUlQNHNXbDc5bW95SmwzUzJaUTRJbzVBQlpjWFNHdzdLTDhkd2xmel9WbFFJ?oc=5",
-      "published": "2026-12-01T08:21:43+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Arsenal adidas 26/27 Rain Jacket - Arsenal Direct"
-    },
-    {
-      "desc": "Watch Martinez's MW13 performance v Wolves Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T12:01:00.136182+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeXBXa0NRbGdnUnlxVXRCaUN2anBhRzlJU0JWb29XbUZfb3NyX2RVODlNTFhnUjhiZmJKdGprTXNSYUpoQksyejl3eDRiOG5UdGtuR19Sc241QURsSlJmbVJEWDZiYTA5TVItM1ZDelJIYTZkQnhBTWVFV0paU3o1a25KM2dwTHB3c3N3MzhvSXhZUQ?oc=5",
-      "published": "2026-12-01T08:18:20+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Watch Martinez's MW13 performance v Wolves - Premier League"
-    },
-    {
-      "desc": "Arsenal adidas 26/27 Pre-Match Warm Top Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T14:01:05.184637+00:00",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUkZ6d0hLNlVPZWFGM1N2ZFNqZGo3Qmt4S1ZZbFd3ZXRkYlVfV0lGQWNzY3ZPNmU4M283eFd5VWR5Zkc2X1BjdW5BT1llcGR4Wl9JSzdMMG1VMGtMUThVUDU1dWpEdFNKWXdfbm10c0V0bEVvX29nOUZRYVZSM2VGeUN3T1dlWndPc1Y2NDBBY2w2b2x2bXlUY1pyOUZabDFJUUtPLUVpdzlCTGQ5V01QUHNVVE5RZko4cE9wa1l1VkJPQzlOMXZfbnd2VVU?oc=5",
-      "published": "2026-12-01T08:14:10+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Arsenal adidas 26/27 Pre-Match Warm Top - Arsenal Direct"
-    },
-    {
-      "desc": "Sol Campbell inducted into Premier League Hall of Fame Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T09:00:59.651947+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORkQ0cURPSU1FdnloNnF1dVhSUGFidG1GN0cxNWszOHE5TzRwbWtTRHg3WVd2UVFwcHA4RWIzNVIxZmMwS180bGt3a3ZfOU1tbnpEUDd5UjYxSVhHMkJ0bnFjYkNGaHJtTC1fWUZvQU5YQjBEVHJGZWxUSWQ1elBMYkprZkg0YUM2aTRDRl9Ndnh6ckZwWVJyemhINHk?oc=5",
-      "published": "2026-12-01T08:07:01+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Sol Campbell inducted into Premier League Hall of Fame - Arsenal.com"
-    },
-    {
-      "desc": "Transfer Rumours: Nico Paz talks 'intensify' as Man Utd offer confirmed LiveScore",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T16:00:52.808901+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTjNnTjA4aTR6YTZnSGp3QWh4UVFpbTE5ZExDN1drNVRTUlg3VHBUZkd6NXRUc0pROWs4aHBHTmduand1eElvYWhqU2VUYk9oTlg1ZUVMTDNpS2tsVC1DY3Z0RVdsY2tuelFIbEhDUlh6ei1ONFU2U1Rvd1pVbFNQY2pmdklMaEZicWhLVlRYeDRTb3NhdnRwa1U5ZTFmZzQ2dl81ejJwT3plN051bmwwcXhKTW1vNUQyVGhrUm1IZW4tLU9Wc0FqTGphWFR0TFZVelF5blF0WFlqNmI3MXc?oc=5",
-      "published": "2026-12-01T08:01:02+00:00",
-      "publisher": "https://www.livescore.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Transfer Rumours: Nico Paz talks 'intensify' as Man Utd offer confirmed - LiveScore"
-    },
-    {
-      "desc": "Sol Campbell's best Arsenal moments Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T09:00:59.651964+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObGNYRDBjSGJTVzQxaUNUYk45cU5nbGZkUDlfUnNjVVZ5Q3NKRm1KeTRVei1DR1dKVGtVVnRVVXNWTnhSU0pNWTMyU1gtdFpsdjJIXzNDeFdjejNGQ0UwMjJHQWRKSjcyZFp6M29TaVpPTnFUTHBnNEFpYlliZm1VZ1Vsbw?oc=5",
-      "published": "2026-12-01T08:01:00+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Sol Campbell's best Arsenal moments - Arsenal.com"
-    },
-    {
-      "desc": "COVENTRY CITY and Ipswich Town meet in the Premier League for the first time in a quarter of a century on Tuesday night.",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-01T09:00:59.651982+00:00",
-      "link": "https://www.thesun.co.uk/sport/41206188/coventry-ipswich-free-bets-talksport-bet/",
-      "published": "2026-12-01T08:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Coventry vs Ipswich: Bet £10+ on football and get up to £30 in free bets | talkSPORT BET"
-    },
-    {
-      "desc": "In Good Company: PUMA, Manchester City and C.P. Company collaborate for 2026/27 special edition kit collection Mancheste",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T09:00:59.652034+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRDZmTXp3c0ZBSUpud0RPWkZscFlSd2JwS2RUN0FBM1NHQUVCNnhfa0l1ZlB6Z0gzWlF5WFNFam5aQlV1UWhQcENCSXZpQTV4X3BNOXhuT0dvdEdWdktua09CckZDWlc0Si1xU0VzSExhUlVqdG05UmdVc210czd5YmtzTlRSNVB2N3o2V2E3Vms1cXc0?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "In Good Company: PUMA, Manchester City and C.P. Company collaborate for 2026/27 special edition kit collection - Manchester City FC"
-    },
-    {
-      "desc": "Gallery: City stars shine in C.P. Company x PUMA special edition kit Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T09:00:59.652052+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNkRIaGRlbDVWdGFfM2x0anFUZUNUMkNhV3N1dGdKMWk5bHd2S2o4QXhaV00zaVIzT1NPMzlUMlpJcVA3Tzcta2FPSVpZcU9zOS1tS0EtNEN5dDE5Q0tSSUEySUFqY2NtSGNxX1RaTzBBNHpXd2ZDMGVvNVZia0RSNHM3bTFYSkdaczRLT3ZSVFpSOGNtcnpmSg?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Gallery: City stars shine in C.P. Company x PUMA special edition kit - Manchester City FC"
-    },
-    {
-      "desc": "THERE'S a busy midweek of Premier League football to get stuck into. Midnite are offering new customers a whopping £30 i",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-01T11:01:05.851033+00:00",
-      "link": "https://www.thesun.co.uk/sport/40045824/free-bets-football-sign-up-midnite-offer/",
-      "published": "2026-12-01T08:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Get £30 in free bets for football when you sign up and stake £10 with Midnite"
-    },
-    {
-      "desc": "Chelsea FC celebrated on new Royal Mail stamps and exclusive collectibles | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T13:01:07.205746+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVlh5eGNzdFFCRWNvZnRRMGllUHptUm9pRTJJbmZLS0V6aGdFZXh4SWxVTHU3OWdmc1hfNFRtWlAtUS1CWFZ5ZDE1eUpaZ3lYbGYxUWZULVQ1NXFDbWtvR3hVbTJBSklBSW53c2h2aXVoc1Rsal9yMGpOYjBRdjlLRWJWMlBHWWp0RThLMDRUV0dPS3BZaXlBamNmUDVYbFJldnZzVjlJRFl1MXpha3BPb29nTDlaUQ?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea FC celebrated on new Royal Mail stamps and exclusive collectibles | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "GLAMOROUS DAZN presenter Eleonora Incardona stunned fans with her outfit for a major Serie A clash. Incardona, 35, is a ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-01T08:00:59.540053+00:00",
-      "link": "https://www.thesun.co.uk/sport/41215292/eleonora-incardona-stuns-serie-a-fans/",
-      "published": "2026-12-01T07:56:34+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "DAZN presenter Eleonora Incardona stuns in see-through top on sidelines of Serie A clash as fans hail ‘goddess’"
-    },
-    {
-      "desc": "Fabrizio Romano Transfer News: Richarlison to Man Utd, Garnacho latest, Pochettino's plans FootballTransfers.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T08:00:59.540080+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMnRpWm5IbXNjYWYyUExUaFBkdk5CMldOUk5TeXVyRXZTRThYQ2F2OUYxUWpMSHF3NDlfcXE0Qy1oZ1VEOWVDTjJVZ3JZNUVoUzVZeTJ1X21lZUtYb2lfV2cxSkh4VHJrcUkwSUVKYTF6VVhpckZ1a0YtcDR2cS01T19YejVZT1NScWhyTlJMd0lfNzVoenJuNElseW5lVXRNSWdJb181aEVMdmRiTnk4ZXpySy05dE5BY1YtUTh3dVppOUlnaGxWR0ZTV1NCUXh0MUZBczlfNDNMSDJDb2Q4UW9WdE41R2E3eWNpWWdONTZ3bVZCbWZ4YUJ1eWZhUWlGdzk2OUhNVWFwSnBFODZRYXF3RQ?oc=5",
-      "published": "2026-12-01T07:51:00+00:00",
-      "publisher": "https://www.footballtransfers.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano Transfer News: Richarlison to Man Utd, Garnacho latest, Pochettino's plans - FootballTransfers.com"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40871382/jude-bellingham-jobe-bayern-dortmund-carney-chukwuemeka",
     "https://www.bbc.co.uk/sport/football/videos/c9203ymmn1m3o",
     "https://www.skysports.com/football/news/12040/13606410/oliver-glasner-nottingham-forest-head-coach-reveals-anger-desire-to-change-growing-pattern-at-club-amid-poor-start-to-season",
     "https://www.thesun.co.uk/sport/40871591/haaland-dad-silence-man-city-verdict-erling-future",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41215222/premier-league-supercomputer-man-utd-relegated-arsenal-win-title",
     "https://www.skysports.com/football/news/12040/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone",
     "https://www.thesun.co.uk/sport/41222155/man-utd-overhaul-staff-jason-wilcox-exit",
-    "https://www.thesun.co.uk/sport/41221467/jason-wilcox-blames-jim-ratcliffe-man-utd-exit"
+    "https://www.thesun.co.uk/sport/41221467/jason-wilcox-blames-jim-ratcliffe-man-utd-exit",
+    "https://www.dailymail.com/sport/football/article-16335691/Man-United-chief-Jason-Wilcox-position-threat-scrutiny-rises-director-football.html"
   ],
   "s_overflow": {},
   "schema_version": 4
