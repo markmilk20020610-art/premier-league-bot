@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 17,
+        "calls": 18,
         "errors": 0,
-        "requests": 17
+        "requests": 18
       }
     },
-    "calls": 17,
+    "calls": 18,
     "date": "2026-12-01",
     "errors": 0,
-    "input_tokens": 113059,
-    "output_tokens": 11500,
-    "requests": 17
+    "input_tokens": 117491,
+    "output_tokens": 12072,
+    "requests": 18
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1452,6 +1452,41 @@
       "telegram_message_id": 210,
       "title": "利物浦球迷开场14分钟高唱嘲讽波切蒂诺，曼联新帅首秀噩梦开局",
       "updated_at": "2026-11-22T17:01:05.554056+00:00"
+    },
+    "30bdaccc7165": {
+      "article_title": "Man Utd WILL get relegated predicts Premier League supercomputer but there’s a silver lining for Pochettino’s flops",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "a915534553161917",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 298
+        }
+      ],
+      "created_at": "2026-12-01T08:01:05.755110+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "89ca83dd2b77b472",
+      "event_id": "30bdaccc7165",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-01T08:01:05.755110+00:00",
+          "origin": "created",
+          "title": "Man Utd WILL get relegated predicts Premier League supercomputer but there’s a silver lining for Pochettino’s flops",
+          "url": "https://www.thesun.co.uk/sport/41215222/premier-league-supercomputer-man-utd-relegated-arsenal-win-title"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41215222/premier-league-supercomputer-man-utd-relegated-arsenal-win-title",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 298,
+      "title": "超级计算机预测曼联本赛季将降级",
+      "updated_at": "2026-12-01T08:01:06.547637+00:00"
     },
     "324656a30d46": {
       "article_title": "Man Utd 0 Brentford 4: Woeful United humiliated in Pochettino’s first home game in charge with relegation serious threat",
@@ -4498,41 +4533,6 @@
       "title": "切尔西球迷倒戈狂嘘福法纳，赛后争议采访引爆更衣室",
       "updated_at": "2026-11-27T21:40:57.993489+00:00"
     },
-    "9bcc0dc49802": {
-      "article_title": "James Trafford makes horror error as Leeds star and England No1 hopeful left red-faced in painful Bournemouth defeat",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "f197ab2e0e088ecf",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 49
-        }
-      ],
-      "created_at": "2026-10-31T17:10:57.796847+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "772ea0e41de1a669",
-      "event_id": "9bcc0dc49802",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T17:10:57.796847+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "James Trafford makes horror error as Leeds star and England No1 hopeful left red-faced in painful Bournemouth defeat",
-          "url": "https://www.thesun.co.uk/sport/40870435/james-trafford-horror-error-bournemouth-defeat"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40870435/james-trafford-horror-error-bournemouth-defeat",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 49,
-      "title": "利兹门将特拉福德低级失误送礼，伯恩茅斯笑纳大礼",
-      "updated_at": "2026-10-31T17:10:59.041457+00:00"
-    },
     "9d9519c1ebf7": {
       "article_title": "Three things learned from Man Utd’s horrific defeat to Brentford, including Mauricio Pochettino’s poor player picks",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-01",
-  "last_scan_at": "2026-12-01T07:00:49.402935+00:00",
+  "last_scan_at": "2026-12-01T08:00:59.537919+00:00",
   "last_summary_sent_at": "2026-11-30T22:01:35.426212+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,56 @@
     "updated_at": "2026-11-30T22:01:35.408059+00:00"
   },
   "news_pool": [
+    {
+      "desc": "GLAMOROUS DAZN presenter Eleonora Incardona stunned fans with her outfit for a major Serie A clash. Incardona, 35, is a ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-01T08:00:59.540053+00:00",
+      "link": "https://www.thesun.co.uk/sport/41215292/eleonora-incardona-stuns-serie-a-fans/",
+      "published": "2026-12-01T07:56:34+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "DAZN presenter Eleonora Incardona stuns in see-through top on sidelines of Serie A clash as fans hail ‘goddess’"
+    },
+    {
+      "desc": "Fabrizio Romano Transfer News: Richarlison to Man Utd, Garnacho latest, Pochettino's plans FootballTransfers.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T08:00:59.540080+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMnRpWm5IbXNjYWYyUExUaFBkdk5CMldOUk5TeXVyRXZTRThYQ2F2OUYxUWpMSHF3NDlfcXE0Qy1oZ1VEOWVDTjJVZ3JZNUVoUzVZeTJ1X21lZUtYb2lfV2cxSkh4VHJrcUkwSUVKYTF6VVhpckZ1a0YtcDR2cS01T19YejVZT1NScWhyTlJMd0lfNzVoenJuNElseW5lVXRNSWdJb181aEVMdmRiTnk4ZXpySy05dE5BY1YtUTh3dVppOUlnaGxWR0ZTV1NCUXh0MUZBczlfNDNMSDJDb2Q4UW9WdE41R2E3eWNpWWdONTZ3bVZCbWZ4YUJ1eWZhUWlGdzk2OUhNVWFwSnBFODZRYXF3RQ?oc=5",
+      "published": "2026-12-01T07:51:00+00:00",
+      "publisher": "https://www.footballtransfers.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano Transfer News: Richarlison to Man Utd, Garnacho latest, Pochettino's plans - FootballTransfers.com"
+    },
+    {
+      "desc": "CESC FABREGAS claims he \"never intended\" to make a political statement after his post-match interview whipped up controv",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-01T08:00:59.540099+00:00",
+      "link": "https://www.thesun.co.uk/sport/41215290/cesc-fabregas-spain-election-como-davis-cup-tennis/",
+      "published": "2026-12-01T07:50:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Cesc Fabregas forced to defend ‘light-hearted remark’ after sparking political storm in post-match interview"
+    },
+    {
+      "desc": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-01T08:00:59.540122+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T07:20:44+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "'I have team-mates whose families are on the front line'"
+    },
+    {
+      "desc": "MANCHESTER UNITED will get RELEGATED this season, a supercomputer has predicted. The Red Devils are currently SECOND BOT",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-01T08:00:59.540140+00:00",
+      "link": "https://www.thesun.co.uk/sport/41215222/premier-league-supercomputer-man-utd-relegated-arsenal-win-title/",
+      "published": "2026-12-01T07:10:56+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd WILL get relegated predicts Premier League supercomputer but there’s a silver lining for Pochettino’s flops"
+    },
     {
       "desc": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the ",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -8490,60 +8540,9 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Bradley Barcola is a £123m lost little boy, Mauricio Pochettino should pick Karl Darlow over Senne Lammens, the new hidden gem TV pundit - a"
-    },
-    {
-      "desc": "PEP GUARDIOLA has revealed his future job aspirations in a telling interview. The former Man City boss, 55, has recently",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-30T13:01:02.556583+00:00",
-      "link": "https://www.thesun.co.uk/sport/41158643/pep-guardiola-next-job-england-brazil/",
-      "published": "2026-11-30T12:04:59+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "International jobs that Pep Guardiola could take as England face playing catch-up to rival"
-    },
-    {
-      "desc": "Pochettino refuses to let Rashford go in January Daily Observer",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-30T16:00:49.301657+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZM0YwV0JZLVp5U0hyVUc0OXV5bElqQm1aRUVpdzg3MWxWX2NtUnY3N2lndWdpdVZzTnIzbnljR3pvTzB4Mlg4dFRB?oc=5",
-      "published": "2026-11-30T12:03:12+00:00",
-      "publisher": "https://observerbd.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Pochettino refuses to let Rashford go in January - Daily Observer"
-    },
-    {
-      "desc": "EZRI KONSA claims Arsenal face an even tougher Premier League game against Brentford after their lucky point against Man",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-30T12:00:54.891231+00:00",
-      "link": "https://www.thesun.co.uk/sport/41207505/ezri-konsa-arsenal-brentford-man-city-premier-league/",
-      "published": "2026-11-30T12:00:08+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Brentford are going to be tougher test than Man City, says Arsenal star Ezri Konsa as he fires warning to team-mates"
-    },
-    {
-      "desc": "CHELSEA have learned their lesson from losing Rio Ngumoha. The Blues have tied down highly-rated academy striker Andrew ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-11-30T12:00:54.891250+00:00",
-      "link": "https://www.thesun.co.uk/sport/41207235/chelsea-brian-brobbey-rio-ngumoha-andrew-pennie/",
-      "published": "2026-11-30T11:52:57+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Chelsea tie down ‘next Brian Brobbey’ and avoid Rio Ngumoha mistake as wonderkid Andrew Pennie, 17, signs new deal"
-    },
-    {
-      "desc": "Manchester United report: Omar Berrada and Jason Wilcox exit bombshell teased by Fabrizio Romano FourFourTwo",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-30T12:00:54.891267+00:00",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd3dxLWFJdThVU1NyRFhMYm9aV196a080SXZhRTRSb2FsV0p4OURfeTRXVGRDei1vQ2N4SC15ZkNQcmNFWEZmUUZPX09BSm9jZGl4QXpLM0VUbmpFZ3Z4RWZERFNrTFJVYzFKLUQ3TElZSzhDRHpUZDVQQkxnTHluS0pyYVZxZGo2NFhmaGkya2dNX044R1hFbWRWWFh4NlZMQlFiXy1JcjRsQ2M4OFY1Q0U2dVFGUTdlSFN6dmFNQ1ZnX1d1Q2hlU1BKNlQ?oc=5",
-      "published": "2026-11-30T11:40:32+00:00",
-      "publisher": "https://www.fourfourtwo.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Manchester United report: Omar Berrada and Jason Wilcox exit bombshell teased by Fabrizio Romano - FourFourTwo"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40870435/james-trafford-horror-error-bournemouth-defeat",
     "https://www.thesun.co.uk/sport/40870818/oliver-glasner-nottingham-forest-brentford-nikola-milenkovic",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSy03ZzJEbGVrNUNzVUU5WkhUS3NsN1VuUkZZSkNlTUM0cmR3OGEyb2x5eDVpNXplNnE1ZzFlR0FBXzdPa2xla0xjbXAxVTFuUW5zSEpybUNNb2FHYTlEQTltMlVZS2h4U0ptYVg2bTZaMHFGbzRGdDZfVW9fME95bTdDYjVrX21KNHhsd1pFYUpPQjV2Q01hLTNnZEVkSTJCX3REVFdONGV6bkJ1TjI4",
     "https://www.thesun.co.uk/sport/40871116/jean-philippe-mateta-red-tottenham-horror-challenge",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjZKYzlWZmNJbFVpX2NXVWxXRzZqUVdSc2c1eXV1OG5QdzluMDJOQ0tJRUlRa00yMWE0d2Y2SnJSMHBVNVY3NkEyZ0d3ZmxkeGE3eXlGX2owTE52Rk1CNks0LWZPN1ZGeUZQdXJNOEhNUWlFeEpUaFBnb2sxVkU1QzQxbjRNRmVUTzQtWEJTWQ",
     "https://www.thesun.co.uk/sport/41212146/man-city-demand-answers-arsenal-calls-proref",
     "https://www.thesun.co.uk/sport/41213541/europa-league-violence-attempted-murder-probe",
-    "https://www.dailymail.com/sport/football/article-16332689/Premier-League-Referees-Manchester-City.html"
+    "https://www.dailymail.com/sport/football/article-16332689/Premier-League-Referees-Manchester-City.html",
+    "https://www.thesun.co.uk/sport/41215222/premier-league-supercomputer-man-utd-relegated-arsenal-win-title"
   ],
   "s_overflow": {},
   "schema_version": 4
