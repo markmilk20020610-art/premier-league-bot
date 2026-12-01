@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 1,
+        "calls": 2,
         "errors": 0,
-        "requests": 1
+        "requests": 2
       }
     },
-    "calls": 1,
+    "calls": 2,
     "date": "2026-12-02",
     "errors": 0,
-    "input_tokens": 6073,
-    "output_tokens": 612,
-    "requests": 1
+    "input_tokens": 12309,
+    "output_tokens": 1399,
+    "requests": 2
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1137,41 +1137,6 @@
       "telegram_message_id": 60,
       "title": "布鲁诺·费尔南德斯曼联惨败切尔西后情绪失控",
       "updated_at": "2026-11-01T03:51:27.578002+00:00"
-    },
-    "244228d330dd": {
-      "article_title": "Romano reveals Man Utd top target to replace Carrick in 'crucial' sack update - 'a manager they love' - Football365",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "21fd850f6acb4847",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 51
-        }
-      ],
-      "created_at": "2026-10-31T17:34:31.977992+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "e7bc6bfd1c054e8d",
-      "event_id": "244228d330dd",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T17:34:31.977992+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Romano reveals Man Utd top target to replace Carrick in 'crucial' sack update - 'a manager they love' - Football365",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSy03ZzJEbGVrNUNzVUU5WkhUS3NsN1VuUkZZSkNlTUM0cmR3OGEyb2x5eDVpNXplNnE1ZzFlR0FBXzdPa2xla0xjbXAxVTFuUW5zSEpybUNNb2FHYTlEQTltMlVZS2h4U0ptYVg2bTZaMHFGbzRGdDZfVW9fME95bTdDYjVrX21KNHhsd1pFYUpPQjV2Q01hLTNnZEVkSTJCX3REVFdONGV6bkJ1TjI4"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSy03ZzJEbGVrNUNzVUU5WkhUS3NsN1VuUkZZSkNlTUM0cmR3OGEyb2x5eDVpNXplNnE1ZzFlR0FBXzdPa2xla0xjbXAxVTFuUW5zSEpybUNNb2FHYTlEQTltMlVZS2h4U0ptYVg2bTZaMHFGbzRGdDZfVW9fME95bTdDYjVrX21KNHhsd1pFYUpPQjV2Q01hLTNnZEVkSTJCX3REVFdONGV6bkJ1TjI4",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 51,
-      "title": "罗马诺爆料：曼联锁定卡里克继任者头号目标",
-      "updated_at": "2026-10-31T17:34:32.574287+00:00"
     },
     "28a50068f0e2": {
       "article_title": "Crystal Palace finalising deal to appoint Thomas Frank as manager - The Athletic - The New York Times",
@@ -6773,6 +6738,41 @@
       "title": "太阳报炮轰曼联：再这样踢下去将滑向降级区",
       "updated_at": "2026-11-23T22:00:55.173104+00:00"
     },
+    "f5411f7a57c1": {
+      "article_title": "Man Utd to overhaul backroom staff after Jason Wilcox departure with second bigwig set to follow him out of exit door",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "fe3dacbb751d86cf",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 300
+        }
+      ],
+      "created_at": "2026-12-01T17:01:12.472125+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "e8e5749051904b30",
+      "event_id": "f5411f7a57c1",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-01T17:01:12.472125+00:00",
+          "origin": "created",
+          "title": "Man Utd to overhaul backroom staff after Jason Wilcox departure with second bigwig set to follow him out of exit door",
+          "url": "https://www.thesun.co.uk/sport/41222155/man-utd-overhaul-staff-jason-wilcox-exit"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41222155/man-utd-overhaul-staff-jason-wilcox-exit",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 300,
+      "title": "曼联足球总监杰森·威尔科克斯离任，俱乐部将重组管理层",
+      "updated_at": "2026-12-01T17:01:13.224123+00:00"
+    },
     "f5d4b81c220f": {
       "article_title": "Argentina midfielder Paredes collapses during TV interview",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-01",
-  "last_scan_at": "2026-12-01T16:00:52.803774+00:00",
+  "last_scan_at": "2026-12-01T17:01:05.914944+00:00",
   "last_summary_sent_at": "2026-11-30T22:01:35.426212+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,86 @@
     "updated_at": "2026-11-30T22:01:35.408059+00:00"
   },
   "news_pool": [
+    {
+      "desc": "MANCHESTER UNITED will make new additions to their football leadership structure to support new head coach Mauricio Poch",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-01T17:01:05.917017+00:00",
+      "link": "https://www.thesun.co.uk/sport/41222155/man-utd-overhaul-staff-jason-wilcox-exit/",
+      "published": "2026-12-01T16:35:04+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd to overhaul backroom staff after Jason Wilcox departure with second bigwig set to follow him out of exit door"
+    },
+    {
+      "desc": "Manchester United director of football Jason Wilcox has left the club less than three weeks after the sacking of head co",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-01T17:01:05.917053+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13618720/jason-wilcox-leaves-man-utd-director-of-football-sacked-but-what-now-for-mauricio-pochettino-key-questions-answered",
+      "published": "2026-12-01T16:32:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "What does Wilcox's exit mean for Man Utd and Pochettino?"
+    },
+    {
+      "desc": "Mikel Arteta has said that Arsenal are \"still owed a lot\" of decisions in their favour after backlash against the Viktor",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-01T17:01:05.917073+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cj1dvzpd63zlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T16:26:36+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Arsenal 'owed a lot' by VAR - Arteta"
+    },
+    {
+      "desc": "JASON WILCOX blames Sir Jim Ratcliffe for his sudden exit from Manchester United. Wilcox left as director of football on",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-01T17:01:05.917089+00:00",
+      "link": "https://www.thesun.co.uk/sport/41221467/jason-wilcox-blames-jim-ratcliffe-man-utd-exit/",
+      "published": "2026-12-01T16:15:19+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Jason Wilcox blames Sir Jim Ratcliffe for Man Utd exit and believes INEOS chief killed certain transfers"
+    },
+    {
+      "desc": "CAPE VERDE went on a sensational run to the World Cup last-32 during the summer - but some heroes have now gone on strik",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-01T17:01:05.917106+00:00",
+      "link": "https://www.thesun.co.uk/sport/41221380/cape-verde-world-cup-fairytale-nightmare-snub-training-camp/",
+      "published": "2026-12-01T16:13:45+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Cape Verde’s World Cup fairytale turns into nightmare as stars snub training camp over missing bonus and unpaid expenses"
+    },
+    {
+      "desc": "FERRAN TORRES is dating a bona fide Hollywood star. Over the weekend, the Spain and PSG forward went public with his rom",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-01T17:01:05.917121+00:00",
+      "link": "https://www.thesun.co.uk/sport/41217363/sara-sampaio-ferran-torres-victorias-secret-superman/",
+      "published": "2026-12-01T16:09:48+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Meet Ferran Torres’ glam new Hollywood Wag who made her name as a Victoria’s Secret model before starring in Superman"
+    },
+    {
+      "desc": "QUIZ: Can you name the missing player from each line-up? Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T17:01:05.917139+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaXpWWWg2U2Ytbm1vSjFWckpXYzNVTGVBZkhaVnpmelo1TERCOHVHWGg0RnNaazFZVnBjcW9tTlpIaGxVTXZSeDJEMk5BWHh2YUxpTnV0dWlqdjlleU5iWFFyYXc1SzFtQUx0NmswZkZiUWJVRl91a0pPMHRpN1kxb2U1bExyTV8xdktSU0V6NDdGMHM5RzQxTDlsYl8zLU9lSnJvZDhNYmxkbmc2RnRn?oc=5",
+      "published": "2026-12-01T16:01:15+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "QUIZ: Can you name the missing player from each line-up? - Premier League"
+    },
+    {
+      "desc": "Under-21 Tickets - Manchester United Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T17:01:05.917155+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BOVJlYVN6YkJsX1ZfX0VJc25CN2daXzZsclBKZC1PbDF0WWdmYnNtQlJfODFtM0VwX29OQk5pZ2FvLXFQYnR0eEhIbjRNc2E3Q3h4dHhBQ01vdGpQUEx4Y2w0Q18tUQ?oc=5",
+      "published": "2026-12-01T15:59:59+00:00",
+      "publisher": "https://tickets.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Under-21 Tickets - Manchester United - Manchester United"
+    },
     {
       "desc": "MIKEL ARTETA reckons Arsenal are still getting lots of decisions going AGAINST them compared to other Premier League clu",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7090,6 +7170,36 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Godfrey starts for England vs Ukraine in World Cup play-off LIVE!"
+    },
+    {
+      "desc": "The best training snaps ahead of Brentford trip Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T17:01:05.917236+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYktJS0xLVWl4c2ZsbEZXUGRJb2pocFIyRkExVksyMEtfQi1qeWZDWGFOOFV6aWpSeDhQaFpYd0pYS3k1QzkzdmN5SFlzeE9uVE0xU29wdG04OVg5Z0Y3Z1czVUtza2gwLVE0bHNWTHBMOUtNUzQ2Tnp3dUxRRHhYbk44RG0tTFNTejFsc3FKUmFQZFE?oc=5",
+      "published": "2026-12-01T15:21:17+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "The best training snaps ahead of Brentford trip - Arsenal.com"
+    },
+    {
+      "desc": "Every word from Arteta's pre-Brentford press conference Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T17:01:05.917252+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb053UVFiNGJYTXI1STFWZElfcmdCWUFrX2s2akJTaVJSVkNkWjA4LXBXTjAxenZwRG83RlFCVnp1RngwdHBNTWxGajBnZUdHak15alRYN2syQk9PcTVOVUI4SlJtZFZyNHN6eXY0N2dWTEY4aWlscUlkSXRxak56aUFmakFaS1JOM1BqbkJpQmtNN0ZuUjFPVXlDQng?oc=5",
+      "published": "2026-12-01T15:20:21+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Every word from Arteta's pre-Brentford press conference - Arsenal.com"
+    },
+    {
+      "desc": "Injury update: Will Declan Rice play against Brentford? Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T17:01:05.917266+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXJTelZ0M3RvMzRweDZWV2tPNEdfR2lPZVVkYUxCWEtmZ29nT3JnSWFzRFFocXNFenRWUDY0UGJpMGw0aVp4bXVtUXk0cW5id1hMSnhLMXlGaUlLdGJ2aHgtOUZiNDNwc0dVcEFRelpDaThzUmU5WGFJeTBENmRYODQwRzJyWEE2YXBZ?oc=5",
+      "published": "2026-12-01T15:18:21+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Injury update: Will Declan Rice play against Brentford? - Arsenal.com"
     },
     {
       "desc": "Ibrahima Konaté ruled out vs Real Sociedad with soleus injury Tu Futbolero",
@@ -7182,6 +7292,16 @@
       "title": "Diego Maradona almost became FULHAM manager in 2010 as close pal reveals Argentina legend’s love of ‘magical island’ UK"
     },
     {
+      "desc": "Andoni Iraola explains changes to Liverpool's Anfield matchday routine Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T17:01:05.917356+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHlpWXFia2FmNF9wb29sTnMyNjk5T1IycThOay12VTNDcnduYms4TTBZMjQxT1EyaVlZLTYxbkZqdHBjaXJuSzNuZTFBVlNtTU1CN0UtZWloaFExYjNRLTdUWFBZRVlCRDlrdTRCcEhBNlVIX0hfSVpuaEZmM2JnMU1pZ3d1WDd4c0lCMG1VX1Z0VXhIMWc?oc=5",
+      "published": "2026-12-01T14:25:12+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Andoni Iraola explains changes to Liverpool's Anfield matchday routine - Liverpool FC"
+    },
+    {
       "desc": "XABI ALONSO could be axed by Chelsea THIS WEEK if they come up short against Crystal Palace, a former Blues star believe",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-01T15:01:03.762984+00:00",
@@ -7190,6 +7310,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "‘That’s the end’ – Ex-Chelsea star fears Xabi Alonso could be sacked THIS WEEK with entire squad ‘a mess’"
+    },
+    {
+      "desc": "Malaysia Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T17:01:05.917369+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hRmJMWXdsX1kweFJFdGtLUHhjX0lHS0w0RkNwUGRpeUtTNUU4bDRyMWo3MXl1dTY5UXk1MG5XRjhQWFNEZkRad3Y1eFRHRHdpS0FQb3JYSzQ?oc=5",
+      "published": "2026-12-01T14:18:04+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Malaysia - Liverpool FC"
     },
     {
       "desc": "PAUL MITCHELL is under consideration by Manchester United to replace Jason Wilcox and reunite with Mauricio Pochettino. ",
@@ -7700,6 +7830,16 @@
       "publisher": "https://tickets.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "Tickets - Man City - Manchester City FC"
+    },
+    {
+      "desc": "Chelsea Nike Home Stadium Shirt 2026-27 with Hato 21 printing Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-01T17:01:05.917684+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNkFrVFF5bVA2Zml3anhodHA4RWVtSW9ZbVhqME1rdGlGVWVnY1A2NHR5N1VXV0ZQdDVER25UNXhsRnFldWN1c1o2d0plY3p4enZuYllueHo1N0xDZUVRaUhFLTZVSGNKRHhZV0tfZmwyRHNraEwyQm9NbktUdTZjaXBUWHZ4VWE3Wk9wTVhjQU1ZVUZzQ3ZMaF9hWFQ3djJtallxczRDT1lrMHdCdWs4V1NPRThDQ25vRG5JZkdKeFJyNG1KOGxvQ2pacTNXZlRZNkM4Yl8zR2w?oc=5",
+      "published": "2026-12-01T10:46:33+00:00",
+      "publisher": "https://eustore.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Chelsea Nike Home Stadium Shirt 2026-27 with Hato 21 printing - Chelsea Football Club"
     },
     {
       "desc": "Preview: U21s v Juventus Manchester United",
@@ -8400,150 +8540,9 @@
       "publisher": "https://arsenaldirect.arsenal.com",
       "source": "https://rsshub.app/twitter/user/Arsenal",
       "title": "Arsenal 47 Match Day Cold Weather 1886 Kids Navy Pom Beanie - Arsenal Direct"
-    },
-    {
-      "desc": "Chelsea Snoodie - Blue - Adults Chelsea FC Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T04:00:52.389495+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkVIbWR2akF5MUF4NjNNVEJLZEhFbU9JMzFEMWZLcXY1N0tkR3Y1c013T2U0LWlrbUtCaENDazdhSnNyWWxsaU5kR2g0d1NsV3BLV2hKUndCNlhNRVVCVW1rZHlmbUxVM0ZXTWFYTFQ4WlNMX3B3eDFFZWkzemNPcHVPa09rX3NhWkVGZ2stMWtpNzFFZXczd3RNOTRVbHVrZEFKNVVXZDlNSEJSbjBZbWFlUnRZa0hjS1dmdWJnLWk3Qk5vR1E?oc=5",
-      "published": "2026-12-01T02:08:08+00:00",
-      "publisher": "https://store.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea Snoodie - Blue - Adults - Chelsea FC Store"
-    },
-    {
-      "desc": "Every word from Arteta's pre-Chelsea presser Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T06:00:49.117550+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaW9PdFRESnV5YmVqQ2hqTXNCVmt6UmFUVzV4UnRiMGVJVkZqdDN3ckVHNXBzWWZNdnp4WEkxZk4wblJrcFQ0ZHVQZElZOTNOT002QlJwSGIwRDBTM3NkaEg5RVdrX0tQMVJUMmxCSldhel8zeUs4WUFGajJHN0Z2eGZnLXFxbDhNa3VCRXMwb29kYUE?oc=5",
-      "published": "2026-12-01T02:00:40+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Every word from Arteta's pre-Chelsea presser - Premier League"
-    },
-    {
-      "desc": "Chelsea Cup Nike Home Stadium Shirt 2026-27 - Womens with Cuthbert 8 printing Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T05:00:50.433375+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNYkNFQUhSckgxUW1VYTJhRjhFenNYRElYYlFMQkpYVWVHUlh6MmYwSmxCVGtWVkVxZTZaWnVBTlBlV19qTld1Yk40S0x2bGVmVWFESDh4bkVzTWpRU2pIWi1LeHJHSkZYbnlFSnRONk05OFhNTVY5bVA0b2VKZzN2WURoM25ad2VrSDRSU2Joc213Z1o4WnQyc1hwV2RGZTdmSHd6Ykc0WnVkcWpnaUJuX2FwekdqMVBsdmMybDBFTU9zaldMSWFaMTF3VVlLTEl4TE9Ld0xRQXYzWVdJbkVva184aDJndlpsdWJNOVFlUFN5Z1cxbVFhLVRfQ09pRURRci03NzdwZ1BqRGh5OWhNN0FpRnZ3TXRrUGtDRg?oc=5",
-      "published": "2026-12-01T01:40:50+00:00",
-      "publisher": "https://eustore.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea Cup Nike Home Stadium Shirt 2026-27 - Womens with Cuthbert 8 printing - Chelsea Football Club"
-    },
-    {
-      "desc": "The Scout’s FPL Gameweek 13 transfer radar Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T02:00:48.899531+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWXJidlBvckZFTGhLVXN2bXN2aDdGYm1MX2FCZjZERFZlNV9rcWoxclk0MU1rQVVydlpHNWZuWVUwUnR3Q29OS18yRkdEU2FhNFdBd1JvTGlyQ0dzaTh5SDBvTlN5TGw5N0p5VkV0RmJrSGZ2aDdJc2txaURzZjh1a1Z0TWNfaUhHRUszcHIwQ3c?oc=5",
-      "published": "2026-12-01T00:19:49+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "The Scout’s FPL Gameweek 13 transfer radar - Premier League"
-    },
-    {
-      "desc": "On This Day, 1 December: Liverpool appoint Bill Shankly KopTalk",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T04:00:52.389552+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcWlxek5ldnRVaGpJNl9aa1RyeWp6ZWpfcWIzZDFRVWRuT1kyQ25QU2JJaDA3dTE0dUNTS2haa1daX2k4OF9BT2tlU0hxbmdfLVdxSG9NN1dLS0FKcnEwYjJoTEVVVHRqMEt5ZUpTVTNLY3hESzRQZkR0Y2wyUzFwUlN3NHQ4bG8wTERaVVhxeTU?oc=5",
-      "published": "2026-12-01T00:14:01+00:00",
-      "publisher": "https://www.koptalk.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "On This Day, 1 December: Liverpool appoint Bill Shankly - KopTalk"
-    },
-    {
-      "desc": "Chelsea WSL Nike Home Stadium Shirt 2026-27 - Kids with Hamano 23 printing Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T04:00:52.389572+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObGMzZEFjQmJBTHhrV2NCTGNTS0k1RzczYkNYNUVHQmh6OFRpX2MzR2xWV0czT1hnWVd4U3BHZ2c3ZmxqR0VMaHl3NnlhR1ZWdjFmdDM4YjJScTMyNjlxeS10WjBHRmZhV3RlbG9PNGdyV1d2TlJGdVFhaUxKeGpYZDNocVVsWF9RWUdHaGpLOVJ5QW1qNHBjQ1ZMWTZoaEVlOXV4cVRVblhRYmZkSDhUb0tRckpSd3plellGVUExMHg1RzhYaFIxRmxLazFBNXZxazdNZnRVcTAyd1ByU1BQVC1sMUdlWGc?oc=5",
-      "published": "2026-11-30T23:52:58+00:00",
-      "publisher": "https://eustore.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea WSL Nike Home Stadium Shirt 2026-27 - Kids with Hamano 23 printing - Chelsea Football Club"
-    },
-    {
-      "desc": "Micky van de Ven Men's Stadium Premier League Tottenham Hotspur Home Shirt 2026/27 I Spurs Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T02:00:48.899567+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWS1TaDNqUnBKbDdDTzdQQ3dFMnJXeUlsNzlBMkZkVUNtdHZVcE9HOWNWQmlYQ0hjbllxb0RZRjFYRlQ4VFNlM194b3hPbDZDYTQ1bjJ2aUpsck1DR3BieDFfdWFmYUQ0S204c3FnakdUUnA2M2ptTEJQbVI3eXBybFZ0Tk90R2hfU1VpT0xBVmdJdlhfemxWRjZjejRpTHM0STQ4VDRGc1NlUXdTVkhmRmNWU0RfZkpONjVBUWU5Tzk5VVpjYnJKMWdWOFoteEduWXFNU05zVEs?oc=5",
-      "published": "2026-11-30T23:37:11+00:00",
-      "publisher": "https://shop.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Micky van de Ven Men's Stadium Premier League Tottenham Hotspur Home Shirt 2026/27 I Spurs - Tottenham Hotspur"
-    },
-    {
-      "desc": "Gallery: Palace fans takeover Larnaca Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T06:00:49.117664+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOHBUT3I5QzY0TFpUenJkcDRJRmhmcF9QUDdKZWRQQ01ERkMzbHlkQW1WbUR6TUVwSEJVQmIzaGR3eW1XMkI3ZGhmb2NyMlE5bS1EcjA3QmZMV3hBN0pSdEZrM1UxZDNUWVhWQlVYTFFiMGZabmJ4dUFHY0kzZHlxcDVVbkVHRGlCRGc?oc=5",
-      "published": "2026-11-30T23:29:51+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Gallery: Palace fans takeover Larnaca - Premier League"
-    },
-    {
-      "desc": "FOOTIE fans have cried foul after the Royal Mail released ten stamps ­honouring five “iconic and well-supported” clubs —",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-01T00:00:55.365922+00:00",
-      "link": "https://www.thesun.co.uk/sport/41214300/fans-fury-royal-mail-snubs-prem-clubs/",
-      "published": "2026-11-30T23:18:52+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Footie fans’ fury as Royal Mail leaves out two major Prem sides from ‘iconic’ clubs stamp collection"
-    },
-    {
-      "desc": "Rice and Russo win FSA Player of the Year honours for second year running Football Supporters' Association",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T07:00:49.405812+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT21SS3Q2UGtmWjJ4T2lwc0hKbjBDQ2JQOFMwODgwQ29CZXV5cE9zZUtxRWV6LURWWmlOSWNfa19XSmJIdmFQOGRpSWZjRHRDbEVqbm0yOFpseFpleTdVN1FKR3k0WEEzV0tERlF3RGdWVVdHWHhBRTJGUHhtdU1UVWFna1BnajZTSzZVa2dRYV9Rd1VXMFRGdFRHY2lJS25UR1Yw?oc=5",
-      "published": "2026-11-30T23:05:56+00:00",
-      "publisher": "https://thefsa.org.uk",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Rice and Russo win FSA Player of the Year honours for second year running - Football Supporters' Association"
-    },
-    {
-      "desc": "Spurs Nike Men's Navy Dri-FIT Polo I Spurs Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T01:00:53.836148+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0xoYVJfSWZRTDd1c0wwT3R6dnBXOGlNTTFIczM5REtpZFNodElvNm9Md1ZJZEtFb2tYYkFIRHFsYXZFRUhFSmRwb3FsSjBYY2xRcnV0aXJtTG5mU3NxSjJtVmJqSUlmZkRrUFFjT0I5Qi1WVERhdkdIN1FZU2NKNDg2WkhZRDJzWFlTTmhiUjQxNklkSGtlag?oc=5",
-      "published": "2026-11-30T23:01:03+00:00",
-      "publisher": "https://shop.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Spurs Nike Men's Navy Dri-FIT Polo I Spurs - Tottenham Hotspur"
-    },
-    {
-      "desc": "Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T03:01:01.912099+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
-      "published": "2026-11-30T22:46:26+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "- Arsenal Direct"
-    },
-    {
-      "desc": "Surprise: Manchester City star could join Saudi side Al-Nassr 'for free'! Yardbarker",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-11-30T23:00:56.105325+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUEFyeUkxemNLbzdFS2trVTd6ZVJ1MUNIcjFJUExjZGdRRGVQaHc3Szk2V3g3Q0hadGJnUHNKRHNpRmhXc3V1RE5fa2hUbGFvSUFqa1lMZHREbU1hZDVndFNvOUJnTk1vWUhsZnFKb1ZQeWlRRTNic1ZYc0N0OTlOWE9nWDVOZVcwMEtuZFBLbXlQWnNONk5xM3ZHUXJOSWh4d2pDa1JUWVktZG5kRDI0b3liTEh3MWFUWTBVRmZoRThsR2FoVmNMX2lR?oc=5",
-      "published": "2026-11-30T22:36:30+00:00",
-      "publisher": "https://www.yardbarker.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Surprise: Manchester City star could join Saudi side Al-Nassr 'for free'! - Yardbarker"
-    },
-    {
-      "desc": "Tottenham forward Richarlison is the subject of more interest from Premier League clubs, Brighton eye two rising stars f",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-11-30T23:00:56.105348+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T22:31:20+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip"
     }
   ],
   "processed_urls": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSy03ZzJEbGVrNUNzVUU5WkhUS3NsN1VuUkZZSkNlTUM0cmR3OGEyb2x5eDVpNXplNnE1ZzFlR0FBXzdPa2xla0xjbXAxVTFuUW5zSEpybUNNb2FHYTlEQTltMlVZS2h4U0ptYVg2bTZaMHFGbzRGdDZfVW9fME95bTdDYjVrX21KNHhsd1pFYUpPQjV2Q01hLTNnZEVkSTJCX3REVFdONGV6bkJ1TjI4",
     "https://www.thesun.co.uk/sport/40871116/jean-philippe-mateta-red-tottenham-horror-challenge",
     "https://www.thesun.co.uk/sport/40871382/jude-bellingham-jobe-bayern-dortmund-carney-chukwuemeka",
     "https://www.bbc.co.uk/sport/football/videos/c9203ymmn1m3o",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41213541/europa-league-violence-attempted-murder-probe",
     "https://www.dailymail.com/sport/football/article-16332689/Premier-League-Referees-Manchester-City.html",
     "https://www.thesun.co.uk/sport/41215222/premier-league-supercomputer-man-utd-relegated-arsenal-win-title",
-    "https://www.skysports.com/football/news/12040/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone"
+    "https://www.skysports.com/football/news/12040/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone",
+    "https://www.thesun.co.uk/sport/41222155/man-utd-overhaul-staff-jason-wilcox-exit"
   ],
   "s_overflow": {},
   "schema_version": 4
