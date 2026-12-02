@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 21,
+        "calls": 22,
         "errors": 0,
-        "requests": 21
+        "requests": 22
       }
     },
-    "calls": 21,
+    "calls": 22,
     "date": "2026-12-02",
     "errors": 0,
-    "input_tokens": 126313,
-    "output_tokens": 13922,
-    "requests": 21
+    "input_tokens": 132649,
+    "output_tokens": 14530,
+    "requests": 22
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -52,6 +52,41 @@
       "telegram_message_id": 189,
       "title": "奥斯梅恩愿听取曼联报价，转会传闻再起",
       "updated_at": "2026-11-21T00:00:57.607542+00:00"
+    },
+    "02a91ae87f0b": {
+      "article_title": "Northampton sack boss Hogg after poor start",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "c0614b61e42e4e56",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 307
+        }
+      ],
+      "created_at": "2026-12-02T12:00:58.270502+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "d9a1c509ac34997c",
+      "event_id": "02a91ae87f0b",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-02T12:00:58.270502+00:00",
+          "origin": "created",
+          "title": "Northampton sack boss Hogg after poor start",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 307,
+      "title": "北安普顿解雇主帅克里斯·霍格",
+      "updated_at": "2026-12-02T12:00:58.881038+00:00"
     },
     "0405dda1c690": {
       "article_title": "Chelsea star Pedro Neto restrained by Craig Bellamy as he clashes with Wales bench after being sent off for Portugal",
@@ -3377,41 +3412,6 @@
       "telegram_message_id": 145,
       "title": "英格兰球迷嘲讽库库雷利亚，凯恩点球助三狮领先西班牙",
       "updated_at": "2026-11-15T21:00:51.591146+00:00"
-    },
-    "77823818a9b0": {
-      "article_title": "Erling Haaland’s dad breaks silence on Man City guilty verdict and speaks out over son’s future amid relegation threat",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "6b224e2318dc51b2",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 56
-        }
-      ],
-      "created_at": "2026-10-31T21:48:29.017773+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "9e1ef5eff92b2601",
-      "event_id": "77823818a9b0",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T21:48:29.017773+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Erling Haaland’s dad breaks silence on Man City guilty verdict and speaks out over son’s future amid relegation threat",
-          "url": "https://www.thesun.co.uk/sport/40871591/haaland-dad-silence-man-city-verdict-erling-future"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40871591/haaland-dad-silence-man-city-verdict-erling-future",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 56,
-      "title": "哈兰德父亲首度回应曼城财务违规判决与儿子未来",
-      "updated_at": "2026-10-31T21:48:29.792545+00:00"
     },
     "78e97bfc9ce8": {
       "article_title": "Man Utd will have to pay MILLIONS to land Mauricio Pochettino as USA manager’s buyout clause is revealed",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-02",
-  "last_scan_at": "2026-12-02T11:00:52.237382+00:00",
+  "last_scan_at": "2026-12-02T12:00:51.919096+00:00",
   "last_summary_sent_at": "2026-12-01T22:01:23.462831+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,136 @@
     "updated_at": "2026-12-01T22:01:23.449041+00:00"
   },
   "news_pool": [
+    {
+      "desc": "NORTHAMPTON TOWN have axed manager Chris Hogg after a dreadful start left them plunging towards the League Two relegatio",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T12:00:51.921642+00:00",
+      "link": "https://www.thesun.co.uk/sport/41237489/northampton-sack-manager-chris-hogg-league-two-efl/",
+      "published": "2026-12-02T11:51:02+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Northampton sack manager Chris Hogg, 41, with club at risk of losing EFL status after 106 years"
+    },
+    {
+      "desc": "Northampton Town sack manager Chris Hogg after a poor start to the season leaves the Cobblers near the League Two relega",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-02T12:00:51.921671+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T11:44:19+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Northampton sack boss Hogg after poor start"
+    },
+    {
+      "desc": "Police are investigating the allegation during Grimsby Town's match against Colchester City.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-02T12:00:51.921692+00:00",
+      "link": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T11:38:08+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Boy, 10, removed from stadium over alleged racial abuse"
+    },
+    {
+      "desc": "Fabrizio Romano names Mitchell as serious candidate to replace Wilcox at Man United GistReel",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T12:00:51.921713+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmQzYUREMm5fZ21wZXRrRENNX1JKZmZKbWZQSkdIZnBZYTZ6N3NNRUVFWkFwYTdnR1FQRVE2a3pEaHpjUDFsd2hSYnluNEhWQlFOejN2eFBDVkNzODE3ZENETTk2NEFZbE1BY0tod2lwOS10cUJrUWpxLWhfZVFvNGdvbDQ0ejlKX3RlYXp5TmRrdkluZ29PQUg4SmlCZVNXamo3eTdCYmdVNzNOcnc?oc=5",
+      "published": "2026-12-02T11:35:18+00:00",
+      "publisher": "https://www.gistreel.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano names Mitchell as serious candidate to replace Wilcox at Man United - GistReel"
+    },
+    {
+      "desc": "The Key Match Incidents (KMI) Panel has unanimously supported the on-field decision to send Leny Yoro off in Manchester ",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-02T12:00:51.921730+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13619108/leny-yoro-red-card-key-match-incidents-panel-supports-referee-sam-barrotts-decision-to-send-yoro-off-at-liverpool-despite-fa-overturning-red-card",
+      "published": "2026-12-02T11:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "KMI panel supports Yoro red card on-field decision despite FA overturning ban"
+    },
+    {
+      "desc": "‘What I can tell you…’ – Romano shares what Van Dijk has reportedly been saying about his future The Empire of The Kop",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T12:00:51.921752+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZXJlbDkzelVDeXRiMGNRdHZRR1JfUWRycnpLb1dOYmFHWHlFRlZISFJ1dldXVUZDWVFEYU1Ec1hQU1pPT2dseEUxdmdjNE1HdzBzQ25PUzJLZDkyaHctSzFPblFUaUpNWHVLOUtHaVc1emV6dGRMbzNSNjNNTERocjZGaFh0Z2hzUDNLRzU4M3hKc1JiZnlUYTRzdXdpazBudG50bVZn0gGrAUFVX3lxTE9jTDMwbUxDbEtDNzdDVXJOR3lTUFBxVVlJWDl2MFdBRDFuWWxTOXVTTWFmU25KOGZoeVIxX0tOQms0TjRCQVRpaHJJamt6TmdoSm0zYUFiWUVNX0NKaDFSTURPdTBhREFjTWh2VDRwR2g3SG1TWXRUakxoUlZXNENYN25DLU1LWkhJSlBTendOeGoxWHljb0JJR2tyMWtEOWJSOTJzUTNYUFlaSQ?oc=5",
+      "published": "2026-12-02T11:29:09+00:00",
+      "publisher": "https://www.empireofthekop.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "‘What I can tell you…’ – Romano shares what Van Dijk has reportedly been saying about his future - The Empire of The Kop"
+    },
+    {
+      "desc": "Leny Yoro red card vs. Liverpool ruled correct – despite successful appeal This Is Anfield",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T12:00:51.921771+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNDFqSDM4c3g2Q1h3U3ptR0F1UXJLbGE2NV9UdUp3dkNtQ093cURyQWtObmwzbHpweS14U1lTd05ralQwRGlxLWUzbE5CVDZnLWY0OW5feGx5b2FRUk5FZGs5WWU5aklZNHRyYkRLQ3poMldYdnd5VkVaN1g2ZHJ5T1ViNmNuaFlFZzhBdGZ6UlF4Nk1QeW5LWE1n?oc=5",
+      "published": "2026-12-02T11:28:30+00:00",
+      "publisher": "https://www.thisisanfield.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Leny Yoro red card vs. Liverpool ruled correct – despite successful appeal - This Is Anfield"
+    },
+    {
+      "desc": "THE knee slide is arguably the most iconic celebration in football history. For decades, millions of players across the ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T12:00:51.921788+00:00",
+      "link": "https://www.thesun.co.uk/sport/41236012/efl-news-charlie-vernam-celebration-grimsby-colchester/",
+      "published": "2026-12-02T11:27:36+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Match-winning Grimsby star brutally trolled after he ‘breaks his nose’ with horrific celebration"
+    },
+    {
+      "desc": "Steven Gerrard's Cousin Issues Powerful Statement 7 Years After Forcing Liverpool Exit GiveMeSport",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T12:00:51.921805+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGNITDdiT1NhbTNOd0RFOHhVbnQ4NGRlSVZkeDVaeENYZlliaGFBU2Q5d1ZheHBiTFBDSnVHSFNzMkdBYVlvRHl4NllVOXplMjQ1TlpnYWtueUhTbHBtMHVpb1lfc1pmc2dXZU00Y280V0w5LUFSU3VRZ1VTZ2x2WVd4eW9pdG9RZjZ2OFVJOWpPdw?oc=5",
+      "published": "2026-12-02T11:22:46+00:00",
+      "publisher": "https://www.givemesport.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Steven Gerrard's Cousin Issues Powerful Statement 7 Years After Forcing Liverpool Exit - GiveMeSport"
+    },
+    {
+      "desc": "Premier League farce reignited with independent panel verdict on Yoro red card talkSPORT",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T12:00:51.921823+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWkxrZjk2aU5yUzUyRkFpOUVGTlE1LU5HcWdTVWNCbnFLSFZyTTg3akc0MXY3bWExcUx5MzJsSGxmSTVPU0RUV2ZOWHpvdUhkUnlGM01RQVdXRm9GT0NrQW4xNUQxZFpXcG9wcUpLSUhhajdZa0J3SkUyNFNmOFBsdllWc3BwQzVvSWdBdVE5VFI?oc=5",
+      "published": "2026-12-02T11:20:53+00:00",
+      "publisher": "https://talksport.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Premier League farce reignited with independent panel verdict on Yoro red card - talkSPORT"
+    },
+    {
+      "desc": "Inside Training | Building up to Brentford Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T12:00:51.921838+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTFdtUUhFRDNsWC1rRjNOZUdPbXlMcTZXaUdZSFdLbEh3VFB5VV9fYi1xdlc3M1lyb1BheE5oYmlVZmFsTGVBRGpPZzVSajUyMEd1ZVhVT1B3b2JTNEgtQW9zelhnODVSTUpLMExoV2xOWmpLYmJjZGt1ZkRheVIyZDJ2YWtNZ09IZnNV?oc=5",
+      "published": "2026-12-02T11:12:41+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Inside Training | Building up to Brentford - Arsenal.com"
+    },
+    {
+      "desc": "LENY YORO'S controversial red card WAS correct - according to the Prem’s panel of experts. Manchester United successfull",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T12:00:51.921857+00:00",
+      "link": "https://www.thesun.co.uk/sport/41236038/panel-rules-leny-yoro-red-card-correct-liverpool/",
+      "published": "2026-12-02T11:07:43+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Premier League panel rules Man Utd star Leny Yoro’s red card at Liverpool was CORRECT in huge rebuke to FA ban decision"
+    },
+    {
+      "desc": "EX-WALES boss Chris Coleman has returned to international football management as he took over Lithuania. Coleman, 56, ro",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T12:00:51.921875+00:00",
+      "link": "https://www.thesun.co.uk/sport/41235899/chris-coleman-lithuania-wales-fulham-sunderland-euro-2028/",
+      "published": "2026-12-02T11:06:17+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Iconic Premier League boss, 56, lands shock job as manager of 146th-ranked Lithuania after ten months unemployed"
+    },
     {
       "desc": "Man Utd choose FIVE top targets to replace Wilcox as Ornstein reveals damning appointment timeline Football365",
       "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7192,6 +7322,16 @@
       "title": "Neymar confirms he deliberately got suspended so he could go to sister’s birthday party – but claims manager TOLD him to"
     },
     {
+      "desc": "Emery assesses midweek match-up Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T12:00:51.922064+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaURZWjJhZVpIY0ZqSnZUOUxuX3hiT2hBNDR4OWZGRE1ZVkIxbjRsVVVQWExGcmV3alJFZHdfSG1fSlV1RFk2eE1CQ3o3SmhpWm1feHAtZ3pMdlRwcElkbGZoRVB5NXdISnJZdHl3Y01URjA1Njd1VzlXR0luODVfWERWUQ?oc=5",
+      "published": "2026-12-02T09:56:08+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Emery assesses midweek match-up - Premier League"
+    },
+    {
       "desc": "Manchester United are currently drawing up a shortlist for their new director of football.",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-02T11:00:52.240179+00:00",
@@ -7210,6 +7350,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Ex-Arsenal & Chelsea ace Jorginho ‘FAILS drugs test and faces FOUR-YEAR ban after testing positive for banned substance’"
+    },
+    {
+      "desc": "Liverpool: Fabrizio Romano reveals Virgil van Dijk private verdict on joining Barcelona - 'I can guarantee' Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T12:00:51.922109+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzl0SGhxc1RGVWlZUENWWFgxbG80ZUVYbnhOamNiUWRScnNSQ0xpLUhKVE81LXVBUEYyNVBqV3QwcWhKYlBtU3BKQUpyQzcxM0J0YVE0TE1tQU5xVktGOTRsa3pYQkxnY0ZBa2ZtcXdxdEV2MmU3NXdNU0FVbW1fRkVIb1lHRmVvYWZobkg3Q2I3dVc5b0VVb2xsTmU4S1lrQ3c?oc=5",
+      "published": "2026-12-02T09:40:43+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Liverpool: Fabrizio Romano reveals Virgil van Dijk private verdict on joining Barcelona - 'I can guarantee' - Football365"
     },
     {
       "desc": "Declan Rice New Arsenal Contract: ESPN Says Verbal Deal, Three More to Follow The False 9",
@@ -7370,6 +7520,16 @@
       "publisher": "https://store.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Buy Manchester United Hated Adored Never Ignored Rugby Polo Shirt Black - Manchester United Store"
+    },
+    {
+      "desc": "Buy Manchester United Hated, Adored, Never Ignored Quarter Zip Sweatshirt Black Manchester United Store",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T12:00:51.922313+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU2NqQnpNTlNmOWtkQlF4Q3dMM0p2ODdjTmVHOFFiMVlrbkJMUXhSLUI4OHVFb2U0WXJ1NTVsV3U1ZnNrVk4tOUVuMlByLU95TGRJY3kwV2hzdjhoMk5LTGhoNG5lNzZOMWhDbzNaU2o1cC0zVXV0YzY0S1hJTVZOWnZXU0FLS1pDS2dfbUhxMTNjc3UzTDNMV0x5QU1rTWZQekJ3LWY4UDJWeTdBdkhUQmJiTQ?oc=5",
+      "published": "2026-12-02T08:27:12+00:00",
+      "publisher": "https://store.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Buy Manchester United Hated, Adored, Never Ignored Quarter Zip Sweatshirt Black - Manchester United Store"
     },
     {
       "desc": "Man Utd: Sir Jim Ratcliffe reaches decision on sacking Omar Berrada as CEO Football365",
@@ -7600,6 +7760,16 @@
       "publisher": "https://www.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Chelsea Women U21 v Arsenal Women U21 | Match | Official Site - Chelsea Football Club"
+    },
+    {
+      "desc": "Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T12:00:51.922503+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43RGFYMnIxYVNsN0FtWHY5VHRoNUFXLXJaMFVzVzdZQTh6NlZwZlFNNXY2R1o0cGlJQkp6bWxwODZpWWlZdkg4d1oyV3Azc1RXbUtmVg?oc=5",
+      "published": "2026-12-02T05:19:25+00:00",
+      "publisher": "https://tickets.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "- Manchester United"
     },
     {
       "desc": "Chelsea Women U21 v Aston Villa Women U21 | Match | Official Site Chelsea Football Club",
@@ -8370,180 +8540,9 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Brendan Rodgers accused of secret Saudi talks while Celtic boss in brutal takedown from club owner's son: Former manager 'deliberately' crea"
-    },
-    {
-      "desc": "Samuel Martinez scores knockout winner for Colombia at U17 World Cup Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T20:01:04.874572+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGhGdmxkbUpCbktKajFBSTlkYThsRGY2RF9UaUhiWlQ1eFF6ZGZrMDB2UmtDYzZPRDRDblVCN01HM29FZVFYT0xEYXdfdEg2UElBUEUtZHpndV8yVUFhU3J3ZEFFNjdXbjVFckNsU1JaZDdVSExZZmVqSGtuangzMDU1V3l0VjZUeDBDdURSUVBJODd2Um1BaXZaUDZKVWNPWkZR?oc=5",
-      "published": "2026-12-01T18:12:05+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Samuel Martinez scores knockout winner for Colombia at U17 World Cup - Liverpool FC"
-    },
-    {
-      "desc": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-01T19:00:53.877454+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T18:08:58+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Former Man Utd coach Binnion named Blackpool boss"
-    },
-    {
-      "desc": "News of Wilcox's demise led many inside football to ask why Berrada, who always seemed glued to Wilcox and signed off on",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-01T23:00:49.075846+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16335249/Manchester-United-Berrada-Wilcox-Chuckle-Brothers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-01T18:08:16+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Man United are down one Chuckle Brother - now football insiders tell me they're surprised it's not both. How on earth did indecisive Omar Be"
-    },
-    {
-      "desc": "Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T00:00:53.146189+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEbEhNSWFFZDM4MTg2OTRFTEV0MHNBdVB4R0VDVVFYclJvRlVHU1NuT21vR3pxYzJxWGduOURudVZkZVdDdlZKR29LcEtKbWtFcVBQekxkd29CVERuMVJwcktBM1dXVzY5OUpxT1BidlNhcE92bVpTVENn?oc=5",
-      "published": "2026-12-01T18:07:55+00:00",
-      "publisher": "https://theshed.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "- Chelsea Football Club"
-    },
-    {
-      "desc": "Copilot logo - Premier League Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T00:00:53.146200+00:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlcnVlXzVkZk96em0yanNsX0podGw4Y1A1UjVBUk1yckk5T0J3OFhIZlJjMFRvbE01RmtmOXhzT1Q5enJYZG9pRlptaVEzalFOZzVvZ0V6ekRRWlp6YUZRNmx4SUN0SnFCX0tOTGVvdw?oc=5",
-      "published": "2026-12-01T18:04:32+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Copilot logo - Premier League - Premier League"
-    },
-    {
-      "desc": "Saka Injury Update: Still Weeks From Team Training, United Too Soon (1 December) thefalse9.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T18:01:00.867284+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOanM2b01iSnRpcHp0TXc4TktCT2RXTWtxdzJJOS1OSWFqSFhFZGtORnViM0pQTG5fOFc0Vnp4ZkpqbDBITElpVXgxX2dac01QcjFhZmRfMHdIMTRXOV9zWnN4SmFCalVOekZhQnd0OS1rQmppY0VKMUpGLW4wQjdwNXUzbXd3N2N5eDFndEZheEVkU1JZeVNiYVcxVGQ?oc=5",
-      "published": "2026-12-01T17:50:54+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "Saka Injury Update: Still Weeks From Team Training, United Too Soon (1 December) - thefalse9.com"
-    },
-    {
-      "desc": "MATTHIAS JAISSLE hopes to order up a celebratory treble — if Harvey Barnes can go one better than his old man and bag a ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-01T18:01:00.867307+00:00",
-      "link": "https://www.thesun.co.uk/sport/41222891/harvey-barnes-dad-man-utd-newcastle/",
-      "published": "2026-12-01T17:49:52+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Newcastle boss Matthias Jaissle hopes Harvey Barnes can go one better than his dad with Manchester United hat-trick"
-    },
-    {
-      "desc": "SATURDAY night samba with a cigar in one hand and a drum in the other is how Pep Guardiola is spending his time-off. The",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-01T18:01:00.867326+00:00",
-      "link": "https://www.thesun.co.uk/sport/41223172/pep-guardiola-man-city-samba-tommy-fleetwood-golf-jobs/",
-      "published": "2026-12-01T17:44:01+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Inside Pep Guardiola’s millionaire gap year from samba dancing & cigar to golfing with Tommy Fleetwood & Paris partying"
-    },
-    {
-      "desc": "Training gallery: Palace preparations complete Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T21:01:02.489040+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRnhaNEZfLXlqS1c3bkg3UWh3NHlOQ0pVSjltcUJwdWlZd3l5LXRhUGdqRmluZzltLXpLREgwQ25VQzJJUy05YkpaN0RYNkZxR3M5RkNCZUR4SXBkbnhvZjZIVlhpMS15MGhmclBubFA2XzNtV21nZG52WXREQXJ5QUIwLTlJVHZRVURVZDl3Sjk?oc=5",
-      "published": "2026-12-01T17:30:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Training gallery: Palace preparations complete - Chelsea Football Club"
-    },
-    {
-      "desc": "Jose Mourinho says Jude Bellingham \"would never lie\" to him as Real Madrid hope to have his red card against Alaves over",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-01T18:01:00.867347+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw7v2men5pnyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T17:21:50+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "'Bellingham would never lie' - Mourinho defends red card"
-    },
-    {
-      "desc": "FA officially confirm Manchester United star withdraws from England squad with injury Yardbarker",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T19:00:53.877572+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaXVRQW5XcGREUDYwMGZ5alR4bURBeEc2SE9LUzhKUng0TW9nc0s5cXJaUjV1UFluTzY1SkZPUW9FM3Itay1sVjA5eTN3Y3NWNzlqVjM3N1ZBbEt2Wl9PemFKOHEzc3F0VmNfWGNUTi04elBuaS0wakVPODFNWmNUeVBpNWNRaVJYX0NiS29OaE9aUWRLdjJKdUFrY0pLZGhaX1V5bHl5bmE2cGFCTWJJT2h5eGFCcE90QkdtUHo3cXRFMTB6V2M4aDFRcERiSHJCZWNHTHFKeGF5azNkN3dz?oc=5",
-      "published": "2026-12-01T17:21:06+00:00",
-      "publisher": "https://www.yardbarker.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "FA officially confirm Manchester United star withdraws from England squad with injury - Yardbarker"
-    },
-    {
-      "desc": "Chelsea manager Xabi Alonso says their fans are \"entitled to those reactions\" after booing Wesley Fofana during Friday's",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-01T18:01:00.867367+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6gm3ny71ydxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T17:19:10+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Chelsea fans 'entitled' to boo Fofana, says boss Alonso"
-    },
-    {
-      "desc": "Ezri Konsa has welcomed the healthy competition William Saliba will bring as he returns from injury - and says Mikel Art",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-01T18:01:00.867382+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13618826/ezri-konsa-arsenal-defender-discusses-competition-with-the-returning-william-saliba-and-importance-of-mikel-arteta",
-      "published": "2026-12-01T17:11:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Konsa relishing Saliba competition as Arteta faces 'headache'"
-    },
-    {
-      "desc": "Scottish Premiership news, transfers, rumours, gossip and more Sky Sports",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T18:01:00.867401+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHlJWEtxaXQtTGxoM0w4SE1XSUZ6ZTFqbzlsalJxUXZyRVJIbmpUajYxWlhDWWNjUTBzSXZ2dkoteUowbWNzdFZXUGtUZmNuMmxFZXBPckpTWFpMVHlENXpualpqblN5TnZSVmNpRUl3X0ktUGk1VjVsWWhyS1NweTFKRFYyMmtieXFqVzRIdERsYlBzbXdEa0YtenYzWTRkWXdueW5zVVhtd3VUTHYxOUg2NA?oc=5",
-      "published": "2026-12-01T17:07:49+00:00",
-      "publisher": "https://www.skysports.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Scottish Premiership news, transfers, rumours, gossip and more - Sky Sports"
-    },
-    {
-      "desc": "13 contenders for Liverpool's Goal of the Month in November - cast your vote Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T19:00:53.877641+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLU5UdGR5RUI0SG9IRFUzY28ybENCYVE0aU1kZEVIRnA5aVVINjNoU3d3czhxU3dtQm82OVVfZ25Jakw1ejRLUTZwS21JWnZpN0gyekpvT1liakNtWlVheWZ2MjdqaTZpRmdKNnJnTXUzLW1IOVp4N0lJa1VPbHdqRndhRFpxbnlQdjdPY1o3Y0NFU0wydDVEcjlvREFlMDQ?oc=5",
-      "published": "2026-12-01T17:05:12+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "13 contenders for Liverpool's Goal of the Month in November - cast your vote - Liverpool FC"
-    },
-    {
-      "desc": "REINILDO MANDAVA would happily take a fluke off Virgil van Dijk’s backside if it sparks a dream week for depleted Sunder",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-01T18:01:00.867418+00:00",
-      "link": "https://www.thesun.co.uk/sport/41204446/reinildo-mandava-sunderland-drought-liverpool/",
-      "published": "2026-12-01T17:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Reinildo Mandava would take an own goal off Virgil van Dijk’s backside to end Sunderland’s goal drought at Liverpool"
-    },
-    {
-      "desc": "City's Academy: The month ahead Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T19:00:53.877688+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT21FbU0zVmhtOW9sMTcybzlGM2dDbkZBeW5hNlpLVHNXMWxiS0RTRjRDV0tHdHlDbGxoTFlhN3VFQUl0ak02OVhybF8tTUZkLU9aQTk3RHl0MGFBUV9DZHRNZlF5cmtNMkRfRjZGN1VLQmlLNlE0RUJ4UjN6djY2dzd0LS0?oc=5",
-      "published": "2026-12-01T17:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "City's Academy: The month ahead - Manchester City FC"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40871591/haaland-dad-silence-man-city-verdict-erling-future",
     "https://www.thesun.co.uk/sport/40872763/man-utd-fans-abuse-jim-ratcliffe-wilcox-chelsea",
     "https://www.thesun.co.uk/sport/40872725/zion-suzuki-aston-villa-draw-by-fulham-result",
     "https://www.dailymail.com/sport/football/article-16255259/Bruno-Fernandes-TEARS-Man-United.html",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41221467/jason-wilcox-blames-jim-ratcliffe-man-utd-exit",
     "https://www.dailymail.com/sport/football/article-16335691/Man-United-chief-Jason-Wilcox-position-threat-scrutiny-rises-director-football.html",
     "https://www.thesun.co.uk/sport/41210695/brentford-arsenal-predictions",
-    "https://www.thesun.co.uk/sport/41234391/arsenal-max-dowman-loan-transfer-news-west-ham"
+    "https://www.thesun.co.uk/sport/41234391/arsenal-max-dowman-loan-transfer-news-west-ham",
+    "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo"
   ],
   "s_overflow": {},
   "schema_version": 4
