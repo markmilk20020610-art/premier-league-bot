@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 16,
+        "calls": 17,
         "errors": 0,
-        "requests": 16
+        "requests": 17
       }
     },
-    "calls": 16,
+    "calls": 17,
     "date": "2026-12-02",
     "errors": 0,
-    "input_tokens": 99059,
-    "output_tokens": 10578,
-    "requests": 16
+    "input_tokens": 104076,
+    "output_tokens": 11203,
+    "requests": 17
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2398,41 +2398,6 @@
       "title": "太阳报称波切蒂诺将取消曼联球员赛后休息日",
       "updated_at": "2026-11-14T14:00:55.695385+00:00"
     },
-    "5261a8f93a76": {
-      "article_title": "Tottenham mood 'totally different' - De Zerbi",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "a0b2a453374db3c9",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 54
-        }
-      ],
-      "created_at": "2026-10-31T20:17:30.979671+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "58fe355d6d735521",
-      "event_id": "5261a8f93a76",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T20:17:30.979671+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Tottenham mood 'totally different' - De Zerbi",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c9203ymmn1m3o"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.bbc.co.uk/sport/football/videos/c9203ymmn1m3o",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 54,
-      "title": "热刺2-0十人水晶宫取三连胜，德泽尔比称球队氛围焕然一新",
-      "updated_at": "2026-10-31T20:17:31.486801+00:00"
-    },
     "52e63f7c00c5": {
       "article_title": "Chelsea lose appeal against £150,000 FA fine for anti-Catholic and anti-Irish chanting - LiveScore",
       "attempts": 1,
@@ -4707,6 +4672,41 @@
       "telegram_message_id": 91,
       "title": "桑德兰争议点球1-0绝杀切尔西，蓝军国际比赛日前遭遇连败",
       "updated_at": "2026-11-08T16:05:41.022508+00:00"
+    },
+    "abe3f8153989": {
+      "article_title": "Brentford vs Arsenal | Premier League predictions, preview and free bets for midweek clash",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "ed300597b70a24bd",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 305
+        }
+      ],
+      "created_at": "2026-12-02T07:16:11.198638+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "64eee9be931eb520",
+      "event_id": "abe3f8153989",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-02T07:16:11.198638+00:00",
+          "origin": "created",
+          "title": "Brentford vs Arsenal | Premier League predictions, preview and free bets for midweek clash",
+          "url": "https://www.thesun.co.uk/sport/41210695/brentford-arsenal-predictions"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41210695/brentford-arsenal-predictions",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 305,
+      "title": "英超周中焦点战前瞻：布伦特福德主场迎战阿森纳",
+      "updated_at": "2026-12-02T07:16:11.812437+00:00"
     },
     "abf08f3fa4cb": {
       "article_title": "Man City 2 Napoli 2: Champions League clash ends in huge controversy as City stars rage at ref for ‘ending game early’",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-02",
-  "last_scan_at": "2026-12-02T07:00:51.431062+00:00",
+  "last_scan_at": "2026-12-02T07:16:05.242409+00:00",
   "last_summary_sent_at": "2026-12-01T22:01:23.462831+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7050,6 +7050,46 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Liverpool vs Sunderland | Premier League predictions, preview and free bets"
+    },
+    {
+      "desc": "ARSENAL are looking to build on their fortunate point last time out when heading to Brentford in the Premier League on W",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T07:16:05.244534+00:00",
+      "link": "https://www.thesun.co.uk/sport/41210695/brentford-arsenal-predictions/",
+      "published": "2026-12-02T07:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Brentford vs Arsenal | Premier League predictions, preview and free bets for midweek clash"
+    },
+    {
+      "desc": "MANCHESTER CITY are rightly still reeling from Sunday's officiating horror show but welcome a Leeds United side who coul",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T07:16:05.244556+00:00",
+      "link": "https://www.thesun.co.uk/sport/41208686/man-city-vs-leeds-predictions/",
+      "published": "2026-12-02T07:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man City vs Leeds | Premier League predictions, preview and free bets for midweek clash"
+    },
+    {
+      "desc": "TWO of the Premier League's most out-of-form sides meet on Tuesday when Chelsea host Crystal Palace. SunSport’s betting ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T07:16:05.244572+00:00",
+      "link": "https://www.thesun.co.uk/sport/41206300/chelsea-crystal-palace-predictions-bets/",
+      "published": "2026-12-02T07:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Chelsea vs Crystal Palace | Premier League predictions, preview and free bets"
+    },
+    {
+      "desc": "All 12 Scottish Premiership sides are involved in Wednesday evening games, but what are the key issues at the top and bo",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-02T07:16:05.244602+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr86876121z2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T06:57:05+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Title race, Tynecastle teaser & tight margins - Premiership key issues"
     },
     {
       "desc": "Striker Emmanuel Emegha's impact has been the one real positive for Chelsea of late - so what's behind this success stor",
@@ -7220,6 +7260,16 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "GLASNER: CONSISTENCY WILL LEAD TO CONSISTENT RESULTS - Premier League"
+    },
+    {
+      "desc": "Event Operations Manager Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T07:16:05.244861+00:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4Y2hVVUh0U0ZJTzVMM2lpNkIwMlBMbGVWU0FpVGc5MjhkQU1XQ1RUOEdwQWVoQ2tIdGFILU5KWHZvVlFiUEc2Zi1MRzRRQ3VvOWFlN1MyTDVqa2VBSGhfQURwT3FsS2tvRm93R1VmbnZuMTQ?oc=5",
+      "published": "2026-12-02T01:18:10+00:00",
+      "publisher": "https://careers.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Event Operations Manager - Arsenal.com"
     },
     {
       "desc": "My Account | Tickets - Man City Manchester City FC",
@@ -8490,60 +8540,9 @@
       "publisher": "https://www.the42.ie",
       "source": "https://www.thefa.com/rss",
       "title": "Jason Wilcox leaves Manchester United director of football role - The 42"
-    },
-    {
-      "desc": "Stalybridge Celtic issue pyrotechnics warning Not Really Here Group",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T14:01:05.183238+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUlA2a3RRbWJyX0J4Y2RZaW4zaGcyeUFjOTZrNlZ6RlNHNjBVNUx4M1lLZFJIYllKSExPLXcyOXgzWG1FSUVrTkJFVHZWcUFvLTNRa0tSUERWT3Z0SUJZbHdUVndTQkRIQ1FTU1lRYUhtT3IwWWRHcWg4a3BNeEJhVnJhRmxQaUxlNE9rX3JWSS1BeDNidUYw?oc=5",
-      "published": "2026-12-01T13:50:15+00:00",
-      "publisher": "https://www.notreallyheremedia.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Stalybridge Celtic issue pyrotechnics warning - Not Really Here Group"
-    },
-    {
-      "desc": "FOOTBALL lovers can enjoy the spine-tingling atmosphere of Champions League matches with unbeatable ticket and hospitali",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-01T14:01:05.183267+00:00",
-      "link": "https://www.thesun.co.uk/sport/40258344/real-madrid-liverpool-man-city-champions-league-match-breaks/",
-      "published": "2026-12-01T13:44:27+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "UEFA Champions League tickets and official packages from just £100pp to see top clubs in action"
-    },
-    {
-      "desc": "FOOTBALL fans can book an unbeatable break to see Harry Kane in one of the greatest sporting cities in Europe. Fans can ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-01T14:01:05.183294+00:00",
-      "link": "https://www.thesun.co.uk/sport/40198113/harry-kane-bayern-munich-tickets-hotel-deals/",
-      "published": "2026-12-01T13:41:20+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "See Harry Kane with official Bayern Munich match tickets and hotel packages to Allianz Arena from just £169pp"
-    },
-    {
-      "desc": "Internationals: Ciccardini scores four as Young Lionesses make perfect start | News | Official Site Chelsea Football Clu",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T18:01:00.867833+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWluV0RvdkY2SnlLRHpQLTFTLW84czctS3lKNXZQN0RCa0JpM2U2MXpfMXVZaElUT2JmTzR3OXJ6YmY3ZlRXOUZqdTVSMmNuanZ2NTR5XzJRX0F0cEtaejlpbVpKQTlnNDhpdURuVzRFRTRnbGxiWlZyUHM4eDJKeVhpaGFCRmdzVVBxMWFtcXVkSE05STVkMGdPeVJBMWdMd0NucXlYSVFfVFNTNl95X05zbW9Cdm5o?oc=5",
-      "published": "2026-12-01T13:40:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Internationals: Ciccardini scores four as Young Lionesses make perfect start | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "LFC adidas Mens 26/27 Tiro Training Jersey Team Maroon Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T21:01:02.489432+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPanJRMFBYejFqZUtiNURQLWlaTE1OYlYtcG1MR3d5ZHpVckNCSXpDWkZ2NVlVSFl4WUtlVmVhNXRCMTB3RkdxMFdHaHRDSExnRVZLeWhYZlM3d01lUTNKWGpyYWx4Nm1hQkhfXzd1SkYyREVVdkJsUnY4N3RvUjUzenhtN1M1QlU2N3ZZLTdKUDVFUQ?oc=5",
-      "published": "2026-12-01T13:34:26+00:00",
-      "publisher": "https://store.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "LFC adidas Mens 26/27 Tiro Training Jersey Team Maroon - Liverpool FC"
     }
   ],
   "processed_urls": [
-    "https://www.bbc.co.uk/sport/football/videos/c9203ymmn1m3o",
     "https://www.skysports.com/football/news/12040/13606410/oliver-glasner-nottingham-forest-head-coach-reveals-anger-desire-to-change-growing-pattern-at-club-amid-poor-start-to-season",
     "https://www.thesun.co.uk/sport/40871591/haaland-dad-silence-man-city-verdict-erling-future",
     "https://www.thesun.co.uk/sport/40872763/man-utd-fans-abuse-jim-ratcliffe-wilcox-chelsea",
@@ -8742,7 +8741,8 @@
     "https://www.skysports.com/football/news/12040/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone",
     "https://www.thesun.co.uk/sport/41222155/man-utd-overhaul-staff-jason-wilcox-exit",
     "https://www.thesun.co.uk/sport/41221467/jason-wilcox-blames-jim-ratcliffe-man-utd-exit",
-    "https://www.dailymail.com/sport/football/article-16335691/Man-United-chief-Jason-Wilcox-position-threat-scrutiny-rises-director-football.html"
+    "https://www.dailymail.com/sport/football/article-16335691/Man-United-chief-Jason-Wilcox-position-threat-scrutiny-rises-director-football.html",
+    "https://www.thesun.co.uk/sport/41210695/brentford-arsenal-predictions"
   ],
   "s_overflow": {},
   "schema_version": 4
