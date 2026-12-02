@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 8,
+        "calls": 9,
         "errors": 0,
-        "requests": 8
+        "requests": 9
       }
     },
-    "calls": 8,
+    "calls": 9,
     "date": "2026-12-03",
     "errors": 0,
-    "input_tokens": 57883,
-    "output_tokens": 5482,
-    "requests": 8
+    "input_tokens": 63309,
+    "output_tokens": 6053,
+    "requests": 9
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2153,6 +2153,41 @@
       "title": "波切蒂诺将签曼联两年半合同？NYT独家爆料",
       "updated_at": "2026-11-12T23:01:01.854084+00:00"
     },
+    "47612ed5d65a": {
+      "article_title": "Man Utd ratings: Dorgu must be dropped but Yoro redeems himself vs Newcastle after recent shockers",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "08ec6f69e9ebf063",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 312
+        }
+      ],
+      "created_at": "2026-12-02T23:01:10.477694+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "064674a00c12f3c7",
+      "event_id": "47612ed5d65a",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-02T23:01:10.477694+00:00",
+          "origin": "created",
+          "title": "Man Utd ratings: Dorgu must be dropped but Yoro redeems himself vs Newcastle after recent shockers",
+          "url": "https://www.thesun.co.uk/sport/41243901/man-utd-ratings-newcastle"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41243901/man-utd-ratings-newcastle",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 312,
+      "title": "曼联11轮不胜，太阳报称波切蒂诺仍无胜绩",
+      "updated_at": "2026-12-02T23:01:11.048976+00:00"
+    },
     "47b59617d6f2": {
       "article_title": "Joint-record six referee errors in last Premier League weekend",
       "attempts": 1,
@@ -4112,41 +4147,6 @@
       "telegram_message_id": 197,
       "title": "热刺17岁小将威廉姆斯-巴内特创队史第三年轻英超进球纪录",
       "updated_at": "2026-11-21T19:00:55.988725+00:00"
-    },
-    "9342c8ee0be4": {
-      "article_title": "Aston Villa 1 Fulham 1: Zion Suzuki makes huge blunder and John McGinn misses penalty as Emery train halted by Arbeola",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "abae6a9ff0e8d1a3",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 58
-        }
-      ],
-      "created_at": "2026-10-31T22:22:28.275313+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "18dded0ff55663df",
-      "event_id": "9342c8ee0be4",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T22:22:28.275313+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Aston Villa 1 Fulham 1: Zion Suzuki makes huge blunder and John McGinn misses penalty as Emery train halted by Arbeola",
-          "url": "https://www.thesun.co.uk/sport/40872725/zion-suzuki-aston-villa-draw-by-fulham-result"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40872725/zion-suzuki-aston-villa-draw-by-fulham-result",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 58,
-      "title": "阿斯顿维拉1-1富勒姆：铃木彩艳乌龙送礼，麦金失点",
-      "updated_at": "2026-10-31T22:22:28.881729+00:00"
     },
     "93e86301d27e": {
       "article_title": "Bruno Fernandes snubs second new contract offer from Man United in early headache for incoming manager Mauricio Pochettino - with star free",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-03",
-  "last_scan_at": "2026-12-02T22:00:59.339724+00:00",
+  "last_scan_at": "2026-12-02T23:01:04.775334+00:00",
   "last_summary_sent_at": "2026-12-02T17:18:49.958629+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,236 @@
   },
   "news_pool": [
     {
+      "desc": "SKY SPORTS regular Gary Neville has slammed new gaffer Mauricio Pochettino for a \"baffling\" decision in Manchester Unite",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T23:01:04.777865+00:00",
+      "link": "https://www.thesun.co.uk/sport/41247701/gary-neville-pochettino-man-utd-bryan-mbeumo-matheus-cunha/",
+      "published": "2026-12-02T22:57:26+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘What have they done?’ – Gary Neville slams ‘baffling’ Pochettino decision for costing Man Utd again vs Newcastle"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-02T23:01:04.777893+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published": "2026-12-02T22:47:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Spurs latest: De Zerbi keen to stay at Tottenham for ‘a long time’"
+    },
+    {
+      "desc": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochetti",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-02T23:01:04.777917+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T22:43:32+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Man Utd woes continue with defeat at Newcastle"
+    },
+    {
+      "desc": "Highlights from the Premier League match between Manchester United and Newcastle.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-02T23:01:04.777934+00:00",
+      "link": "https://www.skysports.com/watch/video/13619377/newcastle-2-1-manchester-united-premier-league-highlights",
+      "published": "2026-12-02T22:41:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Man Utd lose again as Barnes scores twice to seal Newcastle win"
+    },
+    {
+      "desc": "Bradley Barcola’s first Premier League goal proved to be a 95th-minute winner for Liverpool as they edged to a 2-1 victo",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-02T23:01:04.777950+00:00",
+      "link": "https://www.skysports.com/football/liverpool-vs-sunderland/report/559570",
+      "published": "2026-12-02T22:39:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Barcola bags 95th-minute winner for Liverpool to sink Sunderland"
+    },
+    {
+      "desc": "Arsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to ",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-02T23:01:04.777970+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T22:38:37+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Arsenal drop points at Brentford after late Ouattara strike"
+    },
+    {
+      "desc": "BRUNO FERNANDES went missing in another dismal Manchester United performance then took out his frustrations on the offic",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T23:01:04.777989+00:00",
+      "link": "https://www.thesun.co.uk/sport/41247653/bruno-fernandes-man-utd-newcastle-bobby-madley-argument/",
+      "published": "2026-12-02T22:34:36+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Fuming Bruno Fernandes confronts fourth official and has to be dragged away after Man Utd’s 2-1 defeat at Newcastle"
+    },
+    {
+      "desc": "Hull go three unbeaten as they share the spoils with a Nottingham Forest side that are struggling to put together result",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-02T23:01:04.778008+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ck5y1qg4g2qro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T22:31:35+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "McBurnie scores again as Hull come from behind to draw with Forest"
+    },
+    {
+      "desc": "Bradley Barcola scores his first Premier League goal to snatch a dramatic late win for Liverpool which heaps more woe on",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-02T23:01:04.778047+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c6wy0pdq9y4wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T22:31:31+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Barcola's stoppage-time winner sinks spirited Sunderland"
+    },
+    {
+      "desc": "Erling Haaland moves up to second on Manchester City's all-time goalscoring list after helping his side return to winnin",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-02T23:01:04.778067+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmkg59zr303xo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T22:31:27+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Man City end winless run with victory over Leeds"
+    },
+    {
+      "desc": "Chelsea strike twice in stoppage time to secure a dramatic victory just as Crystal Palace stood on their brink of their ",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-02T23:01:04.778086+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cr8948xy92y9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T22:31:21+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion"
+    },
+    {
+      "desc": "Highlights from the Premier League match between Brentford and Arsenal.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-02T23:01:04.778112+00:00",
+      "link": "https://www.skysports.com/watch/video/13619358/brentford-1-1-arsenal-premier-league-highlights",
+      "published": "2026-12-02T22:26:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Ouattara scores late leveller to deny Arsenal win"
+    },
+    {
+      "desc": "Why have Southampton and Middlesbrough been charged by the FA? The St Mary's melee after Azaz's goal Nacionale",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T23:01:04.778133+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVU1WUJad19oRzlUMk5vZ2xMWnczQzlfcF9wN1pxb3pfWXByanNsX0RZejZ3WHVTNi0wWVBvc0pXbE9CT0VwMzdtdEtpY2NYVTVGcUhLbjNFVGZaSGYza0Q3Z1VxV296VkgtWVQycU92dkFpT29qQUhtS0NybDV3Z3EzcktSN3hGejFIeWFVYjkzQndVSzFuVk1KSjBORkstMkFB?oc=5",
+      "published": "2026-12-02T22:23:06+00:00",
+      "publisher": "https://www.nacionale.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Why have Southampton and Middlesbrough been charged by the FA? The St Mary's melee after Azaz's goal - Nacionale"
+    },
+    {
+      "desc": "\"Horror show\" defending from Manchester United cost them in a 2-1 defeat at Newcastle, as their miserable wait for a Pre",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-02T23:01:04.778148+00:00",
+      "link": "https://www.skysports.com/football/newcastle-united-vs-manchester-united/report/559572",
+      "published": "2026-12-02T22:22:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "'Horror show' defending costs Man Utd at Newcastle"
+    },
+    {
+      "desc": "THE CRISIS is deepening by the day at Manchester United. Mauricio Pochettino remains winless with the Red Devils, who ha",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T23:01:04.778165+00:00",
+      "link": "https://www.thesun.co.uk/sport/41243901/man-utd-ratings-newcastle/",
+      "published": "2026-12-02T22:21:06+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd ratings: Dorgu must be dropped but Yoro redeems himself vs Newcastle after recent shockers"
+    },
+    {
+      "desc": "ARSENAL had their winless run extended to four games as they drew with Brentford. The Gunners had looked on course to cl",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T23:01:04.778182+00:00",
+      "link": "https://www.thesun.co.uk/sport/41246280/arsenal-ratings-gyokeres-eze-saliba/",
+      "published": "2026-12-02T22:15:14+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Arsenal ratings: Viktor Gyokeres and Eberechi Eze stake claim for North London Derby start as Saliba rusty on return"
+    },
+    {
+      "desc": "A moment of magic from 17-year-old Brian Madjo ended Aston Villa's seven-match winless run, beating Everton 2-1 in the P",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-02T23:01:04.778196+00:00",
+      "link": "https://www.skysports.com/football/aston-villa-vs-everton/report/559564",
+      "published": "2026-12-02T22:15:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Magical Madjo goal ends Villa's winless run with win over Everton"
+    },
+    {
+      "desc": "Premier League Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T23:01:04.778211+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUll6b05GY1BwTUg2MVZhUEpjUHJ4YThEUmFfNTdESEdDZE1mWndTeDY2VnJFbUNBdTcxVVpfSHR3dzFkS042OGFIR2NkMS1tUVZzUURwYm1zN0ZqeEIzelBHOXNEVF8tQ1gyVTdCLWF0N3ZPWmZCXzFRc0RYbW5iWlBuX0Rkc3NJaGdhRTdUbFNjN2FKNUZnNWhpR1JJQy1iNG5FZ29nZTEwVVk?oc=5",
+      "published": "2026-12-02T22:14:13+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Premier League - Manchester United"
+    },
+    {
+      "desc": "BRIAN Madjo needed just 54 seconds to give Aston Villa victory with his first ever Premier League goal - and drag Unai E",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T23:01:04.778228+00:00",
+      "link": "https://www.thesun.co.uk/sport/41245180/madjo-backheel-wins-aston-villa-everton-comeback/",
+      "published": "2026-12-02T22:13:18+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Aston Villa 2 Everton 1: Madjo scores incredible backheel seconds after coming on to complete comeback win over Toffees"
+    },
+    {
+      "desc": "MIKEL ARTETA will have hated every moment of this. At no stage was the Arsenal manager sitting comfortably. The Arsenal ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T23:01:04.778244+00:00",
+      "link": "https://www.thesun.co.uk/sport/41245594/brentford-1-arsenal-1-report-dango-outtara-goal/",
+      "published": "2026-12-02T22:07:59+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Brentford 1 Arsenal 1: Dango Outtara catches out rusty William Saliba on injury comeback to put dent in lead at top"
+    },
+    {
+      "desc": "HOW HUMILIATING for Manchester United that they were spared a new low by teams they would usually consider rivals. Despi",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T23:01:04.778260+00:00",
+      "link": "https://www.thesun.co.uk/sport/41246695/man-utd-newcastle-harvey-barnes-pochettino/",
+      "published": "2026-12-02T22:07:44+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Newcastle 2 Man Utd 1: Horror defending costs Pochettino yet again as Barnes double raises fears of relegation"
+    },
+    {
+      "desc": "THE B-teams are getting so good that even Thomas Tuchel is becoming an avid watcher - but they were off their A-game her",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T23:01:04.778278+00:00",
+      "link": "https://www.thesun.co.uk/sport/41246918/bournemouth-brighton-streak-ends/",
+      "published": "2026-12-02T22:05:05+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Bournemouth 0 Brighton 0: Cherries’ 11-MATCH winning run comes to an end as Prem’s two surprise packages share points"
+    },
+    {
+      "desc": "Highlights from the Premier League match between Chelsea and Crystal Palace.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-02T23:01:04.778293+00:00",
+      "link": "https://www.skysports.com/watch/video/13619316/chelsea-2-1-crystal-palace-premier-league-highlights",
+      "published": "2026-12-02T21:50:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Colwill and Estevao inspire remarkable Chelsea comeback to beat Palace"
+    },
+    {
       "desc": "Manchester City 2 Leeds 0: Haaland’s home century and Fernandez shows worth as Leeds underwhelm The New York Times",
       "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-02T22:00:59.341838+00:00",
@@ -7062,6 +7292,16 @@
       "title": "Hull keep unbeaten home record intact with Forest draw"
     },
     {
+      "desc": "Match report: Barcola scores 95th-minute winner as Liverpool beat Sunderland at Anfield Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T23:01:04.778311+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVE1Ba0xIdHpadDRuNTdVUHVhWTktd2doUzFZOXdZOU5XVFNMY2lNV0pRTElGQlRBNHk2cnBaRGZoRGVDREdZQUxTdmFfaFFoMWlYdl9HblRoNGpxcDVWX0JrWW9YeTVIZEgxTllNRlFqWEtQbm9BV04ySUJVQnlOY2M1Yjl0cWZnc1o0N2paQjM?oc=5",
+      "published": "2026-12-02T21:41:51+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Match report: Barcola scores 95th-minute winner as Liverpool beat Sunderland at Anfield - Liverpool FC"
+    },
+    {
       "desc": "BRADLEY BARCOLA prodded home his first Premier League goal to give Andoni Iraola’s show boaters the win they didn’t dese",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-02T22:00:59.341877+00:00",
@@ -7070,6 +7310,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Liverpool 2 Sunderland 1: Barcola scores dramatic last-minute winner as he spares Alisson’s blushes after howler"
+    },
+    {
+      "desc": "Highlights from the Premier League match between Manchester City and Leeds.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-02T23:01:04.778339+00:00",
+      "link": "https://www.skysports.com/watch/video/13619303/manchester-city-2-0-leeds-premier-league-highlights",
+      "published": "2026-12-02T21:40:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Haaland hits 100th goal at Etihad as Man City sweep aside Leeds"
     },
     {
       "desc": "Florian Wirtz: 8 goals and assists in his last 7 Premier League games Tu Futbolero",
@@ -7130,6 +7380,16 @@
       "publisher": "https://www.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "Haaland hits triple milestone as City back to winning ways against Leeds - Manchester City FC"
+    },
+    {
+      "desc": "A point apiece at Portman Road Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T23:01:04.778408+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYndiWlpSMXBFTWdnSFk0TTBKeHdWbjh1ZHIzazNkdXlZVU9xRDhsS0JpdDB6c3pVWWNsYWkteUM5OUI4Q0JJYzlqc3FKY3JWY3ludUVNcG5qd0Rxd1RqdE5McUxCUXI3SUduNDU2YXExdWUwYUM3TmhjYnZvckhvaTZn?oc=5",
+      "published": "2026-12-02T21:18:02+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "A point apiece at Portman Road - Premier League"
     },
     {
       "desc": "HULL star Nobel Mendy had a brief moment of panic during the Tigers' clash with Nottingham Forest as he was wrongly show",
@@ -7792,6 +8052,16 @@
       "title": "Southampton and Middlesbrough charged by the FA after bad-tempered Spygate reunion - AOL.co.uk"
     },
     {
+      "desc": "Dan Hogan previews FA Youth Cup clash against Derby County | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T23:01:04.778778+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeUxzWUJXcDgwTEpsNTQ5LTFqNUdxZVBpR3htQzZPSVZVUmI3UU1tcXoyRHVlcTlFR3NBU0JGZm95M1dxWGl5RGI0cUVlT2pOVGRWcnBTRklwT3RYS1lRc09yOHNsYVhZZ1R6ajVaOTNlTWxtYVJJbmpwX05GUWRoNFJXZ3pHbDhNS2FuRWVyODNwRWxCdFc1a2ctZ2RUbm5qMlE?oc=5",
+      "published": "2026-12-02T16:55:28+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Dan Hogan previews FA Youth Cup clash against Derby County | News | Official Site - Chelsea Football Club"
+    },
+    {
       "desc": "TENS of thousands of men - suited and booted - strained their necks as they cheered on their derby favourite at Villa Pa",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-02T17:00:56.295515+00:00",
@@ -8020,6 +8290,16 @@
       "publisher": "https://www.nytimes.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "Manchester United director of football Jason Wilcox leaves club - The Athletic - The New York Times"
+    },
+    {
+      "desc": "Premier League panel backs Leny Yoro red card after FA overturn ban The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T23:01:04.778896+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb2dqVDkwMjdVdTNzZmY0NF9NcXJlMzFJMnVob1FyUndhMjE0NjFBNEpYUGFONkNjU1RJNjN1d202QXhRc2c1QXVvejVpNmZfZlRsU0xsSFQtMkZHOXZJbDN3NDZUUzBXVUxHSGlkWm5kSkhDa3ViUXV1M2U3ZHVRcXl1WktHVjNGZTlORXIzbXp0QzR1LVNjWGhfWnF0THRu?oc=5",
+      "published": "2026-12-02T15:10:09+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Premier League panel backs Leny Yoro red card after FA overturn ban - The New York Times"
     },
     {
       "desc": "Xabi Alonso: Chelsea can turn tough moment into positive reaction | News | Official Site Chelsea Football Club",
@@ -8260,290 +8540,9 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "No identity, no consistency and no clue what they should be doing: How Jason Wilcox's hiring and firing left Man United in a mess on the pit"
-    },
-    {
-      "desc": "Premier League panel backs controversial Leny Yoro red card against Liverpool LiveScore",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T14:00:57.827223+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORkoyMXY0bnZPT01xeDMwSXpQaDJqYUMxMmdzc2I4SVo4OUF0djNMVWpDN0tSSFZuVTVMVDllNWF0M1lzYkd1dzJERWRQdkFTUmtWQmFvNnotaFBXNGVxSmpsZXpoRW1wOGVpdDF5d3JYaVVGS09RY3l6ME1TS01JLUNOTDViVjVKMzNEU2w5cldJM1R6Y0ZtQjRNeVVBZEZMeW5pNkk5ZWgzeUYzRkl1aThrMUIweEg4eEtQTElOeTBoU2s1VDFYNWgtSHNyb2N2Tjhjc3RyRzI5TlVEOGJDaWhva3NQcUE?oc=5",
-      "published": "2026-12-02T13:14:43+00:00",
-      "publisher": "https://www.livescore.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Premier League panel backs controversial Leny Yoro red card against Liverpool - LiveScore"
-    },
-    {
-      "desc": "Sky Sports' Rob Dorsett looks at the potential candidates to replace Jason Wilcox as director of football at Manchester ",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-02T14:00:57.827241+00:00",
-      "link": "https://www.skysports.com/watch/video/13619147/jason-wilcox-who-will-replace-director-of-football-at-man-utd",
-      "published": "2026-12-02T13:14:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Man Utd's biggest decision of the season? The names that could replace Jason Wilcox"
-    },
-    {
-      "desc": "Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T16:01:00.587894+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02Q2ZFLUpXR0ZUNFFYRzg1VGR3bmN1NlVKTUFrVDd1cEFvX3JLNnEwS0E5RmVFSUZzRkk5M1VpNFlwUjJMUmRUTjE0Ny1lRTV3UEw2VlNhOTU?oc=5",
-      "published": "2026-12-02T13:13:44+00:00",
-      "publisher": "https://login.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "- Manchester City FC"
-    },
-    {
-      "desc": "MANCHESTER UNITED'S director of recruitment Christopher Vivell has extended his contract at the club. United sources say",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T14:00:57.827259+00:00",
-      "link": "https://www.thesun.co.uk/sport/41238454/man-utd-wilcox-christopher-vivell-contract/",
-      "published": "2026-12-02T13:11:42+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Christopher Vivell EXTENDS Man Utd contract as transfer chief just a day after Jason Wilcox axed"
-    },
-    {
-      "desc": "Man Utd: Ornstein reveals Vivell new contract details as shake-up sees Joel Glazer emerge in fresh role Football365",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T15:01:00.808228+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXBvcDZqckgxb1JIMS1XZVl4OTVjaWlSTHNtY2FIOFlxZkFZejhrNUFoWEtIMzJfNnNPcTFiT2otSVpKeUZZZFdPaVhldWpWRURoSU1sR3BGMVBGOU9iT3ZTdndIUTNlVDIyTEh0UlZxQmJTWTVlT2FPTENwY1ltMV9hbjdaS2U3TGZFXzF0dGJsUkdUZjg0eTAyckFHdlFWX1M5TUN2WWQ3aEhRNW5YSmZKMC1lUQ?oc=5",
-      "published": "2026-12-02T13:10:25+00:00",
-      "publisher": "https://www.football365.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Man Utd: Ornstein reveals Vivell new contract details as shake-up sees Joel Glazer emerge in fresh role - Football365"
-    },
-    {
-      "desc": "Premier League panel backs Yoro red card despite FA overturning ban GistReel",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T14:00:57.827278+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVVNQd0NnR3FVSl9laHMtUXl4MWM4SGZmSEVYRG5aU2ZFTWtGeEtaT0NNTEZuZ2lZaXBmZzBxX3VVT3F0YmlBMDZmS1JOTFJGZzNkLUtDcHY0U2RlN0pSMHVXaUo2Ymw2NTJJX0stTTNoRDdCUWpKaWRvN3JNSkY0aENTOXFwMGtORjByOERyaHlBNzliVWlhMg?oc=5",
-      "published": "2026-12-02T13:10:21+00:00",
-      "publisher": "https://www.gistreel.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Premier League panel backs Yoro red card despite FA overturning ban - GistReel"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-02T14:00:57.827296+00:00",
-      "link": "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-      "published": "2026-12-02T13:10:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "EFL news: Northampton sack Hogg and begin new manager search"
-    },
-    {
-      "desc": "Spurs vs Fulham | Every word of Roberto De Zerbi's pre-match press conference Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T16:01:00.587963+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaWxiSHZTNERoOXZMOEFDWk1mcE5CX2xpWHZ3VURGSEE2b0dJN0xoZ0ZkQU1MRGhPdmRDdWF6SzBJaVRJZUdudmdaelVHWmJIUmlpRUk0Z1RySWU1UWp5VmFrUkdtUnRxVWN5endhU0YydFRQTmx3V2hKMkp2VWtvTUFRbFBWOGpTQW1DRFVOcS1FLUFtYUhtNF81YlpqRmFId0NMc0NEMzRGLTlybFJUaXhfTWdoLVFpeFU1NA?oc=5",
-      "published": "2026-12-02T12:56:29+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Spurs vs Fulham | Every word of Roberto De Zerbi's pre-match press conference - Tottenham Hotspur"
-    },
-    {
-      "desc": "THE daughter of Wigan hero Ben Watson is now making her own way in golf. Bella Watson was less than a year old when her ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T13:00:56.767541+00:00",
-      "link": "https://www.thesun.co.uk/sport/41234222/fa-cup-winner-ben-watson-daughter-bella-chelsea-reggie/",
-      "published": "2026-12-02T12:44:06+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "FA Cup winner’s daughter and sister of Chelsea star making her own way in completely different sport"
-    },
-    {
-      "desc": "RUBEN AMORIM is enjoying a stunning start at AC Milan after his acrimonious departure from Manchester United. Amorim, 41",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T13:00:56.767586+00:00",
-      "link": "https://www.thesun.co.uk/sport/41236811/ruben-amorim-ac-milan-jason-wilcox-man-utd/",
-      "published": "2026-12-02T12:35:13+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Ruben Amorim breaks record at AC Milan in stunning start as Jason Wilcox is sacked by Man Utd"
-    },
-    {
-      "desc": "Manchester United director of recruitment Christopher Vivell extends contract - The Athletic The New York Times",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T14:00:57.827374+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNenYwOHdzX2JXZ2Q3Smh0cXF4LTRnTms5LTM4djdGMFFrM3hzWHo2UjdPOU9DRVlYNFpVU0VNUnIyeVRqSXZRMnlTaXRNUHF0VFlMczF6c20tNnhIMzl2Zi0yeS1yaVRDY0U3UjNhUWg4M1lVMHgxTzJFZlZhSlUwS0RKU3NlUkNvRmRPV2RPM1praDFMU28zWjYtTzd4WG8?oc=5",
-      "published": "2026-12-02T12:27:33+00:00",
-      "publisher": "https://www.nytimes.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Manchester United director of recruitment Christopher Vivell extends contract - The Athletic - The New York Times"
-    },
-    {
-      "desc": "Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T14:00:57.827391+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ySUZybDBnVUp5OUt5MFpyX1IwRUZvS3pTalNKOEFVbEhhRnJlUEF4RHE1NWNFLXR0Y2tGelRfclFSS2hCYkRVdGZUWk9ZZnVPU21UUWxxQmJlS3RMVEE?oc=5",
-      "published": "2026-12-02T12:24:45+00:00",
-      "publisher": "https://ticketing.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "- Liverpool FC"
-    },
-    {
-      "desc": "10 amazing goals at St James’ Park Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T19:00:56.962482+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVJLV2tiRm5YbGFNaEVXa2dBQjlXUjd6blNzOWdTLW9HTWVBRWc1cXB4QVpoWkdSZ05YTUpFcVJSd3QybnFmOERWdkVibnRiSnlNOEdyS1g5UmVVeHpaYVJqOGJWZlRCWUFhZzJuVThSSlh3eUlYNW1VQndIV0ItOXl0dVU?oc=5",
-      "published": "2026-12-02T12:24:38+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "10 amazing goals at St James’ Park - Manchester United"
-    },
-    {
-      "desc": "ARSENAL fans are convinced that Declan Rice took part in training ahead of their clash with Brentford tonight. Rice is a",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T13:00:56.767607+00:00",
-      "link": "https://www.thesun.co.uk/sport/41237579/arsenal-injury-boost-declan-rice-pictured-training/",
-      "published": "2026-12-02T12:23:03+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "‘We see you’ – Arsenal fans convinced of major injury boost after Declan Rice spotted in background of training shot"
-    },
-    {
-      "desc": "Virgil van Dijk: Fabrizio Romano makes Liverpool and Barcelona ‘guarantee’ and ‘decision’ claim TEAMtalk",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T13:00:56.767631+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVFVNRWM4YndKN3d4dGZHWmxHYXZfbG9peFIwUFpsRG5jZmFSVmhYcXZnc0psa1g1OEN6ZHBOR1E0eFlPRzVITmt0MEl6bjBXclA5Vmg5dUtwQktrUV93YWxWc2dwZ0RSWUdVS3JzQy1kR3k4TUkzWUtHUlBxT2JtRGZUSzhNSUl0OEN6TXZESU1pVXJNX2RkYXhVeVpEQ0xEcEhjQw?oc=5",
-      "published": "2026-12-02T12:21:02+00:00",
-      "publisher": "https://www.teamtalk.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Virgil van Dijk: Fabrizio Romano makes Liverpool and Barcelona ‘guarantee’ and ‘decision’ claim - TEAMtalk"
-    },
-    {
-      "desc": "Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T13:00:56.767648+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbmxsZTJJSzV0NG9DSlNXU0pCQllCeGZBeng2eWgzSmY4TFZGWTFCSTV0ZzJKOWdMcS02Rlp0N3I5ZnNDbC14Y3VqdGdaSkdDRjJwNVozNk5tdmptblVyWjkwTXJhTEtCOEdfZUk5R1pPWHRDcUNJM0ZlN3FzMnNxYVc4QXJUM0lOTTBiNTVmblA2VU5vbm9mSXJzN0Y?oc=5",
-      "published": "2026-12-02T12:18:35+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "A 10-year-old boy was removed from the stadium during Grimsby's 2-1 win at home to Colchester United after visiting midf",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-02T13:00:56.767664+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13619119/police-confirm-10-year-old-boy-removed-from-ground-during-grimsby-vs-colchester-after-allegation-of-racist-abuse-towards-visiting-player",
-      "published": "2026-12-02T12:10:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Boy, 10, removed from ground during Grimsby vs Colchester after racist abuse report"
-    },
-    {
-      "desc": "David Ornstein gives worrying update over Bruno Fernandes' Man Utd future FootballTransfers.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T13:00:56.767682+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTjVnUDFKdlZLV0cxaWNFLXc4emdzZjNCWHVZaVBOTldIQ1RhOTlkSDdYSUlvdmtkTGpLRTVSZi1tdkNJV2ZrN25HNV9rSG9lZlRycWFzNHRESVozWXlNSVJrOU5qSFJ4THI1V1Vmd29QcTRoUzEwZjdNZzhSemRYN25mVHM4dTlGZFppdGZUdjQ4N2l1X3RaM1hnN0NiUXNfUk9CdzFqbEFtNHNUaE1EWnA4S2EteTFPQ3lnNnU3SlE3ZHJ2M2ZWMGE3dEdBQW9GU3hZbQ?oc=5",
-      "published": "2026-12-02T12:04:00+00:00",
-      "publisher": "https://www.footballtransfers.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "David Ornstein gives worrying update over Bruno Fernandes' Man Utd future - FootballTransfers.com"
-    },
-    {
-      "desc": "Go Inside Training as we build up for Brentford Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T16:01:00.588065+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMFJzT2xvYlZ4Z2dTV3FHT01rcFNDaU52R25Xd2QxYkluUTdJZ3JraGNzakdYeFVKRFI0TzJpc0xXNHBreW9xMXRvdmgwUUx2ekZEV2lac0ZKd29zeEo4VWliTTlPdDhsMzJXUHV1c3BXLXIydl9PSV8tbVp5UC1kMk83RWstX2dIRHd6Ymtxb1g2V1E?oc=5",
-      "published": "2026-12-02T12:03:49+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Go Inside Training as we build up for Brentford - Arsenal.com"
-    },
-    {
-      "desc": "Major League Soccer is increasingly becoming a happy hunting ground for Championship clubs in the transfer market.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-02T13:00:56.767702+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T12:03:09+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "American dream: The growing MLS influence in the Championship"
-    },
-    {
-      "desc": "Watch: LFC legend Phil Thompson and Cadbury support Alzheimer's Research UK's new campaign Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T13:00:56.767720+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNelljY19RSGdHQXpuU0NRVDhENnNvU1RVME5hRUNnblpTTHdCUzJOZ0EwLWlBOGVmYjFXakw2c00wQW1hLVVDaFhaejhrM3Q0aUpldXl5RDduWlVzdFpTdFRwVDJ4dnZsaGJyN09OSDNMQkROZV9YVXlGZHprVVpLaktTVnF6QkFGbFl6U2UzOWhyX210bm1HUUdJRUNHN1lNWVpsZTZmRGxFZFl4YUE?oc=5",
-      "published": "2026-12-02T12:02:54+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Watch: LFC legend Phil Thompson and Cadbury support Alzheimer's Research UK's new campaign - Liverpool FC"
-    },
-    {
-      "desc": "Fabrizio Romano debunks latest Virgil van Dijk transfer reports DaveOCKOP",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T13:00:56.767736+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdFZJR2lzbjBnZGVnc1RlSkZncktwUnNqeEljc01mUjNyTGVuM0w3TEIxdzlSb2ZKTTBXVDZqeVN5a2FBLVNIcC1RNW92cnpKeW1hVHB5Q1VOenEzYktEZWR4WUc4T0lXQUZuMXRZd1RiZzN0YjFCSFdmbkZzX0wxbzdhb0w2T0w1OHd4ZnBCYUVFOW9tbndTbTBkNFo0ZHI4Q3piNkh4VQ?oc=5",
-      "published": "2026-12-02T12:02:00+00:00",
-      "publisher": "https://www.daveockop.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano debunks latest Virgil van Dijk transfer reports - DaveOCKOP"
-    },
-    {
-      "desc": "MANCHESTER UNITED have been warned that Richarlison's \"edge\" could work for or against them. The same passion that has m",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T13:00:56.767753+00:00",
-      "link": "https://www.thesun.co.uk/sport/41220649/man-utd-richarlison-transfer-news-michael-brown-tottenham/",
-      "published": "2026-12-02T12:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd warned about Richarlison transfer by ex-Spurs star – ‘you can live or die by the sword’"
-    },
-    {
-      "desc": "Watch City's U18s FA Youth Cup clash with Newcastle live on CITY+ Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T16:01:00.588133+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDI5b2F0Uy1COHZsaUNqd2g3Q216dmk2dGdSUm4zYzBHcmE4czBVVmkwcGJvdHJYdExldlQtb1ZOZDN5eFNiamVDYjIwYzJyS2NYSWZBSnlJanRialhZdEdjMDFvZHFpdW51Mkx6ajVoNnBnenVHRkpuLWxoRmN0RF9iSGZ1WGRERmpuOFdmVUZPOFA0SGtVYkZB?oc=5",
-      "published": "2026-12-02T12:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Watch City's U18s FA Youth Cup clash with Newcastle live on CITY+ - Manchester City FC"
-    },
-    {
-      "desc": "Fabrizio Romano provides big update on Virgil van Dijk’s Liverpool future Read Liverpool",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T13:00:56.767771+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLUpKX0NPVThPWFNzTlMwYmE3NkhROEdZdUNnb3dLMjgteHFuV3h1VkM5bGNVbkdRSVhPcDBVY0ZENjZlRi13cElOc3JtUXV6X01Td3FCUnI5aTlvbEt2S0dLNTNEREh1WHlFREdyNXdrU2FZaXllNHA1c09QbmthX1YycGUtcU96UmJMeDVhc3JKNzRzM3JPenlYMzMtRWlwM19kWXVsRmNSQQ?oc=5",
-      "published": "2026-12-02T11:59:50+00:00",
-      "publisher": "https://readliverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano provides big update on Virgil van Dijk’s Liverpool future - Read Liverpool"
-    },
-    {
-      "desc": "Premier League Panel Upholds Yoro Red Card Despite FA Appeal Demokratis.co.id",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T13:00:56.767786+00:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PNkt1S1NDc0V1VjBVaTlDeHpPNGxvS1luU0oxeVFITEY3YkpXM1Jsczd4OUhRUm1Ib0VBc2VzNlA5UllJR012S0t3QTV4WGR0ak1yQ0NKUlBwbVZBd2o2bXJxNXdLQUFEMWlNNEZMWWNvdw?oc=5",
-      "published": "2026-12-02T11:57:00+00:00",
-      "publisher": "https://demokratis.co.id",
-      "source": "https://www.thefa.com/rss",
-      "title": "Premier League Panel Upholds Yoro Red Card Despite FA Appeal - Demokratis.co.id"
-    },
-    {
-      "desc": "Premier League Panel Upholds Leny Yoro Red Card Decision cwibc.co.id",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T13:00:56.767802+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByUTZSRTM5YlB6MUtOaXZMWVd1dHZnRjN4anA0bnk2U2pGekFlTXh6MGFEbW9CTmpZcWtFc0dpRmVSVzdIZ2Rtbk1ZZTZuTHd2TTlFeXNhbzVfemtCOXN1cw?oc=5",
-      "published": "2026-12-02T11:55:58+00:00",
-      "publisher": "https://cwibc.co.id",
-      "source": "https://www.thefa.com/rss",
-      "title": "Premier League Panel Upholds Leny Yoro Red Card Decision - cwibc.co.id"
-    },
-    {
-      "desc": "NORTHAMPTON TOWN have axed manager Chris Hogg after a dreadful start left them plunging towards the League Two relegatio",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T12:00:51.921642+00:00",
-      "link": "https://www.thesun.co.uk/sport/41237489/northampton-sack-manager-chris-hogg-league-two-efl/",
-      "published": "2026-12-02T11:51:02+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Northampton sack manager Chris Hogg, 41, with club at risk of losing EFL status after 106 years"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40872725/zion-suzuki-aston-villa-draw-by-fulham-result",
     "https://www.dailymail.com/sport/football/article-16255259/Bruno-Fernandes-TEARS-Man-United.html",
     "https://www.thesun.co.uk/sport/40873943/bayern-munich-borussia-dortmund-fans-fight-kane-ballon-dor",
     "https://www.dailymail.com/sport/football/article-16256525/My-beautiful-boy-deserves-remembered-love-not-hate-Bradley-Lowerys-mum-issues-heartbreaking-statement-condemn-cruel-Coventry-fan-used-late-sons-photo-taunt-Sunderland-fans.html",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41210695/brentford-arsenal-predictions",
     "https://www.thesun.co.uk/sport/41234391/arsenal-max-dowman-loan-transfer-news-west-ham",
     "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo",
-    "https://www.thesun.co.uk/sport/41245762/chelsea-crystal-palace-jean-philippe-mateta"
+    "https://www.thesun.co.uk/sport/41245762/chelsea-crystal-palace-jean-philippe-mateta",
+    "https://www.thesun.co.uk/sport/41243901/man-utd-ratings-newcastle"
   ],
   "s_overflow": {},
   "schema_version": 4
