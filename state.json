@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 18,
+        "calls": 19,
         "errors": 0,
-        "requests": 18
+        "requests": 19
       }
     },
-    "calls": 18,
+    "calls": 19,
     "date": "2026-12-02",
     "errors": 0,
-    "input_tokens": 109475,
-    "output_tokens": 11866,
-    "requests": 18
+    "input_tokens": 113874,
+    "output_tokens": 12516,
+    "requests": 19
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3203,41 +3203,6 @@
       "title": "FIFA美国法院败诉，须交出世界杯出售计划全部文件",
       "updated_at": "2026-11-12T19:00:57.445771+00:00"
     },
-    "6e6439351ca0": {
-      "article_title": "'The same s*** situation' - ANGRY Glasner vows to change - or be sacked",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "6fa8f817aca39063",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 55
-        }
-      ],
-      "created_at": "2026-10-31T21:37:28.812551+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "e05c3acac3acde70",
-      "event_id": "6e6439351ca0",
-      "evidence_refs": [
-        {
-          "added_at": "2026-10-31T21:37:28.812551+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "'The same s*** situation' - ANGRY Glasner vows to change - or be sacked",
-          "url": "https://www.skysports.com/football/news/12040/13606410/oliver-glasner-nottingham-forest-head-coach-reveals-anger-desire-to-change-growing-pattern-at-club-amid-poor-start-to-season"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.skysports.com/football/news/12040/13606410/oliver-glasner-nottingham-forest-head-coach-reveals-anger-desire-to-change-growing-pattern-at-club-amid-poor-start-to-season",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 55,
-      "title": "格拉斯纳赛后暴怒开炮：要么改变，要么我被炒",
-      "updated_at": "2026-10-31T21:37:29.344664+00:00"
-    },
     "6ff3254bbc8b": {
       "article_title": "USA CANCEL press conference: Stars gagged from talking about Mauricio Pochettino as ex-Spurs boss closes in on Man United job - with Old Tra",
       "attempts": 1,
@@ -3692,6 +3657,41 @@
       "telegram_message_id": 146,
       "title": "十人英格兰3-2客胜西班牙，终结对手43场不败",
       "updated_at": "2026-11-15T22:01:00.378922+00:00"
+    },
+    "815a261a8a2c": {
+      "article_title": "Arsenal star Max Dowman, 16, ‘lined up for shock loan transfer as London rivals make enquiry’",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "f8d7e1e92c3a7b15",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 306
+        }
+      ],
+      "created_at": "2026-12-02T09:01:10.527500+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "3dfd41b8e293751c",
+      "event_id": "815a261a8a2c",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-02T09:01:10.527500+00:00",
+          "origin": "created",
+          "title": "Arsenal star Max Dowman, 16, ‘lined up for shock loan transfer as London rivals make enquiry’",
+          "url": "https://www.thesun.co.uk/sport/41234391/arsenal-max-dowman-loan-transfer-news-west-ham"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41234391/arsenal-max-dowman-loan-transfer-news-west-ham",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 306,
+      "title": "阿森纳16岁新星道曼被伦敦对手问价，或外租英冠练级",
+      "updated_at": "2026-12-02T09:01:11.477255+00:00"
     },
     "834c7064868d": {
       "article_title": "Fitness obsessed & 'control freak' - what can Man Utd expect from Pochettino?",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-02",
-  "last_scan_at": "2026-12-02T08:00:58.562667+00:00",
+  "last_scan_at": "2026-12-02T09:01:04.768873+00:00",
   "last_summary_sent_at": "2026-12-01T22:01:23.462831+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,86 @@
     "updated_at": "2026-12-01T22:01:23.449041+00:00"
   },
   "news_pool": [
+    {
+      "desc": "ARSENAL are three games without a win, making the short trip to free-scoring Brentford on Wednesday. We've put together ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T09:01:04.771050+00:00",
+      "link": "https://www.thesun.co.uk/sport/41218615/brentford-arsenal-bet-builder-tip-free-bets/",
+      "published": "2026-12-02T09:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Brentford vs Arsenal: Our 17/1 Bet Builder tip, plus £50 in free bets with Betfred"
+    },
+    {
+      "desc": "ARSENAL wonderkid Max Dowman is reportedly in the frame for a shock loan move, with a a handful of Championship sides in",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T09:01:04.771071+00:00",
+      "link": "https://www.thesun.co.uk/sport/41234391/arsenal-max-dowman-loan-transfer-news-west-ham/",
+      "published": "2026-12-02T08:48:34+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Arsenal star Max Dowman, 16, ‘lined up for shock loan transfer as London rivals make enquiry’"
+    },
+    {
+      "desc": "MAN UTD fans can still book top ticket deals to watch the Red Devils under new manager Mauricio Pochettino at Old Traffo",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T09:01:04.771088+00:00",
+      "link": "https://www.thesun.co.uk/sport/39220790/man-united-premier-league-ticket-hotel-packages-old-trafford/",
+      "published": "2026-12-02T08:41:26+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd tickets plus hotels and hospitality for Champions League and Premier League games at Old Trafford"
+    },
+    {
+      "desc": "CHELSEA lovers can enjoy a luxury VIP experience at Stamford Bridge at an unmissable price with these top packages. Perf",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T09:01:04.771104+00:00",
+      "link": "https://www.thesun.co.uk/sport/39471356/chelsea-ticket-deal-price-hotel-premier-league-stamford-bridge/",
+      "published": "2026-12-02T08:41:17+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Chelsea tickets and VIP hospitality deals for Premier League games at Stamford Bridge from just £155pp"
+    },
+    {
+      "desc": "MANCHESTER CITY are facing an uncertain future in the Premier League title over their financial dealings. But we have a ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T09:01:04.771119+00:00",
+      "link": "https://www.thesun.co.uk/sport/39222150/manchester-city-ticket-hotel-deal-premier-league-etihad/",
+      "published": "2026-12-02T08:41:09+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Manchester City ticket and hotel deals for Premier League and Champions League games at The Etihad this season"
+    },
+    {
+      "desc": "Man Utd: Ornstein reveals Fernandes exit bombshell with likelihood of January transfer - 'very good chance' Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T09:01:04.771158+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWd3aHhUS1phUnBhY2FuMExuZGZSMGljNS02NlE4eHN4OG4xRjcxcnExTlRRbldET3pXRUlBVUFuMlltUTQwTjRYemNydkQwWlJzNTVKQjBzaDlnNjJKdm5OVUk2eXZRSGRIQzJSYll0c0ZDMHJaaXU2UjBtR3phYVdfSzhEanl0LUpBeDlwT0xjbl9Za0ZlSnZMZXF0NDRVVTgtQ2FTaTNsT1NPTVZ3?oc=5",
+      "published": "2026-12-02T08:30:25+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Man Utd: Ornstein reveals Fernandes exit bombshell with likelihood of January transfer - 'very good chance' - Football365"
+    },
+    {
+      "desc": "Man Utd: Sir Jim Ratcliffe reaches decision on sacking Omar Berrada as CEO Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T09:01:04.771194+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX1RCV2VDREJFb0dwWGpiRE9HUVZkTDVNUzU5ZHZWUC1JUWFWSF9GTEFYLTBJUUVWOE5XODV6TS10Q1JzSlN0eGhESGdISms2MjhYT0FLNFVaQ1RrZkV4SGRpVWVoUm5OaVZzd0J1LUIyYUNvT2ZtTGNpb09iQkNnTk1qYkhmWnJuU1B1YnIxZ3RMVGNKWHJfbk15T1RaV1FHeGtycl8tUXh0aS0xSWxET2w1OG8xOEF3?oc=5",
+      "published": "2026-12-02T08:14:15+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Man Utd: Sir Jim Ratcliffe reaches decision on sacking Omar Berrada as CEO - Football365"
+    },
+    {
+      "desc": "COLCHESTER UNITED players became embroiled in a huge melee with Grimsby Town FANS following a claim of discriminatory la",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-02T09:01:04.771210+00:00",
+      "link": "https://www.thesun.co.uk/sport/41234309/colchester-stars-clash-fans-grimsby/",
+      "published": "2026-12-02T08:13:33+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Colchester stars in fierce confrontation with fans outside dressing room amid discriminatory language claim at Grimsby"
+    },
     {
       "desc": "Fabrizio Romano reveals whether Omar Berrada is facing the sack at Man Utd after Jason Wilcox exit Sports Mole",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7230,6 +7310,16 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Man City Appeal: Players Want Answers, Ruling in New Year - The False 9"
+    },
+    {
+      "desc": "Ticketing Account - Tickets - Liverpool FC Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-02T09:01:04.771424+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FR2xESk1GeVdyRWxnbTJDcFZxcUowREJXQzJkN1JRSVdleDJwd3M3LWNTVFFTd3YtNUxVeXRzR2R5TERISFJrT0d6UWFxcE1URjdyeTVkVQ?oc=5",
+      "published": "2026-12-02T04:14:49+00:00",
+      "publisher": "https://ticketing.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Ticketing Account - Tickets - Liverpool FC - Liverpool FC"
     },
     {
       "desc": "The Blackout Range Manchester United Store",
@@ -8450,100 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Footballer compared to Lord Voldemort as he is forced to to wear bandage around face after taking elbow to nose"
-    },
-    {
-      "desc": "Welcoming two new members to the Middlesex FA Board! www.middlesexfa.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T21:01:02.489344+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWTVqZ3BBLWQzdGdKby1WdGlUM1VZcmVIOGd2c2taTFphWUVBZ2I1WWdjV2pHY3cyNUhiRFBBS3VNQTNWSEQ3TE5McXFGN1Y4d050UE5SQklEdXpZeE9XOGttd3BIVGNPYklZRDBCVVBwQ0lReUxieUFNSElsSG1nQnpVZnEzY1dBd3E1MWJmY25mRERKT1RYRTU2TQ?oc=5",
-      "published": "2026-12-01T14:46:12+00:00",
-      "publisher": "http://www.middlesexfa.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Welcoming two new members to the Middlesex FA Board! - www.middlesexfa.com"
-    },
-    {
-      "desc": "Manchester United director of football Jason Wilcox leaves the club after two and a half years with the Premier League s",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-01T15:01:03.762890+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T14:27:16+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Man Utd director of football Wilcox leaves club"
-    },
-    {
-      "desc": "CL club could be ‘forced to cash in’ on their skipper amid contract standoff — Man Utd first in line to sign him utdrepo",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T15:01:03.762927+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWkRFejA1QW1fa1prd2locERIWmdUM0ppcTNZcUJMaXZLYnVRUEpnb216Mzhyb2o2ZzVzdDlpQmdFZ1JvVTBTN0tncUotR2RMRVRUUm95TGpkVmZ1c3VfM3JuelR2UDFkTnJIYjJ6RzdOVWdrd05raC1mUm5XakZGUdIBhgFBVV95cUxPY21HdVl3V2stUEJTSzJRRVhHaUdaZnhfaHVKZElQc0FzMFd6dzNMc0hRQ25seTQ2ckRTLUZZZndGRUhYSFNIQi1QOWd4NGZsYXRCUmVYdnlBNU16bjczcXRRLWpfRDJRSUJLME4zTmRBOWxxWmI5MURhcW9Wb01XeEF1akZPQQ?oc=5",
-      "published": "2026-12-01T14:27:07+00:00",
-      "publisher": "https://utdreport.co.uk",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "CL club could be ‘forced to cash in’ on their skipper amid contract standoff — Man Utd first in line to sign him - utdreport"
-    },
-    {
-      "desc": "AFTER the infamous 'Hand of God' at the 1986 World Cup in Mexico, Diego Maradona became a villain in the eyes of many En",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-01T15:01:03.762957+00:00",
-      "link": "https://www.thesun.co.uk/sport/41219456/diego-maradona-almost-managed-fulham-love-london/",
-      "published": "2026-12-01T14:26:47+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Diego Maradona almost became FULHAM manager in 2010 as close pal reveals Argentina legend’s love of ‘magical island’ UK"
-    },
-    {
-      "desc": "Andoni Iraola explains changes to Liverpool's Anfield matchday routine Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T17:01:05.917356+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHlpWXFia2FmNF9wb29sTnMyNjk5T1IycThOay12VTNDcnduYms4TTBZMjQxT1EyaVlZLTYxbkZqdHBjaXJuSzNuZTFBVlNtTU1CN0UtZWloaFExYjNRLTdUWFBZRVlCRDlrdTRCcEhBNlVIX0hfSVpuaEZmM2JnMU1pZ3d1WDd4c0lCMG1VX1Z0VXhIMWc?oc=5",
-      "published": "2026-12-01T14:25:12+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Andoni Iraola explains changes to Liverpool's Anfield matchday routine - Liverpool FC"
-    },
-    {
-      "desc": "XABI ALONSO could be axed by Chelsea THIS WEEK if they come up short against Crystal Palace, a former Blues star believe",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-01T15:01:03.762984+00:00",
-      "link": "https://www.thesun.co.uk/sport/41219796/chelsea-news-xabi-alonso-sacked-crystal-palace-prediction/",
-      "published": "2026-12-01T14:22:48+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "‘That’s the end’ – Ex-Chelsea star fears Xabi Alonso could be sacked THIS WEEK with entire squad ‘a mess’"
-    },
-    {
-      "desc": "Fabrizio Romano confirms Tottenham outcast will leave the club in January as Roberto De Zerbi standoff reaches point of ",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T20:01:04.874856+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWhvSE1lV0hIVTlqeEN3UVNDUkphTExKLTlGYVd3Y1hsbTNyVmQwdUo5LXBFTnFteGIwYWNxcldUWDRpbHowYTZ3ZnpIVzR1cnFwTFdtU09IMlRrdmZMMGpMa0FoRTZUTjM3Mm5GUHZyY1B6am93TVYwemwwcjJkZGhTLUd5NW9DU1hhd2h2cTZ0Mzl5bHplQmFESlZDZDN5a1k5WG1fY3dpUi1pSkhsTEJjOVotTnRZ?oc=5",
-      "published": "2026-12-01T14:21:46+00:00",
-      "publisher": "https://tothelaneandback.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano confirms Tottenham outcast will leave the club in January as Roberto De Zerbi standoff reaches point of no return - To The L"
-    },
-    {
-      "desc": "Malaysia Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-01T17:01:05.917369+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hRmJMWXdsX1kweFJFdGtLUHhjX0lHS0w0RkNwUGRpeUtTNUU4bDRyMWo3MXl1dTY5UXk1MG5XRjhQWFNEZkRad3Y1eFRHRHdpS0FQb3JYSzQ?oc=5",
-      "published": "2026-12-01T14:18:04+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Malaysia - Liverpool FC"
-    },
-    {
-      "desc": "PAUL MITCHELL is under consideration by Manchester United to replace Jason Wilcox and reunite with Mauricio Pochettino. ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-01T15:01:03.763009+00:00",
-      "link": "https://www.thesun.co.uk/sport/41220285/mauricio-pochettino-paul-mitchell-man-utd-radar-jason-wilcox/",
-      "published": "2026-12-01T14:09:41+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Mauricio Pochettino’s old Tottenham and Southampton pal Paul Mitchell, 45, on Man Utd radar to replace Jason Wilcox"
     }
   ],
   "processed_urls": [
-    "https://www.skysports.com/football/news/12040/13606410/oliver-glasner-nottingham-forest-head-coach-reveals-anger-desire-to-change-growing-pattern-at-club-amid-poor-start-to-season",
     "https://www.thesun.co.uk/sport/40871591/haaland-dad-silence-man-city-verdict-erling-future",
     "https://www.thesun.co.uk/sport/40872763/man-utd-fans-abuse-jim-ratcliffe-wilcox-chelsea",
     "https://www.thesun.co.uk/sport/40872725/zion-suzuki-aston-villa-draw-by-fulham-result",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41222155/man-utd-overhaul-staff-jason-wilcox-exit",
     "https://www.thesun.co.uk/sport/41221467/jason-wilcox-blames-jim-ratcliffe-man-utd-exit",
     "https://www.dailymail.com/sport/football/article-16335691/Man-United-chief-Jason-Wilcox-position-threat-scrutiny-rises-director-football.html",
-    "https://www.thesun.co.uk/sport/41210695/brentford-arsenal-predictions"
+    "https://www.thesun.co.uk/sport/41210695/brentford-arsenal-predictions",
+    "https://www.thesun.co.uk/sport/41234391/arsenal-max-dowman-loan-transfer-news-west-ham"
   ],
   "s_overflow": {},
   "schema_version": 4
