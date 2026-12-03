@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 22,
+        "calls": 23,
         "errors": 0,
-        "requests": 22
+        "requests": 23
       }
     },
-    "calls": 22,
+    "calls": 23,
     "date": "2026-12-03",
     "errors": 0,
-    "input_tokens": 144216,
-    "output_tokens": 14688,
-    "requests": 22
+    "input_tokens": 150464,
+    "output_tokens": 15396,
+    "requests": 23
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1067,6 +1067,41 @@
       "telegram_message_id": 133,
       "title": "波切蒂诺正式出任曼联主帅，告别美国队泪洒发布会",
       "updated_at": "2026-11-13T16:00:57.490863+00:00"
+    },
+    "2157eb11983c": {
+      "article_title": "Pro Ref admits VAR error over Gyokeres handball",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "9f99175c71d03fb1",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 318
+        }
+      ],
+      "created_at": "2026-12-03T12:01:04.870715+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "19fbf9469e550326",
+      "event_id": "2157eb11983c",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-03T12:01:04.870715+00:00",
+          "origin": "created",
+          "title": "Pro Ref admits VAR error over Gyokeres handball",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 318,
+      "title": "裁判机构Pro Ref承认VAR漏判Gyokeres手球点球",
+      "updated_at": "2026-12-03T12:01:05.568255+00:00"
     },
     "218f401af011": {
       "article_title": "Man Utd fans fume ‘this is why we’re in relegation zone’ as Mbeumo stays up until after midnight playing GTA VI",
@@ -5688,41 +5723,6 @@
       "title": "曼联酝酿一月突袭热刺弃将理查利森",
       "updated_at": "2026-11-29T23:00:57.673660+00:00"
     },
-    "cf9dc3bb8487": {
-      "article_title": "Furious Matthias Jaissle accuses his Newcastle stars of IGNORING his gameplan against Everton... and relying on long balls against his wishe",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "cfeac87806a660fe",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 70
-        }
-      ],
-      "created_at": "2026-11-03T03:40:51.772404+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "cb903be295c27d31",
-      "event_id": "cf9dc3bb8487",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-03T03:40:51.772404+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Furious Matthias Jaissle accuses his Newcastle stars of IGNORING his gameplan against Everton... and relying on long balls against his wishe",
-          "url": "https://www.dailymail.com/sport/football/article-16260423/Matthias-Jaissle-accuses-Newcastle-stars-ignoring-gameplan-against-Everton-relying-long-balls-against-wishes.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16260423/Matthias-Jaissle-accuses-Newcastle-stars-ignoring-gameplan-against-Everton-relying-long-balls-against-wishes.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 70,
-      "title": "纽卡主帅Jaissle怒斥球员无视战术布置",
-      "updated_at": "2026-11-03T03:40:52.424800+00:00"
-    },
     "d178e23cc4d8": {
       "article_title": "Jack Grealish's Everton olive branch: Star IS available to return to first team after being axed for skipping training without permission in",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-03",
-  "last_scan_at": "2026-12-03T11:00:58.500957+00:00",
+  "last_scan_at": "2026-12-03T12:00:58.808005+00:00",
   "last_summary_sent_at": "2026-12-02T17:18:49.958629+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,96 @@
     "updated_at": "2026-12-02T17:18:49.940798+00:00"
   },
   "news_pool": [
+    {
+      "desc": "FORMER Aston Villa winger Stewart Downing reckons Manchester United made a stunning attempt to appoint Unai Emery as the",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-03T12:00:58.810115+00:00",
+      "link": "https://www.thesun.co.uk/sport/41250827/stewart-downing-man-utd-unai-emery-pochettino-aston-villa/",
+      "published": "2026-12-03T12:00:03+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Stewart Downing claims Man Utd likely tried to hire ex-Arsenal boss Unai Emery before landing on struggling Pochettino"
+    },
+    {
+      "desc": "A fan walked down the concourse and waited for the Man United chief executive, before addressing him directly and handin",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-03T12:00:58.810147+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16341489/Man-United-chief-Omar-Berrada-P45-prankster-fan-Newcastle.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-03T11:41:25+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Man United chief exec Omar Berrada throws back his 'P45' at prankster who mocked him in their latest defeat away at Newcastle - days after h"
+    },
+    {
+      "desc": "Pick your EA SPORTS Player of the Month Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T12:00:58.810180+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGlzSVY4S2pSWGc2ZDZDYzVEWjN6STRDSkhBUFlieVFDMWZLT3ZOMkpQbE5fNFFRNHFjTXdoTE9JNGVaU0NsbmNNSVdRZlBnNENydjJSQmphU2U2OElIdVZ0Y1o3VGFZSFprOExHMzNIZ3d3ZmRtdDFSTlFfaVF3bVdDQUE5TEZUdVdab0NyalJRNHlFRGFHcVBnYU42SzA?oc=5",
+      "published": "2026-12-03T11:37:30+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Pick your EA SPORTS Player of the Month - Premier League"
+    },
+    {
+      "desc": "Nico Paz to Arsenal: talks reported, January unlikely The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T12:00:58.810197+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQmM0R1RQWkdqaG1JT2NDSzM0WHFXMG15X0FiREs1aE9mSC1zamhhSlcyMGxLV0EtWkdURWs3NGp2QXhRdS0yNmdjc3Bad3ZCVzFTU1NzM3c0NjVod3YyUll1NWxmX3dKejZzQ0dOREZnNldyemktejQwZWRzUUU1MTM4ajhGbzR0Q3ptSXdR?oc=5",
+      "published": "2026-12-03T11:28:51+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Nico Paz to Arsenal: talks reported, January unlikely - The False 9"
+    },
+    {
+      "desc": "Welcome to Dev's Digest, a regular Sky Sports column in which Dev Trehan delivers exclusive news and reflects on the maj",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-03T12:00:58.810211+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13618334/devs-digest-gillingham-goalkeeper-rohan-luthra-and-peterborough-midfielder-brandon-khela-keen-to-play-for-india",
+      "published": "2026-12-03T11:15:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Dev's Digest: EFL pair Luthra and Khela keen to play for India"
+    },
+    {
+      "desc": "Referees' boss Howard Webb has finally admitted it was wrong for VAR not to review Viktor Gyokeres' blatant handball in ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-03T12:00:58.810244+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16341657/Manchester-City-Arsenal-Gyokeres-Referee.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-03T11:04:10+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Ref chiefs FINALLY admit to Man City - VAR got it wrong: Viktor Gyokeres' last-gasp handball should have gone to review for possible penalty"
+    },
+    {
+      "desc": "CHRIS WHEELER: Wilcox is the latest key figure to pay the price for United's alarming decline this season after Carrick ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-03T12:00:58.810264+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16340153/manchester-united-transfers-pochettino-wilcox.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-03T11:03:06+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Man United's January plans after sacking Jason Wilcox: The two transfer chiefs set for more power, club's wishlist and three players ready f"
+    },
+    {
+      "desc": "CRAIG HOPE AT ST JAMES' PARK: The best news for Manchester United was a Chelsea comeback 300 miles away that kept them o",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-03T12:00:58.810286+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16338653/Mauricio-Pochettino-benching-Matheus-Cunha-Bryan-Mbeumo-soft-insipid-Man-United-display-Lewis-Hall-shows-Red-Devils-desperate-sign-writes-CRAIG-HOPE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-03T11:02:59+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Mauricio Pochettino can't keep picking a player of half-time competition quality: CRAIG HOPE on Man United's woeful effort, little aggressio"
+    },
+    {
+      "desc": "Man Utd: ‘Contacts’ made to sign Portugal starter – Fabrizio Romano TEAMtalk",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T12:00:58.810304+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOHAyUXNLQ0dzRDZZYXdnU3QzZ0RWNzJEb0NoQnJ1T2NNTUhuTVp0WnhDaFI1Sk8wM2dWMXpYSS1hU1NmZ05JZkV2dG0xZE1ySlc5SkhWa0pHb3dRQkttWE15RVoxci1ZQzREY0Q5eXhMemQyc2JkalN6NlhpX1RPVHZ2cUJyRGdoeTZ6MjQ2eVY5Ym00ME02OWZyeGpXUzZobnZzYXBVeVd0OEg0MGpkam4zaFpzQQ?oc=5",
+      "published": "2026-12-03T11:02:52+00:00",
+      "publisher": "https://www.teamtalk.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Man Utd: ‘Contacts’ made to sign Portugal starter – Fabrizio Romano - TEAMtalk"
+    },
     {
       "desc": "MANCHESTER UNITED chief Omar Berrada was handed a fake P45 from a cheeky fan before furiously chucking it back at him af",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7232,6 +7322,16 @@
       "title": "Stanley 1913 x Arsenal The Vitalize™ Shaker - Arsenal Direct"
     },
     {
+      "desc": "Stanley 1913 x Arsenal The Wellspring Bottle Arsenal Direct",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T12:00:58.810509+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN0xNR185NW5pckpGSHpQZHh5dy1WanM2aTNwVmxadHhUN0VVTVV2OWVQMjJEbTQ2V0hvRk9NRUhmZGcwaHgyQmpiRDRvWWNwQmhRMTk4aGtBVkF1bG9OeV9HN1NDTUYtSi04aU96Y0RGUkEtazZyUEdZeUluUDFXLVJnY2x6dXUzNHA5QlY4Z2o4VXhzSnJOWVUwc2lOOFZBc1R6VklqQ3AtRFlvNzNBdUdlOWJ2QQ?oc=5",
+      "published": "2026-12-03T09:15:25+00:00",
+      "publisher": "https://arsenaldirect.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Stanley 1913 x Arsenal The Wellspring Bottle - Arsenal Direct"
+    },
+    {
       "desc": "The top stories and transfer rumours from Thursday's newspapers...",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-03T10:01:01.436534+00:00",
@@ -7270,6 +7370,16 @@
       "publisher": "https://www.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "Brentford v City: Kick-off time and TV information - Manchester City FC"
+    },
+    {
+      "desc": "One decade, over 12000 hours of Disability sessions Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T12:00:58.810615+00:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHUWJJRVZHZ1JBU1dwZnZLRzRBWmxmSTlhaWl1cnhVTWpycjJOdXIwVy0ybjN1dU9fakhfTk05S0VaYXp6S2huWkVqQ0lma0k3bXBnalc2d09PNmRIZ1VFeDVEMFE1bVJUWWNveGI1T3E?oc=5",
+      "published": "2026-12-03T09:00:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "One decade, over 12000 hours of Disability sessions - Manchester City FC"
     },
     {
       "desc": "‘99% chance he will be a Real Madrid player’: Fabrizio Romano offers update on JJ Gabriel transfer Tribuna.com",
@@ -7380,6 +7490,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "‘I’m p****d off’ – Mikel Arteta slams Arsenal stars over Brentford goal and forgetting what they learned in training"
+    },
+    {
+      "desc": "Man United plunged to new depths as they lost a fifth game in six matches as Newcastle United ran out 2-1 winners. Daily",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-03T12:00:58.810790+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16338657/Newcastle-2-1-Manchester-United-PLAYER-RATINGS-United-star-not-goal-threat-body-language-bad-performances-selection-baffling.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-03T07:13:50+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Newcastle 2-1 Manchester United PLAYER RATINGS: Whose selection was baffling? Which United star's body language is as bad as his performance"
     },
     {
       "desc": "Key talking points from Wednesday's Premier League matches Premier League",
@@ -8420,130 +8540,9 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "A point apiece at Portman Road Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T23:01:04.778408+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYndiWlpSMXBFTWdnSFk0TTBKeHdWbjh1ZHIzazNkdXlZVU9xRDhsS0JpdDB6c3pVWWNsYWkteUM5OUI4Q0JJYzlqc3FKY3JWY3ludUVNcG5qd0Rxd1RqdE5McUxCUXI3SUduNDU2YXExdWUwYUM3TmhjYnZvckhvaTZn?oc=5",
-      "published": "2026-12-02T21:18:02+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "A point apiece at Portman Road - Premier League"
-    },
-    {
-      "desc": "HULL star Nobel Mendy had a brief moment of panic during the Tigers' clash with Nottingham Forest as he was wrongly show",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T22:00:59.341996+00:00",
-      "link": "https://www.thesun.co.uk/sport/41245670/hull-star-baffled-red-card-nottingham-forest-nobel-mendy/",
-      "published": "2026-12-02T21:15:19+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Hull 1 Forest 1: Tigers star baffled as referee accidentally shows him red card in stalemate"
-    },
-    {
-      "desc": "Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T01:00:48.856634+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
-      "published": "2026-12-02T21:09:11+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "- Arsenal Direct"
-    },
-    {
-      "desc": "CONTROVERSY surrounded Liverpool's opening goal against Sunderland as fans were convinced the ball went out. Florian Wir",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T21:01:05.494284+00:00",
-      "link": "https://www.thesun.co.uk/sport/41245289/liverpool-florian-wirtz-goal-sunderland-ball-crossed-line/",
-      "published": "2026-12-02T20:59:46+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Controversy over Liverpool goal vs Sunderland as fans think ball went out of play in build-up to Wirtz strike"
-    },
-    {
-      "desc": "Welcome to Daily Mail Sport's live coverage for the latest updates from Wednesday night's Premier League action.",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-02T21:01:05.494315+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16338509/Newcastle-vs-Manchester-United-Premier-League-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-02T20:58:03+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Premier League: Man United BOTTOM of the table and losing at Newcastle, Chelsea behind at home to Palace, Arsenal and City winning and Liver"
-    },
-    {
-      "desc": "HUGH JACKMAN is set to buy a stake in Norwich City, claims Canaries chief Mark Attanasio. The Australian Hollywood A-lis",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T21:01:05.494336+00:00",
-      "link": "https://www.thesun.co.uk/sport/41244837/hugh-jackman-norwich-city-investment/",
-      "published": "2026-12-02T20:55:11+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Hugh Jackman on brink of buying stake in former Premier League side with deal expected to be done ‘this month’"
-    },
-    {
-      "desc": "DAVID BECKHAM is already pleading with Manchester United to give Mauricio Pochettino time to turn things around. The Arg",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T21:01:05.494354+00:00",
-      "link": "https://www.thesun.co.uk/sport/41244983/david-beckham-mauricio-pochettino-man-utd-transfer-targets/",
-      "published": "2026-12-02T20:49:12+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "‘Part of me doesn’t like it’ – David Beckham reveals Pochettino already fighting for job and names dream Man Utd target"
-    },
-    {
-      "desc": "Fabrizio Romano shares major update on future of Liverpool veteran LiveScore",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T02:00:57.154223+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVTR6cWFYSVhsMnRKQjNoU01HNUxGVFh3eUhaOHF0bkdkb0tYUDBTTWtjU010WEw1eTBYengzb3FhdTNoR2xyOVREMFdBelUyU2JRLXpMYUZSNFdoQmhVcEFadEU4NDdOSC1tWkM0RzFjX1FzQld1WGxPaUZIeU9qSk5hYlpTWm84Y09tbjlWX2NxWXB3NU8tLXVQNm5aUFJ4c3puYTJqc3JLZWFJSmhNWGt4YThJWXJSN3pOc1lqTjdCQTVkdTB3RVVreUlmeFR5VzJVLQ?oc=5",
-      "published": "2026-12-02T20:40:18+00:00",
-      "publisher": "https://www.livescore.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano shares major update on future of Liverpool veteran - LiveScore"
-    },
-    {
-      "desc": "The actor has been a keen supporter of the Championship side for some years.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-02T21:01:05.494374+00:00",
-      "link": "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T20:38:38+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Actor Jackman 'on verge of Norwich investment'"
-    },
-    {
-      "desc": "Haaland becomes City’s second all-time top scorer Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T01:00:48.856668+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYlc2Ny12cHIyUmd2UUh4bVdXSjk1d2ZnbnZFdkt1RlBhbXFMZHlZMWxyUjlSWHZHbE1QaGFqdFpfRlowa2dOSVZfT2VPUEIyTktLN0hiVTkzelduYm51VS1veXB1bTBfS0ZnUG85YmdkbHU4SEtDVjF4bWlRNWNYZFdRYTd1UHotcTlGVXBsVlpHT3RGZXc?oc=5",
-      "published": "2026-12-02T20:30:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Haaland becomes City’s second all-time top scorer - Manchester City FC"
-    },
-    {
-      "desc": "CHELSEA have brought former academy star Charlie Colkett back to the club as part of their Under-21s. Colkett, 30, came ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T21:01:05.494390+00:00",
-      "link": "https://www.thesun.co.uk/sport/41244477/chelsea-bring-charlie-colkett-back/",
-      "published": "2026-12-02T20:19:59+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Chelsea bring talented former academy star Charlie Colkett, 30, back to club as part of U21s"
-    },
-    {
-      "desc": "Fabrizio Romano shuts down Liverpool transfer rumour involving Virgil van Dijk replacement SPORTbible",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T21:01:05.494409+00:00",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeWhQeDZTS2Z0UHBWbFNrWHBna0g0emRKLWJRdkxBOTUtWVpYT3ZUNHdpbWlON003T2tuMWtyVUp1dWhCZUdxRV85ckQyX2lsSTNPVUJhZXUtazBVeHhITUFaNlFpekwtTEd1Rm9na1YwbWF2aXBCemZhTW84UkRTenN2OTl3YUtnV2ZZcVJ0em5TVHVvV1NVclNYcDVlTEJROFgtbi1ockYzdkxuYTVYZVpYcWw0YU9USWdnTmhsdGVYSk5oaWcxalh6RlY3MjQ?oc=5",
-      "published": "2026-12-02T20:18:22+00:00",
-      "publisher": "https://www.sportbible.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano shuts down Liverpool transfer rumour involving Virgil van Dijk replacement - SPORTbible"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16260423/Matthias-Jaissle-accuses-Newcastle-stars-ignoring-gameplan-against-Everton-relying-long-balls-against-wishes.html",
     "https://www.thesun.co.uk/sport/40893573/spanish-fa-postpones-matches-jesus-de-miguel-death",
     "https://www.bbc.co.uk/sport/football/articles/c6djv011mzlyo",
     "https://www.bbc.co.uk/sport/football/articles/cq3dj37m1kddo",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41248137/mauricio-pochettino-man-utd-transfers-jason-wilcox",
     "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po",
     "https://www.skysports.com/football/news/12040/13619386/man-utd-jamie-carragher-says-mauricio-pochettino-doesnt-know-his-squad-as-relegation-fears-grow-following-newcastle-loss",
-    "https://www.dailymail.com/sport/football/article-16338651/Man-United-mess-team-tunnel-without-light-got-WORSE-Mauricio-Pochettino-dismal-Newcastle-defeat-writes-IAN-LADYMAN.html"
+    "https://www.dailymail.com/sport/football/article-16338651/Man-United-mess-team-tunnel-without-light-got-WORSE-Mauricio-Pochettino-dismal-Newcastle-defeat-writes-IAN-LADYMAN.html",
+    "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o"
   ],
   "s_overflow": {},
   "schema_version": 4
