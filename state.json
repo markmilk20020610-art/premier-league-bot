@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 10,
+        "calls": 11,
         "errors": 0,
-        "requests": 10
+        "requests": 11
       }
     },
-    "calls": 10,
+    "calls": 11,
     "date": "2026-12-03",
     "errors": 0,
-    "input_tokens": 69021,
-    "output_tokens": 7031,
-    "requests": 10
+    "input_tokens": 74865,
+    "output_tokens": 7623,
+    "requests": 11
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1208,6 +1208,41 @@
       "title": "诺丁汉森林3-2切尔西，阿隆索帅位告急",
       "updated_at": "2026-11-27T22:01:01.054511+00:00"
     },
+    "2b38c10dbb37": {
+      "article_title": "Mauricio Pochettino demands ‘clinical’ January transfer window to save Man Utd from catastrophic relegation",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "10c62d99e573db5e",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 314
+        }
+      ],
+      "created_at": "2026-12-03T01:00:55.185425+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "36e3c6611ca1bd09",
+      "event_id": "2b38c10dbb37",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-03T01:00:55.185425+00:00",
+          "origin": "created",
+          "title": "Mauricio Pochettino demands ‘clinical’ January transfer window to save Man Utd from catastrophic relegation",
+          "url": "https://www.thesun.co.uk/sport/41248137/mauricio-pochettino-man-utd-transfers-jason-wilcox"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41248137/mauricio-pochettino-man-utd-transfers-jason-wilcox",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 314,
+      "title": "波切蒂诺要求曼联冬窗引援避免保级战",
+      "updated_at": "2026-12-03T01:00:55.958444+00:00"
+    },
     "2b49a019e43a": {
       "article_title": "The chaos that took Carrick from two-year deal to sacked within 15 games",
       "attempts": 1,
@@ -2327,41 +2362,6 @@
       "telegram_message_id": 231,
       "title": "裁判主管韦伯力挺约罗红牌流程，尽管曼联上诉成功",
       "updated_at": "2026-11-24T17:01:01.568299+00:00"
-    },
-    "4f28002554f6": {
-      "article_title": "Bayern Munich and Dortmund fans brawl in stands as police rush in with batons after Harry Kane shows off Ballon d’Or",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "27fbc228c27f0955",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 61
-        }
-      ],
-      "created_at": "2026-11-01T08:29:28.045975+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "e01a11dc915e1def",
-      "event_id": "4f28002554f6",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-01T08:29:28.045975+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Bayern Munich and Dortmund fans brawl in stands as police rush in with batons after Harry Kane shows off Ballon d’Or",
-          "url": "https://www.thesun.co.uk/sport/40873943/bayern-munich-borussia-dortmund-fans-fight-kane-ballon-dor"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40873943/bayern-munich-borussia-dortmund-fans-fight-kane-ballon-dor",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 61,
-      "title": "拜仁多特球迷看台爆发斗殴 警方持警棍介入",
-      "updated_at": "2026-11-01T08:29:28.671447+00:00"
     },
     "5261400ac9ca": {
       "article_title": "New Man Utd boss Mauricio Pochettino to ban players’ day off after games as he cracks the whip in major fitness blitz",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-03",
-  "last_scan_at": "2026-12-03T00:00:55.984566+00:00",
+  "last_scan_at": "2026-12-03T01:00:48.853205+00:00",
   "last_summary_sent_at": "2026-12-02T17:18:49.958629+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,36 @@
   },
   "news_pool": [
     {
+      "desc": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-03T01:00:48.855845+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T00:36:57+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Change of striker but same story as lack of killer instinct hurts Arsenal"
+    },
+    {
+      "desc": "The Scottish Premiership has been wildly unpredictable this season, but what have we learned from the 48 goals in 12 gam",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-03T01:00:48.855875+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T00:35:45+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Five days, 12 games, 48 goals - what can we learn from Premiership chaos?"
+    },
+    {
+      "desc": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match nex",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-03T01:00:48.855898+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T00:16:50+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game"
+    },
+    {
       "desc": "Bradley Barcola is Liverpool's hero with last-gasp winner against Sunderland - but are the Black Cats right to be upset ",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "first_seen": "2026-12-03T00:00:55.988092+00:00",
@@ -7052,6 +7082,16 @@
       "title": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener"
     },
     {
+      "desc": "Every word from Arteta's post-Brentford presser Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T01:00:48.855953+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWp6YzYtYU82akh6M3JRN1cyaWVHR3lFMjlrclRvbVY1YW11X01SVkxzNHp5aFBoUXZPYkEzTEh6VlBNa01wVW5WVmRkdGx1U295LTZsWS11b1hCWXZpdHNjcEZIZUJ1WlcycW1YbDNmMVNfQzh6X2tsZFJIMmdFNmRaanNqZmFGS1hfdzlMUlNCUQ?oc=5",
+      "published": "2026-12-02T23:58:07+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Every word from Arteta's post-Brentford presser - Arsenal.com"
+    },
+    {
       "desc": "Erling Haaland bulldozing his way into becoming Manchester City's second-highest goalscorer of all time had that air of ",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-03T00:00:55.988139+00:00",
@@ -7060,6 +7100,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Erling Haaland has sights set firmly on Sergio Aguero's Man City record after 'bulldozing' display against Leeds helps to forget murmurs aro"
+    },
+    {
+      "desc": "Arsenal Player Ratings vs Brentford: 1-1, Eze Best as Havertz Gives It Away The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T01:00:48.855993+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSHJaVWkteWotRmF0X0lFUmF0TFoxcXltQmxBYnY4akJjSmMxanFCMWswdU5XMVVYYU5pbUtBNk1hZ1lFVzJRM0h1QTdGdEs0b0lhMEpBVGdhTEVnOGk3b2NuSkg2T3ZxUjJvbUdUclRjcjZQUWlZUFpWekp0VlNlSzNBV29tVnAwRTVDYTZZejhMSHlTM0tBYg?oc=5",
+      "published": "2026-12-02T23:54:25+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Arsenal Player Ratings vs Brentford: 1-1, Eze Best as Havertz Gives It Away - The False 9"
     },
     {
       "desc": "LEWIS STEELE AT ANFIELD: As we have learned in recent weeks with Florian Wirtz and Alexander Isak, £100million players c",
@@ -7090,6 +7140,26 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Man United are a mess, a team locked in a spiral of self-harm in a tunnel without a light - and may have even got WORSE under Mauricio Poche"
+    },
+    {
+      "desc": "Highlights: Chelsea 2-1 Crystal Palace | Video | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T01:00:48.856052+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaW5lQXo1MHFSRExnWllNUi1FdWczTmJpZ1RaVWw2d0ZBRFhZRlloTDVQdm1yUlJVdFdSTldGSmFOMTVLeExWaTllYkd6U2g0ZTFKaG5EOGhaT3U0SVFCR2t0TFRkSGF4YURsQWl2YUU1Q1RNbjFpX2lUX2tRNlRqeklhbTR5RmtSYnNRY002dDJMYnFYTTQwV1d2UnhRVlNlYjMxVWhvOA?oc=5",
+      "published": "2026-12-02T23:50:37+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Highlights: Chelsea 2-1 Crystal Palace | Video | Official Site - Chelsea Football Club"
+    },
+    {
+      "desc": "Joe Gomez visits LFC Foundation's Onside programme Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T01:00:48.856068+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUG9yaWZWRDQwMS1UQlI0RG5XYjkzdDA1d2VmQjcyWjJXY002RjdRVzl2VmtXenp6MFF0R1cxY081aFZIakk5bUhsSUJLZDJWWFI4amJWSTVKYXJPLUhmeVJ2bGpFUnoyZ1owYzdCaWtKOUViS3lHRVJwWTNBQkVLajB0T2R4em5PODJOUUg5ZEFEV1hYZ3pDM0taWQ?oc=5",
+      "published": "2026-12-02T23:45:06+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Joe Gomez visits LFC Foundation's Onside programme - Premier League"
     },
     {
       "desc": "Arteta on two lost points against Brentford Arsenal.com",
@@ -7130,6 +7200,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Mauricio Pochettino demands ‘clinical’ January transfer window to save Man Utd from catastrophic relegation"
+    },
+    {
+      "desc": "Odegaard reflects on frustrating night at Brentford Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T01:00:48.856147+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNalNiRWhuVnhqU1lXM1U0VTU2SEZLbGFvQWpJWTNVSWpkVDdYc19FMElXU1JMUTRBb3l3OUlmREZraWJBblIzWGR3ZndTajNlZmY1NHBkX1pHZm9kbE9uVHBCM2xFVUs4UzFTUXY4T3M0ckx2OTY3dkVIYmhlbDAxSlJwM0ZuOFItU2ZJbzBvN0tscHBoVlhHag?oc=5",
+      "published": "2026-12-02T23:27:55+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Odegaard reflects on frustrating night at Brentford - Arsenal.com"
     },
     {
       "desc": "Former Premier League star Wilfried Zaha launched a stunning attack on his former partner and the 'flawed laws in the UK",
@@ -7210,6 +7290,16 @@
       "publisher": "https://www.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Alonso: Late comeback important for the mood, atmosphere and energy | News | Official Site - Chelsea Football Club"
+    },
+    {
+      "desc": "Andoni Iraola press conference: 'We have to celebrate these wins - but analysis is needed' Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T01:00:48.856274+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRnB2MERKTEVJODVmdy1KcV9YeW5FaF9RYm5wZzBaVThjMEdQSmZzN0M2RDhMTlE3M0lHc29vQlljNXdhY01HWkEyenpSWEFJZ2JmTnBiQXNMbVU3U1BvYmxDUWxUcjZVYnhHQmZwZk9KSTV4eXZCQzZ5ZzFzUDZLM2pfVjhDVmREenZWWVBoS0lvMEE?oc=5",
+      "published": "2026-12-02T23:00:33+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Andoni Iraola press conference: 'We have to celebrate these wins - but analysis is needed' - Liverpool FC"
     },
     {
       "desc": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on again",
@@ -7662,6 +7752,16 @@
       "title": "Hull 1 Forest 1: Tigers star baffled as referee accidentally shows him red card in stalemate"
     },
     {
+      "desc": "Arsenal Direct",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T01:00:48.856634+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
+      "published": "2026-12-02T21:09:11+00:00",
+      "publisher": "https://arsenaldirect.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "- Arsenal Direct"
+    },
+    {
       "desc": "CONTROVERSY surrounded Liverpool's opening goal against Sunderland as fans were convinced the ball went out. Florian Wir",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-02T21:01:05.494284+00:00",
@@ -7710,6 +7810,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Actor Jackman 'on verge of Norwich investment'"
+    },
+    {
+      "desc": "Haaland becomes City’s second all-time top scorer Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T01:00:48.856668+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYlc2Ny12cHIyUmd2UUh4bVdXSjk1d2ZnbnZFdkt1RlBhbXFMZHlZMWxyUjlSWHZHbE1QaGFqdFpfRlowa2dOSVZfT2VPUEIyTktLN0hiVTkzelduYm51VS1veXB1bTBfS0ZnUG85YmdkbHU4SEtDVjF4bWlRNWNYZFdRYTd1UHotcTlGVXBsVlpHT3RGZXc?oc=5",
+      "published": "2026-12-02T20:30:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Haaland becomes City’s second all-time top scorer - Manchester City FC"
     },
     {
       "desc": "CHELSEA have brought former academy star Charlie Colkett back to the club as part of their Under-21s. Colkett, 30, came ",
@@ -7870,6 +7980,16 @@
       "publisher": "https://cwibc.co.id",
       "source": "https://www.thefa.com/rss",
       "title": "FA Charges Southampton and Middlesbrough After Player Melee - cwibc.co.id"
+    },
+    {
+      "desc": "David Ornstein provides surprise update on Bruno Fernandes' future at Manchester United Sportskeeda",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T01:00:48.856742+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOejVQcnJZQTcwX0pCbzFOZS1YZW9QNU91V2gtaVd2dnVWWDFVUEZlWjNLbFREWmdMRGRmQzR2VERXcFB4NGJ2SDdpVFp6VUJnNkozOE4wMVplWXNDbUFTMHJmcUp3cVJUM0lVOFZERmJzejREZW5jYTlGN1RqVzFubmtYQkJ6V0NpSVFLYUFhWG9JbXBXN0xxZm1pQ2FvdWc2ZVFpWWN6ZEphWkpUcFF2NG5vWEk0NzM3Y1NhWVU5SQ?oc=5",
+      "published": "2026-12-02T19:25:00+00:00",
+      "publisher": "https://www.sportskeeda.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "David Ornstein provides surprise update on Bruno Fernandes' future at Manchester United - Sportskeeda"
     },
     {
       "desc": "FORMER Brazil and Sao Paulo star Palhinha has died aged 58. The ex-striker, full name Jorge Ferreira da Silva, was invol",
@@ -8112,6 +8232,16 @@
       "title": "City unchanged for Leeds clash - with Semenyo back in the matchday squad - Manchester City FC"
     },
     {
+      "desc": "Denver to Host 13th “Premier League Mornings Live” Fan Festival Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T01:00:48.856897+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FTU1XN24tRXZNOUdpZkw4cEh5Nk5lMTVEQmZQbHN4eHRGelRPcTVzQTllUThIdHVvUWJmeVJaUUlfNFZsd0ttSDljZ3hYZy1MdHBIXw?oc=5",
+      "published": "2026-12-02T18:04:28+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Denver to Host 13th “Premier League Mornings Live” Fan Festival - Premier League"
+    },
+    {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-02T19:00:56.961796+00:00",
@@ -8152,6 +8282,16 @@
       "title": "Rayan Cherki Set to Return to Manchester City Squad Against Leeds United After Arsenal Snub - Yahoo Sports"
     },
     {
+      "desc": "Grimsby's victory over Colchester was marred by shocking scenes on Tuesday after a ten-year-old boy was accused of racia",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-03T01:00:48.856932+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16338331/Ugly-scenes-rock-League-Two-eight-year-old-boy-accused-racially-abusing-footballer-players-left-cut-glass-shocking-dressing-room-attack.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-02T17:56:44+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Mass brawl between players and fans at football match as '10-year-old boy' is BANNED after being accused of racially abusing player"
+    },
+    {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-02T19:00:56.961873+00:00",
@@ -8180,6 +8320,16 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Chelsea vs Crystal Palace team news LIVE!"
+    },
+    {
+      "desc": "Daily Who Am I? Play 2 December Premier League GAME Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T01:00:48.856948+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1NrWVhwdk94cFZXWndmSUN2aDRKTThmR2R6U2tTZkcxUW10N1BjOHFLRjZleGRSR0dHbHdfb1FjYmN0SFVYbThlOEsyZWhTdzZRTTdEQmVQcTl5TU96ZVIta28tM0hJTDA3TFQ4TUJvdWN4UDdvWXh6a1l0NUpuVkl1cG9pWHh4Mk5UWHlib1FRR2pHYnRCSFJpX2M?oc=5",
+      "published": "2026-12-02T17:49:50+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Daily Who Am I? Play 2 December Premier League GAME - Premier League"
     },
     {
       "desc": "Fabrizio Romano dismisses PSG links with Karim Adeyemi Tribuna.com",
@@ -8390,160 +8540,9 @@
       "publisher": "https://www.tottenhamhotspur.com",
       "source": "https://rsshub.app/twitter/user/SpursOfficial",
       "title": "Spurs vs Fulham | How to watch, team news, kit colours, key information - Tottenham Hotspur"
-    },
-    {
-      "desc": "Real Madrid midfielder Jude Bellingham has an appeal against his dismissal in his side's 2-1 defeat by Alaves rejected b",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-02T17:00:56.295660+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crd91zpll9gpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T16:19:21+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Bellingham appeal against diving dismissal rejected"
-    },
-    {
-      "desc": "West Ham head coach Scott Parker unsure how long Jarrod Bowen will be out but says it will be at least a few weeks.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-02T17:00:56.295681+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckpqr4pp8dwro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T16:17:21+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Parker unsure how long Bowen might be sidelined"
-    },
-    {
-      "desc": "Buy Manchester United Hated Adored Never Ignored Hoodie Black Manchester United Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T17:00:56.295700+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYXBXWGN0UFQ3LXdTdFB6R0x3MldfTGpUMzNWZU9saUxEeVZXVGZVQkNxZFNEUGtzbm5KRWxzRkQtaWRod2FNZTJKNF9FREx5TGhDRG9jUVl1S1FPdVdBWXNFRF9uRjlISlpkZnR1RWw1MUVYWXY0MXVFeDdCM3UyQkN4TDJiWndvM0ZOZmpaUEt2VTRTZGRF?oc=5",
-      "published": "2026-12-02T16:15:59+00:00",
-      "publisher": "https://store.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Buy Manchester United Hated Adored Never Ignored Hoodie Black - Manchester United Store"
-    },
-    {
-      "desc": "Buy Manchester United Hated Adored Never Ignored Sweatshirt Black Manchester United Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T19:00:56.962105+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckN1WC0ybGFnYkI2TWlPdzhNQ281UmtmbkQ1bmxJa3VtSTJhMk9tbzF5ZUJHdjNWbXFsMy1SM0FTcmwyRnhiNHlqMkVTaTdIUEJBamZHc2VMblB0NDB2YXpBb3VUOHZJUEcxdDZTZFNEakduRlYyenJoTGVfeENQTG9zcW1veE5ha1JlZFYtSk02VWEwUFFzWEpTYUtEeVY0Wl9iMUpsRG8xTUVCS1lnQ2JR?oc=5",
-      "published": "2026-12-02T16:13:58+00:00",
-      "publisher": "https://store.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Buy Manchester United Hated Adored Never Ignored Sweatshirt Black - Manchester United Store"
-    },
-    {
-      "desc": "Official Spurs Website Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T17:00:56.295753+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV0t3MUtYcEF6N2k2TGVkS19MQ1pkVnJjcVpFZTZUQVZtV0tpX2otQjFEMlN5dnk2Y0Fsc181QlVoMmtMZTRhX0JJb2ZTRXhLNXFFR0F6RHBQTllZS0xyVXFWTEZSS05fQWFRT25QbERVUF8taDhsSTlLZ203RGtXRjBR?oc=5",
-      "published": "2026-12-02T16:11:17+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Official Spurs Website - Tottenham Hotspur"
-    },
-    {
-      "desc": "Ratcliffe Keeps Omar Berrada as Manchester United CEO cwibc.co.id",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T18:00:58.749157+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZTXVYLUdrbHVQN25FWHlFQWstS2FITFVxRk9ndTVMVTZWMGJGNkVaTnZjWS1lcHc5VGVRcUtXSXp1ZlE5VmJ0T0FLSS11Z2ZGcGtHSWpyclRzdWJYYWxFMzVn?oc=5",
-      "published": "2026-12-02T16:11:03+00:00",
-      "publisher": "https://cwibc.co.id",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Ratcliffe Keeps Omar Berrada as Manchester United CEO - cwibc.co.id"
-    },
-    {
-      "desc": "Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T19:00:56.962144+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTJNUkNrd1owdTFDMWQ1bkg1MWdyWFltZE9KZW5oaWV1MjFaVU81aXFJbjFPYmNNZjZrUURYMXFRUUFfNkZ0Sk9JWGdveGZ2d0JySFg0aDQ3YnM3azYzMjc1R2dxMThSQjNWeVh4QVBwSVVkOXhzU1lxbkl1VlhNM2gwUXlZZmpBNzN6Z2dwNGdTTkZodEpFSk0wbzVycVZEZHk4R2pUaTVZZ3JBUU1QSDVmVUlqZEhmdXZROQ?oc=5",
-      "published": "2026-12-02T16:08:40+00:00",
-      "publisher": "https://tickets.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "- Manchester United"
-    },
-    {
-      "desc": "Former Tottenham Hotspur forward Roberto Soldado has been assaulted by burglars during a terrifying raid on his home.",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-02T17:00:56.295778+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16339567/Former-Premier-League-striker-Roberto-Soldados-home-burglary-horror-Ex-Spurs-star-beaten-robbers-four-man-raid.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-02T16:07:46+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Former Premier League striker's home burglary horror: Ex-Tottenham star Roberto Soldado beaten by iron-bar wielding robbers in raid while hi"
-    },
-    {
-      "desc": "Giovanni Leoni hits milestone in recovery with Liverpool U21s appearance Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T17:00:56.295798+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTExWUVVtQ3VGcm5uTkZfa2xUcnJtUFZWeWUyMlZlN0xraVF5U0l4RjM3WWhXMGZ3R3dNcjhGdlNoWGlZWVZLMnl2dVZ2c2E1TWJuajFraXl1S09YOFZwck8zMFVDRkNYQVVWZWFDRnZucGZBSi1xWWs4aV9pNE9Ja1RlcGhQQWszYzRVTkhWenUxYk9hd09ycTZFejFQVnBjektHUDUxeHo?oc=5",
-      "published": "2026-12-02T16:07:30+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Giovanni Leoni hits milestone in recovery with Liverpool U21s appearance - Liverpool FC"
-    },
-    {
-      "desc": "Saints and Middlesbrough both hit with FA charges following mass confrontation Daily Echo",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T17:00:56.295817+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQzZ1UTBlY20wT1p4QURMeUpFVk1ySVg4X2R2X2J3dHhiaV9na2VidTVPR195M1A1QVJVcHJaNnMxT0pPS0UxN3E3cE83VGdyYk9fU0JhNkZocDF2MDFxd1dLMm1MZTI2VnNLUXhOeUc0NmpqUUIwUUxVM2pmYzhkb1VTMnFaWE1abUc5N3lpak9NQ2ltcjhvWWZVdjdyN19jc2lodTlxRGE?oc=5",
-      "published": "2026-12-02T16:07:00+00:00",
-      "publisher": "https://www.dailyecho.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Saints and Middlesbrough both hit with FA charges following mass confrontation - Daily Echo"
-    },
-    {
-      "desc": "My Account | Tickets - Man City Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T18:00:58.749216+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
-      "published": "2026-12-02T16:02:49+00:00",
-      "publisher": "https://tickets.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "My Account | Tickets - Man City - Manchester City FC"
-    },
-    {
-      "desc": "Man City v Leeds - 2 Dec 2026 Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T16:01:00.587479+00:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE00NU40anJhUy1pTWh3LWkyYk9JVGdhUHMxWFI3RjUtaGZmVFRUeUNvVEpLY0EydzRDTUcyT0dRUVBIMXF5X3NSVWNta0hKOFlveEZ6QzV3cGdlY0JkYjhUTWg5Tk04VUEwYWphemtBUnZLdw?oc=5",
-      "published": "2026-12-02T15:58:54+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Man City v Leeds - 2 Dec 2026 - Manchester City FC"
-    },
-    {
-      "desc": "Thomas-Asante's double saw the newly promoted side move six points clear of the drop zone, while it was also a landmark ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-02T17:00:56.295845+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16338601/Jamie-Vardy-Leicester-title-Chris-Smalling-West-Hams-Premier-League-Brandon-Thomas-Asante-Coventry-non-league.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-02T15:57:59+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Jamie Vardy led Leicester to miracle title, Chris Smalling sent in his CV… and West Ham's two highest Premier League scorers made the leap! "
-    },
-    {
-      "desc": "Arsenal Fixtures December 2026: Seven Games Without Leaving London thefalse9.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T16:01:00.587504+00:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvbEhpdFZ4YkJOaTFhUzQ2YUVkb3NVRTAtTjdkLXlPZDNtc2F5YW42cnMzcDBpQklEQ1lvdEtUeVRMZVRTOUx6X3B2WmswckR1S2M4S0lTQThfTnBsdjNQRW90b0hmaGRvdGZWYzJyNDI4LU0?oc=5",
-      "published": "2026-12-02T15:50:26+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "Arsenal Fixtures December 2026: Seven Games Without Leaving London - thefalse9.com"
-    },
-    {
-      "desc": "A fitting tribute | Arsenal 2-0 Tottenham | 2000/01 Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T17:00:56.295877+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSklYNEZsWE5PQ1B2OS1wU0dDSF9LaXlGQ092NjdrZlpQWkg0Y1hHd3A4T2RDZldsclJmQXVKbEVPTHQyS1hxWGcyQjBJSE14OUJLMWoyUXdNMmRCVWxjbXlNM212bWc0SG9sc2RMd1hYcjlHcWpwTU5NODZyTWQ1b0QyY2EyR29rb2NjUkJVVTNWc3c?oc=5",
-      "published": "2026-12-02T15:47:23+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "A fitting tribute | Arsenal 2-0 Tottenham | 2000/01 - Arsenal.com"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40873943/bayern-munich-borussia-dortmund-fans-fight-kane-ballon-dor",
     "https://www.dailymail.com/sport/football/article-16256525/My-beautiful-boy-deserves-remembered-love-not-hate-Bradley-Lowerys-mum-issues-heartbreaking-statement-condemn-cruel-Coventry-fan-used-late-sons-photo-taunt-Sunderland-fans.html",
     "https://www.bbc.co.uk/sport/football/videos/cw7vpy99y606o",
     "https://www.thesun.co.uk/sport/40885006/jack-grealish-out-everton-newcastle-boozy-nights",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo",
     "https://www.thesun.co.uk/sport/41245762/chelsea-crystal-palace-jean-philippe-mateta",
     "https://www.thesun.co.uk/sport/41243901/man-utd-ratings-newcastle",
-    "https://www.thesun.co.uk/sport/41247686/man-utd-mauricio-pochettino-worst-start"
+    "https://www.thesun.co.uk/sport/41247686/man-utd-mauricio-pochettino-worst-start",
+    "https://www.thesun.co.uk/sport/41248137/mauricio-pochettino-man-utd-transfers-jason-wilcox"
   ],
   "s_overflow": {},
   "schema_version": 4
