@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 8,
+        "calls": 9,
         "errors": 0,
-        "requests": 8
+        "requests": 9
       }
     },
-    "calls": 8,
+    "calls": 9,
     "date": "2026-12-04",
     "errors": 0,
-    "input_tokens": 50460,
-    "output_tokens": 6222,
-    "requests": 8
+    "input_tokens": 56510,
+    "output_tokens": 7010,
+    "requests": 9
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2258,6 +2258,41 @@
       "title": "曼联11轮不胜，太阳报称波切蒂诺仍无胜绩",
       "updated_at": "2026-12-02T23:01:11.048976+00:00"
     },
+    "4788c9d7b24c": {
+      "article_title": "Liverpool opener included mistake, Pro Ref tells Sunderland",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "972aedf9d2566c8e",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 322
+        }
+      ],
+      "created_at": "2026-12-03T23:01:06.017865+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "0d6d94ccaaae4a09",
+      "event_id": "4788c9d7b24c",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-03T23:01:06.017865+00:00",
+          "origin": "created",
+          "title": "Liverpool opener included mistake, Pro Ref tells Sunderland",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 322,
+      "title": "韦伯承认利物浦对桑德兰首球判罚失误",
+      "updated_at": "2026-12-03T23:01:06.623963+00:00"
+    },
     "47b59617d6f2": {
       "article_title": "Joint-record six referee errors in last Premier League weekend",
       "attempts": 1,
@@ -2922,41 +2957,6 @@
       "telegram_message_id": 254,
       "title": "欧联杯球迷骚乱：马赛球迷冲入莱夫斯基索菲亚看台，贝西克塔斯比赛因政治标语被中止",
       "updated_at": "2026-11-27T00:00:59.388594+00:00"
-    },
-    "68d6afe5a9be": {
-      "article_title": "West Ham confirm Parker as boss",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "ec86b14af6302bad",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 74
-        }
-      ],
-      "created_at": "2026-11-04T11:16:11.008218+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "e4ba389457ed744b",
-      "event_id": "68d6afe5a9be",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-04T11:16:11.008218+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "West Ham confirm Parker as boss",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq3dj37m1kddo"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cq3dj37m1kddo",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 74,
-      "title": "西汉姆联官方任命斯科特·帕克为主教练",
-      "updated_at": "2026-11-04T11:16:11.835287+00:00"
     },
     "69753a6bd32d": {
       "article_title": "Man Utd ratings: Dismal Maguire plays himself OUT of new contract vs Brentford but Lacey shows his talent",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-04",
-  "last_scan_at": "2026-12-03T22:00:55.607487+00:00",
+  "last_scan_at": "2026-12-03T23:00:57.366462+00:00",
   "last_summary_sent_at": "2026-12-03T21:24:23.670503+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,76 @@
     "updated_at": "2026-12-03T21:24:23.651866+00:00"
   },
   "news_pool": [
+    {
+      "desc": "BBC Sport football expert Chris Sutton takes on intergalactic space warrior Count Binface, plus the BBC readers and AI, ",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-03T23:00:57.370000+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T22:53:08+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Who is talking rubbish? Sutton's predictions v Count Binface"
+    },
+    {
+      "desc": "James Maddison Injury Update: ‘Nothing Bad’, Start Him vs Arsenal (3 December) The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T23:00:57.370037+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa1JsUnNxM3BmcTJGYk4zN3BlZzBIb0g5WGQ1QnVCVS0wUnNHLWpTaUs5eUVNeDdZTGt0bFFjVkZhUDRjNkRTdVNmZkZac1dkcGdfZlgzTDlNcGtXWHllX1I4RFJLZGdKeHpFQVZ3andLUnJnUFZDSW5CaGI4R2FIRi1XZTlObV8xVVozcUxSbjV0UG45X0JZNm5n?oc=5",
+      "published": "2026-12-03T22:49:47+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "James Maddison Injury Update: ‘Nothing Bad’, Start Him vs Arsenal (3 December) - The False 9"
+    },
+    {
+      "desc": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-03T23:00:57.370071+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T22:46:44+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Spurs' Maddison problem as tinkerman De Zerbi struggles for fix"
+    },
+    {
+      "desc": "In-form striker Rodrigo Muniz gives Fulham the lead in the first half, before three changes at the break by Roberto De Z",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-03T23:00:57.370101+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T22:34:40+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Bergvall rescues a point for Spurs against Fulham"
+    },
+    {
+      "desc": "Roberto De Zerbi wasn’t pleased with Spurs’ first half performance in their 1-1 draw with Fulham and feels that now is t",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-03T23:00:57.370141+00:00",
+      "link": "https://www.skysports.com/watch/video/13619779/roberto-de-zerbi-first-half-wasnt-good-enough-8211-now-is-the-moment-to-improve",
+      "published": "2026-12-03T22:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "De Zerbi: First half wasn’t good enough – now is the moment to improve"
+    },
+    {
+      "desc": "Lucas Bergvall's deflected strike earned Spurs a 1-1 draw with Fulham on a night Roberto De Zerbi opted to rest key man ",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-03T23:00:57.370216+00:00",
+      "link": "https://www.skysports.com/football/tottenham-hotspur-vs-fulham/report/559573",
+      "published": "2026-12-03T21:59:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Spurs miss Maddison in draw with Fulham"
+    },
+    {
+      "desc": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-03T23:00:57.370238+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13619635/premier-league-predictions-jones-knows-best-bets-newcastle-vs-sunderland-tottenham-vs-arsenal-and-more",
+      "published": "2026-12-03T21:55:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "PL Predictions: How will your team fare this weekend?"
+    },
     {
       "desc": "THE good news for Spurs fans is that this is a game they would almost certainly have lost not that long ago. The bad new",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7190,6 +7260,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Howard Webb acknowledges error was made for controversial Liverpool goal against Sunderland"
+    },
+    {
+      "desc": "Opposition briefing: Everything you need to know about Premier League holders Man City Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T23:00:57.370501+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaHRIV0g2dnBNaGZtNHFTcWNjUUp6ZmV3TC1rbW5TRDR2U25UaDZVN01tcHRnRlRkcG5OOW4ydmJZcmZnc1RBMVJ3TnppU244bHhuSUF1b19hNldfQjZ3RklTeWdzYUZRRDRPLVpBcWxkV0p1OGxKNFRRUzREUWtmbjQzT250cUQ3dk9zRmUxX0JsMUZ5Zlc1bGhMdXdXaEc0OWhvLVdmRmJHTHMtWkgwWlBKcGVnM00wSHZnWFB1VGVQQTlrNGRkNTVONA?oc=5",
+      "published": "2026-12-03T20:18:20+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Opposition briefing: Everything you need to know about Premier League holders Man City - Premier League"
     },
     {
       "desc": "GOVERNMENT officials reportedly expect Manchester City to LOSE their appeal for the guilty verdicts brought on them for ",
@@ -7470,6 +7550,16 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Scout Selection: Best Fantasy team for Gameweek 14 - Premier League"
+    },
+    {
+      "desc": "Egyptian FA takes strict decisions and strikes off 4 officials over assaults on referees and players السعودية نيوز",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T23:00:57.370976+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT0k0T2FHMVFleEY3b1lhZEk1cktUQllNc1lraDF4NjY2R3RMZEZyZkVibmw0YURJYTVfTnd1SjRvMEtPdUtzMmNDUVdENDBsWlNZTE1IbVhHOGtXNE5XVHMyc0R5eVR4VXh4LUtvb3cxUGlNWFpMTGVURVJwNGZTZ2N4TTNmWHJnSmlaUzdRTjc4UDJTS3h4UTBHNHZMWkUzdkhidHFqR1FfYkVlZ3BncUVTcUVvcFQtYTUwU1BYbjZPUmh2U1RVRVVaaFhYVG5XU3g3TGlQdkwtTEU?oc=5",
+      "published": "2026-12-03T16:45:10+00:00",
+      "publisher": "https://alsaudinews.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Egyptian FA takes strict decisions and strikes off 4 officials over assaults on referees and players - السعودية نيوز"
     },
     {
       "desc": "TOTTENHAM and Arsenal go toe-to-toe in another mammoth North London derby on Sunday. Brand new customers with Paddy Powe",
@@ -8450,100 +8540,9 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/CharlesWatts",
       "title": "Gyökeres Goals This Season: None in the League, Havertz Should Start at Spurs - thefalse9.com"
-    },
-    {
-      "desc": "ALTAY BAYINDIR has been sent off for a costly lunge in the Copa del Rey against fourth-tier Arosa. Fans have been left i",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-03T11:00:58.504554+00:00",
-      "link": "https://www.thesun.co.uk/sport/41250104/altay-bayindir-red-card-man-utd-celta-arosa/",
-      "published": "2026-12-03T10:45:49+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Altay Bayindir sent off for wild lunge near halfway line as fans say ‘you can tell he came from Man Utd’"
-    },
-    {
-      "desc": "Chelsea's dramatic win over Crystal Palace saw them produce one of the latest comebacks in Premier League history.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-03T13:01:11.711118+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwm2mylmn5m6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T10:38:12+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "What are the latest comeback wins in Premier League history?"
-    },
-    {
-      "desc": "Trialist A Ipswich Town U21 Midfielder, Profile & Stats Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T14:00:54.810912+00:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UZ0lNVzI2YWFER2FLbjRNWkk2bkF0QnkwbU5VQ2pQb1JBeGJCTU91UExmcmdDdmsxSVRUanc4SlJ2dEdfSGkyMi13Z2F5VVgwSDlXdFdKV1pQZ0R4VmR6VFBMUTBwQ2NqS20yUzN3MzhyZkU?oc=5",
-      "published": "2026-12-03T10:33:40+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Trialist A Ipswich Town U21 Midfielder, Profile & Stats - Premier League"
-    },
-    {
-      "desc": "Steve Clarke has no regrets about stepping down as Scotland head coach and is \"enjoying my time out\" but admits he is \"o",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-03T11:00:58.504588+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6lym1x7y0m2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T10:20:25+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Clarke 'one phone call away' from return to management"
-    },
-    {
-      "desc": "Sky Sports' Gary Neville has admitted he thought Manchester United would be beaten at Newcastle after seeing their team ",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-03T11:00:58.504611+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13619472/gary-neville-on-mauricio-pochettinos-team-selections-and-man-utds-relegation-fears",
-      "published": "2026-12-03T10:15:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Gary Neville on Man Utd's team selections and relegation fears"
-    },
-    {
-      "desc": "MANCHESTER UNITED are unlikely to appoint a new director of football before January. United want to conduct a thorough p",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-03T11:00:58.504635+00:00",
-      "link": "https://www.thesun.co.uk/sport/41249807/man-utd-appoint-new-director-after-jason-wilcox-axe/",
-      "published": "2026-12-03T10:09:32+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd set date to appoint new director after Jason Wilcox axe in huge hint to January transfer business"
-    },
-    {
-      "desc": "REFS’ chief Howard Webb has told Manchester City they SHOULD have had an injury-time penalty in their draw at Arsenal. F",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-03T11:00:58.504659+00:00",
-      "link": "https://www.thesun.co.uk/sport/41249650/howard-webb-man-city-penalty-arsenal-gyokeres-handball/",
-      "published": "2026-12-03T10:07:30+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Howard Webb tells Man City they SHOULD have had a penalty against Arsenal for Viktor Gyokeres handball"
-    },
-    {
-      "desc": "Fabrizio Romano gives West Ham hope as Tammy Abraham becomes available Hammers News",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T11:00:58.504711+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdWhuTGJvLXFDWlNWbmtnemROaENheUJVTVVFNnBrSEpKUGQyN0lVLW9TT3B6YnBUVnV5cFUySkd6dmpWSEtWTVlQTW5MZlJtczgwTDQ5OVRhYjNmM2xoZTJ4RWJQdGtMUE15TFZkUFNCRVhjbnZRQ3BhWTZselZOS0pWakhSZkRWd0Fobl9qWXpmdUNmNWdndV9JWWloOWVaWEdHV3ctM2g5LXJVbzdv?oc=5",
-      "published": "2026-12-03T10:00:00+00:00",
-      "publisher": "https://www.hammers.news",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano gives West Ham hope as Tammy Abraham becomes available - Hammers News"
-    },
-    {
-      "desc": "MANCHESTER UNITED fan Skylar Skye was left in tears after yet another miserable defeat that escalated relegation fears. ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-03T11:00:58.504738+00:00",
-      "link": "https://www.thesun.co.uk/sport/41249412/man-utd-skylar-skye-newcastle-premier-league/",
-      "published": "2026-12-03T09:59:58+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd’s sexiest fan Skylar Skye in tears with club as she posts picture of herself gutted during Newcastle clash"
     }
   ],
   "processed_urls": [
-    "https://www.bbc.co.uk/sport/football/articles/cq3dj37m1kddo",
     "https://www.dailymail.com/sport/football/article-16264843/jj-gabriel-real-madrid-transfer.html",
     "https://www.dailymail.com/sport/football/article-16266567/Como-star-pays-touching-tribute-Spanish-footballer-killed-fatal-collision-goalkeeper-Cesc-Fabregas-rampant-score-NINE-Champions-League-thrashing-Lens.html",
     "https://www.bbc.co.uk/sport/football/articles/cr62y4yj39veo",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16338651/Man-United-mess-team-tunnel-without-light-got-WORSE-Mauricio-Pochettino-dismal-Newcastle-defeat-writes-IAN-LADYMAN.html",
     "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o",
     "https://www.bbc.co.uk/sport/football/articles/cq4gnwr38lkno",
-    "https://www.dailymail.com/sport/football/article-16341843/Tottenham-vs-Fulham-Premier-League.html"
+    "https://www.dailymail.com/sport/football/article-16341843/Tottenham-vs-Fulham-Premier-League.html",
+    "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o"
   ],
   "s_overflow": {},
   "schema_version": 4
