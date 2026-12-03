@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 25,
+        "calls": 26,
         "errors": 0,
-        "requests": 25
+        "requests": 26
       }
     },
-    "calls": 25,
+    "calls": 26,
     "date": "2026-12-03",
     "errors": 0,
-    "input_tokens": 162194,
-    "output_tokens": 16731,
-    "requests": 25
+    "input_tokens": 167769,
+    "output_tokens": 17267,
+    "requests": 26
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -857,6 +857,41 @@
       "telegram_message_id": 239,
       "title": "埃梅里解释为何将加纳乔排除出维拉对阵加拉塔萨雷名单",
       "updated_at": "2026-11-25T06:00:57.605128+00:00"
+    },
+    "15d81217d3a2": {
+      "article_title": "Kilmarnock sack manager McCann after 'falling short of required standard'",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "7b0f793088ac0ba2",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 319
+        }
+      ],
+      "created_at": "2026-12-03T15:01:09.884287+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "b715ca245d643d11",
+      "event_id": "15d81217d3a2",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-03T15:01:09.884287+00:00",
+          "origin": "created",
+          "title": "Kilmarnock sack manager McCann after 'falling short of required standard'",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnwr38lkno"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cq4gnwr38lkno",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 319,
+      "title": "基尔马诺克解雇主帅尼尔·麦肯",
+      "updated_at": "2026-12-03T15:01:10.678551+00:00"
     },
     "16751cf2a121": {
       "article_title": "Arsenal were ‘fortunate’ not to concede penalty against Dortmund as Shearer slams referee decision in 1-1 draw",
@@ -4183,41 +4218,6 @@
       "title": "贝林厄姆惊天凌空斩当选生涯最佳进球，皇马5-1逆转埃因霍温",
       "updated_at": "2026-11-25T02:00:51.663083+00:00"
     },
-    "9b5124bd8492": {
-      "article_title": "Spanish FA postpone all matches following tragic death of Jesus de Miguel after horror collision with keeper on pitch",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "ed3f3aba80491b6e",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 71
-        }
-      ],
-      "created_at": "2026-11-03T11:23:03.173722+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "7f5cd9c54bcb7160",
-      "event_id": "9b5124bd8492",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-03T11:23:03.173722+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Spanish FA postpone all matches following tragic death of Jesus de Miguel after horror collision with keeper on pitch",
-          "url": "https://www.thesun.co.uk/sport/40893573/spanish-fa-postpones-matches-jesus-de-miguel-death"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40893573/spanish-fa-postpones-matches-jesus-de-miguel-death",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 71,
-      "title": "西班牙足协推迟全部比赛 悼念特内里费前锋德米格尔",
-      "updated_at": "2026-11-03T11:23:03.930197+00:00"
-    },
     "9b958f683084": {
       "article_title": "Man Utd ‘add Nathan Collins and Calvin Bassey to shortlist’ ahead of January transfer window to fix defensive nightmare",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-03",
-  "last_scan_at": "2026-12-03T14:00:54.808477+00:00",
+  "last_scan_at": "2026-12-03T15:01:05.651671+00:00",
   "last_summary_sent_at": "2026-12-02T17:18:49.958629+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,76 @@
   },
   "news_pool": [
     {
+      "desc": "AMAR DEDIC has taken aim at his bow and arrow incident with his celebration against Manchester United. The Newcastle rig",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-03T15:01:05.654854+00:00",
+      "link": "https://www.thesun.co.uk/sport/41253512/newcastle-amar-dedic-celebration-man-utd-bow-arrow/",
+      "published": "2026-12-03T14:39:24+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Newcastle star Amar Dedic hits ‘iconic’ celebration against Man Utd following bow and arrow arrest"
+    },
+    {
+      "desc": "Barcelona forward Lamine Yamal is ruled out until at least the new year with a hamstring injury.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-03T15:01:05.654894+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c5y4jg8dymdko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T14:27:23+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Lamine Yamal out for a month with hamstring injury"
+    },
+    {
+      "desc": "With tickets working out at under £10 per game, Fifa's ticket pricing for next year's Women's World Cup in Brazil is rec",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-03T15:01:05.654924+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmx29pk5nplvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T14:24:16+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "£65 for seven matches - Women's World Cup praised for not pricing out fans"
+    },
+    {
+      "desc": "Neil McCann has been sacked as Kilmarnock manager with the club bottom of the Scottish Premiership.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-03T15:01:05.654947+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13615651/neil-mccann-kilmarnock-sack-manager-with-club-bottom-of-scottish-premiership-after-dismal-start-to-season",
+      "published": "2026-12-03T14:20:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Kilmarnock sack McCann with club bottom of Scottish Premiership"
+    },
+    {
+      "desc": "Kilmarnock sack manager Neil McCann after less than a year in charge with the club rooted to the bottom of the Scottish ",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-03T15:01:05.654974+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq4gnwr38lkno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T14:12:17+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Kilmarnock sack manager McCann after 'falling short of required standard'"
+    },
+    {
+      "desc": "Join us in the Fanzone for exclusive food offers & entertainment ahead of kick-off! Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T15:01:05.655002+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQemFneDMzc2lfZDlRNkllVEh5aUFQTGFwMThueDZOVGNiaDBNYmFWQU5nTnJzQXJUcDZfNlptV0M4YmVINVVBTkl4OW13YWJ3a3hKYU1Sb2NBQmJDS2JyUzU5eTJSNTR1Ym03VTJJSGJCNHpkUncyOXY1Unh5ZW9lMVZ4VnBhREd1dm44S1FVTWFpNGlkTjdaVGxvVHNkcjNXRFYwN1h3SDcxWXoxRHNOU1p3dWVzQ0dzTklhczd1ZzlzT1lt?oc=5",
+      "published": "2026-12-03T14:07:58+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Join us in the Fanzone for exclusive food offers & entertainment ahead of kick-off! - Premier League"
+    },
+    {
+      "desc": "Alisson Becker nominated for Premier League Save of the Month Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T15:01:05.655056+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWg5VEpmanpSLTkyTkNqWFVuXzRkOWlKSzdlSjJuZXNNSnlhSm1GUEJMclJxazM4eHZfM1JMR2YzMTduVEV0MDhCeTFIWjM1eVc5eUJwNHdONVNFWGZDaGNCYXhVMFczMmwzRENBa2lGTGl5MzlQbXY2bm1adURPUkJmUjg2MHAxQ0p3TERkTDgzTGlkYUhYQ0lR?oc=5",
+      "published": "2026-12-03T14:00:33+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Alisson Becker nominated for Premier League Save of the Month - Liverpool FC"
+    },
+    {
       "desc": "ARSENAL are set to review Max Dowman’s role in the squad at the end of this month. Clubs are waiting to see if there cou",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-03T14:00:54.810411+00:00",
@@ -7050,6 +7120,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Arsenal files: Dowman role to be reviewed amid loan transfer interest as little-known strikers shame Havertz & Gyokeres"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-03T15:01:05.655097+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+      "published": "2026-12-03T13:54:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Euro latest: Barcelona winger Yamal out until new year with hamstring injury"
     },
     {
       "desc": "IT'S the end of the Ice Age for Manchester United, as their season meltdown heats up. The Red Devils fell to another def",
@@ -7182,6 +7262,16 @@
       "title": "Cardiff boss sickened by racist abuse of Cabango"
     },
     {
+      "desc": "Jason Wilcox confirmed departure from Man United Lente Desportiva",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T15:01:05.655325+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWFBZVjRRUmlSZ3BPNzEtNVduYWh0RFhKQ1JNdzA5SEFqM1dmczY1QUdYbUI4YXV5YkxjNlFORWdWTnZxcFF4TGJZOS14MFdxU3ZmNGlGY1gyYW15R1JOZEIyQy1GMGM1aGw4RTJneGdyR0szRzRld3RmZnJtTGlYRlJqSQ?oc=5",
+      "published": "2026-12-03T12:30:00+00:00",
+      "publisher": "https://lentedesportiva.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Jason Wilcox confirmed departure from Man United - Lente Desportiva"
+    },
+    {
       "desc": "Youth Cup tie live on MUTV in UK and Ireland Manchester United",
       "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-03T14:00:54.810610+00:00",
@@ -7212,6 +7302,16 @@
       "title": "Ex-players call for FIFA votes in open letter to Infantino"
     },
     {
+      "desc": "Arteta nominated for Premier League Manager of the Month Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T15:01:05.655541+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3dWUS1WdVRxeDB4aVZMaHpFb1YyS0dYWFN6OVd1TVhRTk9hTk0wVlJMaUxhRERhNS05WUxRdmVCdHN6OE9QOGlwcVNfVE5hVTl5U3h3bmF5MXRwRmlOV2gzeXNsTk5MZlZzbzBVbDRMT29xeVhWYWJKdDA2ZV9fbmYzdmVieXZFNERQRjNSSDJWbE9JejVyWHRzdU1YQmc?oc=5",
+      "published": "2026-12-03T12:08:04+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Arteta nominated for Premier League Manager of the Month - Arsenal.com"
+    },
+    {
       "desc": "Watching his side crumble, Pochettino simply booted a crate of water bottles on the touchline after he saw Harvey Barnes",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-03T13:01:11.710891+00:00",
@@ -7240,6 +7340,26 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Stewart Downing claims Man Utd likely tried to hire ex-Arsenal boss Unai Emery before landing on struggling Pochettino"
+    },
+    {
+      "desc": "Watch City's Under-19s face Barcelona in the UEFA Youth League with City+ Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T15:01:05.655606+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOemZ5SXV5dzZfaWJHalI3TjlIUWRGVUhmQ25SUkduNjdOczV6S0NNdk1CWnh5emZLekd5eXRhWERaSnRFYk9yd0R5bkFXX1AwREYwLUsyaWRxV1doOWNYSDlOLVNpOUlIbTVJeXFlcUpoek8yaDFBOVdicUxkR21CdHpLSGE?oc=5",
+      "published": "2026-12-03T12:00:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Watch City's Under-19s face Barcelona in the UEFA Youth League with City+ - Manchester City FC"
+    },
+    {
+      "desc": "How to watch and follow United v Coventry Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T15:01:05.655629+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55Y0JBZC1mRFVXb3FJUUwtOGZINmFCN0dlU2NJeEtpSlZqdldlMWxDTFMxb3VFQU9Xa1hOSzF2clNFMGw1cWJrN1VjVVQtZDBQNU90UlFEUl91eGpUaDdCeGZmeW8tUGZDZXRtTzBOSFk1SUVlY3l0REpzZmU?oc=5",
+      "published": "2026-12-03T11:58:58+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "How to watch and follow United v Coventry - Manchester United"
     },
     {
       "desc": "Inclusion, belief and meeting the first team: Liam's journey with Newcastle United Foundation Premier League",
@@ -7310,6 +7430,16 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Dev's Digest: EFL pair Luthra and Khela keen to play for India"
+    },
+    {
+      "desc": "U21s report: Man Utd 1 Juventus 1 Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T15:01:05.655787+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qNDFmZE9BOEpwektGOEdMSXpCYndRa29DRkJzdy1PTlE0Sko2Ymd4dWgtbXdtZUdTczRHZWFCamRkb0ZjaHQzaHItUUpKcmRrcVN3UVRLQXY3VDV2YmxCNFlTM1I2UzBNdVE3eGJyQ2ZjZ1ZJd2t1RXZ2ZXpCZw?oc=5",
+      "published": "2026-12-03T11:07:01+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "U21s report: Man Utd 1 Juventus 1 - Manchester United"
     },
     {
       "desc": "Referees' boss Howard Webb has finally admitted it was wrong for VAR not to review Viktor Gyokeres' blatant handball in ",
@@ -7482,6 +7612,16 @@
       "title": "Man Utd’s sexiest fan Skylar Skye in tears with club as she posts picture of herself gutted during Newcastle clash"
     },
     {
+      "desc": "How to watch Tottenham Hotspur v Arsenal live on TV Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T15:01:05.655954+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzFfOFVFQkFudVZLT3RQNzVTOUFTSWNCRFZkejUxSGg3cEdtRjFUT05NbDdRTnYyTkJEREVzRUYyTDhfV3ZXN0lEaHE2TXRITVV6MG1FdW41eTJtbW5GOWtYbm9zSHlNZVJ1TGJNbDU1RWlPd2FBa3ZlV3ZpYVdVWWxENU9vRWVGMzEtei10MUtHQnV5VEF0OA?oc=5",
+      "published": "2026-12-03T09:51:39+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "How to watch Tottenham Hotspur v Arsenal live on TV - Arsenal.com"
+    },
+    {
       "desc": "Pro Ref has admitted that VAR should have recommended an on-field review for a possible handball penalty during injury t",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-03T11:00:58.504761+00:00",
@@ -7620,6 +7760,16 @@
       "publisher": "https://www.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "One decade, over 12000 hours of Disability sessions - Manchester City FC"
+    },
+    {
+      "desc": "City in the Community's Starting XI Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T15:01:05.656054+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUVNhZEJuQ0hITlpGS3V4aDBLQVdPSGNFdnFaRG9nUGhnUnVNSkN2NW1sZXZMVVpacm9Wem1wTlkwbnB1LXkyRnM1SGY2QVhzSGFlY1pac0I5a2JBaF8xRDY4Z3RKNjJTNGgzUW9pSzd4cEZUd0hlNWVTWFN5OUphenM3TQ?oc=5",
+      "published": "2026-12-03T09:00:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "City in the Community's Starting XI - Manchester City FC"
     },
     {
       "desc": "‘99% chance he will be a Real Madrid player’: Fabrizio Romano offers update on JJ Gabriel transfer Tribuna.com",
@@ -8390,160 +8540,9 @@
       "publisher": "https://twaslnews1.twaslnews.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Surprise: Manchester City star could join Saudi side Al-Nassr ‘for free’! - شبكة تواصل الإخبارية"
-    },
-    {
-      "desc": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochetti",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-02T23:01:04.777917+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T22:43:32+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Man Utd woes continue with defeat at Newcastle"
-    },
-    {
-      "desc": "Highlights from the Premier League match between Manchester United and Newcastle.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-02T23:01:04.777934+00:00",
-      "link": "https://www.skysports.com/watch/video/13619377/newcastle-2-1-manchester-united-premier-league-highlights",
-      "published": "2026-12-02T22:41:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Man Utd lose again as Barnes scores twice to seal Newcastle win"
-    },
-    {
-      "desc": "Bradley Barcola’s first Premier League goal proved to be a 95th-minute winner for Liverpool as they edged to a 2-1 victo",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-02T23:01:04.777950+00:00",
-      "link": "https://www.skysports.com/football/liverpool-vs-sunderland/report/559570",
-      "published": "2026-12-02T22:39:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Barcola bags 95th-minute winner for Liverpool to sink Sunderland"
-    },
-    {
-      "desc": "Arsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to ",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-02T23:01:04.777970+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T22:38:37+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Arsenal drop points at Brentford after late Ouattara strike"
-    },
-    {
-      "desc": "BRUNO FERNANDES went missing in another dismal Manchester United performance then took out his frustrations on the offic",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T23:01:04.777989+00:00",
-      "link": "https://www.thesun.co.uk/sport/41247653/bruno-fernandes-man-utd-newcastle-bobby-madley-argument/",
-      "published": "2026-12-02T22:34:36+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Fuming Bruno Fernandes confronts fourth official and has to be dragged away after Man Utd’s 2-1 defeat at Newcastle"
-    },
-    {
-      "desc": "Hull go three unbeaten as they share the spoils with a Nottingham Forest side that are struggling to put together result",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-02T23:01:04.778008+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/ck5y1qg4g2qro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T22:31:35+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "McBurnie scores again as Hull come from behind to draw with Forest"
-    },
-    {
-      "desc": "Bradley Barcola scores his first Premier League goal to snatch a dramatic late win for Liverpool which heaps more woe on",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-02T23:01:04.778047+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c6wy0pdq9y4wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T22:31:31+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Barcola's stoppage-time winner sinks spirited Sunderland"
-    },
-    {
-      "desc": "Erling Haaland moves up to second on Manchester City's all-time goalscoring list after helping his side return to winnin",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-02T23:01:04.778067+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmkg59zr303xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T22:31:27+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Man City end winless run with victory over Leeds"
-    },
-    {
-      "desc": "Chelsea strike twice in stoppage time to secure a dramatic victory just as Crystal Palace stood on their brink of their ",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-02T23:01:04.778086+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cr8948xy92y9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T22:31:21+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion"
-    },
-    {
-      "desc": "Real Madrid boss Jose Mourinho says Jude Bellingham \"was in prison\" as he served a one-match ban for his side's 4-0 win ",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-03T02:00:57.154083+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crd91zpll9gpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T22:27:57+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Innocent Bellingham 'in prison' after losing appeal - Mourinho"
-    },
-    {
-      "desc": "Highlights from the Premier League match between Brentford and Arsenal.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-02T23:01:04.778112+00:00",
-      "link": "https://www.skysports.com/watch/video/13619358/brentford-1-1-arsenal-premier-league-highlights",
-      "published": "2026-12-02T22:26:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Ouattara scores late leveller to deny Arsenal win"
-    },
-    {
-      "desc": "Why have Southampton and Middlesbrough been charged by the FA? The St Mary's melee after Azaz's goal Nacionale",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T23:01:04.778133+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVU1WUJad19oRzlUMk5vZ2xMWnczQzlfcF9wN1pxb3pfWXByanNsX0RZejZ3WHVTNi0wWVBvc0pXbE9CT0VwMzdtdEtpY2NYVTVGcUhLbjNFVGZaSGYza0Q3Z1VxV296VkgtWVQycU92dkFpT29qQUhtS0NybDV3Z3EzcktSN3hGejFIeWFVYjkzQndVSzFuVk1KSjBORkstMkFB?oc=5",
-      "published": "2026-12-02T22:23:06+00:00",
-      "publisher": "https://www.nacionale.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Why have Southampton and Middlesbrough been charged by the FA? The St Mary's melee after Azaz's goal - Nacionale"
-    },
-    {
-      "desc": "\"Horror show\" defending from Manchester United cost them in a 2-1 defeat at Newcastle, as their miserable wait for a Pre",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-02T23:01:04.778148+00:00",
-      "link": "https://www.skysports.com/football/newcastle-united-vs-manchester-united/report/559572",
-      "published": "2026-12-02T22:22:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "'Horror show' defending costs Man Utd at Newcastle"
-    },
-    {
-      "desc": "THE CRISIS is deepening by the day at Manchester United. Mauricio Pochettino remains winless with the Red Devils, who ha",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T23:01:04.778165+00:00",
-      "link": "https://www.thesun.co.uk/sport/41243901/man-utd-ratings-newcastle/",
-      "published": "2026-12-02T22:21:06+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd ratings: Dorgu must be dropped but Yoro redeems himself vs Newcastle after recent shockers"
-    },
-    {
-      "desc": "Report: Brentford 1-1 Arsenal Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T00:00:55.989005+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YX2JoUXdhbDJoM2Y4T0h3Tno4OHRYWXdydHRqZWRFX0pNcmlSYkxBbmtDUXVuRjdBeWUzNGtSNERBNW52MFlOQXFNTXo4RFdiNHdRT2I4ZEEtSG4xOVVEelZMVlNQcUdUUk9rb1NRaTlOMC12OGo5ZklR?oc=5",
-      "published": "2026-12-02T22:15:30+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Report: Brentford 1-1 Arsenal - Arsenal.com"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40893573/spanish-fa-postpones-matches-jesus-de-miguel-death",
     "https://www.bbc.co.uk/sport/football/articles/c6djv011mzlyo",
     "https://www.bbc.co.uk/sport/football/articles/cq3dj37m1kddo",
     "https://www.dailymail.com/sport/football/article-16264843/jj-gabriel-real-madrid-transfer.html",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po",
     "https://www.skysports.com/football/news/12040/13619386/man-utd-jamie-carragher-says-mauricio-pochettino-doesnt-know-his-squad-as-relegation-fears-grow-following-newcastle-loss",
     "https://www.dailymail.com/sport/football/article-16338651/Man-United-mess-team-tunnel-without-light-got-WORSE-Mauricio-Pochettino-dismal-Newcastle-defeat-writes-IAN-LADYMAN.html",
-    "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o"
+    "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o",
+    "https://www.bbc.co.uk/sport/football/articles/cq4gnwr38lkno"
   ],
   "s_overflow": {},
   "schema_version": 4
