@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 11,
+        "calls": 12,
         "errors": 0,
-        "requests": 11
+        "requests": 12
       }
     },
-    "calls": 11,
+    "calls": 12,
     "date": "2026-12-03",
     "errors": 0,
-    "input_tokens": 74865,
-    "output_tokens": 7623,
-    "requests": 11
+    "input_tokens": 81057,
+    "output_tokens": 8196,
+    "requests": 12
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3728,41 +3728,6 @@
       "title": "利物浦4-0曼联，波切蒂诺执教首秀惨败，约罗7分钟直红",
       "updated_at": "2026-11-22T20:00:57.301094+00:00"
     },
-    "85dd32d34a8e": {
-      "article_title": "'My beautiful boy deserves to be remembered with love, not hate': Bradley Lowery's mum issues heartbreaking statement to condemn 'cruel' Cov",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "d23dd6fd28ec253a",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 65
-        }
-      ],
-      "created_at": "2026-11-01T16:28:15.842354+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "1acf1a23ba234935",
-      "event_id": "85dd32d34a8e",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-01T16:28:15.842354+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "'My beautiful boy deserves to be remembered with love, not hate': Bradley Lowery's mum issues heartbreaking statement to condemn 'cruel' Cov",
-          "url": "https://www.dailymail.com/sport/football/article-16256525/My-beautiful-boy-deserves-remembered-love-not-hate-Bradley-Lowerys-mum-issues-heartbreaking-statement-condemn-cruel-Coventry-fan-used-late-sons-photo-taunt-Sunderland-fans.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16256525/My-beautiful-boy-deserves-remembered-love-not-hate-Bradley-Lowerys-mum-issues-heartbreaking-statement-condemn-cruel-Coventry-fan-used-late-sons-photo-taunt-Sunderland-fans.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 65,
-      "title": "考文垂球迷用已故桑德兰小球迷布拉德利·洛厄里照片嘲讽对手，其母发声明谴责",
-      "updated_at": "2026-11-01T16:28:17.628283+00:00"
-    },
     "86d3652de7ce": {
       "article_title": "Alex Scott to Arsenal: The i Says Chelsea and Liverpool Also Called Bournemouth - The False 9",
       "attempts": 1,
@@ -6073,6 +6038,41 @@
       "title": "德布劳内妻子放话：越快越好，他将离开那不勒斯回比利时",
       "updated_at": "2026-11-14T00:01:03.553324+00:00"
     },
+    "dbba25c87e44": {
+      "article_title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "c8f110943c079195",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 315
+        }
+      ],
+      "created_at": "2026-12-03T02:01:03.207773+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "3fb445ad2b88c8e1",
+      "event_id": "dbba25c87e44",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-03T02:01:03.207773+00:00",
+          "origin": "created",
+          "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 315,
+      "title": "曼联创105年最差开局，波切蒂诺帅位告急",
+      "updated_at": "2026-12-03T02:01:03.872866+00:00"
+    },
     "dcf506cb0b2a": {
       "article_title": "Raya set to have scan on injury - how much would Arsenal miss him?",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-03",
-  "last_scan_at": "2026-12-03T01:00:48.853205+00:00",
+  "last_scan_at": "2026-12-03T02:00:57.151765+00:00",
   "last_summary_sent_at": "2026-12-02T17:18:49.958629+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,16 @@
     "updated_at": "2026-12-02T17:18:49.940798+00:00"
   },
   "news_pool": [
+    {
+      "desc": "عرض نقاط الجولة الأخيرة Fantasy Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T02:00:57.153609+00:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56R0lIaS1VYVJYWTlZeV9ERkR1MzkweUdjUG9tM0Y2OVc2WktIYVV1aEtSUVF5MEczY0ZENmZLemltUHJqdm8ybThQWDhYenc0OFI0eWZMRDllbkRMZTdwdjItZ2k4c014TkFF?oc=5",
+      "published": "2026-12-03T01:13:54+00:00",
+      "publisher": "https://fantasy.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "عرض نقاط الجولة الأخيرة - Fantasy Premier League"
+    },
     {
       "desc": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -7070,6 +7080,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game"
+    },
+    {
+      "desc": "City 2-0 Leeds: 8-minute highlights Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T02:00:57.153696+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUVNQlNuNDVOQlAzeGs5S0JmYUNIZl9vU3hsb2h1Z1NLSHM4NXA1WHA2QklDVkxsam5mM1JXRGZvUTRheHF3Tng2MU1DRmFTLTI0d3hBUlFGeXZ6MmVObHlndUNudWI3dFhueXJPUUc0TUpiODYtZXF4Q211M3VwM2habzIxRmN1TmU4MXpQeHZHUm5EYVE?oc=5",
+      "published": "2026-12-03T00:00:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "City 2-0 Leeds: 8-minute highlights - Manchester City FC"
     },
     {
       "desc": "Bradley Barcola is Liverpool's hero with last-gasp winner against Sunderland - but are the Black Cats right to be upset ",
@@ -7342,6 +7362,16 @@
       "title": "Carragher: Poch doesn't know Man Utd squad and it's costing them"
     },
     {
+      "desc": "Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T02:00:57.153987+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02Q2ZFLUpXR0ZUNFFYRzg1VGR3bmN1NlVKTUFrVDd1cEFvX3JLNnEwS0E5RmVFSUZzRkk5M1VpNFlwUjJMUmRUTjE0Ny1lRTV3UEw2VlNhOTU?oc=5",
+      "published": "2026-12-02T22:49:07+00:00",
+      "publisher": "https://login.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "- Manchester City FC"
+    },
+    {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-02T23:01:04.777893+00:00",
@@ -7462,6 +7492,16 @@
       "title": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion"
     },
     {
+      "desc": "Real Madrid boss Jose Mourinho says Jude Bellingham \"was in prison\" as he served a one-match ban for his side's 4-0 win ",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-03T02:00:57.154083+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crd91zpll9gpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T22:27:57+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Innocent Bellingham 'in prison' after losing appeal - Mourinho"
+    },
+    {
       "desc": "Highlights from the Premier League match between Brentford and Arsenal.",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-02T23:01:04.778112+00:00",
@@ -7550,6 +7590,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Aston Villa 2 Everton 1: Madjo scores incredible backheel seconds after coming on to complete comeback win over Toffees"
+    },
+    {
+      "desc": "My Account | Tickets - Man City Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T02:00:57.154149+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
+      "published": "2026-12-02T22:08:28+00:00",
+      "publisher": "https://tickets.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "My Account | Tickets - Man City - Manchester City FC"
     },
     {
       "desc": "MIKEL ARTETA will have hated every moment of this. At no stage was the Arsenal manager sitting comfortably. The Arsenal ",
@@ -7800,6 +7850,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "‘Part of me doesn’t like it’ – David Beckham reveals Pochettino already fighting for job and names dream Man Utd target"
+    },
+    {
+      "desc": "Fabrizio Romano shares major update on future of Liverpool veteran LiveScore",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T02:00:57.154223+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVTR6cWFYSVhsMnRKQjNoU01HNUxGVFh3eUhaOHF0bkdkb0tYUDBTTWtjU010WEw1eTBYengzb3FhdTNoR2xyOVREMFdBelUyU2JRLXpMYUZSNFdoQmhVcEFadEU4NDdOSC1tWkM0RzFjX1FzQld1WGxPaUZIeU9qSk5hYlpTWm84Y09tbjlWX2NxWXB3NU8tLXVQNm5aUFJ4c3puYTJqc3JLZWFJSmhNWGt4YThJWXJSN3pOc1lqTjdCQTVkdTB3RVVreUlmeFR5VzJVLQ?oc=5",
+      "published": "2026-12-02T20:40:18+00:00",
+      "publisher": "https://www.livescore.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano shares major update on future of Liverpool veteran - LiveScore"
     },
     {
       "desc": "The actor has been a keen supporter of the Championship side for some years.",
@@ -8480,70 +8540,9 @@
       "publisher": "https://www.aol.co.uk",
       "source": "https://www.thefa.com/rss",
       "title": "Southampton and Middlesbrough charged by the FA after bad-tempered Spygate reunion - AOL.co.uk"
-    },
-    {
-      "desc": "Dan Hogan previews FA Youth Cup clash against Derby County | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T23:01:04.778778+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeUxzWUJXcDgwTEpsNTQ5LTFqNUdxZVBpR3htQzZPSVZVUmI3UU1tcXoyRHVlcTlFR3NBU0JGZm95M1dxWGl5RGI0cUVlT2pOVGRWcnBTRklwT3RYS1lRc09yOHNsYVhZZ1R6ajVaOTNlTWxtYVJJbmpwX05GUWRoNFJXZ3pHbDhNS2FuRWVyODNwRWxCdFc1a2ctZ2RUbm5qMlE?oc=5",
-      "published": "2026-12-02T16:55:28+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Dan Hogan previews FA Youth Cup clash against Derby County | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "TENS of thousands of men - suited and booted - strained their necks as they cheered on their derby favourite at Villa Pa",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T17:00:56.295515+00:00",
-      "link": "https://www.thesun.co.uk/sport/41237371/lost-world-british-sport-photos/",
-      "published": "2026-12-02T16:49:32+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Incredible photos show lost world of British sport with football fans in suits and 68,000 fans at second-tier game"
-    },
-    {
-      "desc": "WILFRIED ZAHA has called for major change over the UK's child maintenance laws. The 34-year-old former Crystal Palace st",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T17:00:56.295542+00:00",
-      "link": "https://www.thesun.co.uk/sport/41241062/wilfried-zaha-slams-ex-refusing-son-access/",
-      "published": "2026-12-02T16:30:55+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Wilfried Zaha in stunning ‘private’ revelation as he slams ex for refusing to let him see son despite paying millions"
-    },
-    {
-      "desc": "Manchester City set condition for Al Nassr to sign… | Yalla Shoot YSscores",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T17:00:56.295567+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUF8zdC1jQlZjNDY4enlGSS1ibzgwYTlNb0w2MGVsUGVXM2Q0SVFmV01wb3NPTFZUcmNvaE9ZSzB3WGdpa0E4enJ2SXNVU3RfVTlOMkdjQi1HRzdjeFVScjBSMDBwRmNjRkVJZlluOTRkS3ZxNVBBSVB6cC1rSExsOUVUUUp3UDF3aWJqWjVlYzh0TzFYdVljc1FvTy1YaGEyRkE?oc=5",
-      "published": "2026-12-02T16:29:29+00:00",
-      "publisher": "https://www.ysscores.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Manchester City set condition for Al Nassr to sign… | Yalla Shoot - YSscores"
-    },
-    {
-      "desc": "MAURICIO POCHETTINO's dream job is already turning into a nightmare and Alan Shearer says Manchester United haven't hit ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-02T17:00:56.295588+00:00",
-      "link": "https://www.thesun.co.uk/sport/41241287/man-utd-january-transfer-window-mauricio-pochettino-alan-shearer/",
-      "published": "2026-12-02T16:25:25+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd warned over January transfer window as Premier League legend tells Pochettino ‘it can actually get worse’"
-    },
-    {
-      "desc": "Spurs vs Fulham | How to watch, team news, kit colours, key information Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T17:00:56.295609+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT3RUQjFxWmZjUlc5YUp6R2VLUXhQN1JkS0hzb0xRYTI4V29VSFNMRFVPMTdzMGJSLURvWHplWUEwVEJRSkNVX1o5NnB4ZkVhb004eVRZaWV2eVJtU1RVQXZOczVEeHlZRnhqbU9OZTZTcjc1WHFYNzFQZU0tNGN3RDAxWWFNMGRRd1h0eUl4QjZTZnNzNTVmd01LSFNod1VQWnJBODdhTjFsMzZtcVZUaUVR?oc=5",
-      "published": "2026-12-02T16:24:00+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Spurs vs Fulham | How to watch, team news, kit colours, key information - Tottenham Hotspur"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16256525/My-beautiful-boy-deserves-remembered-love-not-hate-Bradley-Lowerys-mum-issues-heartbreaking-statement-condemn-cruel-Coventry-fan-used-late-sons-photo-taunt-Sunderland-fans.html",
     "https://www.bbc.co.uk/sport/football/videos/cw7vpy99y606o",
     "https://www.thesun.co.uk/sport/40885006/jack-grealish-out-everton-newcastle-boozy-nights",
     "https://www.dailymail.com/sport/football/article-16260423/Matthias-Jaissle-accuses-Newcastle-stars-ignoring-gameplan-against-Everton-relying-long-balls-against-wishes.html",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41245762/chelsea-crystal-palace-jean-philippe-mateta",
     "https://www.thesun.co.uk/sport/41243901/man-utd-ratings-newcastle",
     "https://www.thesun.co.uk/sport/41247686/man-utd-mauricio-pochettino-worst-start",
-    "https://www.thesun.co.uk/sport/41248137/mauricio-pochettino-man-utd-transfers-jason-wilcox"
+    "https://www.thesun.co.uk/sport/41248137/mauricio-pochettino-man-utd-transfers-jason-wilcox",
+    "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po"
   ],
   "s_overflow": {},
   "schema_version": 4
