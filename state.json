@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 12,
+        "calls": 13,
         "errors": 0,
-        "requests": 12
+        "requests": 13
       }
     },
-    "calls": 12,
+    "calls": 13,
     "date": "2026-12-03",
     "errors": 0,
-    "input_tokens": 81057,
-    "output_tokens": 8196,
-    "requests": 12
+    "input_tokens": 87350,
+    "output_tokens": 8914,
+    "requests": 13
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -5513,6 +5513,41 @@
       "title": "波切蒂诺接近曼联帅位，旧日言论被翻出",
       "updated_at": "2026-11-12T15:01:10.441868+00:00"
     },
+    "c9e8d372ff63": {
+      "article_title": "Carragher: Poch doesn't know Man Utd squad and it's costing them",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "6cb1f20fe959b79b",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 316
+        }
+      ],
+      "created_at": "2026-12-03T03:01:18.547651+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "3d9adf798103ae58",
+      "event_id": "c9e8d372ff63",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-03T03:01:18.547651+00:00",
+          "origin": "created",
+          "title": "Carragher: Poch doesn't know Man Utd squad and it's costing them",
+          "url": "https://www.skysports.com/football/news/12040/13619386/man-utd-jamie-carragher-says-mauricio-pochettino-doesnt-know-his-squad-as-relegation-fears-grow-following-newcastle-loss"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.skysports.com/football/news/12040/13619386/man-utd-jamie-carragher-says-mauricio-pochettino-doesnt-know-his-squad-as-relegation-fears-grow-following-newcastle-loss",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 316,
+      "title": "曼联客负纽卡陷降级区边缘，卡拉格质疑波切蒂诺不识阵容",
+      "updated_at": "2026-12-03T03:01:19.326176+00:00"
+    },
     "cba254cd9edf": {
       "article_title": "Newcastle’s Saudi owners begin process of selling 25 per cent stake in club in order to fund 65,000-seater stadium",
       "attempts": 1,
@@ -6318,41 +6353,6 @@
       "title": "加里·内维尔力挺达洛特，点名曼联应先卖马兹拉维",
       "updated_at": "2026-11-17T17:34:06.331172+00:00"
     },
-    "e357fd1c5c59": {
-      "article_title": "Were Arsenal 'lucky' not to concede penalty at Liverpool?",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "9d91fa8dc2d3a442",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 67
-        }
-      ],
-      "created_at": "2026-11-02T05:36:26.183003+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "6ad545079cc40200",
-      "event_id": "e357fd1c5c59",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-02T05:36:26.183003+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Were Arsenal 'lucky' not to concede penalty at Liverpool?",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cw7vpy99y606o"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.bbc.co.uk/sport/football/videos/cw7vpy99y606o",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 67,
-      "title": "利物浦点球争议持续发酵：范戴克开炮，卡拉格怒批麦卡利斯特假摔",
-      "updated_at": "2026-11-02T05:36:26.746165+00:00"
-    },
     "e57ccde27d62": {
       "article_title": "Tony Mowbray steps down as Blackburn Rovers manager with immediate effect due to health reasons - two years after bowel cancer battle forced",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-03",
-  "last_scan_at": "2026-12-03T02:00:57.151765+00:00",
+  "last_scan_at": "2026-12-03T03:01:12.398826+00:00",
   "last_summary_sent_at": "2026-12-02T17:18:49.958629+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,16 @@
   },
   "news_pool": [
     {
+      "desc": "Manchester United director of football Jason Wilcox leaves club - The Athletic The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T03:01:12.400877+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0xHMWFrUktPNjdTX3JxMnUwRFUtb1FXSGkzd01SWVphbGZ6cnJZM0hRQVFLazJzRTJzYnFvZ2FybElCdWk1UzdmN0pnN0JhQXZpclg3cmZSNGxwWXlWa1BQb0NybVdnX2lkSWtqQXc1TTJSTS1peUtZcHA1RzZnMFFpVS0telBSY05QQUV1NnUycnFG?oc=5",
+      "published": "2026-12-03T01:34:00+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Manchester United director of football Jason Wilcox leaves club - The Athletic - The New York Times"
+    },
+    {
       "desc": "عرض نقاط الجولة الأخيرة Fantasy Premier League",
       "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-03T02:00:57.153609+00:00",
@@ -7050,6 +7060,16 @@
       "publisher": "https://fantasy.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "عرض نقاط الجولة الأخيرة - Fantasy Premier League"
+    },
+    {
+      "desc": "Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T03:01:12.400919+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTJNUkNrd1owdTFDMWQ1bkg1MWdyWFltZE9KZW5oaWV1MjFaVU81aXFJbjFPYmNNZjZrUURYMXFRUUFfNkZ0Sk9JWGdveGZ2d0JySFg0aDQ3YnM3azYzMjc1R2dxMThSQjNWeVh4QVBwSVVkOXhzU1lxbkl1VlhNM2gwUXlZZmpBNzN6Z2dwNGdTTkZodEpFSk0wbzVycVZEZHk4R2pUaTVZZ3JBUU1QSDVmVUlqZEhmdXZROQ?oc=5",
+      "published": "2026-12-03T01:10:07+00:00",
+      "publisher": "https://tickets.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "- Manchester United"
     },
     {
       "desc": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
@@ -7090,6 +7110,16 @@
       "publisher": "https://www.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "City 2-0 Leeds: 8-minute highlights - Manchester City FC"
+    },
+    {
+      "desc": "City 2-0 Leeds: 2-minute highlights Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T03:01:12.400991+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNy1vWW1HMVpYbVJuRTIzWnFtWWxGSEpIRXE3alQ3UW1YLS1Bb1k3V0h1MkNaQXFIMmRnSDFmbkd6OGREbjRZaVphUjJLMG1FZzZncEJnSGZuX05udWptUmQzWEpWblI0U3R1bkluUUlYbnVNQmZtb05iWlM1Nk1jaHVQS2hFTkJhTndwTUlycXVVV3pHbm40S243eUdUZw?oc=5",
+      "published": "2026-12-03T00:00:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "City 2-0 Leeds: 2-minute highlights - Manchester City FC"
     },
     {
       "desc": "Bradley Barcola is Liverpool's hero with last-gasp winner against Sunderland - but are the Black Cats right to be upset ",
@@ -7710,6 +7740,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Chelsea player ratings: Estevao steps up against Crystal Palace but Martinez has shocker after blunder"
+    },
+    {
+      "desc": "U21s report: Man Utd 1 Juventus 1 Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-03T03:01:12.401574+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qNDFmZE9BOEpwektGOEdMSXpCYndRa29DRkJzdy1PTlE0Sko2Ymd4dWgtbXdtZUdTczRHZWFCamRkb0ZjaHQzaHItUUpKcmRrcVN3UVRLQXY3VDV2YmxCNFlTM1I2UzBNdVE3eGJyQ2ZjZ1ZJd2t1RXZ2ZXpCZw?oc=5",
+      "published": "2026-12-02T21:37:06+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "U21s report: Man Utd 1 Juventus 1 - Manchester United"
     },
     {
       "desc": "Camilo Duran's double and a nightmare own-goal from Ryan Astley saw Celtic return to winning ways while piling more pres",
@@ -8500,50 +8540,9 @@
       "publisher": "https://arsenaldirect.arsenal.com",
       "source": "https://www.arsenal.com/rss/news",
       "title": "Arsenal Charity Christmas Cards 6 Pack - Arsenal Direct"
-    },
-    {
-      "desc": "It’s no surprise Enzo Maresca punished Rayan Cherki. They have a ‘carrot and stick’ relationship - The Athletic The New ",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T19:00:56.962020+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmxwRkxkTlhiWUJfYmdxaS1zMjJXenM2dHdnVDhJN283MXNFSFZ0UWpMMldfS3NfdklmNW1HNFFrRHB2NkdNbmU0TTlSWVBhTU5mMkcyc0ZQZzJtY1BMbHBxQlNITF9ib2xxM0NXcVZmNnQwYVM0QWJYUEV6OXpsNUdZelNDeFlnaU9HQWxvZk04bE5sYk1OQ2Jn?oc=5",
-      "published": "2026-12-02T17:12:00+00:00",
-      "publisher": "https://www.nytimes.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "It’s no surprise Enzo Maresca punished Rayan Cherki. They have a ‘carrot and stick’ relationship - The Athletic - The New York Times"
-    },
-    {
-      "desc": "Middlesbrough hit with FA charge ahead of Derby County clash Derbyshire Live",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T18:00:58.748907+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcHVZWDQ0ODAyREE3OWZ5V0ZmdDRuODBMNzdfVFV3cjZRNms3WWZTTGpvY0IyVFNzOTJ0X2RYa2VSck1UUzRaVjc1NlZwVDVXUi0zeEJIRUJLNkJaWTMyRldFc19rOVNCMF9Lc0xFZVJxVVZ6d1UxTFgxb2tXR3RCNFQ0Ul8wWmdJanlSOThockxDY2xRMkxHSE90SXJVWjFXc09GY3FSQ2puSG01S0VrNlNn?oc=5",
-      "published": "2026-12-02T17:00:00+00:00",
-      "publisher": "https://www.derbytelegraph.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Middlesbrough hit with FA charge ahead of Derby County clash - Derbyshire Live"
-    },
-    {
-      "desc": "Icons Alexia Putellas and Lucy Bronze discuss their incredible football journeys.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-02T22:00:59.342593+00:00",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035xqb?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T17:00:00+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Putellas and Bronze talk friendship and rivalry"
-    },
-    {
-      "desc": "Southampton and Middlesbrough charged by the FA after bad-tempered Spygate reunion AOL.co.uk",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-02T18:00:58.748938+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTDh2Wm94dDhMX0lYX0VHZXNJeTJBRzIxcGpuc28zNEZlWTdhVTJDa3hIYzB1NDFCV2cxYnFtNzhjV2NuZHhfR2hXS3g0NUtsMkh2a2JteHpuaWhPN2x5MjQ5VXZOaVVGWUZOUHBMbEQ4U3VWd2dfNjM5YUprREhOWUhXZlZhMlluOS1hTHlIWQ?oc=5",
-      "published": "2026-12-02T16:57:10+00:00",
-      "publisher": "https://www.aol.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Southampton and Middlesbrough charged by the FA after bad-tempered Spygate reunion - AOL.co.uk"
     }
   ],
   "processed_urls": [
-    "https://www.bbc.co.uk/sport/football/videos/cw7vpy99y606o",
     "https://www.thesun.co.uk/sport/40885006/jack-grealish-out-everton-newcastle-boozy-nights",
     "https://www.dailymail.com/sport/football/article-16260423/Matthias-Jaissle-accuses-Newcastle-stars-ignoring-gameplan-against-Everton-relying-long-balls-against-wishes.html",
     "https://www.thesun.co.uk/sport/40893573/spanish-fa-postpones-matches-jesus-de-miguel-death",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41243901/man-utd-ratings-newcastle",
     "https://www.thesun.co.uk/sport/41247686/man-utd-mauricio-pochettino-worst-start",
     "https://www.thesun.co.uk/sport/41248137/mauricio-pochettino-man-utd-transfers-jason-wilcox",
-    "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po"
+    "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po",
+    "https://www.skysports.com/football/news/12040/13619386/man-utd-jamie-carragher-says-mauricio-pochettino-doesnt-know-his-squad-as-relegation-fears-grow-following-newcastle-loss"
   ],
   "s_overflow": {},
   "schema_version": 4
