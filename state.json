@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 1,
+        "calls": 2,
         "errors": 0,
-        "requests": 1
+        "requests": 2
       }
     },
-    "calls": 1,
+    "calls": 2,
     "date": "2026-12-05",
     "errors": 0,
-    "input_tokens": 5474,
-    "output_tokens": 580,
-    "requests": 1
+    "input_tokens": 11560,
+    "output_tokens": 1275,
+    "requests": 2
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2362,41 +2362,6 @@
       "telegram_message_id": 100,
       "title": "水晶宫主帅Pierre Sage帅位告急，Thomas Frank成候选",
       "updated_at": "2026-11-08T21:25:33.876220+00:00"
-    },
-    "4b50e1bd9b6e": {
-      "article_title": "Family thankful for support as De Miguel funeral held",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "5f249f19aa92eb6f",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 78
-        }
-      ],
-      "created_at": "2026-11-05T14:49:27.282888+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "ec6aec01aae6f661",
-      "event_id": "4b50e1bd9b6e",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-05T14:49:27.282888+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Family thankful for support as De Miguel funeral held",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr62y4yj39veo"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cr62y4yj39veo",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 78,
-      "title": "赫苏斯·德·米格尔葬礼举行，家属致谢各界支持",
-      "updated_at": "2026-11-05T14:49:27.906451+00:00"
     },
     "4c44a911b5ef": {
       "article_title": "Tom Brady QUITS Birmingham City just three years after investing in the club - with Blues top of the Championship",
@@ -4848,6 +4813,41 @@
       "title": "利兹联vs热刺VAR手球争议：费尔南德斯逃点",
       "updated_at": "2026-11-07T14:06:11.832220+00:00"
     },
+    "b28245921fe7": {
+      "article_title": "Fernandes needs to show calmness and manners with officials - Pochettino",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "9a0ad67a19955e33",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 325
+        }
+      ],
+      "created_at": "2026-12-04T17:01:05.151321+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "6ef12c67db42763c",
+      "event_id": "b28245921fe7",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-04T17:01:05.151321+00:00",
+          "origin": "created",
+          "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 325,
+      "title": "波切蒂诺要求B费改善对裁判的态度",
+      "updated_at": "2026-12-04T17:01:05.971906+00:00"
+    },
     "b4f24608f6d7": {
       "article_title": "Bruno Fernandes reveals why he has paused Man Utd contract talks in incredibly open interview about his future",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-04",
-  "last_scan_at": "2026-12-04T16:01:01.595526+00:00",
+  "last_scan_at": "2026-12-04T17:00:59.890912+00:00",
   "last_summary_sent_at": "2026-12-03T21:24:23.670503+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,106 @@
   },
   "news_pool": [
     {
+      "desc": "APOLLONIA LLEWELLYN put in yet another stunning display for fans as she went braless in an open-front jumpsuit. The foot",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-04T17:00:59.894387+00:00",
+      "link": "https://www.thesun.co.uk/sport/41267375/apollonia-llewellyn-braless-jumpsuit/",
+      "published": "2026-12-04T16:55:47+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Football Wag Apollonia Llewellyn gives fans an eyeful as she goes braless in open-front jumpsuit"
+    },
+    {
+      "desc": "ADAMA TRAORE sent an opponent flying into the advertising hoardings in a stunning show of strength. The former Premier L",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-04T17:00:59.894422+00:00",
+      "link": "https://www.thesun.co.uk/sport/41267518/adama-traore-deportivo-la-coruna-gorka-crespo/",
+      "published": "2026-12-04T16:50:43+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Jacked Adama Traore sends opponent flying into advertising hoardings as fans joke ‘I’d rather run into a brick wall’"
+    },
+    {
+      "desc": "Enzo Maresca Expects Some City Players To Ask To Leave In January RealGM",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T17:00:59.894452+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2pXenQ2SGFTT1lwaWFreElJRW5XUVRadC0tNnotMWtaZFJsak1icTlsZmNDd050SW5SZ2NLMGJkZEtJb0kxVnpoYk0tUDl6cHJ6MlFpdi1XMUNydVdVOGdFUnVXbzA5VzdUXy0tNTRQcnFaWjhna3pnY0F0aUJqTzNUbGVianVYZ1ZGNzc5RjFwcnlfRzdHcGJXR1FJakRBUllFNldlVUU?oc=5",
+      "published": "2026-12-04T16:47:32+00:00",
+      "publisher": "https://soccer.realgm.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Enzo Maresca Expects Some City Players To Ask To Leave In January - RealGM"
+    },
+    {
+      "desc": "Zubimendi Injury Update: Out at Spurs, Arteta Eyes Return Next Week (4 December) The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T17:00:59.894480+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0NiT0xiYVd0QV9kWmFYQ2g1cDZkcDRudl9VVmg5MEI1ZXhPNk1IbDY1ampiX1NJYzJaSkprQzRJVDZ1TUFXalJpRGdVRkdzV25YWEVvaVdvN19iZmNOZ3NJWjd3S3QtQlIxZTZrRU45Ul9vdjlETktsOF9EVVV6VV9Hb0tpQjc0VlVpZEtZVVZuSmMwSDRCLW9TVTdTREpj?oc=5",
+      "published": "2026-12-04T16:45:15+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Zubimendi Injury Update: Out at Spurs, Arteta Eyes Return Next Week (4 December) - The False 9"
+    },
+    {
+      "desc": "Mauricio Pochettino admits he does not have the 'magic touch' to transform Manchester United but is confident the strugg",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-04T17:00:59.894519+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16345433/Were-not-best-mental-state-Mauricio-Pochettino-admits-Man-United-struggling-insists-NOT-magician-solve-problems-ahead-win-game-against-Coventry.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-04T16:39:23+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "'We're not in the best mental state': Mauricio Pochettino admits Man United are struggling and insists he is NOT a magician who can solve th"
+    },
+    {
+      "desc": "No Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposit",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-04T17:00:59.894549+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T16:26:00+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "No Italian scorer in Serie A - a quirk or a warning?"
+    },
+    {
+      "desc": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg ag",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-04T17:00:59.894626+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T16:19:28+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Wales ready to deliver in World Cup play-off"
+    },
+    {
+      "desc": "When is the FA Cup third round proper draw? Date, time, TV channel and ball numbers The Non-League Football Paper",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T17:00:59.894668+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOV0QxMWpCdlFRSDFNYVdGUzFqYVZrSC11T200S1B0UlI1OW80WVgxM3R1VzNZamZVaEtVaXFfSFluRm1JYXJ3N3VuSC1SeWxWN3lFMERRMkZQbzFPSkllYzk2X3lKWHlsRDg5OEc4NFhYNjgwNjhERVNCVmpPWFFxS3VRYm5MYjVnRjNPaXZsTlJJc2dOR1dOcmViZVdLU3hkWlBTYkl0OW1HRjFkdHlSMkdIV3dwTzNPd2J2emZNLUR6eDA1bm40ZkZiMDl5RVY1UG1WTlV1ejFDLW5DNmpIM3Bkaw?oc=5",
+      "published": "2026-12-04T16:17:42+00:00",
+      "publisher": "https://www.thenonleaguefootballpaper.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "When is the FA Cup third round proper draw? Date, time, TV channel and ball numbers - The Non-League Football Paper"
+    },
+    {
+      "desc": "Club Statement: Update Following Incidents at Colchester United Fixture Grimsby Town Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T17:00:59.894726+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONDZyMGhOQkY3a3duOGVsdDc4d0lPeU0tS2lhVzZLX3RnQmVHWG9uTnA1bzVrUHhYZ2NKSUhRZTRUcmZYWU1tRlRhQ2h4RmZPcDJrbzZzMWJic2lpR0xpMmxLNjhqUTg5VTdtNjM3cm54cWVaU3ZjTUtZWXJZbVNrNzZtQnVMeGJWR1hjOFMtSVR3R2x4?oc=5",
+      "published": "2026-12-04T16:10:41+00:00",
+      "publisher": "https://gtfc.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Club Statement: Update Following Incidents at Colchester United Fixture - Grimsby Town Football Club"
+    },
+    {
+      "desc": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were lookin",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-04T17:00:59.894772+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T16:00:12+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "'No plans' to loan out teenager Dowman - Arteta"
+    },
+    {
       "desc": "GENIE BOUCHARD wowed fans as she posed alongside glamorous pickleball star Dominique Schaefer. The former Wimbledon fina",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-04T16:01:01.597741+00:00",
@@ -7050,6 +7150,26 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Tennis beauty Genie Bouchard wows alongside world’s sexiest pickleball star Dominique Schaefer"
+    },
+    {
+      "desc": "Spurs vs Arsenal | How to watch, team news, kit colours, key information Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T17:00:59.894799+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMU9JMk1XXzFnRnpUY0VnaEQwSUg3cWJJOTFsMTRQVVBvZkZTVmlxcy1JZmhZTFdzNmxUc2NNbENvWWtOVWZ2YlE4b1J6Z3FHMHlacFZOUWxFbmV5SVo0d1JvNko5TExHeDY5Tk5haXd5a0tkS2hYYVRYSDRLaWhOVkNMcEhBSWZvcV8zN1p2NWpLV0xZbE5WdlAxWTMyVDhfdHJJNmh5cVlhM3QtUTBKSFlPQQ?oc=5",
+      "published": "2026-12-04T15:58:00+00:00",
+      "publisher": "https://www.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Spurs vs Arsenal | How to watch, team news, kit colours, key information - Tottenham Hotspur"
+    },
+    {
+      "desc": "Bruno Fernandes reaches verdict on 'quitting' Man Utd after David Ornstein reveals bombshell update Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T17:00:59.894860+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGRqZC1EQXFhRzJDbnlSbElEMmtZS1cwcFdlZmEzN3NnYVJFRkJ1a2otUEIzTU1PM3J4c0FPRk15aENaak1DRkgxMjBaSkE3ZzU4ZTRtV19nYkxWWnBMSGNmTV9PdU5LUnBhR1hYaVdGekIxcTBSSUdoQmtHWUlYaFk5YWc1ZVIydkNZdXBQX3AwTlRoajZmUkNJMVF4RnVBQ3ZWVDFWYUZTdEprNVEzRDVuSmRlZw?oc=5",
+      "published": "2026-12-04T15:50:31+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Bruno Fernandes reaches verdict on 'quitting' Man Utd after David Ornstein reveals bombshell update - Football365"
     },
     {
       "desc": "DREAM TEAM brings you all the latest injury, suspension and availability news ahead of Gameweek 13. 21.7%-owned Marcus T",
@@ -7302,6 +7422,16 @@
       "title": "Every word from Mikel Arteta's pre-Tottenham presser - Arsenal.com"
     },
     {
+      "desc": "Gallery: Trey Nyoni commits future to LFC by signing new deal Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T17:00:59.895266+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSXN2RDJBSXJpb2lwdGlSNHRwYlhocHpkM2ZnX2pCaldjN0xMakNNU1JFZW5KMDllRG9qa0wtUTRqX2ZYWC0wdXBEcUY5a2xzejZXTmtJTkxmQW9DNDdTc2ppaEJRaGd2MzJwemVEa0pnbFlWVFZCTnQzcTA4dXF3anNIZ1NvNnE0WXF3dWZRSi1yTUw4N2wtQg?oc=5",
+      "published": "2026-12-04T14:34:53+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Gallery: Trey Nyoni commits future to LFC by signing new deal - Liverpool FC"
+    },
+    {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-04T15:01:04.261810+00:00",
@@ -7310,6 +7440,36 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Forest latest: Milenkovic set to return but McAtee likely to miss rest of year"
+    },
+    {
+      "desc": "Full interview: Watch Trey Nyoni's reaction to new Liverpool contract Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T17:00:59.895304+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONDVTb24tRTVYdnNuMkttOFo2NUpYTXJ4S25oU0FsWVREa1gxZHNZbzdpN2hJNkV0aFhBRllrcmlYWVV1TFZoOFJHeGplSWRjNmVCT3NCNWxsUXNCYVdEbEh3V1VTdTlaUDlEcWtIR2FiY2RiSFFORUxPVHJyUnNTWjVYTzZtd2NBVk1XdE9rbVdBbWM2c3V6UkpQWTQxc19E?oc=5",
+      "published": "2026-12-04T14:17:17+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Full interview: Watch Trey Nyoni's reaction to new Liverpool contract - Liverpool FC"
+    },
+    {
+      "desc": "Fabrizio Romano: Trey Nyoni agrees new long-term Liverpool contract 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T17:00:59.895357+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PVnU3WDhvWmgtQVZlZmFsdHdHNUp0R2dzdkdMb3hlRWI1ZmpERl9tTnY1RmdQTEJVNmhtTENBalh2ek4ybzJnZmJ2b253aWc?oc=5",
+      "published": "2026-12-04T14:06:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano: Trey Nyoni agrees new long-term Liverpool contract - 懂球帝"
+    },
+    {
+      "desc": "Romano: Man Utd offered Roberto Fernandez, Balogun and Richarlison 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T17:00:59.895380+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnZ2xsMnlmdlJvRk04M3lsZ0dQRVNoMmE0TURXUnpoWVZHMmJmOHEyYnh6LUFhcnlDZVMycF9tZ1J0TzVlQ2UyNG82akZLZlE?oc=5",
+      "published": "2026-12-04T14:06:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano: Man Utd offered Roberto Fernandez, Balogun and Richarlison - 懂球帝"
     },
     {
       "desc": "ARSENAL host rivals Tottenham in a blockbuster North London derby Super Sunday clash. And Sky Bet have a belter of an of",
@@ -7470,6 +7630,16 @@
       "publisher": "https://shop.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "Manchester City Route to Etihad Street Sign | Official Man City Store - Man City Shop"
+    },
+    {
+      "desc": "Llavero Manchester City Route to Etihad | Official Man City Store Man City Shop",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T17:00:59.895535+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN3pkZE9BQXFQM0tqWk0xOG5ON1lfZWdzTnFlOEVvV0NDQkJ5UkVjOTVyY1VCSENCYjN0dGp5SGE1MHYxSURxNjdTbXdlRU9WZ1plQXF5TlpNOGFTd1V6N2FKSlJjNVVkM0pQM3RZN2hrZVVIYkdBYzRVUUhSRmNrZ0R1bUM5WVhmLUhHN2xJUWdhdw?oc=5",
+      "published": "2026-12-04T13:07:47+00:00",
+      "publisher": "https://shop.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Llavero Manchester City Route to Etihad | Official Man City Store - Man City Shop"
     },
     {
       "desc": "Virgil van Dijk to Milan? Fabrizio Romano provides update on Liverpool captain Tribuna.com",
@@ -7682,6 +7852,16 @@
       "title": "Josh Smith reacts to victory over Cardiff in FA Youth Cup - Arsenal.com"
     },
     {
+      "desc": "Sir Jim Ratcliffe not planning to sack Man Utd CEO Omar Berrada, says Fabrizio Romano 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T17:00:59.895805+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wN01qUjFOa29fd2JRalJDTDhVQ2l0SksyZGxNVnR1bVR5YWcwaUY2aDNTM3dWOTg3dVJ5a0t4aENIQ190YS1vUXU3SHY0YWM?oc=5",
+      "published": "2026-12-04T11:41:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Sir Jim Ratcliffe not planning to sack Man Utd CEO Omar Berrada, says Fabrizio Romano - 懂球帝"
+    },
+    {
       "desc": "JAMIE O'HARA lost the plot live on talkSPORT before launching a CAKE into Jason Cundy's face. The former Tottenham midfi",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-04T12:01:01.229887+00:00",
@@ -7750,6 +7930,16 @@
       "publisher": "https://www.nytimes.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Enzo Maresca expects Manchester City January exits over playing time - The New York Times"
+    },
+    {
+      "desc": "Ornstein: 'Very good chance' Bruno Fernandes leaves Man Utd in 2027 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T17:00:59.895926+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11bHloOFJzcGl3MEhaaVkyUDN6bXRlODNUQU5tY2tEM2gzY1Awc29MV29PM1JOdGRiTTJ5cWc0SGpsOEZjelIzVDFJNzNVYTA?oc=5",
+      "published": "2026-12-04T11:22:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Ornstein: 'Very good chance' Bruno Fernandes leaves Man Utd in 2027 - 懂球帝"
     },
     {
       "desc": "VOTE: Who was the best player of Matchweek 13? Premier League",
@@ -8350,200 +8540,9 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Jan Virgili Club Brugge Forward, Profile & Stats - Premier League"
-    },
-    {
-      "desc": "How to watch Tottenham Hotspur v Arsenal live on TV Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T08:00:57.668435+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzFfOFVFQkFudVZLT3RQNzVTOUFTSWNCRFZkejUxSGg3cEdtRjFUT05NbDdRTnYyTkJEREVzRUYyTDhfV3ZXN0lEaHE2TXRITVV6MG1FdW41eTJtbW5GOWtYbm9zSHlNZVJ1TGJNbDU1RWlPd2FBa3ZlV3ZpYVdVWWxENU9vRWVGMzEtei10MUtHQnV5VEF0OA?oc=5",
-      "published": "2026-12-04T07:13:53+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "How to watch Tottenham Hotspur v Arsenal live on TV - Arsenal.com"
-    },
-    {
-      "desc": "El Nino Shelton Videos & Best Moments Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T10:00:51.432680+00:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DeEpuZXhWU29nXzhQZDFSUUxYbVBqRmhSRGNUS05fTDN5bi1VUWs4U1pHYjdiVWtXZXI5LUtGRnA3NWF2NDU3a3A3dDBlb1M3M1RNckFGektieGhXUjJnYWMzSDJMcUtNenlTNXY5b1RGVnVXYnRjZQ?oc=5",
-      "published": "2026-12-04T07:08:28+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "El Nino Shelton Videos & Best Moments - Premier League"
-    },
-    {
-      "desc": "Arteta nominated for Premier League Manager of the Month Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T08:00:57.668451+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3dWUS1WdVRxeDB4aVZMaHpFb1YyS0dYWFN6OVd1TVhRTk9hTk0wVlJMaUxhRERhNS05WUxRdmVCdHN6OE9QOGlwcVNfVE5hVTl5U3h3bmF5MXRwRmlOV2gzeXNsTk5MZlZzbzBVbDRMT29xeVhWYWJKdDA2ZV9fbmYzdmVieXZFNERQRjNSSDJWbE9JejVyWHRzdU1YQmc?oc=5",
-      "published": "2026-12-04T07:07:30+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Arteta nominated for Premier League Manager of the Month - Arsenal.com"
-    },
-    {
-      "desc": "U18s report: Arsenal 2-1 Cardiff City Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T08:00:57.668466+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONTljR2VyeHdxcjZPNFIxTFlNWnVsVUwyQUpXbGdIcEpmZ25GVnNac1Rjd1F2ZHEycXVYZURsN0p3VjNWRkh3RmphdWhlOFo2eHJJRUJobXpCUGtIcTlLVEJ3eU1FV1ZtSVJ4SmwwUU4zeGNnV3dMMVVrOUZEQlRmUXRsYl8?oc=5",
-      "published": "2026-12-04T07:07:30+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "U18s report: Arsenal 2-1 Cardiff City - Arsenal.com"
-    },
-    {
-      "desc": "The club record we could break at Tottenham on Sunday Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T08:00:57.668480+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYUZQZDlDRDc5OVoybTd3YVpSb1NsZVo0eEp3dWo4NWU5V1RlRENNUEF3cFNmZGNGSFViWlFfTVhXeUJ6NHJMWWRlbVZudTQtZzVMQktQNmp3Vll6RnNzdGxWMHpaOVY1MDJUYkgwSURRLUFBbGx2ZUhtcmhZRXZVQmNXMEtpSmRLZS1ZUkJMMVpmd1VxaE1NNHJ1bw?oc=5",
-      "published": "2026-12-04T07:07:30+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "The club record we could break at Tottenham on Sunday - Arsenal.com"
-    },
-    {
-      "desc": "Watford reportedly hand Edward Iordănescu the head coach’s job Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T11:00:53.416933+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91ZnhVdUJKWHd4NkpMOGlDSTlrV1FUOEJyMzB0aXQ1YllmdlNULTVfbGVSTDJWcFFLajBoLTFRVlJMbktDQ2Nj?oc=5",
-      "published": "2026-12-04T07:01:13+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Watford reportedly hand Edward Iordănescu the head coach’s job - Digg"
-    },
-    {
-      "desc": "Albie Collins Oxford United Defender, Profile & Stats Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T10:00:51.432726+00:00",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xSm9OenFuU3BPV2UtNzdaQkw4Z2FhSXk0cjBDTVRzSVh4LW5sejlBQ1g3eGNTQTRSd0dPOWVPYXJZSmlmQ0hmQ1hFbVMzRERTSnRwNUlJX052X01KQUJfMFFzV3hveXd2N2VEcDFmNmRjNFpRZUZr?oc=5",
-      "published": "2026-12-04T06:57:07+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Albie Collins Oxford United Defender, Profile & Stats - Premier League"
-    },
-    {
-      "desc": "Iñigo Ruiz de Galarreta Stats This Season & Career Statistics Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T10:00:51.432759+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQjJxUDVoWmhiUDdMajh3RGw2a3R1YVM4aVZTbHp0b1k3eGpVOVhJNzdxeWFyYmFHTTFCdWlRajVvdEdNcTFTUUtqaGNfZnRrTURib09JZXJKZ2xTSml6dkRkUTQxVFJscEhUTkJubDRRVzc2NkhsNXhtSG5EY2lMbEhjdy1sUzlk?oc=5",
-      "published": "2026-12-04T06:51:25+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Iñigo Ruiz de Galarreta Stats This Season & Career Statistics - Premier League"
-    },
-    {
-      "desc": "Gareth Morris holds a special place in FA Cup folklore after scoring what is believed to be the quickest goal ever score",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-04T06:58:37.140005+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T06:35:58+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "The quickest FA Cup goal that will never be watched back"
-    },
-    {
-      "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-04T06:58:37.140040+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmz6qy17qd0xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T06:33:23+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Who am I? Plus today's other quizzes"
-    },
-    {
-      "desc": "Scout Selection: Best Fantasy team for Gameweek 14 Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T13:00:59.770611+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaS02dklDODYtRU5WUHV5eUJuNXRpdHlLcGhuX0FpWXhRTGtuaVVxQmt0QlZiRU95bUtPaFZzOWNTb1FFZ2hSWXBxNGxOS094cVkyUWFNQ3JwV211cDI2bi1yQWVCN3FkN0pZY0RnMnZGNjZKelh2dU9tUEpsejU4MGw0NU1tV2Z2SmVIUnVyc19lUml6R0VGU2ZkOA?oc=5",
-      "published": "2026-12-04T06:26:44+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Scout Selection: Best Fantasy team for Gameweek 14 - Premier League"
-    },
-    {
-      "desc": "Leeds United News Today: Man City Defeat, James Hamstring and Gudmundsson Doubt (4 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T06:58:37.140068+00:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xMG1ENTVfdnBtWWRYUUdDTWVvcVlNclZmUnVzSDBCb3I3SUNsTk1zR3FyaGdsUEFLM3hfRFNVNThBVlVkUDVldkUxWEM4TmZ3V0R4TGlVTGdzNUZqVExINnNvZ250bGlDSWs4d3B6SVVZaUF6SVE?oc=5",
-      "published": "2026-12-04T05:58:54+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Leeds United News Today: Man City Defeat, James Hamstring and Gudmundsson Doubt (4 December) - The False 9"
-    },
-    {
-      "desc": "Man City x C.P. Company Special Edition Kit | Official Man City Store Man City Shop",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T07:00:50.390933+00:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLR2FhaUZjbk5GajZ4MGpKM2N6aHYtZ3k0S1N3d3FlbTB3Rmhxb3VGdjRjWkpwVkJnOVZrZjYySkRpTFF1bFJKUExWb21zalU1Qmkycl9WNVZEd3RNQTJoUkhILVpZU2tIdlNxcU1TZXRWNng0UDFrdQ?oc=5",
-      "published": "2026-12-04T04:58:47+00:00",
-      "publisher": "https://shop.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Man City x C.P. Company Special Edition Kit | Official Man City Store - Man City Shop"
-    },
-    {
-      "desc": "Bolsos & Carteras - Man City Shop Man City Shop",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T08:00:57.668560+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOalo0RGxDZVo2QVpMbEF1Vlh3WnpnNFNEYlVtOEU5cjNfQkprYlcxOWxLVk8ybTM0N1dacG5Qam95X1QxRXpiYnd2clBhWHpOemZTaWIwb2tkeE1RX0hIN1FnSzVmZng5OEQzdVlkWXZJX2RIZkZtcEZTX2xaSVhjbUtUV3BCUQ?oc=5",
-      "published": "2026-12-04T04:55:35+00:00",
-      "publisher": "https://shop.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Bolsos & Carteras - Man City Shop - Man City Shop"
-    },
-    {
-      "desc": "Fabrizio Romano: Calvin Bassey an option for Manchester United Score Nigeria",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T08:00:57.668575+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTFFXOUNfb3VkWUE4RnlXdnlJbWxSWjhnZnNzS0FadDQ4WVlEdW5sZVFLQ1V1ZkVkWkQtN1l5XzFHOHNHYWdzcElGQjlOdkwxcERxT1NoT1ZWU0FCdG5DV0tBSFZkbVotQjNtZkNrTlNnMTl5LU5nTXdsbUVSOS1tcjVXWDJTUHhZV2NjM0NvYTliX2dF?oc=5",
-      "published": "2026-12-04T04:40:10+00:00",
-      "publisher": "https://scorenigeria.com.ng",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano: Calvin Bassey an option for Manchester United - Score Nigeria"
-    },
-    {
-      "desc": "Middlesbrough and Southampton charged by FA over mass confrontation in Championship clash 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T06:58:37.140095+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50TE82MnFyNDJqZFZOU055VllteFJTdFVsNEt6Nk9udmF4bS1qX0pnWHZQRDMtZC1YQXFISngyVWpadXQtTi13anVOOVBlbEU?oc=5",
-      "published": "2026-12-04T04:19:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Middlesbrough and Southampton charged by FA over mass confrontation in Championship clash - 懂球帝"
-    },
-    {
-      "desc": "Luca Williams-Barnett Men's Elite Premier League Tottenham Hotspur Away Shirt 2026/27 I Spurs Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T05:00:57.851693+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQajRfWVN2RU1ndkxEeDBhY0drbTYybXVGRFJ3UGRlbWdPTGd1S0R6NUtJWHM1R05PZUx0QjdSX2ZPQUZhckxxd1dyVkFwTDF4QVN3YUo1REtxTVNVcWdxcG96cExrb2FIdmpMR0RBaWJNTExnNkdtVGZTck13cXR3cmg1MEtDTXBzbnYzY1hhOVh5UzJaNXZHRnU4Yjc1Z3RGMWZlNXh6MmJYYW16Zl9MOEM0end2MDBDalZFcktXcFNjQ2E0QXItVFQzT3NIbXRtNDI2U0JDcno4bzdFQ1E?oc=5",
-      "published": "2026-12-04T04:13:38+00:00",
-      "publisher": "https://shop.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Luca Williams-Barnett Men's Elite Premier League Tottenham Hotspur Away Shirt 2026/27 I Spurs - Tottenham Hotspur"
-    },
-    {
-      "desc": "Player of the Month Poll | November 2026 Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T04:00:57.208743+00:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aSkwxQjJINThZSmlvMFZyVnpEanIwZGc1b3htVXZCS1RKeHVzREwzVER0YTdCaHdFOU1mTjQzaVgwMGlpcVJ3dlpwODB5U1lzekp3Z1pqV1VIMVZXZzNYTGZ5Y01fNFFGd2c1YWphUQ?oc=5",
-      "published": "2026-12-04T03:53:15+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Player of the Month Poll | November 2026 - Arsenal.com"
-    },
-    {
-      "desc": "Eberechi Eze opens his Premier League account for the season at Newcastle’s expense Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T05:00:57.851729+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBScUVfZFg4Y3poZjg3VzkwMFBaNXhNNmZJdG5nR0RMd2puLXBHeWVTVHBfZTV6VGJXakVsUlNSa1VIb3Zjd1hj?oc=5",
-      "published": "2026-12-04T03:32:00+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "Eberechi Eze opens his Premier League account for the season at Newcastle’s expense - Digg"
     }
   ],
   "processed_urls": [
-    "https://www.bbc.co.uk/sport/football/articles/cr62y4yj39veo",
     "https://www.thesun.co.uk/sport/40933148/leicester-city-eva-elfie-porn-star-ambassador-bc-game",
     "https://www.thesun.co.uk/sport/40947625/mateus-fernandes-var-handball-controversy-leeds-spurs",
     "https://www.thesun.co.uk/sport/40954486/tottenham-complaint-jayden-bogle-red-card-mathys-tel-injury",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16341843/Tottenham-vs-Fulham-Premier-League.html",
     "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o",
     "https://www.thesun.co.uk/sport/41217570/manchester-united-nico-paz-transfer",
-    "https://www.thesun.co.uk/sport/41262187/jamie-ohara-talksport-fulham-spurs-cake-cundy"
+    "https://www.thesun.co.uk/sport/41262187/jamie-ohara-talksport-fulham-spurs-cake-cundy",
+    "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o"
   ],
   "s_overflow": {},
   "schema_version": 4
