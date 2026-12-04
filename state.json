@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2026-12-05",
     "errors": 0,
-    "input_tokens": 17736,
-    "output_tokens": 1848,
-    "requests": 3
+    "input_tokens": 24218,
+    "output_tokens": 2590,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-04",
-  "last_scan_at": "2026-12-04T18:00:58.144525+00:00",
+  "last_scan_at": "2026-12-04T19:00:52.514033+00:00",
   "last_summary_sent_at": "2026-12-03T21:24:23.670503+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,26 @@
   },
   "news_pool": [
     {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-04T19:00:52.516571+00:00",
+      "link": "https://www.skysports.com/football/sheffield-united-vs-west-ham-united/live/560722",
+      "published": "2026-12-04T18:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Piroe starts for West Ham in first game without Bowen LIVE!"
+    },
+    {
+      "desc": "St Mirren appeal against Craig McLeish touchline ban after Dunfermline tie BBC",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T19:00:52.516599+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSnVwWGZPTFNfaDFyTHI4UTV4LWZtSGlJbFRpMkprQjlxUEpocEZIRXFHUnlkRTdyelZzNGZOajhRVTNBZk9nTTlOUDRpQS1yTWRNekVVcUk3MFNtR01iNks1ZkUxQ216ZVlER285REI2SFlaWGIzVWNEcnc2cUpzdFJSYVBFSU1qOU5hb2tRZ2hTMHpqeUpMdjNSdjUtSlRYLXk1dG93VFhDUG85ZERUa1pheFRCOHJSNVpyU1BiWTJlMi1vR1pVX2pwaEQtVm1sdGs3R3JvLUNXWUYwekZ3ZWxZbnRqZw?oc=5",
+      "published": "2026-12-04T17:52:50+00:00",
+      "publisher": "https://www.bbc.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "St Mirren appeal against Craig McLeish touchline ban after Dunfermline tie - BBC"
+    },
+    {
       "desc": "Watch brand new Ask Fabrizio Romano only on DAZN DAZN",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-04T18:00:58.147804+00:00",
@@ -7050,6 +7070,26 @@
       "publisher": "https://www.dazn.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Watch brand new Ask Fabrizio Romano only on DAZN - DAZN"
+    },
+    {
+      "desc": "Turki Alalshikh fuels Man United takeover rumours with strict deadline set SPORTbible",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T19:00:52.516633+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNTBxQ2JaeXoyczJvNGdvWV9mbFJJS2NRVGRIbTloOF93ZzExTGszSXRKTGNKWnRSekxRdHZsMTQzOGhCTE9LZVBuZ29fUUZvVHRXcUh0NjlCTmdKQm9JTXhJcE5sS2RIeFAwY1JxTlVCZG9nSUU5YjJ3dVFkZEF2Ynpid0Jkb3FhVm9vNVlnSjZ5aXZ4Qy10c2pDdTlMa1NwXzFCRDVuS0QxN0pPTVlaZFVHbGk1VkUzNnkwTVNPdHRCSzkxZXNQRQ?oc=5",
+      "published": "2026-12-04T17:10:58+00:00",
+      "publisher": "https://www.sportbible.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Turki Alalshikh fuels Man United takeover rumours with strict deadline set - SPORTbible"
+    },
+    {
+      "desc": "Romano states van Dijk ‘isn’t making a decision’ yet as Milan wait for update: “This year we’ll see” LiveScore",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T19:00:52.516655+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOd1VfWTVMRUxLc3RYZkhNTFdMUDZud2dsY3AzRFNmU3RkN3o2THZ2eE81OFZSNS1nY2xMY2VsaVk3T2FDNUxuZjlkU1lkUU1jZXFtWVNFLVQ3M0ktUnVjbnpMRG5yanRNYzVkM0tpZFFtZ2paNGJmaFBBOUpaWllaRTNneW9MYmE2a3VmUzJZMGtWcTZVMmVpb1dhd1VyMEFlX1lVejZvMkl5S3JzZDNlM2hjdVJIc0NqbDdfVjAwYV9fdGgxU1ItaEwwRTA0d2tuYW9UbWY3LVNDUjhEN2tiS2RLMmd5cjhnMW1EUkNR?oc=5",
+      "published": "2026-12-04T17:09:25+00:00",
+      "publisher": "https://www.livescore.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano states van Dijk ‘isn’t making a decision’ yet as Milan wait for update: “This year we’ll see” - LiveScore"
     },
     {
       "desc": "RADJA NAINGGOLAN has revealed he turned down a move to Chelsea because he was unwilling to give up his party lifestyle i",
@@ -7172,6 +7212,26 @@
       "title": "Club Statement: Update Following Incidents at Colchester United Fixture - Grimsby Town Football Club"
     },
     {
+      "desc": "Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T19:00:52.516869+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qY1N2dUdHZjUyd2NnWWZBNnBoV1JuQ3YxM0hReUNXOUlTSUZSZ3F0S1plOWh5WFd6ejdhNEM4Zy1rRktnOVlVV2dYN0tNWlRQaTNiTENmUW0wQksxaWREU2d1VXhhb0tV?oc=5",
+      "published": "2026-12-04T16:07:33+00:00",
+      "publisher": "https://theshed.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "- Chelsea Football Club"
+    },
+    {
+      "desc": "'It's going to be a big battle' - Milos Kerkez previews Chelsea v Liverpool Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T19:00:52.516886+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRWxLMFNvRnNqWnRpLWI5cV9xd19mclZ3M2JZbS1NbXhBdF9hcFY4MG1kY2ItNVh3WkpJV2E3NDZBYTBVWWhWbENTMVk3ZnVNa3plOUlKNVB1cnZCTzkzSHllQ09BMWczS1ZjcG9ELTJXcElwb2hMMG00c05tTVRxeHJGbUd5Ml9OVEZHckJZMFB1dlNs?oc=5",
+      "published": "2026-12-04T16:00:39+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "'It's going to be a big battle' - Milos Kerkez previews Chelsea v Liverpool - Liverpool FC"
+    },
+    {
       "desc": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were lookin",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "first_seen": "2026-12-04T17:00:59.894772+00:00",
@@ -7240,6 +7300,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Footballer dies aged 23 after collapsing while playing tennis as tributes pour in during ‘time of great sorrow’"
+    },
+    {
+      "desc": "Chelsea v Liverpool: Team news Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T19:00:52.516999+00:00",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HX24wUy03THJwcmZ3T1ctYUNTU24wU01QM2Vqdkk3c1lQYWNkeHFkdEkyX3MzTXJDWlo5SWxoTVNoaUpKcm5BRkZ4N3Q1V2I2eHF2NkljdzRqbTdsNlQxZnJEUFNZUmpHaFA3WnVNYzB5Zw?oc=5",
+      "published": "2026-12-04T15:42:40+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Chelsea v Liverpool: Team news - Liverpool FC"
     },
     {
       "desc": "Manager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to addre",
@@ -8470,76 +8540,6 @@
       "publisher": "https://store.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Buy Manchester United 26/27 Training Tiro Authentic Hoodie Green (Sponsored) - Manchester United Store"
-    },
-    {
-      "desc": "Buy Manchester United 26/27 Training Tiro Top Green (Sponsored) Manchester United Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T09:00:50.284835+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObEpIMXN6bzlUdFhZQTNDdVp1OFRHVUZ5VU1ScDZwaUF2YUFQZFNBRlFfcDdMX0RoVE92c3hGOGRBVnNHbER1eUZUYllGVGpvSjJGblhtWldReDRhWDNUVFR5QlpBS21TeGxoWDBwbEFIMjRyNUJkZjRvT3N3U0s2NWpsaHB0ZjdnUlVOeXZReWdweFN6d1E?oc=5",
-      "published": "2026-12-04T08:42:16+00:00",
-      "publisher": "https://store.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Buy Manchester United 26/27 Training Tiro Top Green (Sponsored) - Manchester United Store"
-    },
-    {
-      "desc": "Buy Manchester United 26/27 Training Tiro Winter Vest Green (Sponsored) Manchester United Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T09:00:50.284858+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWHZaZHJIRmRMc04xQW5mV092ZXl0SUstSFVZRVlUVmNTOGdmN0dsc2Y0dlMyc1Rfbld4TVpJTHFwVExDQzVURkxDb0R2d1hZSFpSSDdadEQwUWVNeV8tLVNWRTVuRzlWYTB5YjBLN2h6Rmo5bzY2QmJMRDNnLUR6YkZGeFFmRFY1QzZiSHdPcE50U0FDbm4xTlhxTERyMTdX?oc=5",
-      "published": "2026-12-04T08:42:16+00:00",
-      "publisher": "https://store.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Buy Manchester United 26/27 Training Tiro Winter Vest Green (Sponsored) - Manchester United Store"
-    },
-    {
-      "desc": "Buy Manchester United 26/27 Training Tiro All-Weather Jacket Green (Sponsored) Manchester United Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T10:00:51.432430+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdWhpMzNUblRjY1NnLWNNVWJZdUhDOTFsTXliWVVGREVEbmpwdExEZ0F0N3pwNkZuWEl6cFFpTlpaMV8zMXRMUEV6QzNMTVFpR0xrUWdveHlOSlNKUFNYYVNDSnB6Tl83UUhNczVFT25zcUdwZS10UlZNdmhXMnlfZ2dzbldHQ2JUbEZZUUN5bHdHOEpRek8xRUFSMnNJNzVKUWsyZHZ3T2taZw?oc=5",
-      "published": "2026-12-04T08:42:16+00:00",
-      "publisher": "https://store.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Buy Manchester United 26/27 Training Tiro All-Weather Jacket Green (Sponsored) - Manchester United Store"
-    },
-    {
-      "desc": "Buy Manchester United 26/27 Training Tiro Presentation Jacket Green (Sponsored) Manchester United Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T09:00:50.284881+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHhTaVpMSzV1dHNnS1pvdzF0S281U2lWRkZ5alR4NGZiTTNWdXBmU254VHdBeVAxN1FrUGlrYk1TSGROU1ZFU01HMDU0bERiakNGLXEybk5ob003WHJRdDFkcnlrZS1wcVNDSkRyTTZjR3RGM25fNW9QcDVVbEdDS3Y0QjJjSWhLWnIzMTRMX3VaMlhjSVlLRUJ0RjQyZjJQX1BtRjFGX1pud28?oc=5",
-      "published": "2026-12-04T08:42:15+00:00",
-      "publisher": "https://store.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Buy Manchester United 26/27 Training Tiro Presentation Jacket Green (Sponsored) - Manchester United Store"
-    },
-    {
-      "desc": "Fabrizio Romano: Liverpool secure early ‘verbal agreement’ for long term deal ahead of January The Empire of The Kop",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T09:00:50.284909+00:00",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNEE1dFVxaGtYOFl6ejFPM0djQ1JId3pzQVJCa09DcXh5ME9Kc2p5US0zMUkwNmJBYURoYXVnX0lkV3FiVjRxTlJpdjFoZ1FlZklJc21HTFB6c29ZZDNIRUJ2UHp0OTVQc3hmRHZ4bXZ3dUxhWVV2QzhiTHNiTHdvRlhXaURwTVBCcHpTcGhndEdtRmdWRjFDeVlDMHdCQ0xQQi1IRUJjZENpNmtadzdYSncyalFWUXIyYzVfN3hqTjd0NWNiaXVLaWJPZUpKZU3SAbADQVVfeXFMTk1BZUpLaml1YXREOEhzOUhXTkVmWnVlVUwxUVY1WUdZV2p0b0JvZGJmaTBDQzluWFBUUF9vM2pEWEZ2eGoyM3RuOEZBU0lyRlFCQlBuYVR6Y0hzZ1BXRjlNYUJheTZZd3puR0JmNWVpNmJnWUxVckpYZGpmYTNlM291UXhmSmkxa24xTEVoSUVFRm51eklhNEktb3E1dGF4aVRaRHhfOEJJaXg5bndiSFZJck0xdDhpVEJNa0JLRHRtZVd4Wk0yUmRaaWJqTmVYbVdKdFV6a3dRQ2Q2b2JsWjBwYnRYMnF2VDZqZVJxVTdRS09MbEJBMGxUZUVaNTEtc1BzU09yb2FEa0tLc0MwU2VaVXZ1Q1VLVG5BbzdwN3pISUNPMDg2bGhFU08xUWZRUm5QbUE0eFFzYUpGanZNODlkVTZfdEdtb0RsWFc0bFRSMld1dUtoUVo4VnhzNFF5aVpuR1FlMlBhV0YySFlyblBWbFphLVJ5bV94RXJKOGhmVU40dmZscWFDQXJrSjc3aDgwbmxTeXhONmx1RFFMVkJwVGdveE1IVlFDdlFUUTdP?oc=5",
-      "published": "2026-12-04T08:28:12+00:00",
-      "publisher": "https://www.empireofthekop.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano: Liverpool secure early ‘verbal agreement’ for long term deal ahead of January - The Empire of The Kop"
-    },
-    {
-      "desc": "When is the FA Cup third-round draw? Ball numbers, time and how to watch The Independent",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T10:00:51.432466+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNEVISkt3bzZMYWh4MlFQNGxQQjNDLV9tVzRMelJQM1JDNHd6SXBTbElwSFJjNk9pUjB6bVZXVVhMLVNlYjVqQXVaSkMxZDBSd1JQOHJxSllYUEpZdzg5ZWV2MDVoeGZ5Nm5DUFNKNHNlZWJMUkJtVE5raGJLRkJzMDhZYmd0aUtweVVYUDJRbVRubU5zQVg1cnIzcU1kbUFKZVE?oc=5",
-      "published": "2026-12-04T08:28:00+00:00",
-      "publisher": "https://www.independent.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "When is the FA Cup third-round draw? Ball numbers, time and how to watch - The Independent"
-    },
-    {
-      "desc": "Fabregas inducted into the Premier League Hall of Fame Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T09:00:50.284931+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUnRmUl9TQkRWcnBjZk1Xd2dTWFhYVXhrQmQyNTJBLTBiQi13UjJSbEdUOVFvaFZwY0JxU1ZvZUhJMzlTcl9FcFhEZjFCSU5zTFhXRVl2Z2l4b0hvV3ViZXFtWEVmX01sMHJFUk91ekwtWWxpZDZPOHlGN1ZCaGpURjNHZHdrTU81NmcxSWVfM2VPXy1DRXZ4YmVLb1A?oc=5",
-      "published": "2026-12-04T08:10:22+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Fabregas inducted into the Premier League Hall of Fame - Arsenal.com"
     }
   ],
   "processed_urls": [
