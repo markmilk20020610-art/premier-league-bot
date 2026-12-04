@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 22,
+        "calls": 23,
         "errors": 0,
-        "requests": 22
+        "requests": 23
       }
     },
-    "calls": 22,
+    "calls": 23,
     "date": "2026-12-04",
     "errors": 0,
-    "input_tokens": 133403,
-    "output_tokens": 16106,
-    "requests": 22
+    "input_tokens": 139495,
+    "output_tokens": 16591,
+    "requests": 23
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1627,6 +1627,41 @@
       "telegram_message_id": 90,
       "title": "扎卡开场3分钟伤退，桑德兰vs切尔西突发变故",
       "updated_at": "2026-11-08T14:25:33.228282+00:00"
+    },
+    "35b9dfceb9b1": {
+      "article_title": "‘Get out my face!’ – O’Hara in wild meltdown live on talkSPORT after Fulham score vs Spurs before throwing CAKE at Cundy",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "0118f0c93ac68bf6",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 324
+        }
+      ],
+      "created_at": "2026-12-04T12:01:05.314334+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "622de5d3830379e6",
+      "event_id": "35b9dfceb9b1",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-04T12:01:05.314334+00:00",
+          "origin": "created",
+          "title": "‘Get out my face!’ – O’Hara in wild meltdown live on talkSPORT after Fulham score vs Spurs before throwing CAKE at Cundy",
+          "url": "https://www.thesun.co.uk/sport/41262187/jamie-ohara-talksport-fulham-spurs-cake-cundy"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41262187/jamie-ohara-talksport-fulham-spurs-cake-cundy",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 324,
+      "title": "奥哈拉直播失控向坎迪扔蛋糕",
+      "updated_at": "2026-12-04T12:01:05.944333+00:00"
     },
     "3664e5895767": {
       "article_title": "Xabi Alonso was brought in to end the chaos at Chelsea and he is failing. PLUS: Football's most vanilla pundit gives out-of-his-depth Michae",
@@ -4813,41 +4848,6 @@
       "title": "利兹联vs热刺VAR手球争议：费尔南德斯逃点",
       "updated_at": "2026-11-07T14:06:11.832220+00:00"
     },
-    "b43df05294ae": {
-      "article_title": "Como star pays touching tribute to Spanish footballer killed in fatal collision with goalkeeper as Cesc Fabregas' rampant side score NINE in",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "29236ad73d3816cc",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 76
-        }
-      ],
-      "created_at": "2026-11-04T23:57:37.190621+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "3eed537599980907",
-      "event_id": "b43df05294ae",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-04T23:57:37.190621+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "Como star pays touching tribute to Spanish footballer killed in fatal collision with goalkeeper as Cesc Fabregas' rampant side score NINE in",
-          "url": "https://www.dailymail.com/sport/football/article-16266567/Como-star-pays-touching-tribute-Spanish-footballer-killed-fatal-collision-goalkeeper-Cesc-Fabregas-rampant-score-NINE-Champions-League-thrashing-Lens.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16266567/Como-star-pays-touching-tribute-Spanish-footballer-killed-fatal-collision-goalkeeper-Cesc-Fabregas-rampant-score-NINE-Champions-League-thrashing-Lens.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 76,
-      "title": "科莫球员尼科·帕斯赛前悼念因车祸去世的特内里费前锋赫苏斯·德·米格尔",
-      "updated_at": "2026-11-04T23:57:37.945602+00:00"
-    },
     "b4f24608f6d7": {
       "article_title": "Bruno Fernandes reveals why he has paused Man Utd contract talks in incredibly open interview about his future",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-04",
-  "last_scan_at": "2026-12-04T11:00:53.414715+00:00",
+  "last_scan_at": "2026-12-04T12:01:01.226421+00:00",
   "last_summary_sent_at": "2026-12-03T21:24:23.670503+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,116 @@
     "updated_at": "2026-12-03T21:24:23.651866+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Josh Smith reacts to victory over Cardiff in FA Youth Cup Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T12:01:01.229850+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcGdXV0VjYlNmbGxOZ1E3WFgyT3kwQXhnYjhhbzRfRzNDN2N1cHZLUFdwZkZZTW0tQnZkOVpPb2RZVXFwUzZjWnMzU0R4VV9wNWlnX2ZBb01PVkFoYlBpM2lVRkplX0dfLUZ4dDF6cWd3RE5KU20tbVM0RnlGRlBSN1lGRmNkcjZyeFpDTHU2OE9CbzRsQVhSeGZoUHlGUXBK?oc=5",
+      "published": "2026-12-04T11:57:01+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Josh Smith reacts to victory over Cardiff in FA Youth Cup - Arsenal.com"
+    },
+    {
+      "desc": "JAMIE O'HARA lost the plot live on talkSPORT before launching a CAKE into Jason Cundy's face. The former Tottenham midfi",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-04T12:01:01.229887+00:00",
+      "link": "https://www.thesun.co.uk/sport/41262187/jamie-ohara-talksport-fulham-spurs-cake-cundy/",
+      "published": "2026-12-04T11:40:33+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘Get out my face!’ – O’Hara in wild meltdown live on talkSPORT after Fulham score vs Spurs before throwing CAKE at Cundy"
+    },
+    {
+      "desc": "WSL players Caitlin Dijkstra and Marisa Olislagers, alongside Netherlands team-mate Janou Levels, apologise for using ra",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-04T12:01:01.229922+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T11:39:33+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Two WSL players apologise for racist language"
+    },
+    {
+      "desc": "Trey Nyoni contract: Liverpool reach verbal agreement – report Dave.Sport",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T12:01:01.229951+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10cVA2UkJXWWVZTk5Id0hCSkNUY0xnZzJoQUpzTERWNlQ0bmNnU1NoUjNnNlpxajUtc3lNdlJtVkktSjVaUTlUMkswM0ViUDNBd3F6RTlxaUduank4ZGtDcVVPTWM?oc=5",
+      "published": "2026-12-04T11:32:09+00:00",
+      "publisher": "https://dave.sport",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Trey Nyoni contract: Liverpool reach verbal agreement – report - Dave.Sport"
+    },
+    {
+      "desc": "November Chelsea Goal of the Month winner revealed! | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T12:01:01.229978+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMmVwcXJ2Z1BjZlFWeFZKZGo1TE83TlVCeTFkUDJ2SzA1RU9zZ1RoazNfYmlVck1XdklIa0N6M3B1SUZJenhKaGsyY2R2RGtXbkNEUkRUaEZYSHQzVFI1dmtrS293dGlQSnZNckM0TGdPdDFzemdCSkJHMGFEcG40M0J6N2NXcTBIMTJqNHJ2WjVKNjVjSGw4?oc=5",
+      "published": "2026-12-04T11:30:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "November Chelsea Goal of the Month winner revealed! | News | Official Site - Chelsea Football Club"
+    },
+    {
+      "desc": "Enzo Maresca expects Manchester City January exits over playing time The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T12:01:01.230003+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQenNhSG41c01wYkhEVlBUSUpVM2lsbXFBMFA0MjlITkxfb3BGa3FLZUlIOENQb1JiTmpkVDAyck45U3JYZ3RDSlBua1E4Z09RaGlpYWhSTGVVcEpMb1Y2NXI4dUk3UmtjRUpZaFFzbXZfaV9NMGNweFJJODhlbnFJV0I2V2xEcV9mdkZuNDRsaEQtWUdxeVNTaHRZUGhaUkhU?oc=5",
+      "published": "2026-12-04T11:26:46+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Enzo Maresca expects Manchester City January exits over playing time - The New York Times"
+    },
+    {
+      "desc": "VOTE: Who was the best player of Matchweek 13? Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T12:01:01.230072+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZEljZEVwVHhVYzdoS25GcjN2NTVBNzlYUXN1eHZVMzlkdGFYWS1RVXZkeWQ1OEdvdGlIZlNkV1Y0MXpwV2Z3V2JNUTV6UUZGSzUzUXVMcmw2eEpxbFVibVBJV05sQVdDUGhOWVhfazZGR1RSQi05LTE5d0F5WEIxb1NUSVEyaS16eGw5cDJfeEtMaFdF?oc=5",
+      "published": "2026-12-04T11:17:03+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "VOTE: Who was the best player of Matchweek 13? - Premier League"
+    },
+    {
+      "desc": "RAYAN CHERKI (£5.6m) is currently the fourth-most popular midfielder in Dream Team but not for much longer. Manchester C",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-04T12:01:01.230104+00:00",
+      "link": "https://www.thesun.co.uk/sport/41261285/rayan-cherki-replacements-manchester-city-fantasy-football-wirtz/",
+      "published": "2026-12-04T11:15:31+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Ranking Rayan Cherki replacements as Dream Team bosses ditch Manchester City midfielder ahead of Gameweek 13 deadline"
+    },
+    {
+      "desc": "Shearer admitted he had 'no faith' in Man United's current squad - which he views as the worst he has seen at the club -",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-04T12:01:01.230144+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16344583/WORST-remember-Alan-Shearer-brutal-Man-United-verdict-Bruno-Fernandes-petulance-Red-Devils-relegation-battle.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-04T11:13:38+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "'The WORST I can remember': Alan Shearer delivers brutal Man United verdict and warns Bruno Fernandes 'petulance' is the 'last thing' the Re"
+    },
+    {
+      "desc": "Manchester United fans are staging a protest against the club's plans for a new £2billion stadium before the Premier Lea",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-04T12:01:01.230183+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16344867/Save-stadium-Man-United-fans-stage-protest-against-plans-knock-Old-Trafford-build-2bn-Wembley-North-say-82-CENT-agree-them.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-04T11:00:50+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Save our stadium! Man United fans to stage protest against plans to knock down Old Trafford and build £2bn 'Wembley of the North'- and say 8"
+    },
+    {
+      "desc": "Southampton must banish Wolves hoodoo to underline promotion credentials LiveScore",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T12:01:01.230212+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPekhiVnltUVItN0VTSHd5Z0RncFlKSWVNOEp0RGh4Rjd2UUVycVFOcHFIRTRlcU9QczBrUS1jTFdERXR1SXRDVGxYX2x2dmRZdmZhd0NpOElSTEZ2eXdIOWhibG9mU2locFVXZmpSSVJmNnBOM3Awei1nQk5yajlFeWVtMTI5SzlxUktDcGdlNEtZc3dhMU0xWnRtVlJDX1BGNGZYcUxXZTk3X0p5d1hKUXJKVWRWQzY0VzRHVUVwYkpISUFPUDgxclU4NlJVNnlSV0ZPTGplQl9CZklfaUxqQnFwRERkdkV1?oc=5",
+      "published": "2026-12-04T10:59:10+00:00",
+      "publisher": "https://www.livescore.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Southampton must banish Wolves hoodoo to underline promotion credentials - LiveScore"
+    },
     {
       "desc": "FOOTBALL fans can enjoy the spine-tingling atmosphere of Champions League matches with unbeatable ticket and hospitality",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7110,6 +7220,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Arnold Schwarzenegger tells Georgina Rodriguez ‘you look good, I love your ring’ in ‘crossover you never imagined’"
+    },
+    {
+      "desc": "BBC Sport takes a look at the numbers behind Jarrod Bowen's influence on West Ham and assess the options for Scott Parke",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-04T12:01:01.230362+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e5pzyxjdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T10:18:11+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "'A big blow' - How do West Ham replace Bowen?"
     },
     {
       "desc": "'New chapter' for Gateshead as takeover completed BBC",
@@ -7390,6 +7510,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Ward 'has got another level out of me' - Sheva"
+    },
+    {
+      "desc": "Fabrizio Romano: No imminent change to Omar Berrada's Man Utd CEO role after Jason Wilcox exit 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T12:01:01.230838+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zNk9DT2NoRHlDM21Ub2h1cFlWUzNDWTEwVFpIbEJsTXBGTE1lX0dIdDZsMExTZVA1ZlBkeUR2THJOWlpFbDBKa1UxQ2FDNk0?oc=5",
+      "published": "2026-12-04T08:07:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano: No imminent change to Omar Berrada's Man Utd CEO role after Jason Wilcox exit - 懂球帝"
     },
     {
       "desc": "Manchester United are facing a number of big dilemmas in the January transfer window, with Opta's supercomputer now rati",
@@ -8410,140 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "‘Who needs a left-back?’ – Bitter Man Utd fans slam co-owner Glazer after splashing out £52MILLION on luxury mansion"
-    },
-    {
-      "desc": "Harry Johnson Matches Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T20:01:08.992430+00:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42Y0c1cnlCX2lhZXlRUm5BMDBSdDJlZHNaSDVtOHlCWWxxT05OS3JpTkxqTG9mVGhhU3Z5R2tLTjY5S2NjZEZreHhhUkhnSFpuSkFmNER0NWdnVFdUeXIycDJiYTdEX0RGSThkLXIxdm1fOUxtaFVUbw?oc=5",
-      "published": "2026-12-03T17:07:09+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Harry Johnson Matches - Premier League"
-    },
-    {
-      "desc": "Mason Williams Nottingham Forest U18 Midfielder, Profile & Stats Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T20:01:08.992447+00:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BQlY0eWhKdWpzdDBsSXoxTmQ5a1RvS0NGX3Q0aEMxMk9ZanNILUdnRktZeXc5OUFvZnNYMFhxeE9qbWZSemplVDZTREcxQ2Z4VEdqQ2hEOVNYb2oxVFlXZ3VHbDg4VHhoUHQwVEdRa2ZzbHB4WGViaA?oc=5",
-      "published": "2026-12-03T17:06:56+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Mason Williams Nottingham Forest U18 Midfielder, Profile & Stats - Premier League"
-    },
-    {
-      "desc": "Kaleab Meron Swansea City U21 Midfielder, Profile & Stats Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T19:00:56.474419+00:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGbFhFNnFudkJJZVVGc01zZTE1d0NiMUVRYnRrSDl0ZHBtdHdmcmFiMzEwblY3VXA1clU5dWlRc3pVMFJFUEg2c1BKYVhESWRjMkdxRFYyVzFxaERzVzJXR1VyWDBYOHhpZzBaSmZyLWkxQUFFaDBBbA?oc=5",
-      "published": "2026-12-03T16:56:55+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Kaleab Meron Swansea City U21 Midfielder, Profile & Stats - Premier League"
-    },
-    {
-      "desc": "New twist in James Beadle red card saga • Forever Blues • Birmingham City independent news Howl.Link",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T17:00:57.915165+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GS3FPdlZ6RXBlSEdBMUJSaGZKQkZpQ2hacmlPNG5kZE9GOVZkY0FhNXpVR2R3Yzh3LVhZ?oc=5",
-      "published": "2026-12-03T16:51:37+00:00",
-      "publisher": "https://t.co",
-      "source": "https://www.thefa.com/rss",
-      "title": "New twist in James Beadle red card saga • Forever Blues • Birmingham City independent news - Howl.Link"
-    },
-    {
-      "desc": "Scout Selection: Best Fantasy team for Gameweek 14 Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T22:00:55.609761+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaS02dklDODYtRU5WUHV5eUJuNXRpdHlLcGhuX0FpWXhRTGtuaVVxQmt0QlZiRU95bUtPaFZzOWNTb1FFZ2hSWXBxNGxOS094cVkyUWFNQ3JwV211cDI2bi1yQWVCN3FkN0pZY0RnMnZGNjZKelh2dU9tUEpsejU4MGw0NU1tV2Z2SmVIUnVyc19lUml6R0VGU2ZkOA?oc=5",
-      "published": "2026-12-03T16:51:22+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Scout Selection: Best Fantasy team for Gameweek 14 - Premier League"
-    },
-    {
-      "desc": "Egyptian FA takes strict decisions and strikes off 4 officials over assaults on referees and players السعودية نيوز",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T23:00:57.370976+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT0k0T2FHMVFleEY3b1lhZEk1cktUQllNc1lraDF4NjY2R3RMZEZyZkVibmw0YURJYTVfTnd1SjRvMEtPdUtzMmNDUVdENDBsWlNZTE1IbVhHOGtXNE5XVHMyc0R5eVR4VXh4LUtvb3cxUGlNWFpMTGVURVJwNGZTZ2N4TTNmWHJnSmlaUzdRTjc4UDJTS3h4UTBHNHZMWkUzdkhidHFqR1FfYkVlZ3BncUVTcUVvcFQtYTUwU1BYbjZPUmh2U1RVRVVaaFhYVG5XU3g3TGlQdkwtTEU?oc=5",
-      "published": "2026-12-03T16:45:10+00:00",
-      "publisher": "https://alsaudinews.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Egyptian FA takes strict decisions and strikes off 4 officials over assaults on referees and players - السعودية نيوز"
-    },
-    {
-      "desc": "TOTTENHAM and Arsenal go toe-to-toe in another mammoth North London derby on Sunday. Brand new customers with Paddy Powe",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-03T17:00:57.915222+00:00",
-      "link": "https://www.thesun.co.uk/sport/41254544/tottenham-arsenal-goal-scored-paddy-power-offer/",
-      "published": "2026-12-03T16:41:29+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Tottenham vs Arsenal: Get 50/1 for a goal to be scored in North London derby with Paddy Power"
-    },
-    {
-      "desc": "Luke Chambers interview: New LFC contract, the journey so far and aims Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T18:00:51.825183+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjA0OTNSZWtGNGRGLWdIYS1OZVhvUXBhbmN3Qkx3QXF2VEk3TDlFeTdObEdjczRSREJRQTRaSmNUT3VGN3RLMXc4a25UT1MxZGVGT19QUzRtQUpKMWJ2NlRmSmZPQm51QWY0dnY0WFh2ZjJiS2ZzajJPd09sTGRpeE5NQVZBRXJtNDgtTk42QndZaUVRTW16SlJtMnk0bkdpREY0?oc=5",
-      "published": "2026-12-03T16:41:16+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Luke Chambers interview: New LFC contract, the journey so far and aims - Liverpool FC"
-    },
-    {
-      "desc": "Endrick chooses AC Milan for January move as Real Madrid value him at €70-80m 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T18:00:51.825210+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oWkJIcVF1aWZBdk5EMnFHWmx2OWNJbmRTMDV6RHZJYzNhd3hUS2F6VHg3aVFqUEk0d2F4SVh2WVVjRlI2ZHZFeE5YUjBNVjg?oc=5",
-      "published": "2026-12-03T16:37:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Endrick chooses AC Milan for January move as Real Madrid value him at €70-80m - 懂球帝"
-    },
-    {
-      "desc": "Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T20:01:08.992513+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTJNUkNrd1owdTFDMWQ1bkg1MWdyWFltZE9KZW5oaWV1MjFaVU81aXFJbjFPYmNNZjZrUURYMXFRUUFfNkZ0Sk9JWGdveGZ2d0JySFg0aDQ3YnM3azYzMjc1R2dxMThSQjNWeVh4QVBwSVVkOXhzU1lxbkl1VlhNM2gwUXlZZmpBNzN6Z2dwNGdTTkZodEpFSk0wbzVycVZEZHk4R2pUaTVZZ3JBUU1QSDVmVUlqZEhmdXZROQ?oc=5",
-      "published": "2026-12-03T16:28:41+00:00",
-      "publisher": "https://tickets.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "- Manchester United"
-    },
-    {
-      "desc": "Xabi Alonso highlights impact of 'very complete modern player' Morgan Rogers Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T18:00:51.825286+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVXlKc2I0c1VMLXBWblNXcXpkdnl1Ymg0Q0N3eGN1Z1pFMGdQMUt5aG51ajBlZkJVR04zOGJyVmpMNkxyR2p2RkNEd3lmM1F6TTFvTTdNMEZndXF2T2tUMlhFZU0zQUxvMHg1bHRlRkFBeW51ejIxOTFJeDZNZ0NuQW9rR1dqVDBTSEtiYnFrUklnbXNLa2hLV1ZDdG5wWVRjajNiTkNwSGR3QlFlT2xjdFR1WHJLd0RSZ2R0OA?oc=5",
-      "published": "2026-12-03T16:15:35+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Xabi Alonso highlights impact of 'very complete modern player' Morgan Rogers - Premier League"
-    },
-    {
-      "desc": "Luke Chambers signs new Liverpool FC contract Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T20:01:08.992538+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd1pnRXJWNFJGZFJpeGlpMmZfcnozUC1JNlpTeFFOTVpmOFBjcURmbFBpYTY2eWViVVl2ZXBhLVZSdW1NRHhMM2xHVUw1QXlfZ2lmSExkR1Roc3otRjQ5UW1sZlNWUTFUN1hjWTdlWEdtdlFDUVMtMHFuTks3cUdBQ0RaSDBuT1NBR3NYM3ln?oc=5",
-      "published": "2026-12-03T16:13:58+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Luke Chambers signs new Liverpool FC contract - Liverpool FC"
-    },
-    {
-      "desc": "Fabrizio Romano: \"Endrick makes his choice clear: he wants to go to Milan\" Milanreports.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T17:00:57.915319+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlpQRkpzNGxvMFdtbzVtUlBidnFZcFlfVVN4MXhZZVRuenhqVnQ2SHpjNXZfTzExeTZ1UTJDMWZkcWdDbWpnYUNfS2d4dEJoclVUNlNOZGNFb2VGSnVSNl8xcWl2SGhfd0hsMzhadWN1MzJ5N3NvVGs3VHdCa01DR2g1RDVyWXVGdUtkYjUzUUtqc3RYSk1XUk9mYUlPb0tMajlmSE5MUmF4OFk?oc=5",
-      "published": "2026-12-03T16:12:46+00:00",
-      "publisher": "https://milanreports.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano: \"Endrick makes his choice clear: he wants to go to Milan\" - Milanreports.com"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16266567/Como-star-pays-touching-tribute-Spanish-footballer-killed-fatal-collision-goalkeeper-Cesc-Fabregas-rampant-score-NINE-Champions-League-thrashing-Lens.html",
     "https://www.bbc.co.uk/sport/football/articles/cr62y4yj39veo",
     "https://www.thesun.co.uk/sport/40933148/leicester-city-eva-elfie-porn-star-ambassador-bc-game",
     "https://www.thesun.co.uk/sport/40947625/mateus-fernandes-var-handball-controversy-leeds-spurs",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cq4gnwr38lkno",
     "https://www.dailymail.com/sport/football/article-16341843/Tottenham-vs-Fulham-Premier-League.html",
     "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o",
-    "https://www.thesun.co.uk/sport/41217570/manchester-united-nico-paz-transfer"
+    "https://www.thesun.co.uk/sport/41217570/manchester-united-nico-paz-transfer",
+    "https://www.thesun.co.uk/sport/41262187/jamie-ohara-talksport-fulham-spurs-cake-cundy"
   ],
   "s_overflow": {},
   "schema_version": 4
