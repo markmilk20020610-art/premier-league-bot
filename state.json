@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 20,
+        "calls": 21,
         "errors": 0,
-        "requests": 20
+        "requests": 21
       }
     },
-    "calls": 20,
+    "calls": 21,
     "date": "2026-12-04",
     "errors": 0,
-    "input_tokens": 120522,
-    "output_tokens": 14794,
-    "requests": 20
+    "input_tokens": 127050,
+    "output_tokens": 15490,
+    "requests": 21
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -507,41 +507,6 @@
       "telegram_message_id": 241,
       "title": "哈兰德赛后采访坦言球队状态令人担忧",
       "updated_at": "2026-11-25T10:29:53.678293+00:00"
-    },
-    "1173434486ee": {
-      "article_title": "JJ Gabriel on the verge of joining Real Madrid: Man United wonderkid, 16, is finalising move to Spanish giants after Old Trafford quit bombs",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "3950a28b99e5572c",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 75
-        }
-      ],
-      "created_at": "2026-11-04T16:01:12.374485+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "16412b920f850554",
-      "event_id": "1173434486ee",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-04T16:01:12.374485+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "JJ Gabriel on the verge of joining Real Madrid: Man United wonderkid, 16, is finalising move to Spanish giants after Old Trafford quit bombs",
-          "url": "https://www.dailymail.com/sport/football/article-16264843/jj-gabriel-real-madrid-transfer.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16264843/jj-gabriel-real-madrid-transfer.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 75,
-      "title": "曼联16岁新星JJ·加布里埃尔接近加盟皇马",
-      "updated_at": "2026-11-04T16:01:13.114786+00:00"
     },
     "121e057eafff": {
       "article_title": "Premier League cult icon, 46, lands shock job as boss of Belgian strugglers OH Leuven after Champions League interim gig",
@@ -5723,6 +5688,41 @@
       "title": "曼联酝酿一月突袭热刺弃将理查利森",
       "updated_at": "2026-11-29T23:00:57.673660+00:00"
     },
+    "cca3cbf57631": {
+      "article_title": "Man Utd to step up move for £67m Nico Paz but Real Madrid ‘amused’ by Pochettino’s transfer interest",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "12cc26fb6338c64d",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 323
+        }
+      ],
+      "created_at": "2026-12-04T10:00:57.192532+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "c314c3631c48b644",
+      "event_id": "cca3cbf57631",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-04T10:00:57.192532+00:00",
+          "origin": "created",
+          "title": "Man Utd to step up move for £67m Nico Paz but Real Madrid ‘amused’ by Pochettino’s transfer interest",
+          "url": "https://www.thesun.co.uk/sport/41217570/manchester-united-nico-paz-transfer"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41217570/manchester-united-nico-paz-transfer",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 323,
+      "title": "曼联新年加速追逐尼科·帕斯，皇马对波切蒂诺兴趣感到好笑",
+      "updated_at": "2026-12-04T10:00:57.794458+00:00"
+    },
     "d178e23cc4d8": {
       "article_title": "Jack Grealish's Everton olive branch: Star IS available to return to first team after being axed for skipping training without permission in",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-04",
-  "last_scan_at": "2026-12-04T09:00:50.280929+00:00",
+  "last_scan_at": "2026-12-04T10:00:51.429333+00:00",
   "last_summary_sent_at": "2026-12-03T21:24:23.670503+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,86 @@
   },
   "news_pool": [
     {
+      "desc": "MANCHESTER UNITED will step up their interest in Como playmaker Nico Paz in the New Year. Paz is represented by the same",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-04T10:00:51.432139+00:00",
+      "link": "https://www.thesun.co.uk/sport/41217570/manchester-united-nico-paz-transfer/",
+      "published": "2026-12-04T09:58:39+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd to step up move for £67m Nico Paz but Real Madrid ‘amused’ by Pochettino’s transfer interest"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-04T10:00:51.432181+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "published": "2026-12-04T09:52:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Brighton latest: Dunk to miss third game in a row"
+    },
+    {
+      "desc": "Watching his side crumble, Pochettino simply booted a crate of water bottles on the touchline after he saw Harvey Barnes",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-04T10:00:51.432217+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16341689/man-united-newcastle-pochettino-shaw-fernandes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-04T09:39:34+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Man United's night of unravelling: Luke Shaw blames team-mates for ignoring orders, Mauricio Pochettino boots water bottles and furious Brun"
+    },
+    {
+      "desc": "PETER TAYLOR has warned Russell Martin’s Leicester not to walk into an FA Cup ambush at Dover this weekend. Two clubs th",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-04T10:00:51.432239+00:00",
+      "link": "https://www.thesun.co.uk/sport/41238047/peter-taylor-warns-leicester-fa-cup-ambush/",
+      "published": "2026-12-04T09:35:45+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Ex-England boss Peter Taylor warns Leicester of a Dover FA Cup ambush as his two old clubs collide"
+    },
+    {
+      "desc": "FOOTBALL lovers can book unbeatable away-days to see some of the biggest matches on the planet over Christmas and into 2",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-04T10:00:51.432261+00:00",
+      "link": "https://www.thesun.co.uk/sport/40226584/travel-real-madrid-barcelona-bayern-munich-champions-league/",
+      "published": "2026-12-04T09:32:31+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "European football breaks to see Real Madrid, Barcelona, PSG and Bayern Munich games live with hotel add-ons"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-04T10:00:51.432281+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published": "2026-12-04T09:31:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Leeds latest: Gudmundsson doubtful but Bogle back in boost for Ipswich visit"
+    },
+    {
+      "desc": "City 2-0 Leeds: Melhores momentos em 8 minutos Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T10:00:51.432305+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM1ljUjJoMmJPRF9VbmVzWFpGOGs1aHcxbDZoSVdwRjc4MmtreUpiSGdCX2t1ODg1NDA5MEtvd3BvM3IxdzkwZVZ6TktZdmhsZHJMa1kwcXZiT2ZvbEgzVFlkVDI3RGctMmtTUkZ3bXhrN0o3OG0xSXF6bThZRHRQSkRKS1F0OFNyQnY1ZVZWUUplbzFw?oc=5",
+      "published": "2026-12-04T09:28:13+00:00",
+      "publisher": "https://pt.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "City 2-0 Leeds: Melhores momentos em 8 minutos - Manchester City FC"
+    },
+    {
+      "desc": "Man Utd: Glazers have 'had enough' as Ornstein reveals 'agreement' to reclaim sporting control from Ratcliffe Football36",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T10:00:51.432329+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNajZqU2R3TGx5QzVCeGhuTnUyTnRzWUdyQ2dxeWxwMFY2RVE3OG1rTkMzZ1JONGtTNko5dkpwOE1mWE0yV2Rqd2Y0RFZIN01HN0hxdjFUcnAwdVJ2dzA5aUUtYmhMc1VOcmxGNV9mdGYyVXMtLVVYWi1QMXNURXVXWUJyVzVjRWZBZEUtLS1ETE5RY2hmb1BqcWFGUF9JbVJ3cEJTRlpKcw?oc=5",
+      "published": "2026-12-04T09:14:04+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Man Utd: Glazers have 'had enough' as Ornstein reveals 'agreement' to reclaim sporting control from Ratcliffe - Football365"
+    },
+    {
       "desc": "Romano & Moretto: Endrick has reached a basic agreement with Milan on personal terms AllFootball",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-04T09:00:50.284701+00:00",
@@ -7060,6 +7140,16 @@
       "publisher": "https://www.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "Coming soon: Enzo Maresca's Brentford v City press conference - Manchester City FC"
+    },
+    {
+      "desc": "Liverpool, Real Madrid and Barcelona eye cut-price swoop for Bayern Munich star Dayot Upamecano Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T10:00:51.432408+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGZxcHBBamhpOXdtNVRvRVU4bTBTb0FXdTN1NWVrZHNtUkU5a0JDZGMwSXFiWmRTNnp1enN5c3pnU3czY28zci1vWHhUQ3dwVTkwZWRkNGVkRExLOVRsdXZMeXFXeWtYWlI0TXRVZ3dTWi02cWY3X3ZMLTBxLW9lODFkY2ZNOElUeENEM0RYeGhzRjY4aGYyUzYybkxkaVpnTWRCSkdaYUFiQ0NMbjlFeFNKMDRXNmQ1WFJSTWk1d1FsQkp0ZEE?oc=5",
+      "published": "2026-12-04T08:45:22+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Liverpool, Real Madrid and Barcelona eye cut-price swoop for Bayern Munich star Dayot Upamecano - Liverpool FC"
     },
     {
       "desc": "Buy Manchester United 26/27 Training Tiro Polo Green (Sponsored) Manchester United Store",
@@ -7102,6 +7192,16 @@
       "title": "Buy Manchester United 26/27 Training Tiro Winter Vest Green (Sponsored) - Manchester United Store"
     },
     {
+      "desc": "Buy Manchester United 26/27 Training Tiro All-Weather Jacket Green (Sponsored) Manchester United Store",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T10:00:51.432430+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdWhpMzNUblRjY1NnLWNNVWJZdUhDOTFsTXliWVVGREVEbmpwdExEZ0F0N3pwNkZuWEl6cFFpTlpaMV8zMXRMUEV6QzNMTVFpR0xrUWdveHlOSlNKUFNYYVNDSnB6Tl83UUhNczVFT25zcUdwZS10UlZNdmhXMnlfZ2dzbldHQ2JUbEZZUUN5bHdHOEpRek8xRUFSMnNJNzVKUWsyZHZ3T2taZw?oc=5",
+      "published": "2026-12-04T08:42:16+00:00",
+      "publisher": "https://store.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Buy Manchester United 26/27 Training Tiro All-Weather Jacket Green (Sponsored) - Manchester United Store"
+    },
+    {
       "desc": "Buy Manchester United 26/27 Training Tiro Presentation Jacket Green (Sponsored) Manchester United Store",
       "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-04T09:00:50.284881+00:00",
@@ -7120,6 +7220,16 @@
       "publisher": "https://www.empireofthekop.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Fabrizio Romano: Liverpool secure early ‘verbal agreement’ for long term deal ahead of January - The Empire of The Kop"
+    },
+    {
+      "desc": "When is the FA Cup third-round draw? Ball numbers, time and how to watch The Independent",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T10:00:51.432466+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNEVISkt3bzZMYWh4MlFQNGxQQjNDLV9tVzRMelJQM1JDNHd6SXBTbElwSFJjNk9pUjB6bVZXVVhMLVNlYjVqQXVaSkMxZDBSd1JQOHJxSllYUEpZdzg5ZWV2MDVoeGZ5Nm5DUFNKNHNlZWJMUkJtVE5raGJLRkJzMDhZYmd0aUtweVVYUDJRbVRubU5zQVg1cnIzcU1kbUFKZVE?oc=5",
+      "published": "2026-12-04T08:28:00+00:00",
+      "publisher": "https://www.independent.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "When is the FA Cup third-round draw? Ball numbers, time and how to watch - The Independent"
     },
     {
       "desc": "Fabregas inducted into the Premier League Hall of Fame Arsenal.com",
@@ -7152,6 +7262,16 @@
       "title": "The big transfer dilemmas facing 'desperate' Man Utd in January window"
     },
     {
+      "desc": "Cesc Fabregas inducted into Premier League Hall of Fame | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T10:00:51.432562+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcGFlOW1NLXNYZnV4MVZydnB5WXpMWlpuREJNQjZhblMwWUZTQVVJQzY3MTR1U1FXVjM4RTg1OVRPV0VPd3FiRlpob2lnbHNPQWpReThBc1NGLWRoQzIyNEZ5MFM0WEJydjhsV1RaVU9kcjFrN1o0NlFKSWZXZmR2cUVMdHBzYm4yNWUySDlKd18zbmVvX0VjSldzUnpXZw?oc=5",
+      "published": "2026-12-04T08:00:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Cesc Fabregas inducted into Premier League Hall of Fame | News | Official Site - Chelsea Football Club"
+    },
+    {
       "desc": "FRANK LAMPARD has warned exiled Coventry star Loum Tchaouna to raise his \"standards\" ahead of their trip to Manchester U",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-04T08:00:57.668349+00:00",
@@ -7182,6 +7302,16 @@
       "title": "The Chilean 'wonderkid' at the heart of Wimborne's record FA Cup run"
     },
     {
+      "desc": "Jan Virgili Club Brugge Forward, Profile & Stats Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T10:00:51.432634+00:00",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KYTB4UUh2TWo3MkpVclNaRlVmY3d0T2czWWdKQ3hwNEJDeVRTckVUa3hpWWVsdmlxN3RocmpNM2lRLXdYbDlDblJJRjM2cjN1czZwVjYxX0JWcEgyMGdFd0FGTkVnTzdaUko5dmRhNWV1STRF?oc=5",
+      "published": "2026-12-04T07:22:19+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Jan Virgili Club Brugge Forward, Profile & Stats - Premier League"
+    },
+    {
       "desc": "How to watch Tottenham Hotspur v Arsenal live on TV Arsenal.com",
       "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-04T08:00:57.668435+00:00",
@@ -7190,6 +7320,16 @@
       "publisher": "https://www.arsenal.com",
       "source": "https://rsshub.app/twitter/user/Arsenal",
       "title": "How to watch Tottenham Hotspur v Arsenal live on TV - Arsenal.com"
+    },
+    {
+      "desc": "El Nino Shelton Videos & Best Moments Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T10:00:51.432680+00:00",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DeEpuZXhWU29nXzhQZDFSUUxYbVBqRmhSRGNUS05fTDN5bi1VUWs4U1pHYjdiVWtXZXI5LUtGRnA3NWF2NDU3a3A3dDBlb1M3M1RNckFGektieGhXUjJnYWMzSDJMcUtNenlTNXY5b1RGVnVXYnRjZQ?oc=5",
+      "published": "2026-12-04T07:08:28+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "El Nino Shelton Videos & Best Moments - Premier League"
     },
     {
       "desc": "Arteta nominated for Premier League Manager of the Month Arsenal.com",
@@ -7220,6 +7360,26 @@
       "publisher": "https://www.arsenal.com",
       "source": "https://rsshub.app/twitter/user/Arsenal",
       "title": "The club record we could break at Tottenham on Sunday - Arsenal.com"
+    },
+    {
+      "desc": "Albie Collins Oxford United Defender, Profile & Stats Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T10:00:51.432726+00:00",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xSm9OenFuU3BPV2UtNzdaQkw4Z2FhSXk0cjBDTVRzSVh4LW5sejlBQ1g3eGNTQTRSd0dPOWVPYXJZSmlmQ0hmQ1hFbVMzRERTSnRwNUlJX052X01KQUJfMFFzV3hveXd2N2VEcDFmNmRjNFpRZUZr?oc=5",
+      "published": "2026-12-04T06:57:07+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Albie Collins Oxford United Defender, Profile & Stats - Premier League"
+    },
+    {
+      "desc": "Iñigo Ruiz de Galarreta Stats This Season & Career Statistics Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-04T10:00:51.432759+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQjJxUDVoWmhiUDdMajh3RGw2a3R1YVM4aVZTbHp0b1k3eGpVOVhJNzdxeWFyYmFHTTFCdWlRajVvdEdNcTFTUUtqaGNfZnRrTURib09JZXJKZ2xTSml6dkRkUTQxVFJscEhUTkJubDRRVzc2NkhsNXhtSG5EY2lMbEhjdy1sUzlk?oc=5",
+      "published": "2026-12-04T06:51:25+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Iñigo Ruiz de Galarreta Stats This Season & Career Statistics - Premier League"
     },
     {
       "desc": "Gareth Morris holds a special place in FA Cup folklore after scoring what is believed to be the quickest goal ever score",
@@ -8380,170 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Fans left in awe as Chelsea limbs ‘shake stadium’ after last gasp Estevao goal secures ‘cinematic’ win"
-    },
-    {
-      "desc": "Early team news for Coventry clash Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T17:00:57.915478+00:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tNzA2eDNOSXJqbnN3MkJLVTE3QUFQeENrRXdKV2xWRVgxOXVXR2NYeUFVUng5anlxaEF5T3JlOV9tZWdnWUxkeHk0NTNvRjVyNk5NaUNNNkctNnlPZ3ZaTVhnU2hObkJxalZMQXBQLVVMRTg?oc=5",
-      "published": "2026-12-03T15:11:44+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Early team news for Coventry clash - Manchester United"
-    },
-    {
-      "desc": "Victor Gustafsen Matches Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T17:00:57.915499+00:00",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpWkVHaU5OYVBxcmczRFdrN18xaUhIeE5WdlBlMEFBVTMwSVFtSHVzbWxaRUpvcGxXaGphaUVIc3RWLUdXT3p5cDVtaGNJTTBCall2ZHBiZDFQN1hEcDVWYjVvMzBpczZSVUpkY2dWdUdGbnltQU9JZ2Vodjk?oc=5",
-      "published": "2026-12-03T15:10:14+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Victor Gustafsen Matches - Premier League"
-    },
-    {
-      "desc": "Mourinho wants Real Madrid forward to stay despite player pushing for AC Milan move – Romano Yahoo Sports",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T20:01:08.992650+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPem1fQnBCVGxJV190MkhycWhBelhHMFYzbmdDb3pOcjNYXzd2QVEwdlZ2Qm9pUXdGWFkwVFo4cjJ0a3FfVGJEcWhoSDl6RzQwSmo1UE1oTmZ1bE9rQWk4SkI0eVE4MUNLOUdrMV9kVXFkd2FtNFNCdU0xTU9aU19vcDkwRTNHUkJZd2VlaklmWTdhSHNK?oc=5",
-      "published": "2026-12-03T15:08:00+00:00",
-      "publisher": "https://sports.yahoo.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Mourinho wants Real Madrid forward to stay despite player pushing for AC Milan move – Romano - Yahoo Sports"
-    },
-    {
-      "desc": "Despair to bedlam: Chelsea’s five latest Premier League comeback wins | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T20:01:08.992676+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXdSbzdLblB4a1IxdzJlS1RfVmdFMlRmM1VxdGVlYlFCV1dUa1J6Q2UyQXYwWUthNUJWdDVBaWhvXzlPdW9KUVJHY1JqbzRPbnV1VjktNXNIWUVYLWFwN3RydHNUQXUxMlhkdi1uYTZsR3hXWGRoYmRtd1M0S3FwRWpuSGY2aTBNV2ttZUtPUG5mUFF3d0hsOUktWkZZLTBqOUg0UVZLUkJCM3E3OHc?oc=5",
-      "published": "2026-12-03T15:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Despair to bedlam: Chelsea’s five latest Premier League comeback wins | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "City in the Community's Starting XI Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T22:00:55.609863+00:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sYVZxOHBkREpsNjBrT1VDTTVIcVAyX1g4TFQtUFdXc1ZPZ29kbzFXU3FYZTNqRFliaUhxZXBOY1B1Z01fUjVHOXA3N1dxMUtmNXdwQXkzZmxrUWp5RFc2Ty1DbGhYT1N1WXpkdWh3?oc=5",
-      "published": "2026-12-03T15:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "City in the Community's Starting XI - Manchester City FC"
-    },
-    {
-      "desc": "Enzo Fernandez on working 'as hard as possible' to achieve targets Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T21:01:00.222282+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVFJ5aHF0X3JmYmVNR2pFQ3lrdFl0djgtT2U0NVkwSDd4UzhTajJvUWVYUmNUbnVrZTExc2lLUmwtZWVuU1d2ZkRtR1o2Q2paZXlIQzNjbjExeWR0V1NOWnUzakxWMFV6MjFIa3haanhLQjNXdlU3alpNNE5BLXEtYVBkYmhVVVowdHVkbmVqY0FuY1ZtajZmS2VXOUNuZlZFdnBaTGdtb1Z3eDlFQno0?oc=5",
-      "published": "2026-12-03T14:57:52+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Enzo Fernandez on working 'as hard as possible' to achieve targets - Premier League"
-    },
-    {
-      "desc": "Chelsea v Liverpool: TV channels, how to follow and highlights guide Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T17:00:57.915590+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTHpvdjVHazBIYnBlVmVJZmxISTZWZDZNNEZfMGVPQmUzNzlkN0VwaW9vbVBFdGZIRUZrZTNzM05QcVFyeWVYX3ZQZjBHUGF0QThOejVOV3IyNXZEZjNDVDRydzhNdnZYTjNjb1FHcDZRTnpkUWJNc3hwQVNuNk1uc09LdjhvWXpKY0F5OTQ5bjZ5alRnNzRPSWk1SWFXWm94?oc=5",
-      "published": "2026-12-03T14:50:38+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Chelsea v Liverpool: TV channels, how to follow and highlights guide - Liverpool FC"
-    },
-    {
-      "desc": "Luka Menon Videos & Best Moments Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T17:00:57.915632+00:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1ajhDc2VGd3VvTHVtZ1h4dVR0R2Y0VXc4NEIyby1Gel9MV2R4YVN4QkZFUTIwZUtsSFJyc1BVRGtQeElCMEdDMGhnYWNvLWkzYlB5QldYdS1Wc3VYY1A1NGdOMDZnOHF3OVdZcHpQVGZuQQ?oc=5",
-      "published": "2026-12-03T14:47:32+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Luka Menon Videos & Best Moments - Premier League"
-    },
-    {
-      "desc": "The key quotes from Oliver Glasner’s pre-Man City press conference Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-03T16:00:58.548237+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2ZyM2tZVmZiZkVuaFg3QmVIcXk2WkNBUWJVMkx0UkVtSkFuazZzRTRTSUlOMnVvT08yb0NPRFhXbWNSU1ZFT19YbWhkZFZscmNzWU1laGR4eUpUblFIVjRFRXoxZFpKWEJrYm1kZVJPZlc3ZmRnbHJRNF9Ob0EwN0FjUEZvVWdrZ1FIc09ka28taXF4RkFsbmR1cGxpUVptNEdLc3VVa0dOUmw1aFI1Nw?oc=5",
-      "published": "2026-12-03T14:47:28+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "The key quotes from Oliver Glasner’s pre-Man City press conference - Premier League"
-    },
-    {
-      "desc": "AMAR DEDIC has taken aim at his bow and arrow incident with his celebration against Manchester United. The Newcastle rig",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-03T15:01:05.654854+00:00",
-      "link": "https://www.thesun.co.uk/sport/41253512/newcastle-amar-dedic-celebration-man-utd-bow-arrow/",
-      "published": "2026-12-03T14:39:24+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Newcastle star Amar Dedic hits ‘iconic’ celebration against Man Utd following bow and arrow arrest"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-03T16:00:58.548259+00:00",
-      "link": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "published": "2026-12-03T14:36:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Sunderland latest: Xhaka to miss derby as Le Bris says Wirtz goal 'hard to take'"
-    },
-    {
-      "desc": "Barcelona forward Lamine Yamal is ruled out until at least the new year with a hamstring injury.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-03T15:01:05.654894+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c5y4jg8dymdko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T14:27:23+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Lamine Yamal out for a month with hamstring injury"
-    },
-    {
-      "desc": "You could see it coming. And when it happened, it wasn't a surprise. Dango Ouattara broke through and scored for Brentfo",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-03T16:00:58.548282+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13619611/arsenals-recent-issues-are-not-just-in-attack-mikel-artetas-side-are-too-sloppy-and-chaotic-at-the-other-end-too",
-      "published": "2026-12-03T14:25:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Arsenal are too sloppy and chaotic - it's not just their attack"
-    },
-    {
-      "desc": "With tickets working out at under £10 per game, Fifa's ticket pricing for next year's Women's World Cup in Brazil is rec",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-03T15:01:05.654924+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmx29pk5nplvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T14:24:16+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "£65 for seven matches - Women's World Cup praised for not pricing out fans"
-    },
-    {
-      "desc": "Neil McCann has been sacked as Kilmarnock manager with the club bottom of the Scottish Premiership.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-03T15:01:05.654947+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13615651/neil-mccann-kilmarnock-sack-manager-with-club-bottom-of-scottish-premiership-after-dismal-start-to-season",
-      "published": "2026-12-03T14:20:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Kilmarnock sack McCann with club bottom of Scottish Premiership"
-    },
-    {
-      "desc": "MATT BARLOW: The former goalkeeper now general manager of Wimborne Town is a man in demand as his Southern League club p",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-03T16:00:58.548318+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16341873/JIMMY-GLASS-INTERVIEW-Carlisle-cult-hero-new-life-football-FA-Cup-minnows-Wimborne-stint-cabbie-famous-goal-like-albatross-neck.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-03T14:19:19+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "JIMMY GLASS INTERVIEW: Carlisle cult hero on his new life in football with FA Cup minnows Wimborne, his stint as a cabbie - and how his famo"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16264843/jj-gabriel-real-madrid-transfer.html",
     "https://www.dailymail.com/sport/football/article-16266567/Como-star-pays-touching-tribute-Spanish-footballer-killed-fatal-collision-goalkeeper-Cesc-Fabregas-rampant-score-NINE-Champions-League-thrashing-Lens.html",
     "https://www.bbc.co.uk/sport/football/articles/cr62y4yj39veo",
     "https://www.thesun.co.uk/sport/40933148/leicester-city-eva-elfie-porn-star-ambassador-bc-game",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o",
     "https://www.bbc.co.uk/sport/football/articles/cq4gnwr38lkno",
     "https://www.dailymail.com/sport/football/article-16341843/Tottenham-vs-Fulham-Premier-League.html",
-    "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o"
+    "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o",
+    "https://www.thesun.co.uk/sport/41217570/manchester-united-nico-paz-transfer"
   ],
   "s_overflow": {},
   "schema_version": 4
