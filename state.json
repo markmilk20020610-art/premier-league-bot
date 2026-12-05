@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 23,
+        "calls": 24,
         "errors": 0,
-        "requests": 23
+        "requests": 24
       }
     },
-    "calls": 23,
+    "calls": 24,
     "date": "2026-12-05",
     "errors": 0,
-    "input_tokens": 134773,
-    "output_tokens": 15707,
-    "requests": 23
+    "input_tokens": 141042,
+    "output_tokens": 16283,
+    "requests": 24
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -997,6 +997,41 @@
       "telegram_message_id": 95,
       "title": "曼联4-4维拉：齐尔克泽被嘘后拥抱达洛特",
       "updated_at": "2026-11-08T20:00:57.027080+00:00"
+    },
+    "1dc06d8c42ff": {
+      "article_title": "Man Utd fans group tries to block team from leaving training ground",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "467798459ed95ecc",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 329
+        }
+      ],
+      "created_at": "2026-12-05T12:58:13.782652+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "2e6d2e9c219f1abe",
+      "event_id": "1dc06d8c42ff",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-05T12:58:13.782652+00:00",
+          "origin": "created",
+          "title": "Man Utd fans group tries to block team from leaving training ground",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 329,
+      "title": "曼联球迷聚集卡灵顿训练基地试图阻拦球队大巴",
+      "updated_at": "2026-12-05T12:58:14.567455+00:00"
     },
     "1e9cb077a48e": {
       "article_title": "De Zerbi wins Barclays Manager of the Month award - Premier League",
@@ -4778,41 +4813,6 @@
       "title": "加里·内维尔：曼联需在1月签后卫，波切蒂诺面临防守难题",
       "updated_at": "2026-11-30T12:01:01.036339+00:00"
     },
-    "b1a43bd5df08": {
-      "article_title": "‘What’s the point’ – Leeds vs Spurs rocked by VAR controversy as Mateus Fernandes appears to get away with handball",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "5be70f45e7db2ae9",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 83
-        }
-      ],
-      "created_at": "2026-11-07T14:06:11.259187+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "cbeb018feee5384e",
-      "event_id": "b1a43bd5df08",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-07T14:06:11.259187+00:00",
-          "origin": "migrated_from_evidence_url",
-          "title": "‘What’s the point’ – Leeds vs Spurs rocked by VAR controversy as Mateus Fernandes appears to get away with handball",
-          "url": "https://www.thesun.co.uk/sport/40947625/mateus-fernandes-var-handball-controversy-leeds-spurs"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40947625/mateus-fernandes-var-handball-controversy-leeds-spurs",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 83,
-      "title": "利兹联vs热刺VAR手球争议：费尔南德斯逃点",
-      "updated_at": "2026-11-07T14:06:11.832220+00:00"
-    },
     "b28245921fe7": {
       "article_title": "Fernandes needs to show calmness and manners with officials - Pochettino",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-05",
-  "last_scan_at": "2026-12-05T12:00:53.038698+00:00",
+  "last_scan_at": "2026-12-05T12:58:09.539718+00:00",
   "last_summary_sent_at": "2026-12-04T22:01:30.271831+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,96 @@
   },
   "news_pool": [
     {
+      "desc": "SPANISH minnows Real Avila went berserk after drawing Real Madrid in the Copa del Rey. The fourth-division side secured ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-05T12:58:09.542276+00:00",
+      "link": "https://www.thesun.co.uk/sport/41272884/real-avila-celebrate-real-madrid-copa-del-rey-draw/",
+      "published": "2026-12-05T12:56:13+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘This is what football is all about’ – Incredible moment fourth division minnows go mad after drawing Real Madrid in cup"
+    },
+    {
+      "desc": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure fo",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-05T12:58:09.542307+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T12:54:09+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Man Utd fans group tries to block team from leaving training ground"
+    },
+    {
+      "desc": "CHELSEA were denied a penalty in the opening stages of the clash against Liverpool. In the 3rd minute, Virgil van Dijk k",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-05T12:58:09.542329+00:00",
+      "link": "https://www.thesun.co.uk/sport/41273463/chelsea-penalty-liverpool-virgil-van-dijk-danny-welbeck/",
+      "published": "2026-12-05T12:47:27+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Chelsea fans furious as Blues are ‘robbed’ of ‘clear penalty’ just minutes into crunch Liverpool clash"
+    },
+    {
+      "desc": "A group of protesters have gathered outside the club's Carrington training ground in an attempt to prevent a bus from le",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-05T12:58:09.542345+00:00",
+      "link": "https://www.skysports.com/watch/video/13620237/protesters-attempt-to-stop-man-utd-team-bus-from-leaving-carrington",
+      "published": "2026-12-05T12:45:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Protesters attempt to stop bus from leaving Carrington"
+    },
+    {
+      "desc": "MANCHESTER UNITED fans have unveiled a new banner outside Old Trafford aimed at the board. Sporting director Jason Wilco",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-05T12:58:09.542363+00:00",
+      "link": "https://www.thesun.co.uk/sport/41273057/man-utd-protest-banner-old-trafford-stadium/",
+      "published": "2026-12-05T12:30:07+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd fans unveil new banner against board after Wilcox axe as they protest outside Old Trafford against new stadium"
+    },
+    {
+      "desc": "Real Madrid hesitant to damage its relationship with Man Utd over Gabriel Daily Observer",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T12:58:09.542382+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14dUgwM1FoU0tqVkEySVZ6bFVMZ1E4M3FRTnprZVJfanpyWUVRZ2dVcDJOV196VnVtY3l2cVZhNlJ1dVg1YzZxdF9B?oc=5",
+      "published": "2026-12-05T12:20:50+00:00",
+      "publisher": "https://observerbd.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Real Madrid hesitant to damage its relationship with Man Utd over Gabriel - Daily Observer"
+    },
+    {
+      "desc": "Real Madrid defender has no plans to leave in January despite reduced role under Mourinho – Romano Yahoo Sports",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T12:58:09.542403+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlNxOGtsQ1I3Zi1BMU5qLTEzUlVSYVd3Y3l5UmJEYXRLWmFDNUhWLXBoWGhYTW9iaFdNZjY4akljUU94anRSckRIa2FvSlNaaElyem1fc19SeldIeFQyODR4aDlkMFI4YWxRakVtNXhnaXE5aDNBOUp6dm8wTlNTY2dLRVdrNUhSc3JqTE13?oc=5",
+      "published": "2026-12-05T12:10:00+00:00",
+      "publisher": "https://sports.yahoo.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Real Madrid defender has no plans to leave in January despite reduced role under Mourinho – Romano - Yahoo Sports"
+    },
+    {
+      "desc": "MILITANT MANCHESTER United supporters attempted to prevent the players from leaving their training ground at Carrington ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-05T12:58:09.542422+00:00",
+      "link": "https://www.thesun.co.uk/sport/41273108/man-utd-fans-carrington-protest-coventry-bus-team/",
+      "published": "2026-12-05T12:06:45+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd squad BLOCKED from leaving Carrington for Coventry clash as Mauricio Pochettino speaks to protesting fans"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-05T12:58:09.542436+00:00",
+      "link": "https://www.skysports.com/football/middlesbrough-vs-derby-county/live/560719",
+      "published": "2026-12-05T12:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Brewster puts Derby ahead early at Boro LIVE!"
+    },
+    {
       "desc": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "first_seen": "2026-12-05T12:00:53.041639+00:00",
@@ -7050,6 +7140,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Burn extends Newcastle deal until summer of 2028"
+    },
+    {
+      "desc": "Martin Odegaard: The games that made me Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T12:58:09.542471+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFpXT0hoNUdwOHVHUFF1WXR0cWt5Nk5vMjJhQTJVclpFdWpiLXFmT3VYTFhaN3hhdnI2SG5iY0VBeTRtNF80ZkdrUHZrcWZCMFNZSkVkakEwY0hGZnJabWRxOEtSUllNNU1sczRxZW1XNGZ2SGdoRWgtQ0U0VThDdTVLRUxYOUdJVWhXbmZR?oc=5",
+      "published": "2026-12-05T11:24:53+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Martin Odegaard: The games that made me - Arsenal.com"
     },
     {
       "desc": "Team news: Confirmed Liverpool line-up v Chelsea Liverpool FC",
@@ -7090,6 +7190,16 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Scout Selection: Best Fantasy team for Gameweek 14 - Premier League"
+    },
+    {
+      "desc": "WATCH BACK: FPL experts answer your questions on YouTube Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T12:58:09.542552+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VRWt1NUFNZU5nTFUza3lNbWZkMTdyTDhzSWpkWExORjBpSGRGSlphNjFSU0RCZk05S2NxWGkta1N0MUFWWDFuamNDSjkwcnQ5WXE3dTJvang?oc=5",
+      "published": "2026-12-05T10:36:10+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "WATCH BACK: FPL experts answer your questions on YouTube - Premier League"
     },
     {
       "desc": "Everything you need for Gameweek 14 of FPL with the latest tips and advice Premier League",
@@ -7300,6 +7410,16 @@
       "publisher": "https://www.arsenal.com",
       "source": "https://rsshub.app/twitter/user/Arsenal",
       "title": "Preview: Tottenham Hotspur v Arsenal - Arsenal.com"
+    },
+    {
+      "desc": "Josh Smith reacts to victory over Cardiff in FA Youth Cup Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T12:58:09.542939+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcGdXV0VjYlNmbGxOZ1E3WFgyT3kwQXhnYjhhbzRfRzNDN2N1cHZLUFdwZkZZTW0tQnZkOVpPb2RZVXFwUzZjWnMzU0R4VV9wNWlnX2ZBb01PVkFoYlBpM2lVRkplX0dfLUZ4dDF6cWd3RE5KU20tbVM0RnlGRlBSN1lGRmNkcjZyeFpDTHU2OE9CbzRsQVhSeGZoUHlGUXBK?oc=5",
+      "published": "2026-12-05T07:41:15+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Josh Smith reacts to victory over Cardiff in FA Youth Cup - Arsenal.com"
     },
     {
       "desc": "Work out the identity of today's player in as few attempts as possible.",
@@ -8420,130 +8540,9 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Ipswich latest: Palacios out 'for a few weeks' with Furlong doubtful for Leeds"
-    },
-    {
-      "desc": "MAURICIO POCHETTINO admits he has not got a “magic touch” to transform Manchester United’s season amid the threat of rel",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-04T15:01:04.261754+00:00",
-      "link": "https://www.thesun.co.uk/sport/41265561/pochettino-magic-touch-man-utd-relegation-coventry/",
-      "published": "2026-12-04T14:43:43+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Mauricio Pochettino admits he lacks ‘magic touch’ at Man Utd and says ‘I am realistic’ as club battle relegation"
-    },
-    {
-      "desc": "Mikel Arteta's pre-Tottenham Hotspur press conference Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T15:01:04.261770+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT2JhbGd0MkZaaU1vbmV5LUZFRi1fNWVLT2pYRXJja2c5N0kwV19TSExFNDNSNnBZTU9uZ19jNVowSmJ2VTJ5VVN6TjNQTTh1a1MtWlpJWU9ORGpQeFBqQWN5MHRuUmJjY0FERFRfNF9jNE0zMW5qVUZZb0VZQ1lMVThOSE1kTGJTbUpaYjlCaHlwOEpCT3Npb0ljYw?oc=5",
-      "published": "2026-12-04T14:39:33+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Mikel Arteta's pre-Tottenham Hotspur press conference - Arsenal.com"
-    },
-    {
-      "desc": "Mikel: “This is the most beautiful game” Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T15:01:04.261784+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSkZqdFVGVmtYVEVLWDY3a0dMUjZ3VTZ6RmNoTV84QkpleVhSeDl0blo4MXZCYkxTTm9XUmNJenRjTTd0SjFqUnlScHJ1ZkJZNGNjbC00NHVnZ0o0eEQ0TzVyWTF5LWkzMkNHLVc1V1hTeWJ3Qk01cWJfaWhWODBJWkhGQXBTdw?oc=5",
-      "published": "2026-12-04T14:39:28+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Mikel: “This is the most beautiful game” - Arsenal.com"
-    },
-    {
-      "desc": "Injury update: Who will be fit to face Spurs? Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T15:01:04.261797+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMjdYSmtYWHV4VkItYm14UWY1cmJzQ2NDNHd1b2NtOFpyYmhUOHBwRzVibnZ1TUpWQXUwUXBZMW5KV1hpeWw0RGFZeGs5a3RmQXdGSE5SUHlwNVFfc1ZET0g2SDVmTGpfZTNfa3RfdU5NOHFnVGJCYjJoNjNnMlBXZk13eWZDZUNaX1ZLekRB?oc=5",
-      "published": "2026-12-04T14:35:28+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Injury update: Who will be fit to face Spurs? - Arsenal.com"
-    },
-    {
-      "desc": "Every word from Mikel Arteta's pre-Tottenham presser Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T15:49:41.907757+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUW8xWURXV3owMDNERV9IX0pLZ1RjczNGamRuQW9mT1AyZjNaVVItcndCN3ZKM3R3N29RNEFwZDVJQURlYXZlcmZQaFRUV1Jnb05Zakh0Ui16YTRkT1JmcHlTemp6U0prYk5nVmtGWTlId29kYWIyTXkxSWl4ajJLNjdxbEdrcDkwMk9pS25Ud2YyRFM1SWZ6Mw?oc=5",
-      "published": "2026-12-04T14:35:28+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Every word from Mikel Arteta's pre-Tottenham presser - Arsenal.com"
-    },
-    {
-      "desc": "Gallery: Trey Nyoni commits future to LFC by signing new deal Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T17:00:59.895266+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSXN2RDJBSXJpb2lwdGlSNHRwYlhocHpkM2ZnX2pCaldjN0xMakNNU1JFZW5KMDllRG9qa0wtUTRqX2ZYWC0wdXBEcUY5a2xzejZXTmtJTkxmQW9DNDdTc2ppaEJRaGd2MzJwemVEa0pnbFlWVFZCTnQzcTA4dXF3anNIZ1NvNnE0WXF3dWZRSi1yTUw4N2wtQg?oc=5",
-      "published": "2026-12-04T14:34:53+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Gallery: Trey Nyoni commits future to LFC by signing new deal - Liverpool FC"
-    },
-    {
-      "desc": "Team news: United v Coventry Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T18:00:58.148548+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc24xczVidFJPaV9ZZGlZN1BpX1RSbUlFeEJHUGQ1UXZCb0ZHQmlhV1ZBZmhZVzRSS2ZCRE1LVWtHQ3RtWWJIc0lyS0c1WnlYM3lQTHBwb0dOLW0yUFJ4TTBmeS1JS2huVnlaUlBpVG1NZ2pXLTFnN080c21heTJndHpwTkFHU1cxRXgxcElfZFJYZw?oc=5",
-      "published": "2026-12-04T14:29:53+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Team news: United v Coventry - Manchester United"
-    },
-    {
-      "desc": "Tough away trip for Reds in FA Youth Cup fourth round Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T20:00:54.635765+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSVRWNlJweWFIZjVNUFBEVDJNZlNFYzAwQ01COW1ZM2RwZ091ZzI0aWRRRm9GVlJJMXVIWlc5RU1xUk5YZ0lHZ1NCc2FhcVdXVi1rVEptVjVkZW1USGt6Z3VGbS1SUGJITTFVeHgzRVc4TXlET0Z0VzBYZXpMY19jMnhFSEFnNVZrcGZZOQ?oc=5",
-      "published": "2026-12-04T14:28:13+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Tough away trip for Reds in FA Youth Cup fourth round - Manchester United"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-04T15:01:04.261810+00:00",
-      "link": "https://www.skysports.com/football/live-blog/12040/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "published": "2026-12-04T14:21:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Forest latest: Milenkovic set to return but McAtee likely to miss rest of year"
-    },
-    {
-      "desc": "Real Madrid \"amused\" by Man Utd's transfer interest in January target Nico Paz TribalFootball",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T18:00:58.148586+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPYTlrby1fLXJPM1NTaE1ZY3pNVDhOamtEME5fUmNfODc2cUZpZWJTOFhkZ01NWkVvLV92TmJZSUFwWE5BcFhjM3BybHJPTEVPdndxYUVrb3BsVkExMk9tYW9qRjNpVFo0MVF2TnA2c2VRQXMxR3hua0RYWU1YbW1pSEtPMmd6bnBaQ0d4MDdnbUVLd2dFd2VVZ0Jremk0cW1haTVESUhEMG8yTGRyOVlNYUNXODctNVkzVjJ0RnRnb1V3MF9pZUtzVldQcHZMX3RXekQ1NnV5N0Y2MWZmSXBQYnhHcHJ4UEtBeTRuOXhvTmpGRXZqTmtwZ1dyUkFvQXJaN00yRQ?oc=5",
-      "published": "2026-12-04T14:20:41+00:00",
-      "publisher": "https://www.tribalfootball.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Real Madrid \"amused\" by Man Utd's transfer interest in January target Nico Paz - TribalFootball"
-    },
-    {
-      "desc": "Full interview: Watch Trey Nyoni's reaction to new Liverpool contract Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T17:00:59.895304+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONDVTb24tRTVYdnNuMkttOFo2NUpYTXJ4S25oU0FsWVREa1gxZHNZbzdpN2hJNkV0aFhBRllrcmlYWVV1TFZoOFJHeGplSWRjNmVCT3NCNWxsUXNCYVdEbEh3V1VTdTlaUDlEcWtIR2FiY2RiSFFORUxPVHJyUnNTWjVYTzZtd2NBVk1XdE9rbVdBbWM2c3V6UkpQWTQxc19E?oc=5",
-      "published": "2026-12-04T14:17:17+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Full interview: Watch Trey Nyoni's reaction to new Liverpool contract - Liverpool FC"
-    },
-    {
-      "desc": "Fabrizio Romano: Trey Nyoni agrees new long-term Liverpool contract 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T17:00:59.895357+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PVnU3WDhvWmgtQVZlZmFsdHdHNUp0R2dzdkdMb3hlRWI1ZmpERl9tTnY1RmdQTEJVNmhtTENBalh2ek4ybzJnZmJ2b253aWc?oc=5",
-      "published": "2026-12-04T14:06:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano: Trey Nyoni agrees new long-term Liverpool contract - 懂球帝"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40947625/mateus-fernandes-var-handball-controversy-leeds-spurs",
     "https://www.thesun.co.uk/sport/40954486/tottenham-complaint-jayden-bogle-red-card-mathys-tel-injury",
     "https://www.thesun.co.uk/sport/40957455/dimitar-berbatov-man-utd-relegation-aston-villa-michael-carrick",
     "https://www.thesun.co.uk/sport/40957362/sir-alex-ferguson-anniversary-dinner-man-utd-james-nesbitt",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41217570/manchester-united-nico-paz-transfer",
     "https://www.thesun.co.uk/sport/41262187/jamie-ohara-talksport-fulham-spurs-cake-cundy",
     "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o",
-    "https://www.thesun.co.uk/sport/41270022/beth-mead-vivianne-miedema-split"
+    "https://www.thesun.co.uk/sport/41270022/beth-mead-vivianne-miedema-split",
+    "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo"
   ],
   "s_overflow": {},
   "schema_version": 4
