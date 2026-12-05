@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 27,
+        "calls": 1,
         "errors": 0,
-        "requests": 27
+        "requests": 1
       }
     },
-    "calls": 27,
-    "date": "2026-12-05",
+    "calls": 1,
+    "date": "2026-12-06",
     "errors": 0,
-    "input_tokens": 158959,
-    "output_tokens": 18282,
-    "requests": 27
+    "input_tokens": 6063,
+    "output_tokens": 724,
+    "requests": 1
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1697,6 +1697,41 @@
       "telegram_message_id": 105,
       "title": "阿隆索执教切尔西陷混乱，名记批其失败",
       "updated_at": "2026-11-09T13:01:08.017631+00:00"
+    },
+    "3963e5c2fcfa": {
+      "article_title": "Man United FINALLY escape Carrington: Police force furious protesters aside nearly THREE hours after team bus was blocked - with manager Mau",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "47fa673c9e284993",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 333
+        }
+      ],
+      "created_at": "2026-12-05T16:01:05.353712+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "60f100e88fd748b4",
+      "event_id": "3963e5c2fcfa",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-05T16:01:05.353712+00:00",
+          "origin": "created",
+          "title": "Man United FINALLY escape Carrington: Police force furious protesters aside nearly THREE hours after team bus was blocked - with manager Mau",
+          "url": "https://www.dailymail.com/sport/football/article-16347211/Man-United-CHAOS-Protestors-hold-team-bus-outside-training-ground-bid-STOP-Coventry-game-Old-Trafford-Mauricio-Pochettino-confronts-fans-amid-anger-Sir-Jim-Ratcliffe-Glazer-family.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16347211/Man-United-CHAOS-Protestors-hold-team-bus-outside-training-ground-bid-STOP-Coventry-game-Old-Trafford-Mauricio-Pochettino-confronts-fans-amid-anger-Sir-Jim-Ratcliffe-Glazer-family.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 333,
+      "title": "曼联球迷围堵训练基地大巴，卡灵顿抗议致比赛延迟",
+      "updated_at": "2026-12-05T16:01:06.089884+00:00"
     },
     "39d08f5eaf22": {
       "article_title": "Man Utd ratings: Senne Lammens’ mistakes are simply inexcusable as Bruno Fernandes bails out flops once again",
@@ -4953,41 +4988,6 @@
       "title": "热刺2023年曾拒绝低价签下英格兰新门神特拉福德",
       "updated_at": "2026-11-17T08:00:57.423072+00:00"
     },
-    "b9ec85637e51": {
-      "article_title": "‘I don’t believe it’ – Moment Berbatov puts his head in hands after learning Man Utd have dropped into relegation zone",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "4c0c640f9cbcf848",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 86
-        }
-      ],
-      "created_at": "2026-11-08T11:00:59.421060+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "828e9a50c82d05a4",
-      "event_id": "b9ec85637e51",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-08T11:00:59.421060+00:00",
-          "origin": "created",
-          "title": "‘I don’t believe it’ – Moment Berbatov puts his head in hands after learning Man Utd have dropped into relegation zone",
-          "url": "https://www.thesun.co.uk/sport/40957455/dimitar-berbatov-man-utd-relegation-aston-villa-michael-carrick"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40957455/dimitar-berbatov-man-utd-relegation-aston-villa-michael-carrick",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 86,
-      "title": "贝尔巴托夫震惊曼联跌入降级区，卡里克帅位无保证",
-      "updated_at": "2026-11-08T11:01:00.753547+00:00"
-    },
     "baf19b6044ee": {
       "article_title": "Liverpool vs Manchester United - Premier League: Mauricio Pochettino takes charge of the Red Devils for the very first time as the rivals go",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-05",
-  "last_scan_at": "2026-12-05T15:00:52.129166+00:00",
+  "last_scan_at": "2026-12-05T16:01:00.544522+00:00",
   "last_summary_sent_at": "2026-12-04T22:01:30.271831+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,116 @@
     "updated_at": "2026-12-04T22:01:30.250280+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Welcome to Daily Mail Sport's live coverage of Saturday's Premier League action, including Chelsea vs Liverpool and Manc",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-05T16:01:00.547100+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16342183/Chelsea-vs-Liverpool-Premier-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-05T15:54:30+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Premier League: Man United kick-off set for 4.35pm after furious clashes between protesters and police - while Crystal Palace go THREE up at"
+    },
+    {
+      "desc": "Former Swansea City manager Alan Sheehan is close to being named as Lincoln City's new head coach.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-05T16:01:00.547125+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq4gnjmkz9edo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T15:49:22+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Former Swansea boss Sheehan close to Lincoln job"
+    },
+    {
+      "desc": "MANCHESTER UNITED'S clash against Coventry has been delayed after fans stopped the team bus from leaving the training gr",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-05T16:01:00.547146+00:00",
+      "link": "https://www.thesun.co.uk/sport/41276453/when-will-man-utd-vs-coventry-kick-off-delayed-protest/",
+      "published": "2026-12-05T15:46:48+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "When will Man Utd vs Coventry kick-off? New start time CONFIRMED as Premier League clash delayed amid fan protest"
+    },
+    {
+      "desc": "DERBY ace David Ozoh had to be carried off on a stretcher after suffering a horror injury against Middlesbrough. The Ram",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-05T16:01:00.547163+00:00",
+      "link": "https://www.thesun.co.uk/sport/41274679/david-ozoh-horror-injury-derby-middlesbrough-ashley-phillips/",
+      "published": "2026-12-05T15:29:56+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Derby star David Ozoh carried off on stretcher after suffering horror injury in Middlesbrough clash"
+    },
+    {
+      "desc": "NEW footage shows police shoving Manchester United fans down a road to clear a path for the team to leave Carrington. Ov",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-05T16:01:00.547181+00:00",
+      "link": "https://www.thesun.co.uk/sport/41276085/police-clash-man-utd-fans-carrington-coventry-fixture/",
+      "published": "2026-12-05T15:27:34+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Police clash with Man Utd fans as they desperately try to leave Carrington and reach Old Trafford for Coventry clash"
+    },
+    {
+      "desc": "MANCHESTER UNITED'S clash with Coventry has been delayed after furious supporters blocked the team's coach from leaving ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-05T16:01:00.547195+00:00",
+      "link": "https://www.thesun.co.uk/sport/41275763/manchester-united-fans-protest-owners-stadium-old-trafford-coventry/",
+      "published": "2026-12-05T15:25:08+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Why are Man Utd fans protesting before Coventry game?"
+    },
+    {
+      "desc": "RIATH AL-SAMARRAI AT STAMFORD BRIDGE: If we are to be generous to Liverpool, we might say they suffered the misfortune o",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-05T16:01:00.547220+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16342501/Chelsea-MAUL-Liverpool-Andoni-Iraolas-sides-backbone-character-called-question-sobering-Stamford-Bridge-defeat-Reds-NOT-expect-mount-title-challenge-season-writes-RIATH-AL-SAMARRAI.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-05T15:15:05+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Chelsea MAUL Liverpool: Andoni Iraola's side's backbone and character called into question in sobering Stamford Bridge defeat - Reds can NOT"
+    },
+    {
+      "desc": "Chelsea manager Xabi Alonso says his sides 3-0 victory over Liverpool was their \"most complete performance\" of the seaso",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-05T16:01:00.547239+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1nvx84mjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T15:12:29+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Chelsea's 'most complete' performance of season - Alonso"
+    },
+    {
+      "desc": "Liverpool manager Andoni Iraola admits his side's performance in the first half was not up to the \"standards\" expected a",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-05T16:01:00.547267+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cvlyj5dp04peo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T15:04:48+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "First-half display not at expected 'standards' - Iraola"
+    },
+    {
+      "desc": "THE highly anticipated FA Cup third round draw is rapidly approaching! Lower league clubs that are still in the iconic c",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-05T16:01:00.547284+00:00",
+      "link": "https://www.thesun.co.uk/sport/41236807/fa-cup-3rd-round-draw-date-time-free-live-stream/",
+      "published": "2026-12-05T15:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "When is FA Cup 3rd round draw? Date, start time, TV channel and FREE stream as Man Utd, Arsenal & Liverpool enter hat"
+    },
+    {
+      "desc": "When is FA Cup 3rd round draw? Date, start time, TV channel and FREE live stream The Sun",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T16:01:00.547303+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcDU1NWh2UF9FR0xMSDRpOW12TlhZcExreU5VRU1mMnBTTFB2bFpzMGNGZXh5T0Z5Y2FpZ0tSNDlYTVdna3B4RGhNa25BU1lraWJUOFVGSGtfNlBLejVRQUp2NXJoUnJLZGk2VFJMZC11LXhkcHRtd19KYmdKMXp4X2J3R3h2LU5rbm1ZVTNOdE02Q1U?oc=5",
+      "published": "2026-12-05T15:00:00+00:00",
+      "publisher": "https://www.thesun.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "When is FA Cup 3rd round draw? Date, start time, TV channel and FREE live stream - The Sun"
+    },
     {
       "desc": "MOISES CAICEDO stood head and shoulders above everyone as Chelsea rolled back the years against Liverpool at Stamford Br",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7112,6 +7222,16 @@
       "title": "Manchester City 115 charges: Premier League pulls full document release, report says - Inquisitr"
     },
     {
+      "desc": "Enzo Maresca expects Manchester City January exits over playing time - The Athletic The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T16:01:00.547427+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQenNhSG41c01wYkhEVlBUSUpVM2lsbXFBMFA0MjlITkxfb3BGa3FLZUlIOENQb1JiTmpkVDAyck45U3JYZ3RDSlBua1E4Z09RaGlpYWhSTGVVcEpMb1Y2NXI4dUk3UmtjRUpZaFFzbXZfaV9NMGNweFJJODhlbnFJV0I2V2xEcV9mdkZuNDRsaEQtWUdxeVNTaHRZUGhaUkhU?oc=5",
+      "published": "2026-12-05T14:17:00+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Enzo Maresca expects Manchester City January exits over playing time - The Athletic - The New York Times"
+    },
+    {
       "desc": "MANCHESTER UNITED'S clash with Coventry has been pushed back after the hosts' team bus was blocked by their own fans. An",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-05T15:00:52.133248+00:00",
@@ -7172,6 +7292,36 @@
       "title": "Is Man Utd vs Coventry going to be delayed after fan protests?"
     },
     {
+      "desc": "MW14 VAR decisions explained: Why Chelsea haven't been awarded a penalty Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T16:01:00.547492+00:00",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xLTdtU1NmUEpSRHZDZ1BCZTI4NDlSVS16THZSYUZiZ1ktUGpWcjlTeDdQTGgtclhJcGdZTVQ0bmdrbzVzSkxLY3dfYUktZGsyYkFiUjNHbUsxT1JrYjV6bGhub0FNYnZkUHhrMk5zSmFwYnlzUzVHVU84Tk5ZWjg?oc=5",
+      "published": "2026-12-05T13:40:43+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "MW14 VAR decisions explained: Why Chelsea haven't been awarded a penalty - Premier League"
+    },
+    {
+      "desc": "Manchester United / Coventry City - Premier League - Old Trafford, Manchester Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T16:01:00.547510+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLW9CcExBWF9tV3dscmxaalVDYl9COG9fdFQwTmZxVkVQMnliTG82eVpJckRBelhDYjV4d3FCRUJPdDhVRVlsdkVtRVVmUWR4ZXNkTVNHRWllMkZQZUNUaXhfeFQxcE81WElTN0lCVldYajlUTFRheXVsa0RNc2hUd1VOSmRLc0J0NHVGVjNYSXAwYWd3SXNlYjI1T1dVRk1tS1E4?oc=5",
+      "published": "2026-12-05T13:36:58+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Manchester United / Coventry City - Premier League - Old Trafford, Manchester - Manchester United"
+    },
+    {
+      "desc": "Bruno Fernandes reaches verdict on 'quitting' Man Utd after David Ornstein reveals bombshell update Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T16:01:00.547528+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGRqZC1EQXFhRzJDbnlSbElEMmtZS1cwcFdlZmEzN3NnYVJFRkJ1a2otUEIzTU1PM3J4c0FPRk15aENaak1DRkgxMjBaSkE3ZzU4ZTRtV19nYkxWWnBMSGNmTV9PdU5LUnBhR1hYaVdGekIxcTBSSUdoQmtHWUlYaFk5YWc1ZVIydkNZdXBQX3AwTlRoajZmUkNJMVF4RnVBQ3ZWVDFWYUZTdEprNVEzRDVuSmRlZw?oc=5",
+      "published": "2026-12-05T13:32:25+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Bruno Fernandes reaches verdict on 'quitting' Man Utd after David Ornstein reveals bombshell update - Football365"
+    },
+    {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-05T14:00:54.155552+00:00",
@@ -7180,6 +7330,26 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Bournemouth vs Hull City team news LIVE!"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-05T16:01:00.547551+00:00",
+      "link": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/live/559579",
+      "published": "2026-12-05T13:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Calvert-Lewin smashes Leeds ahead vs Ipswich LIVE!"
+    },
+    {
+      "desc": "Phelan's Pride After Everton's Fourth Win On The Bounce Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T16:01:00.547568+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa25IMmE2aUxQVUs1TTNuVWhPcV85LXF3R29hTVJWY254RXB4cUY0QXJkMEpKQzNPRzBrakJXQlVoSHBGWkRhUm5PVlJSelhzOXFHVW9VQ2dMWkJMdmNGS2RmMDVKV25Md3l6Q0JfcEV6Q1ItTy11T24ya21nOGxYX1NLZUI2Z0k0aG4wX2dyQzlEWVFZUnlzSFZsSWdIazZ6?oc=5",
+      "published": "2026-12-05T13:07:33+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Phelan's Pride After Everton's Fourth Win On The Bounce - Premier League"
     },
     {
       "desc": "NORWICH boss Philippe Clement will MISS today's match against Wrexham after falling ill. Clement, 52, was forced to miss",
@@ -7282,6 +7452,16 @@
       "title": "Protesters attempt to stop bus from leaving Carrington"
     },
     {
+      "desc": "Manchester United: Glazer and INEOS management powers KarloBag.eu",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T16:01:00.547622+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRDlYWVc1a2RLbHlQOWxBODFkQktncUk3d0F6OW9oZWRHbk1IeXpaSDllbzdhODhMalpoZk9wMHRnMW9Zd1lfRkZnOGdIUUlIbzFvaHZvYXBoNFVONjltc1AyRG13QUJqMTVkeFZRY2Y5Z1VvZTdfQzBPV204SDl4NTVwcjZpQlMxS2wzdDRCOVNGUC1yQzlXS3JzQk9xQzZoT0daRVRVdk5abEk5cVRRNFdEc0pRWU1a?oc=5",
+      "published": "2026-12-05T12:43:20+00:00",
+      "publisher": "https://karlobag.eu",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Manchester United: Glazer and INEOS management powers - KarloBag.eu"
+    },
+    {
       "desc": "Man Utd tipped to sell Bruno Fernandes for ‘silly money’ and fund three new signings Football365",
       "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-05T15:00:52.133500+00:00",
@@ -7300,6 +7480,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Man Utd fans unveil new banner against board after Wilcox axe as they protest outside Old Trafford against new stadium"
+    },
+    {
+      "desc": "Ticketing Account - Tickets - Liverpool FC Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T16:01:00.547637+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FR2xESk1GeVdyRWxnbTJDcFZxcUowREJXQzJkN1JRSVdleDJwd3M3LWNTVFFTd3YtNUxVeXRzR2R5TERISFJrT0d6UWFxcE1URjdyeTVkVQ?oc=5",
+      "published": "2026-12-05T12:26:47+00:00",
+      "publisher": "https://ticketing.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Ticketing Account - Tickets - Liverpool FC - Liverpool FC"
     },
     {
       "desc": "Real Madrid hesitant to damage its relationship with Man Utd over Gabriel Daily Observer",
@@ -7390,6 +7580,26 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Burn extends Newcastle deal until summer of 2028"
+    },
+    {
+      "desc": "Eberechi Eze opens his Premier League account for the season at Newcastle’s expense Digg",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T16:01:00.547736+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBScUVfZFg4Y3poZjg3VzkwMFBaNXhNNmZJdG5nR0RMd2puLXBHeWVTVHBfZTV6VGJXakVsUlNSa1VIb3Zjd1hj?oc=5",
+      "published": "2026-12-05T11:39:58+00:00",
+      "publisher": "https://digg.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Eberechi Eze opens his Premier League account for the season at Newcastle’s expense - Digg"
+    },
+    {
+      "desc": "Liverpool Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T16:01:00.547750+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUEx2ajVLWTBkcU9tWWRGVlFxcUNtT2N3MjBVampEY1BubG9QckpiVXI1Ny10ZW5XQ3lpeXZXdGNHTkx4YkhjcUx3WHo2LTR6ODdRTmxjdE1HMHNFbWxUSVpYQXNFM2VyTTJBTXFYVHk2dEYxT2pOcWlGcGxLejY1M2JTNmdSYWNMM2F5X290clVibUxJWVpGQQ?oc=5",
+      "published": "2026-12-05T11:32:24+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Liverpool - Liverpool FC"
     },
     {
       "desc": "Friday was a day of celebrations in the Cristiano Ronaldo household as he and his son Cristiano Jr were on the scoreshee",
@@ -8330,220 +8540,9 @@
       "publisher": "https://gadget.qoo10.co.id",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "Bruno Fernandes Could Leave Manchester United in 2027 if Results Do Not Improve - gadget.qoo10.co.id"
-    },
-    {
-      "desc": "St Mirren appeal against Craig McLeish touchline ban after Dunfermline tie BBC",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T19:00:52.516599+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSnVwWGZPTFNfaDFyTHI4UTV4LWZtSGlJbFRpMkprQjlxUEpocEZIRXFHUnlkRTdyelZzNGZOajhRVTNBZk9nTTlOUDRpQS1yTWRNekVVcUk3MFNtR01iNks1ZkUxQ216ZVlER285REI2SFlaWGIzVWNEcnc2cUpzdFJSYVBFSU1qOU5hb2tRZ2hTMHpqeUpMdjNSdjUtSlRYLXk1dG93VFhDUG85ZERUa1pheFRCOHJSNVpyU1BiWTJlMi1vR1pVX2pwaEQtVm1sdGs3R3JvLUNXWUYwekZ3ZWxZbnRqZw?oc=5",
-      "published": "2026-12-04T17:52:50+00:00",
-      "publisher": "https://www.bbc.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "St Mirren appeal against Craig McLeish touchline ban after Dunfermline tie - BBC"
-    },
-    {
-      "desc": "FPL Team News: Cherki and Mbeumo Bench Risks, Thiago Back, City Fit (4 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T00:00:53.789488+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZWhFTEg2TTFwV2pORjlVcU5NQzdmWVRDWWYzZkJuQzBFekxsc0NXeEVFYldDdFNYb2dSMzdVR3piNnZFczRGWWFrbVpEMW1WeExXSVkzQ3Q0bDRMWU1tZmhQV0l6VDN0MG5HNEpRRHdySVlxa3RNb3pySFNUblJSYy1wWW9DWjUzTVRQYXJn?oc=5",
-      "published": "2026-12-04T17:52:45+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "FPL Team News: Cherki and Mbeumo Bench Risks, Thiago Back, City Fit (4 December) - The False 9"
-    },
-    {
-      "desc": "Tickets - Man City Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T20:00:54.634812+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOeEZqLTZ5RTFNZ1N6ZXhZeHRfU3I2NUlhNElndkdEOE54aDJOT3RweEpNNXN3R04xWWxVY1N3TXQtVEhSRG90alZTb1h2Uy1mZTJnQ0d3?oc=5",
-      "published": "2026-12-04T17:48:22+00:00",
-      "publisher": "https://tickets.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Tickets - Man City - Manchester City FC"
-    },
-    {
-      "desc": "Watch brand new Ask Fabrizio Romano only on DAZN DAZN",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T18:00:58.147804+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORHpjOG5BWl9BaEltZmdyRDd5ZWFOZEhlTkF5S1V2bjJxTjZlSndCb0pGZjBfVHQ1akxtS21HX3hYQzdfMktkdEx1NWFnbm1fVWtLbWpmRDA1YmpFQ2N6aUdwQWNUeFhZS3AwYWZfdk1lN1RWQkhJTHpxcFhDRnZJSG15U2JRbnU5X242UWk2ZEhvQVl2a0J4V3Z5TkRpcHVNSk5FSmZuYlJ6ZlE?oc=5",
-      "published": "2026-12-04T17:34:50+00:00",
-      "publisher": "https://www.dazn.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Watch brand new Ask Fabrizio Romano only on DAZN - DAZN"
-    },
-    {
-      "desc": "They're used to promotion talk in the Grimsby fan forums though chat has taken a different turn in the past 48 hours aft",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-04T22:48:38.919676+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16345193/grimsby-colchester-united-schooligans-racism-police.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-04T17:32:32+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "A 10-year-old accused of racism, teen gangs in balaclavas and parents failing their children: The rising scourge of football 'schooligans' f"
-    },
-    {
-      "desc": "Turki Alalshikh fuels Man United takeover rumours with strict deadline set SPORTbible",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T19:00:52.516633+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNTBxQ2JaeXoyczJvNGdvWV9mbFJJS2NRVGRIbTloOF93ZzExTGszSXRKTGNKWnRSekxRdHZsMTQzOGhCTE9LZVBuZ29fUUZvVHRXcUh0NjlCTmdKQm9JTXhJcE5sS2RIeFAwY1JxTlVCZG9nSUU5YjJ3dVFkZEF2Ynpid0Jkb3FhVm9vNVlnSjZ5aXZ4Qy10c2pDdTlMa1NwXzFCRDVuS0QxN0pPTVlaZFVHbGk1VkUzNnkwTVNPdHRCSzkxZXNQRQ?oc=5",
-      "published": "2026-12-04T17:10:58+00:00",
-      "publisher": "https://www.sportbible.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Turki Alalshikh fuels Man United takeover rumours with strict deadline set - SPORTbible"
-    },
-    {
-      "desc": "Romano states van Dijk ‘isn’t making a decision’ yet as Milan wait for update: “This year we’ll see” LiveScore",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T19:00:52.516655+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOd1VfWTVMRUxLc3RYZkhNTFdMUDZud2dsY3AzRFNmU3RkN3o2THZ2eE81OFZSNS1nY2xMY2VsaVk3T2FDNUxuZjlkU1lkUU1jZXFtWVNFLVQ3M0ktUnVjbnpMRG5yanRNYzVkM0tpZFFtZ2paNGJmaFBBOUpaWllaRTNneW9MYmE2a3VmUzJZMGtWcTZVMmVpb1dhd1VyMEFlX1lVejZvMkl5S3JzZDNlM2hjdVJIc0NqbDdfVjAwYV9fdGgxU1ItaEwwRTA0d2tuYW9UbWY3LVNDUjhEN2tiS2RLMmd5cjhnMW1EUkNR?oc=5",
-      "published": "2026-12-04T17:09:25+00:00",
-      "publisher": "https://www.livescore.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano states van Dijk ‘isn’t making a decision’ yet as Milan wait for update: “This year we’ll see” - LiveScore"
-    },
-    {
-      "desc": "Romano: Van Dijk undecided on Liverpool future as Milan monitor 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T21:00:58.192907+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nNHU0VDBfTzZDRnFLczlqVXdqQnlmNGFhQmdadF9SV1hJdVZBOTkxVjlQcDh0RUFTQWFPaHpwOXJ3YmpTVGVwdUZrTTcwSFU?oc=5",
-      "published": "2026-12-04T17:06:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano: Van Dijk undecided on Liverpool future as Milan monitor - 懂球帝"
-    },
-    {
-      "desc": "RADJA NAINGGOLAN has revealed he turned down a move to Chelsea because he was unwilling to give up his party lifestyle i",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-04T18:00:58.147837+00:00",
-      "link": "https://www.thesun.co.uk/sport/41267894/radja-nainggolan-rejected-chelsea-transfer-in-prime/",
-      "published": "2026-12-04T17:03:35+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Roma icon Radja Nainggolan reveals he REJECTED Chelsea transfer in prime because he refused to give up party lifestyle"
-    },
-    {
-      "desc": "It has been over four years since Tottenham last beat Arsenal.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-04T18:00:58.147859+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13620012/tottenham-vs-arsenal-roberto-de-zerbi-aiming-to-earn-spurs-first-win-over-north-london-rivals-in-four-years",
-      "published": "2026-12-04T17:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "De Zerbi: I was at Spurs' last win over Arsenal - and I want to repeat it"
-    },
-    {
-      "desc": "APOLLONIA LLEWELLYN put in yet another stunning display for fans as she went braless in an open-front jumpsuit. The foot",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-04T17:00:59.894387+00:00",
-      "link": "https://www.thesun.co.uk/sport/41267375/apollonia-llewellyn-braless-jumpsuit/",
-      "published": "2026-12-04T16:55:47+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Football Wag Apollonia Llewellyn gives fans an eyeful as she goes braless in open-front jumpsuit"
-    },
-    {
-      "desc": "Fernandes Faces Potential Manchester United Exit in 2027 Demokratis.co.id",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T18:00:58.147899+00:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RU2ZQNHFVdWc3VHNEd0tVWVVrZ2ZRYnBSSGd4bjBaWXc1c01YbmtnQW42Rl8zbFkydUh3RS1QWE1JYThLd1F6REctaEpBNEhycVlMWUlNRnZMZ3ZUUXZMMVBxWmVtYk54VHlCYQ?oc=5",
-      "published": "2026-12-04T16:52:10+00:00",
-      "publisher": "https://demokratis.co.id",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Fernandes Faces Potential Manchester United Exit in 2027 - Demokratis.co.id"
-    },
-    {
-      "desc": "ADAMA TRAORE sent an opponent flying into the advertising hoardings in a stunning show of strength. The former Premier L",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-04T17:00:59.894422+00:00",
-      "link": "https://www.thesun.co.uk/sport/41267518/adama-traore-deportivo-la-coruna-gorka-crespo/",
-      "published": "2026-12-04T16:50:43+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Jacked Adama Traore sends opponent flying into advertising hoardings as fans joke ‘I’d rather run into a brick wall’"
-    },
-    {
-      "desc": "Enzo Maresca Expects Some City Players To Ask To Leave In January RealGM",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T17:00:59.894452+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2pXenQ2SGFTT1lwaWFreElJRW5XUVRadC0tNnotMWtaZFJsak1icTlsZmNDd050SW5SZ2NLMGJkZEtJb0kxVnpoYk0tUDl6cHJ6MlFpdi1XMUNydVdVOGdFUnVXbzA5VzdUXy0tNTRQcnFaWjhna3pnY0F0aUJqTzNUbGVianVYZ1ZGNzc5RjFwcnlfRzdHcGJXR1FJakRBUllFNldlVUU?oc=5",
-      "published": "2026-12-04T16:47:32+00:00",
-      "publisher": "https://soccer.realgm.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Enzo Maresca Expects Some City Players To Ask To Leave In January - RealGM"
-    },
-    {
-      "desc": "Zubimendi Injury Update: Out at Spurs, Arteta Eyes Return Next Week (4 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T17:00:59.894480+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0NiT0xiYVd0QV9kWmFYQ2g1cDZkcDRudl9VVmg5MEI1ZXhPNk1IbDY1ampiX1NJYzJaSkprQzRJVDZ1TUFXalJpRGdVRkdzV25YWEVvaVdvN19iZmNOZ3NJWjd3S3QtQlIxZTZrRU45Ul9vdjlETktsOF9EVVV6VV9Hb0tpQjc0VlVpZEtZVVZuSmMwSDRCLW9TVTdTREpj?oc=5",
-      "published": "2026-12-04T16:45:15+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "Zubimendi Injury Update: Out at Spurs, Arteta Eyes Return Next Week (4 December) - The False 9"
-    },
-    {
-      "desc": "Mauricio Pochettino admits he does not have the 'magic touch' to transform Manchester United but is confident the strugg",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-04T17:00:59.894519+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16345433/Were-not-best-mental-state-Mauricio-Pochettino-admits-Man-United-struggling-insists-NOT-magician-solve-problems-ahead-win-game-against-Coventry.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-04T16:39:23+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "'We're not in the best mental state': Mauricio Pochettino admits Man United are struggling and insists he is NOT a magician who can solve th"
-    },
-    {
-      "desc": "No Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposit",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-04T17:00:59.894549+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T16:26:00+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "No Italian scorer in Serie A - a quirk or a warning?"
-    },
-    {
-      "desc": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg ag",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-04T17:00:59.894626+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T16:19:28+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Wales ready to deliver in World Cup play-off"
-    },
-    {
-      "desc": "When is the FA Cup third round proper draw? Date, time, TV channel and ball numbers The Non-League Football Paper",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T17:00:59.894668+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOV0QxMWpCdlFRSDFNYVdGUzFqYVZrSC11T200S1B0UlI1OW80WVgxM3R1VzNZamZVaEtVaXFfSFluRm1JYXJ3N3VuSC1SeWxWN3lFMERRMkZQbzFPSkllYzk2X3lKWHlsRDg5OEc4NFhYNjgwNjhERVNCVmpPWFFxS3VRYm5MYjVnRjNPaXZsTlJJc2dOR1dOcmViZVdLU3hkWlBTYkl0OW1HRjFkdHlSMkdIV3dwTzNPd2J2emZNLUR6eDA1bm40ZkZiMDl5RVY1UG1WTlV1ejFDLW5DNmpIM3Bkaw?oc=5",
-      "published": "2026-12-04T16:17:42+00:00",
-      "publisher": "https://www.thenonleaguefootballpaper.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "When is the FA Cup third round proper draw? Date, time, TV channel and ball numbers - The Non-League Football Paper"
-    },
-    {
-      "desc": "Club Statement: Update Following Incidents at Colchester United Fixture Grimsby Town Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T17:00:59.894726+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONDZyMGhOQkY3a3duOGVsdDc4d0lPeU0tS2lhVzZLX3RnQmVHWG9uTnA1bzVrUHhYZ2NKSUhRZTRUcmZYWU1tRlRhQ2h4RmZPcDJrbzZzMWJic2lpR0xpMmxLNjhqUTg5VTdtNjM3cm54cWVaU3ZjTUtZWXJZbVNrNzZtQnVMeGJWR1hjOFMtSVR3R2x4?oc=5",
-      "published": "2026-12-04T16:10:41+00:00",
-      "publisher": "https://gtfc.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Club Statement: Update Following Incidents at Colchester United Fixture - Grimsby Town Football Club"
-    },
-    {
-      "desc": "Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-04T19:00:52.516869+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qY1N2dUdHZjUyd2NnWWZBNnBoV1JuQ3YxM0hReUNXOUlTSUZSZ3F0S1plOWh5WFd6ejdhNEM4Zy1rRktnOVlVV2dYN0tNWlRQaTNiTENmUW0wQksxaWREU2d1VXhhb0tV?oc=5",
-      "published": "2026-12-04T16:07:33+00:00",
-      "publisher": "https://theshed.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "- Chelsea Football Club"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40957455/dimitar-berbatov-man-utd-relegation-aston-villa-michael-carrick",
     "https://www.thesun.co.uk/sport/40957362/sir-alex-ferguson-anniversary-dinner-man-utd-james-nesbitt",
     "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMkFISWwwU0ZvQVVEZ1g3TnB4N0RnT3FzMmpCMFhfLWh3LU1fZGhELTF3cmUxd2RwWG1xM1o0cVU1U1k2UkszVG9MdzlCVEdVTm9HU2RLaFMybWd1Q1Myc2dObkVGNjk1WmJSa3o1bk9la1FQQWtyQjJvM1hlaDRLWHUzS3NhWHhiUDNCM0gxLW0",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o",
     "https://www.thesun.co.uk/sport/41270022/beth-mead-vivianne-miedema-split",
     "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo",
-    "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o"
+    "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o",
+    "https://www.dailymail.com/sport/football/article-16347211/Man-United-CHAOS-Protestors-hold-team-bus-outside-training-ground-bid-STOP-Coventry-game-Old-Trafford-Mauricio-Pochettino-confronts-fans-amid-anger-Sir-Jim-Ratcliffe-Glazer-family.html"
   ],
   "s_overflow": {},
   "schema_version": 4
