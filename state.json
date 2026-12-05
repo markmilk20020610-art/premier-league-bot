@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2026-12-06",
     "errors": 0,
-    "input_tokens": 17027,
-    "output_tokens": 1960,
-    "requests": 3
+    "input_tokens": 22403,
+    "output_tokens": 2693,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2607,6 +2607,41 @@
       "telegram_message_id": 317,
       "title": "曼联惨败纽卡后遭名记炮轰：一团乱麻，可能更糟",
       "updated_at": "2026-12-03T04:01:10.001372+00:00"
+    },
+    "58dac3db129c": {
+      "article_title": "Palace crumble again to surrender three-goal lead at Villa",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "ec5067b7413b124b",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 335
+        }
+      ],
+      "created_at": "2026-12-05T19:00:54.055169+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "d9e82673de506b07",
+      "event_id": "58dac3db129c",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-05T19:00:54.055169+00:00",
+          "origin": "created",
+          "title": "Palace crumble again to surrender three-goal lead at Villa",
+          "url": "https://www.skysports.com/football/aston-villa-vs-crystal-palace/report/559574"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.skysports.com/football/aston-villa-vs-crystal-palace/report/559574",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 335,
+      "title": "水晶宫四天内两度补时崩盘，3-3遭维拉绝平",
+      "updated_at": "2026-12-05T19:00:54.676430+00:00"
     },
     "59607a90f675": {
       "article_title": "David Raya MISSES training ahead of Arsenal's crunch clash with Man City in blow for Mikel Arteta",
@@ -5793,41 +5828,6 @@
       "title": "巴尼特中场伊赛亚·诺埃尔-威廉姆斯被控三项强奸罪及一项与儿童进行性交流罪",
       "updated_at": "2026-11-24T14:00:56.286932+00:00"
     },
-    "d22b9ee00080": {
-      "article_title": "Man Utd latest: Carrick given no assurances over future beyond Villa match",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "f0dc39f4a5804086",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 88
-        }
-      ],
-      "created_at": "2026-11-08T11:20:46.616855+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "f1b413637b1a6f4e",
-      "event_id": "d22b9ee00080",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-08T11:20:46.616855+00:00",
-          "origin": "created",
-          "title": "Man Utd latest: Carrick given no assurances over future beyond Villa match",
-          "url": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 88,
-      "title": "卡里克未获曼联留任保证，帅位悬于维拉一战",
-      "updated_at": "2026-11-08T11:20:47.263146+00:00"
-    },
     "d52c8774d889": {
       "article_title": "Arsenal suffer huge injury blow as star goes off holding hamstring during Spain vs England clash",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-05",
-  "last_scan_at": "2026-12-05T18:01:12.399590+00:00",
+  "last_scan_at": "2026-12-05T19:00:49.270393+00:00",
   "last_summary_sent_at": "2026-12-04T22:01:30.271831+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,116 @@
   },
   "news_pool": [
     {
+      "desc": "KELLY CATES accidentally swore on live TV this afternoon. The popular Match of the Day presenter, 51, was on hosting dut",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-05T19:00:49.273869+00:00",
+      "link": "https://www.thesun.co.uk/sport/41281304/kelly-cates-sky-sports-motd/",
+      "published": "2026-12-05T19:00:18+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘A clean what’ – Kelly Cates can’t believe it as Match of the Day host accidentally swears on live TV"
+    },
+    {
+      "desc": "Bottom-placed Crystal Palace have twice led in stoppage time in the past few days only to not see out a win.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-05T19:00:49.273932+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T18:48:04+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Frank stunned as Palace suffer late heartbreak twice in four days"
+    },
+    {
+      "desc": "MANCHESTER UNITED turned in their best performance of the season so far as they beat Coventry 3-1 at Old Trafford. It wa",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-05T19:00:49.273961+00:00",
+      "link": "https://www.thesun.co.uk/sport/41280666/manchester-united-coventry-ratings-bruno-fernandes-mauricio-pochettino-lampard/",
+      "published": "2026-12-05T18:38:31+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd ratings: Bruno Fernandes the star of the show as concerns arise over three of Pochettino’s back four"
+    },
+    {
+      "desc": "Manchester United ended their 11-game winless run with a 3-1 victory over Coventry at Old Trafford despite fan protests ",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-05T19:00:49.273984+00:00",
+      "link": "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580",
+      "published": "2026-12-05T18:35:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Man Utd earn first win under Pochettino after protests delay game vs Coventry"
+    },
+    {
+      "desc": "Andy Cook scores a stoppage-time winner for Grimsby as they beat Oldham 3-2 in the second round of the FA Cup.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-05T19:00:49.274014+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cm742wp33013o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T18:34:42+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Grimsby score stoppage-time winner to beat Oldham"
+    },
+    {
+      "desc": "WHILE THE Manchester United team coach was penned into the training ground by militant supporters, the team dropped to t",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-05T19:00:49.274039+00:00",
+      "link": "https://www.thesun.co.uk/sport/41280937/man-utd-coventry-protest-fernandes-cunha/",
+      "published": "2026-12-05T18:31:38+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd 3 Coventry 1: Pochettino off the mark as Bruno Fernandes and Cunha inspire first league win in three months"
+    },
+    {
+      "desc": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-05T19:00:49.274067+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T18:31:23+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "York put six past Carlisle to reach third round"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-05T19:00:49.274089+00:00",
+      "link": "https://www.skysports.com/football/brentford-vs-manchester-city/live/559576",
+      "published": "2026-12-05T18:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Semenyo returns to Man City XI as Thiago starts for Brentford LIVE!"
+    },
+    {
+      "desc": "Grecians and Shrews progress TheFA.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T19:00:49.274114+00:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zWmtMZURpa3ZCb0phM1AzaldodlUyYjhOTGdiWW05aXQxaHBQYlJaT01XVVh4UFJ1cEJvd1FEYjE3SjFlTzZ6MjVrMkt1V182bWM5QnhqUmZQcFlpb3lUNi1HSV9xNmM4SlBJbDZTMkoyckNjakNYTjJucw?oc=5",
+      "published": "2026-12-05T18:23:42+00:00",
+      "publisher": "https://www.thefa.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Grecians and Shrews progress - TheFA.com"
+    },
+    {
+      "desc": "ANDY ROBERTSON will soon be the assist king of Premier League defenders - and has been a huge help in reversing Tottenha",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-05T19:00:49.274140+00:00",
+      "link": "https://www.thesun.co.uk/sport/41267738/andy-robertson-north-london-derby-tottenham/",
+      "published": "2026-12-05T18:18:56+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Andy Robertson can match Premier League record in North London derby vs Arsenal as Spurs hero makes George Graham claim"
+    },
+    {
+      "desc": "Tom Sang scores twice as Shrewsbury come from behind to beat Burton Albion 3-2 and progress to the third round of the FA",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-05T19:00:49.274231+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cm702lpew3dro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T18:10:15+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Sang strikes twice in Shrewsbury comeback win against Burton"
+    },
+    {
       "desc": "Brad Burrowes scores two first-half goals as Wigan Athletic beat Barnsley 2-1 to reach the FA Cup third round.",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "first_seen": "2026-12-05T18:01:12.401805+00:00",
@@ -7060,6 +7170,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "The feelgood factor around Leeds United is palpable right now and with Dominic Calvert-Lewin at the peak of his powers they can dream of qua"
+    },
+    {
+      "desc": "Lyall Cameron scored a superb stoppage-time winner as Dundee United came from behind to beat Aberdeen 2-1 at Pittodrie.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-05T19:00:49.274252+00:00",
+      "link": "https://www.skysports.com/football/aberdeen-vs-dundee-united/report/558429",
+      "published": "2026-12-05T17:50:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Cameron earns Dundee United victory at Aberdeen"
     },
     {
       "desc": "Unai Emery described his side's second-half fightback as \"fantastic\" after Villa came from 3-0 down to draw 3-3 with Cry",
@@ -7132,6 +7252,16 @@
       "title": "Exeter upset League One Stevenage to reach FA Cup third round"
     },
     {
+      "desc": "My Account | Tickets - Man City Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T19:00:49.274422+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
+      "published": "2026-12-05T17:18:02+00:00",
+      "publisher": "https://tickets.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "My Account | Tickets - Man City - Manchester City FC"
+    },
+    {
       "desc": "Dominic Calvert-Lewin scored twice as Leeds beat Ipswich 2-1 at Elland Road, his second goal sealing the win when he hea",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-05T18:01:12.402006+00:00",
@@ -7140,6 +7270,26 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Calvert-Lewin's late strike snatches win for Leeds"
+    },
+    {
+      "desc": "the best decision LEAH WILLIAMSON EVER made Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T19:00:49.274463+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGxNcDhWeEE1akZ4Zl9yakJfM3lYYjB3czlxZHVrVzRmMEJmZ3l1ZF9mLUpFR2JsSHhfeFFoUkQ3b1lSVnlJMU9HZHNhMHh4dHBCRl9wTl9qVDJlUEFKeGVwYTRPM0lxMUNMdnBySVB4b2JuaVJiVF91TnA5R0N5Y0VjUWJ5ZWNQdHY1eEFsQThDcWNa?oc=5",
+      "published": "2026-12-05T17:11:15+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "the best decision LEAH WILLIAMSON EVER made - Arsenal.com"
+    },
+    {
+      "desc": "Rotherham United book place in FA Cup third round after win over Bristol Rovers Rotherham Advertiser",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T19:00:49.274489+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTzM0SDk0ZW1LWlEwaWQ2Z0VPZXFsM3ZkY09Ba3ZINXNBekQ0WEk0TzhjWTlodjc3eVdiZTlEU1lsQTd3Y0VKeFMtUGVNWVVXSm92akVTU0c4eXJ1cF9lYzNjR09uVmlzenlWTzZiMWctMkEtejF3aHNBRzlkdVpwNHhNcFhDZVJORV9qeWtuUXl0MUpiVEdkOE11emVmVzhrek8tc0JzaDduYXFoZml6X1ZHTHlMWlE?oc=5",
+      "published": "2026-12-05T17:10:00+00:00",
+      "publisher": "https://www.rotherhamadvertiser.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Rotherham United book place in FA Cup third round after win over Bristol Rovers - Rotherham Advertiser"
     },
     {
       "desc": "James Forrest scored for an 18th consecutive season as Celtic stormed back to the top of the Scottish Premiership with a",
@@ -7290,6 +7440,16 @@
       "publisher": "https://dave.sport",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Roberto Fernandez offered to Man Utd: Romano’s update - Dave.Sport"
+    },
+    {
+      "desc": "Official Spurs Website Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T19:00:49.274799+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN3VtNXBnSTQwVUM5aWpxTi11bXduYm5YaGtnUS1jSjZrREFhNkxnLUw1SUNyOTc4RmRKeTk1STBDZGFWMTFDWGRMSGNjWTNhZFZKWXlRSUVqdEFWdHcwT0ZobUhGNTdtelNoWTNobmxNQ2lleE9aenBicV9SeTNQZHln?oc=5",
+      "published": "2026-12-05T16:04:27+00:00",
+      "publisher": "https://www.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Official Spurs Website - Tottenham Hotspur"
     },
     {
       "desc": "BRUNO FERNANDES has spoken out after Manchester United's clash with Coventry was delayed by protests outside the club's ",
@@ -7452,6 +7612,16 @@
       "title": "Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings"
     },
     {
+      "desc": "Match report: Liverpool beaten at Chelsea in Premier League Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T19:00:49.274913+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb214VjZuUGxfTlV0cTczdzR0SGRZZHRUUTNLUTBFZGJqSXlhNmNCOWVGbTBXTXdZblpLQ253TDU3NnF6Z1JZUVlybVhrU0o4VjZFazh1b19PRHJTVmlHaUNtVzJwZExJckxiZklSNDd0TjVEclZWdThMSEt1b2E1TjRMRzZEclBVSGF5Y09OcVE?oc=5",
+      "published": "2026-12-05T14:33:10+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Match report: Liverpool beaten at Chelsea in Premier League - Liverpool FC"
+    },
+    {
       "desc": "Romano Details Real Madrid Pursuit of Man United Prospect JJ Gabriel Demokratis.co.id",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-05T15:00:52.133080+00:00",
@@ -7510,6 +7680,16 @@
       "publisher": "https://www.inquisitr.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Manchester City 115 charges: Premier League pulls full document release, report says - Inquisitr"
+    },
+    {
+      "desc": "Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T19:00:49.275008+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTJNUkNrd1owdTFDMWQ1bkg1MWdyWFltZE9KZW5oaWV1MjFaVU81aXFJbjFPYmNNZjZrUURYMXFRUUFfNkZ0Sk9JWGdveGZ2d0JySFg0aDQ3YnM3azYzMjc1R2dxMThSQjNWeVh4QVBwSVVkOXhzU1lxbkl1VlhNM2gwUXlZZmpBNzN6Z2dwNGdTTkZodEpFSk0wbzVycVZEZHk4R2pUaTVZZ3JBUU1QSDVmVUlqZEhmdXZROQ?oc=5",
+      "published": "2026-12-05T14:21:19+00:00",
+      "publisher": "https://tickets.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "- Manchester United"
     },
     {
       "desc": "Enzo Maresca expects Manchester City January exits over playing time - The Athletic The New York Times",
@@ -7600,6 +7780,16 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "MW14 VAR decisions explained: Why Chelsea haven't been awarded a penalty - Premier League"
+    },
+    {
+      "desc": "Man Utd protest: Pochettino, squad react to 'serious' situation at Carrington ahead of Coventry game Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T19:00:49.275085+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWFJLUtLUUpIcXhXNk0zVVVxZWFRZC1qSFpsdEliWVBibGxLU1dybnZIQ0tJZUVQQ1FlV3I4eXVVcFJNNFpWbnVlWXFXWmhWUHIwUTFUc2ZjSW92U1BsU0lONlpYWXRtNmZuSnNHdTh0M2ZjZURhQmJEaXZ2enRmck16R21qXzExZ3NlTC1Eel9BTVJYWkhZUHg3Sm5RN1F0bDQyMkJGb18zOG1kQ0NVbkF5NE1mUQ?oc=5",
+      "published": "2026-12-05T13:40:42+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Man Utd protest: Pochettino, squad react to 'serious' situation at Carrington ahead of Coventry game - Football365"
     },
     {
       "desc": "Manchester United / Coventry City - Premier League - Old Trafford, Manchester Manchester United",
@@ -7830,6 +8020,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Man Utd squad BLOCKED from leaving Carrington for Coventry clash as Mauricio Pochettino speaks to protesting fans"
+    },
+    {
+      "desc": "Pair train before Sky Blues clash Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-05T19:00:49.275227+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPODIzblc2RXMzWEJIN3JiU0dRWnhvN09TQkIyVzhybk9vcmQyLVhUcXJ6aVBBa3pBLWR0YTlWbGVUYjNFdWQ1N1poSGlJSDl2WXJNRGk1ZkdJdWRMZnl4WXpPOWtWa04yNjFGa0JZcU4zZmVKYzl2SU5mcXRNNnpzZFg2VlEtaThjLXplMDBPMVpnMHRmX2o4djZpajV4Wm1Eam1ISWJDeFM?oc=5",
+      "published": "2026-12-05T12:05:33+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Pair train before Sky Blues clash - Manchester United"
     },
     {
       "desc": "EXCLUSIVE BY CRAIG HOPE: A win in Sunday's Tyne-Wear derby could well be transformative for Sunderland - and not just on",
@@ -8340,210 +8540,9 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Goalkeepers Union! How Donnarumma uses his Man City mates to defy doubters"
-    },
-    {
-      "desc": "MANCHESTER CITY ended a four-game wait for a win in midweek but face a tricky trip to Brentford on Saturday to back it u",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-05T08:01:04.649045+00:00",
-      "link": "https://www.thesun.co.uk/sport/41253970/brentford-man-city-predictions-free-bets/",
-      "published": "2026-12-05T07:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Brentford vs Man City | Premier League predictions, preview and free bets for late kick-off"
-    },
-    {
-      "desc": "Test your football knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-05T07:00:53.414280+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T06:53:35+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Who am I? Plus today's other quizzes"
-    },
-    {
-      "desc": "Mitchell on Palace’s focus against Forest & his goalscoring Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T10:00:58.285767+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2stSThBS0ViZUFjV25UQ2x5bnNvdEgtWnJvQlZ0R0lzbkEyWmtoSEpQWERXM0dpaUVPNDhjSVNtbGN3NWdZRHlJcXY2X1c5LXk0SmY2azUwNkNMNjhRWFZFMHdPbXlSWnlOWE51OUp4QTJPNHl6U0huYVE4MUx3TE5ra2dGbG91b290WWVZeF82VFZyRlljakhta3NEYUdRVnByTA?oc=5",
-      "published": "2026-12-05T06:48:03+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Mitchell on Palace’s focus against Forest & his goalscoring - Premier League"
-    },
-    {
-      "desc": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-05T07:00:53.414315+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T06:47:58+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "From Anfield to Harvard: Origi on Liverpool and life after football"
-    },
-    {
-      "desc": "Romano: Muriqi helps Fenerbahçe beat Shakhtar Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T09:00:59.564938+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1CTTNNUUpCT3FFVkl2V2NCY2JXRXROU09QYXdMSGp5NkZQR0lJWm9VdXB1bDI3Qy0tMlRRTzBrSkZwaW5wTmxZ?oc=5",
-      "published": "2026-12-05T06:35:39+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano: Muriqi helps Fenerbahçe beat Shakhtar - Digg"
-    },
-    {
-      "desc": "Spurs Mens Charcoal Tonal Cockerel Pique Polo I Spurs Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T12:00:53.042333+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmhsN1ozNHJZNDl3OU5BWjY0QVlIREtnZkZQVXUxakNNb01ZMWpnQnYwenlkNXcwdmJLazYyLUZhODduWGRadGNKaG5LLWtDWFp6R1dSdldGMDlFS2JnRUx4aC1RRGdLUGgySlF0cjVKd1I5UzBMYU5FWDdSUjB1NHNuRXlHUDYxSDF0RjNMaEFIZDY0RGFDRjBvdFZRenVZMmc?oc=5",
-      "published": "2026-12-05T04:54:36+00:00",
-      "publisher": "https://shop.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Spurs Mens Charcoal Tonal Cockerel Pique Polo I Spurs - Tottenham Hotspur"
-    },
-    {
-      "desc": "Fabrizio Romano confirms Manchester United’s interest in 22-year-old midfield star LiveScore",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T07:00:53.414361+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPREZ5M2VpUDdVM215WGtIWTdmcjRSVTNOaXY4ZGduMEdVT0RCQi1QZHp4MmRIb0NTNkFUMHktX0FDRXJKSFp0WVlBakpBX0lPaGc1c3V6cjNiMHlVM2pUYmFrWDNvRU93a0w4ak1Ga0JEREZ2SjdjOVc3Q2dnTDlXUldYbTBLUDFyWGEtZTJKUGVaUGRLZ3hvbkpuR1ZFRDE1QzJPZy0wMkFMblFycjZSNzcybVVZaWNtejNUQVZTRThDTjJiR013alRCVHJoRzhvYk5JVHFGQjVxTlUyYnF6YmF3OVY?oc=5",
-      "published": "2026-12-05T04:51:06+00:00",
-      "publisher": "https://www.livescore.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano confirms Manchester United’s interest in 22-year-old midfield star - LiveScore"
-    },
-    {
-      "desc": "Tottenham vs Arsenal Lineups and Team News: Maddison Fit, Rice in Doubt thefalse9.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T05:00:53.763086+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQmdIMHdTcVpfX3p4YjdNWThNcDFUSFRUajVQNVJDNU1OR1IwV0JEX3ZsZnREYUdyZ0NzeXdVZE5CM3NDSldZLS10cmFsUjlTMWNpY0dVTV9FUFFZQ1Vaa3ZjM0ptYm5qRTJLVVpmN3Z5eFE0Nk14VUxjMGtpQ1FqeUszLThUeVBTbkUwVkJPMk96TlFpLVppMQ?oc=5",
-      "published": "2026-12-05T04:46:26+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "Tottenham vs Arsenal Lineups and Team News: Maddison Fit, Rice in Doubt - thefalse9.com"
-    },
-    {
-      "desc": "Chelsea vs Liverpool: Key statistics and facts | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T11:00:48.515410+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2dRN2d6RHRQWE5BZk85SUxRdHQ5Qkt0N0t0YWMxUHRVeFlKMExWcVJTckJLUXV1REZWWTFCWkJ4d2dsNFJYSXNzMjRTaTBpeVo1YWRTMF95TjgzX09YRlhBOF95TDVlbHNzbEhDWVpMTnpTNUl3OEw4VWpFUDR0M1dFS3B0cnBueG1UM0RjVXBINjYtQ2drRA?oc=5",
-      "published": "2026-12-05T04:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea vs Liverpool: Key statistics and facts | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Chelsea FC Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T05:00:53.763108+00:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYOWt3QUJKZk5Jdjc1M1ROWjh0MUdCcnNrSVp2MlFVMzdGSUh1RzdXR3p0eTE5Nkdaa3ktV3kwMXBNMGc2UjRianNTOER6S1dBM3drS0kwWlpJOWZmNzFHWDFNREdBTTQzTmMtb2psNEF4UQ?oc=5",
-      "published": "2026-12-05T03:57:00+00:00",
-      "publisher": "https://store.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "- Chelsea FC Store"
-    },
-    {
-      "desc": "Ex-Walsall manager chasing history with Salisbury in FA Cup Express and Star",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T11:00:48.515493+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRDhuWnp4bXBnLTdOelJTVnpiQ21fYjhIbzlkejJTZGZrTjBRbDZQcjFYMDdXMFhpN2V5OEtEanprUWE0d0k4dks0TE4yZG5qNDRfWGRaSkxaWlZ3bmhjeVRQV2hRUjlKNW1oTWpYcGRSQ1Y5X2U0a1BxdVRtaWdtZmhmdmlsT3Axdm1qekVuZ1pfTkhOZDFNRU42ODFpQmtpY0R6NElwd3M0Q2otNTFKTmxSX1prUVhVTjNqWVBTYmdaNlVuZUpxcTc1UVVqcFZ0OV9J?oc=5",
-      "published": "2026-12-05T03:31:00+00:00",
-      "publisher": "https://www.expressandstar.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Ex-Walsall manager chasing history with Salisbury in FA Cup - Express and Star"
-    },
-    {
-      "desc": "Injury update: Milos Kerkez available for Chelsea clash Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T11:00:48.515521+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd3VURHdURjYtLTZnXzNqeUJDNGdHTm0zWFZpeTZrM0pIa0lmVU5KTi16ZWt4Y1J0R3pzWlNNQlBUM25veHJheVptclN6YmVybWpoVTRGeTB2MnQ0TjlPOUV2dEtPYXI1N3dFTW5YUTU3N2w3ZlMwRmdueW54eTk0cjJsMHplbWdTSzktbTdUX1M?oc=5",
-      "published": "2026-12-05T03:15:29+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Injury update: Milos Kerkez available for Chelsea clash - Liverpool FC"
-    },
-    {
-      "desc": "Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T09:00:59.564988+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02Q2ZFLUpXR0ZUNFFYRzg1VGR3bmN1NlVKTUFrVDd1cEFvX3JLNnEwS0E5RmVFSUZzRkk5M1VpNFlwUjJMUmRUTjE0Ny1lRTV3UEw2VlNhOTU?oc=5",
-      "published": "2026-12-05T03:00:09+00:00",
-      "publisher": "https://login.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "- Manchester City FC"
-    },
-    {
-      "desc": "IT IS THE FIERCEST derby in the entire country - and it is coming bubble-wrapped on Sunday. Newcastle host neighbours Su",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-05T00:00:53.788741+00:00",
-      "link": "https://www.thesun.co.uk/sport/41271531/newcastle-sunderland-police-operation-bubble/",
-      "published": "2026-12-04T23:42:25+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "The ‘draconian’ dawn ID checks and police bus escorts in place for Sunderland ahead of Tyne-Wear derby at Newcastle"
-    },
-    {
-      "desc": "The two Man City stars began dating in 2022 after growing close during their time at Arsenal, who they both joined in 20",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-05T00:00:53.788812+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16346593/Womens-football-power-couple-Beth-Mead-Vivianne-Miedema-SPLIT-four-years-just-months-Lioness-joined-Dutch-forward-Man-City.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-04T23:39:48+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Women's football power couple Beth Mead and Vivianne Miedema SPLIT after four years together - just months after Lioness joined the Dutch fo"
-    },
-    {
-      "desc": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of th",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-05T00:00:53.788850+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T23:36:57+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round"
-    },
-    {
-      "desc": "The top stories and transfer rumours from Saturday's newspapers...",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-05T00:00:53.788875+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk",
-      "published": "2026-12-04T23:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Papers: Real Madrid amused by Man Utd pursuit of highly-touted starlet"
-    },
-    {
-      "desc": "Wamser stars as Germany thrash Peru in friendly Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T00:00:53.788902+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVE11SllEMUxja3ZsSEx0RGNOWnpacU9wdHpTcnk0YWxiUm9yd2tyQ19HZG5PNFhvWkJjb09MejVKM2piZEVNeDVtLVk2TTN4X21GaF9fSGE2M1NMaEtTbUFuNEpwWFR1LTB3aWdOQUZmUXRIOW1hS19pZGlCdmFCcHdWaXZ5TWZyY1V4U0FDZmw?oc=5",
-      "published": "2026-12-04T23:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Wamser stars as Germany thrash Peru in friendly - Manchester City FC"
-    },
-    {
-      "desc": "ROBBIE KEANE might find himself back in the dugout in the near future as he's a final candidate for a job at Frank Lampa",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-04T23:00:53.259116+00:00",
-      "link": "https://www.thesun.co.uk/sport/41270840/robbie-keane-set-for-management-return-new-york-city/",
-      "published": "2026-12-04T22:54:28+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Robbie Keane set for return to management after 7 months unemployed as he’s finalist for job at Frank Lampard’s old club"
-    },
-    {
-      "desc": "IN one way, it was a relief to see Jason Wilcox given the boot by Manchester United - albeit a year too late. A good spo",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-04T23:00:53.259135+00:00",
-      "link": "https://www.thesun.co.uk/sport/41270708/refreshing-jason-wilcox-given-boot-by-man-utd/",
-      "published": "2026-12-04T22:52:21+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "It’s refreshing to see Jason Wilcox given the boot by Man Utd – these nerds act as yes men and never take the blame"
     }
   ],
   "processed_urls": [
-    "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMkFISWwwU0ZvQVVEZ1g3TnB4N0RnT3FzMmpCMFhfLWh3LU1fZGhELTF3cmUxd2RwWG1xM1o0cVU1U1k2UkszVG9MdzlCVEdVTm9HU2RLaFMybWd1Q1Myc2dObkVGNjk1WmJSa3o1bk9la1FQQWtyQjJvM1hlaDRLWHUzS3NhWHhiUDNCM0gxLW0",
     "https://www.thesun.co.uk/sport/40958869/granit-xhaka-forced-off-sunderland-chelsea-injury",
     "https://www.thesun.co.uk/sport/40959448/sunderland-beat-chelsea-enzo-le-fee",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo",
     "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o",
     "https://www.dailymail.com/sport/football/article-16347211/Man-United-CHAOS-Protestors-hold-team-bus-outside-training-ground-bid-STOP-Coventry-game-Old-Trafford-Mauricio-Pochettino-confronts-fans-amid-anger-Sir-Jim-Ratcliffe-Glazer-family.html",
-    "https://www.thesun.co.uk/sport/41279417/man-utd-leny-yoro-injured"
+    "https://www.thesun.co.uk/sport/41279417/man-utd-leny-yoro-injured",
+    "https://www.skysports.com/football/aston-villa-vs-crystal-palace/report/559574"
   ],
   "s_overflow": {},
   "schema_version": 4
