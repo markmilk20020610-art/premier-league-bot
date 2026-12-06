@@ -3,7 +3,7 @@
   "circuit_breakers": {},
   "events": {},
   "focus": {
-    "last_tick_at": "2026-12-06T15:14:23Z",
+    "last_tick_at": "2026-12-06T15:29:56Z",
     "matches": {
       "epl-20261031-bournemouth-leeds": {
         "appointment_seen_at": "2026-10-31T14:14:00Z",
@@ -197,17 +197,35 @@
         "referee_pushed": true
       },
       "epl-20261206-tottenham-arsenal": {
-        "appointment_seen_at": "",
-        "appointment_seen_lead_minutes": null,
-        "competitor": {},
-        "competitor_at": "2026-12-06T15:14:23Z",
-        "first_seen": {},
-        "lineup_pushed": {},
+        "appointment_seen_at": "2026-12-06T15:20:56Z",
+        "appointment_seen_lead_minutes": 69,
+        "competitor": {
+          "all_sources": [
+            "hupu",
+            "zhibo8"
+          ],
+          "competitor_source": "zhibo8",
+          "competitor_title": "北伦敦德比！热刺vs阿森纳首发：赖斯埃泽先发，麦迪逊索兰克出战",
+          "competitor_url": "https://news.zhibo8.com/zuqiu/2026-12-06/6b14a66791630native.htm",
+          "competitors_seen_at": "2026-12-06T15:16:32Z",
+          "evidence_count": 4,
+          "note": "最早由 直播吧 于 2026-12-06T15:16:32Z 发布（共 4 条匹配）",
+          "time_corrected": 0
+        },
+        "competitor_at": "2026-12-06T15:28:26Z",
+        "first_seen": {
+          "Arsenal": "2026-12-06T15:20:56Z",
+          "Tottenham": "2026-12-06T15:20:56Z"
+        },
+        "lineup_pushed": {
+          "Arsenal": "76f501cf2cd3910d",
+          "Tottenham": "d10df75b5659df5e"
+        },
         "official_published_at": {},
-        "referee_pushed": false
+        "referee_pushed": true
       }
     },
-    "ticks": 6447
+    "ticks": 6477
   },
   "last_morning_report_date": "",
   "last_scan_at": "",
