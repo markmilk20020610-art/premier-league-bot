@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 16,
+        "calls": 17,
         "errors": 0,
-        "requests": 16
+        "requests": 17
       }
     },
-    "calls": 16,
+    "calls": 17,
     "date": "2026-12-06",
     "errors": 0,
-    "input_tokens": 96603,
-    "output_tokens": 11806,
-    "requests": 16
+    "input_tokens": 103423,
+    "output_tokens": 12417,
+    "requests": 17
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-06",
-  "last_scan_at": "2026-12-06T05:00:45.941090+00:00",
+  "last_scan_at": "2026-12-06T06:00:44.104453+00:00",
   "last_summary_sent_at": "2026-12-05T22:01:13.234746+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,36 @@
     "updated_at": "2026-12-05T22:01:13.216989+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Premier League Title Race: Arsenal Can Go Six Clear at Spurs (6 December) The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T06:00:44.106312+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeXpudzc4U1hjU213ZFN6NmluVTluVC1CcGJQMXJHOVdWOUVsc0M4WVY5VW9GSnFpUWhqcHBPMWZleXRUQU00NGZTWFFYdzVZRzdKZ0VvU09vY2p0ZUctN0ctZjBqRGgwUXJ2d0g0c0JmeW91YS1mcmNMM18zOTdsVm1INk5fT2RKTVFqOVUxa3lIUFZ2M2F4OEduTQ?oc=5",
+      "published": "2026-12-06T05:48:53+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Premier League Title Race: Arsenal Can Go Six Clear at Spurs (6 December) - The False 9"
+    },
+    {
+      "desc": "Enzo Maresca believes Man City’s performances are on an upward trajectory. He might be right The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T06:00:44.106331+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSV9XM1FTekJqTjNMd0JyVDBXWUlRMk45ZVdrS2JhTmRjOE10ZjU3ZWRnbzg3emkyYXdpc1M2eTF6UWVhME5rN0hrbURvczFCNFBNeHlIbDJYMmJPUDhsd091RGg0UWFwdlh4NVk2anhaRFdwM2lpLTM4UDloR1RFZzNWTnZYMEwtSnpHSmIybw?oc=5",
+      "published": "2026-12-06T05:16:05+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Enzo Maresca believes Man City’s performances are on an upward trajectory. He might be right - The New York Times"
+    },
+    {
+      "desc": "HISTORY MAKER HODGSON DEPARTS The Non-League Football Paper",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T06:00:44.106344+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbTl0U2NMVUlzeTNHMV9sQ3hpQXQxa0lkeHk5WkN2LWhuWUQ2LU9vMGZYbnpJdGV1NWpqMDdKV3lSbThEU1pYUENMMk5ibGxuVHA0a3A0VHFJNHhBclVqdTZzTEpYcWZEeFFMSGJmZFNVRzF6Q09OaHNudHBONXRuMWlQWGFnWnF5cjI5OE4yRzM3bWlZUGc?oc=5",
+      "published": "2026-12-06T05:08:17+00:00",
+      "publisher": "https://www.thenonleaguefootballpaper.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "HISTORY MAKER HODGSON DEPARTS - The Non-League Football Paper"
+    },
     {
       "desc": "Pellegrino Matarazzo Turns Down USMNT Inquiry To Stay At Real Sociedad RealGM",
       "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7072,6 +7102,16 @@
       "title": "Matarazzo Turns Down USMNT Approach, Report Says - RG.org"
     },
     {
+      "desc": "Liverpool Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T06:00:44.106399+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUEx2ajVLWTBkcU9tWWRGVlFxcUNtT2N3MjBVampEY1BubG9QckpiVXI1Ny10ZW5XQ3lpeXZXdGNHTkx4YkhjcUx3WHo2LTR6ODdRTmxjdE1HMHNFbWxUSVpYQXNFM2VyTTJBTXFYVHk2dEYxT2pOcWlGcGxLejY1M2JTNmdSYWNMM2F5X290clVibUxJWVpGQQ?oc=5",
+      "published": "2026-12-06T02:17:13+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Liverpool - Liverpool FC"
+    },
+    {
       "desc": "MCFC FW TONAL EMB CREST 940CAP Man City Shop",
       "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-06T02:00:46.818139+00:00",
@@ -7092,6 +7132,16 @@
       "title": "HOW TO FOLLOW FOREST V STADE BRESTOIS 29 - Premier League"
     },
     {
+      "desc": "Carrick: There's some character in that dressing room Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T06:00:44.106436+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQTZqWl9IOGR5UFRiMDQ4QzN0cUxmVXBnbXNDQ0tfX1hlZkFzMlREVVB4NG9BYmxnZ3hNcjUydzdhd1lXMmc1TGtoaXUtVFRuWXhtMVJhTDljSjd5TllScktZeXBqTy1XdWFGVVkxZE9aMVowX0tHZ0JXQTNRQzh3eHJmNlMwcTNuLUVMUzE4cE93MFVLSFJXcWRnZw?oc=5",
+      "published": "2026-12-06T00:50:20+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Carrick: There's some character in that dressing room - Manchester United"
+    },
+    {
       "desc": "Internationals: Bronze hits England milestone amid World Cup joy and heartbreak | News | Official Site Chelsea Football ",
       "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-06T01:00:43.984405+00:00",
@@ -7100,6 +7150,26 @@
       "publisher": "https://www.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Internationals: Bronze hits England milestone amid World Cup joy and heartbreak | News | Official Site - Chelsea Football Club"
+    },
+    {
+      "desc": "Brentford 1-1 City: 2-minute highlights Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T06:00:44.106465+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbUo5T0dEb2Jack81QVFfYjl4OFJyQTFrTjBmbVhfNmVKckNpNDBIbzNranpJR0p3OHg3Y1dvZjhId19nUmZkUDMtU3BLVE14V0JfOU0zVXU3MGpQN3NWTmJpMHFLQnUyNEhpOWphLUpnbUgtYVd2UEZKSHlwdUVxaTNKdDlKSmxSY1hXMjl5Q2I2YjR4MGtYV1dn?oc=5",
+      "published": "2026-12-06T00:00:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Brentford 1-1 City: 2-minute highlights - Manchester City FC"
+    },
+    {
+      "desc": "When is FA Cup draw? Date, start time, ball numbers, TV channel and live stream for third round London Evening Standard",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T06:00:44.106478+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUkpOaWZlOW9oV3hvQklRaGhkYVpuVWF4enhwSTR0Y203aDczaXB1Vm1IMmpRNmdCSWhLRlRBdWlGWGhpcEwxNDA1ckl3OWJVZDRIR1ZpTVlxUkp0bFRzcENaRmE5dHRJTTQ5MWtTcklyb2k5eXBQYmlyRzEwbktZckg1TndYRFlCdHFhMVZac2VFMGNjOElWRU9iaUw2WjI3dmFZYWp0bEdhOGFiQW9BZlNneGhRbDF6OVVTWnh6Qm15TU5IOERyWkFBUQ?oc=5",
+      "published": "2026-12-05T23:56:48+00:00",
+      "publisher": "https://www.standard.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "When is FA Cup draw? Date, start time, ball numbers, TV channel and live stream for third round - London Evening Standard"
     },
     {
       "desc": "MATT BARLOW AT GTECH COMMUNITY STADIUM: Erling Haaland revived his vintage Zen celebration but Manchester City's peace w",
@@ -7130,6 +7200,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Mauricio Pochettino blames Premier League for Leny Yoro injury: Man United boss claims rush to start match after protest chaos and bus block"
+    },
+    {
+      "desc": "67 league Cup Fantasy Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T06:00:44.106529+00:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44VUxNRF9hNXVERWhnZGFaRGQxUkp6OGRvYkFjWDhydVk1SGhXaFVDR2hDZTMtdUVoMFpQSzBNcVQ1X1V2dlVhMDNkaGFPTGVJTmpvcVVvNmxQUEJhcENZV19ycElRcklDTXhKUDYteVRta3F2ZHc?oc=5",
+      "published": "2026-12-05T23:31:34+00:00",
+      "publisher": "https://fantasy.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "67 league Cup - Fantasy Premier League"
     },
     {
       "desc": "ARSENAL’S league title parade was the costliest footie event to police last year - leaving London’s Met with a £585,000 ",
@@ -8460,86 +8540,6 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Chelsea's 'most complete' performance of season - Alonso"
-    },
-    {
-      "desc": "Liverpool manager Andoni Iraola admits his side's performance in the first half was not up to the \"standards\" expected a",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-05T16:01:00.547267+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cvlyj5dp04peo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T15:04:48+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "First-half display not at expected 'standards' - Iraola"
-    },
-    {
-      "desc": "THE highly anticipated FA Cup third round draw is rapidly approaching! Lower league clubs that are still in the iconic c",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-05T16:01:00.547284+00:00",
-      "link": "https://www.thesun.co.uk/sport/41236807/fa-cup-3rd-round-draw-date-time-free-live-stream/",
-      "published": "2026-12-05T15:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "When is FA Cup 3rd round draw? Date, start time, TV channel and FREE stream as Man Utd, Arsenal & Liverpool enter hat"
-    },
-    {
-      "desc": "When is FA Cup 3rd round draw? Date, start time, TV channel and FREE live stream The Sun",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T16:01:00.547303+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcDU1NWh2UF9FR0xMSDRpOW12TlhZcExreU5VRU1mMnBTTFB2bFpzMGNGZXh5T0Z5Y2FpZ0tSNDlYTVdna3B4RGhNa25BU1lraWJUOFVGSGtfNlBLejVRQUp2NXJoUnJLZGk2VFJMZC11LXhkcHRtd19KYmdKMXp4X2J3R3h2LU5rbm1ZVTNOdE02Q1U?oc=5",
-      "published": "2026-12-05T15:00:00+00:00",
-      "publisher": "https://www.thesun.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "When is FA Cup 3rd round draw? Date, start time, TV channel and FREE live stream - The Sun"
-    },
-    {
-      "desc": "Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T21:00:49.752126+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yQXhEQmJfVWxNU1otTFVSUWV2MmZYZXJId19Ibl9fSXJRYUlQOUxIc0FHX05jNjVzRTJXZG43TDNtZWZyaW1BMmNIOUpJWDhGNjBnWGJ3?oc=5",
-      "published": "2026-12-05T14:43:18+00:00",
-      "publisher": "https://tickets.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "- Manchester City FC"
-    },
-    {
-      "desc": "MOISES CAICEDO stood head and shoulders above everyone as Chelsea rolled back the years against Liverpool at Stamford Br",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-05T15:00:52.133007+00:00",
-      "link": "https://www.thesun.co.uk/sport/41274315/chelsea-moises-caicedo-liverpool-cole-palmer-emegha/",
-      "published": "2026-12-05T14:34:59+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Chelsea ratings: Moises Caicedo head and shoulders above the rest vs Liverpool but Palmer still can’t find his groove"
-    },
-    {
-      "desc": "Chelsea beat 10-man Liverpool 3-0 thanks to goals from Moises Caicedo, Emmanuel Emegha and Estevao - here's how we rated",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-05T15:00:52.133041+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T14:34:01+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings"
-    },
-    {
-      "desc": "Moises Caicedo taking it step-by-step after ‘important’ win Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T22:00:46.809827+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUDZTTHhpNWhCMzJLS1dIWmhMUFdaZHVOb1VMY1gxa3hSXzBJandIeXNCejREdUVlZEpxWU91TmdXTnl6NFJnRVNhbVpGUG1xSjJ3UE1GdGlhUmxnVG9OR0dOWUx1NmpJQjQ5TEVpSnJRS2I1YndXelRnX1pKZUJMSVU1Yy1mbUdkZG8yX1BpYXFtNExXUWVDdTZqSi1Rd2Q0UVZWdEVn?oc=5",
-      "published": "2026-12-05T14:33:43+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Moises Caicedo taking it step-by-step after ‘important’ win - Premier League"
-    },
-    {
-      "desc": "Match report: Liverpool beaten at Chelsea in Premier League Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T19:00:49.274913+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb214VjZuUGxfTlV0cTczdzR0SGRZZHRUUTNLUTBFZGJqSXlhNmNCOWVGbTBXTXdZblpLQ253TDU3NnF6Z1JZUVlybVhrU0o4VjZFazh1b19PRHJTVmlHaUNtVzJwZExJckxiZklSNDd0TjVEclZWdThMSEt1b2E1TjRMRzZEclBVSGF5Y09OcVE?oc=5",
-      "published": "2026-12-05T14:33:10+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Match report: Liverpool beaten at Chelsea in Premier League - Liverpool FC"
     }
   ],
   "processed_urls": [
