@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 26,
+        "calls": 27,
         "errors": 0,
-        "requests": 26
+        "requests": 27
       }
     },
-    "calls": 26,
+    "calls": 27,
     "date": "2026-12-06",
     "errors": 0,
-    "input_tokens": 161448,
-    "output_tokens": 18895,
-    "requests": 26
+    "input_tokens": 167660,
+    "output_tokens": 19597,
+    "requests": 27
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3553,41 +3553,6 @@
       "title": "南安普顿2-0米德尔斯堡：Spygate恩怨再燃，赛后爆发激烈冲突",
       "updated_at": "2026-11-28T01:00:59.100594+00:00"
     },
-    "7a1974303495": {
-      "article_title": "Unai Emery storms down Old Trafford tunnel before full-time as Aston Villa blow two-goal lead",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "42c988497a89025a",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 93
-        }
-      ],
-      "created_at": "2026-11-08T18:50:48.129796+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "b56b506ff3e40a38",
-      "event_id": "7a1974303495",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-08T18:50:48.129796+00:00",
-          "origin": "created",
-          "title": "Unai Emery storms down Old Trafford tunnel before full-time as Aston Villa blow two-goal lead",
-          "url": "https://www.thesun.co.uk/sport/40961724/unai-emery-storms-tunnel-aston-villa-united"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40961724/unai-emery-storms-tunnel-aston-villa-united",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 93,
-      "title": "埃梅里在老特拉福德终场前愤然离场，维拉两球领先遭曼联绝平",
-      "updated_at": "2026-11-08T18:50:48.759424+00:00"
-    },
     "7c9323d8a9d2": {
       "article_title": "Declan Rice agrees new five-year Arsenal contract: Star to join Bukayo Saka as Gunners' highest-paid player at over £350,000-per-week - days",
       "attempts": 1,
@@ -6423,6 +6388,41 @@
       "title": "霍伊伦德反戈一击后嘲讽曼城：曼彻斯特只有一支球队",
       "updated_at": "2026-11-25T01:38:35.650978+00:00"
     },
+    "ea6ba030d625": {
+      "article_title": "Premier League's full 958-page dossier on Man City guilty verdict released: Director 'lied consistently and repeatedly' and 'sham' contract",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "0b765e7b79c84ba5",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 343
+        }
+      ],
+      "created_at": "2026-12-06T15:00:48.655236+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "ff6d39a0220cae37",
+      "event_id": "ea6ba030d625",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-06T15:00:48.655236+00:00",
+          "origin": "created",
+          "title": "Premier League's full 958-page dossier on Man City guilty verdict released: Director 'lied consistently and repeatedly' and 'sham' contract",
+          "url": "https://www.dailymail.com/sport/football/article-16342585/Premier-League-publish-findings-Manchester-City.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16342585/Premier-League-publish-findings-Manchester-City.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 343,
+      "title": "英超官方公布曼城958页裁决书：董事被认定“反复撒谎”",
+      "updated_at": "2026-12-06T15:00:49.498483+00:00"
+    },
     "eabb82bb15dc": {
       "article_title": "Bayern Munich release Jamal Musiala statement following speculation on medical condition and contract talks",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-06",
-  "last_scan_at": "2026-12-06T14:00:56.056176+00:00",
+  "last_scan_at": "2026-12-06T15:00:44.060888+00:00",
   "last_summary_sent_at": "2026-12-05T22:01:13.234746+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,96 @@
     "updated_at": "2026-12-05T22:01:13.216989+00:00"
   },
   "news_pool": [
+    {
+      "desc": "A MANCHESTER City director \"lied consistently\" as he helped mastermind an alleged £900million funding scheme, an indepen",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-06T15:00:44.062668+00:00",
+      "link": "https://www.thesun.co.uk/sport/41286581/man-city-director-lied-disguised-funding/",
+      "published": "2026-12-06T15:00:09+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man City director ‘repeatedly lied’ to independent panel & was the ‘guiding hand behind the club’s disguised funding’"
+    },
+    {
+      "desc": "ROBERTO MANCINI stayed in Garry Cook's spare room to hide Manchester City's secret talks with the manager. The Premier L",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-06T15:00:44.062699+00:00",
+      "link": "https://www.thesun.co.uk/sport/41286226/roberto-mancini-man-city-talks-garry-cook-spare-room/",
+      "published": "2026-12-06T14:47:24+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Roberto Mancini stayed in Man City CEO’s spare room to hide secret talks while Mark Hughes was still manager"
+    },
+    {
+      "desc": "Soccer Wiretap RealGM",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T15:00:44.062728+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBqVmw5VHpXdTBzN0h1NXNXRU03clM3T2R1UzhMTnZ0aEgyNEJZQ2VoQ21PcVl0cnRTZFkwQWlOeF92bHZPVkE?oc=5",
+      "published": "2026-12-06T14:32:22+00:00",
+      "publisher": "https://soccer.realgm.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Soccer Wiretap - RealGM"
+    },
+    {
+      "desc": "Watch: Ornstein: Premier League release full 958-page decision on Man City, appeal to be heard this week Yardbarker",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T15:00:44.062744+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZkE3MXZvUkRmQWhJUUNsdkhGRmlyemxQYnlGQzI0eXJOeTJCN3lwSHliVkpkVmQ3R2Qwdm9UcVhoX0F6Q1BWWWF3Q2t6NTlibEpFQ3Rna0dOSVFqRU9nTDR1Zm4tZGZJLTYyR1VtOG54R3ROem8xUndSYjhONVp3c2s4bFprbEJIMmdIblpjQldFdDRzTTR5eGlxZjBtdkNOclFJdXV6VEVVUFl2bUlybGJISzRTX0F6U3pZNlBXUElSSWctT2Y4ZGk0RkRRSUR6ZXl3WWZJNW9hM1NnOGtnMU1MdGRqTEN2REZNeTBVSXlrdThx?oc=5",
+      "published": "2026-12-06T14:31:54+00:00",
+      "publisher": "https://www.yardbarker.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Watch: Ornstein: Premier League release full 958-page decision on Man City, appeal to be heard this week - Yardbarker"
+    },
+    {
+      "desc": "MANCHESTER CITY went on a £450million shopping spree AFTER finding out the Premier League had found them guilty. The Pre",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-06T15:00:44.062759+00:00",
+      "link": "https://www.thesun.co.uk/sport/41286175/man-city-guilty-verdict-summer-transfer-window-spree/",
+      "published": "2026-12-06T14:20:47+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man City KNEW they had been found guilty of over 100 Premier League rule breaches before £450million transfer splurge"
+    },
+    {
+      "desc": "How to watch Tottenham Hotspur v Arsenal live on TV Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T15:00:44.062772+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzFfOFVFQkFudVZLT3RQNzVTOUFTSWNCRFZkejUxSGg3cEdtRjFUT05NbDdRTnYyTkJEREVzRUYyTDhfV3ZXN0lEaHE2TXRITVV6MG1FdW41eTJtbW5GOWtYbm9zSHlNZVJ1TGJNbDU1RWlPd2FBa3ZlV3ZpYVdVWWxENU9vRWVGMzEtei10MUtHQnV5VEF0OA?oc=5",
+      "published": "2026-12-06T14:19:21+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "How to watch Tottenham Hotspur v Arsenal live on TV - Arsenal.com"
+    },
+    {
+      "desc": "Our Ask Me Anything team take a look at everything you need to know for the 2027 Women's World Cup.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-06T15:00:44.062795+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/clyk6wpppxeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T14:08:57+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "All you need to know about 2027 Women's World Cup"
+    },
+    {
+      "desc": "Premier League releases full written reasons of Man City charges guilty verdict judgement Sky Sports",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T15:00:44.062819+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDJvVWN3VG05RlVDUTVsT3dCdm1tbS1UWEktNDdDS0ZHOF83TllkcTN6Uy0xTkNOOUJjQlgzVkpqMXVBUG5rUE5ENF9GZEV3emZpRUU0V2ZyZ2V1TUtzMFRwTklFamZJRXZsaGdFT2dsV3hOU0xYT09qX25hVkVOWDhuZGNoVDl3a1NibmJHVVhRRnlidzVKMEh6RHJ5TlpCSm5Sa0p4c0pGTUk1U2I5X0d4SUVrOGtBZ0JWNXp3WlRHMmFCRkdYbk9LeDNNQ2lRUU1pcA?oc=5",
+      "published": "2026-12-06T13:59:22+00:00",
+      "publisher": "https://www.skysports.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Premier League releases full written reasons of Man City charges guilty verdict judgement - Sky Sports"
+    },
+    {
+      "desc": "🚨 Premier League publish full independent commission findings on Man City Yahoo",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T15:00:44.062833+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX1RXSl9CZWRSTW9sY0VrUmtrM25hZzFJQmRBVFNWQTRTeEVGQXdoMURYc3ExdVFWSDJmN1ZtRnRDajlnRi1XX0otZ3FlUW9fMGtUUUpUMmFsRXk1Y0VYQWJnczR2dk1YeWk0cnVGRGt5YjZYalFKOGZQMDFVMm9qY3JFajRfWHhodklEZG1qN1U?oc=5",
+      "published": "2026-12-06T13:59:00+00:00",
+      "publisher": "https://ca.sports.yahoo.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "🚨 Premier League publish full independent commission findings on Man City - Yahoo"
+    },
     {
       "desc": "MANCHESTER CITY have released a statement in response to the Premier League's 958-word document. The club were accused o",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7092,6 +7182,26 @@
       "title": "Premier League release 958-PAGE Man City ruling including deleted evidence, sacking incident and Mancini arrangement"
     },
     {
+      "desc": "The Premier League has released the full written reasons behind an independent commission finding Manchester City guilty",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-06T15:00:44.062866+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement",
+      "published": "2026-12-06T13:50:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Premier League releases full judgement behind Man City guilty verdict"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-06T15:00:44.062877+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published": "2026-12-06T13:50:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Man City latest: Club release statement in response to full written reasons"
+    },
+    {
       "desc": "TEDDY SHERINGHAM has lashed out at Avram Glazer's reaction to the Carrington fan protest. Sheringham, 60, has accused th",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-06T14:00:56.058624+00:00",
@@ -7110,6 +7220,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "What Mauricio Pochettino said to Man Utd protestors during stand-off that sparked 90-minute delay to Coventry clash"
+    },
+    {
+      "desc": "Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T15:00:44.062909+00:00",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHI1LWF6cWVTckxiSHA3b0NCMnoycmU4QUdaWndjSDVVdGZ5TEpEbkxCMkM5YkJkNkJKSmk3M2t3RG9aZ0tZSDZ0UmFBMzFaaGp5c1M4a3RxeDlrUHFEZnN1ZGVqRHVqNTktUk1CNTBwREphREF1M2VRVVlNc0dwenZDc0FOaDZLcmdBNFpIRmVWS19JQzZxTk5NLU5OTVlRbVU2Z1N6bnZhbGRSMnZ6Y0tPYl9YZzVzLTlZcEZkVmw3cV9Mb0pqX0tRWnMzNlE?oc=5",
+      "published": "2026-12-06T13:41:09+00:00",
+      "publisher": "https://tickets.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "- Manchester United"
     },
     {
       "desc": "Club Statement Manchester City FC",
@@ -7202,6 +7322,16 @@
       "title": "Swanky Italian restaurant where Leicester City celebrated Premier League title win closes after 26 years"
     },
     {
+      "desc": "Samuel Martinez's Colombia knocked out of U17 World Cup Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T15:00:44.062994+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdFRXdzRrcW5wb3BON3ZTZTJrU1BISVYxQkRHbWpJUHIyZ1E0dFdZd1pzbko5Sm42MVFTNmhDY2tkdjk0R0dCZjhuczJmQ1QwMHBoQVNqU3pSWUNTSGV2cXE3c3VUei1aUldSSVN5TEFKODlBMUc4ZExCNkNFZFNZVmx5N3FpOXpCeUE5QmF1UQ?oc=5",
+      "published": "2026-12-06T12:49:34+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Samuel Martinez's Colombia knocked out of U17 World Cup - Liverpool FC"
+    },
+    {
       "desc": "CHRIS WHEELER AT OLD TRAFFORD: At the end of another crazy, chaotic day at Manchester United, Mauricio Pochettino still ",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-06T14:00:56.058807+00:00",
@@ -7250,6 +7380,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Driving in style! Kai Rooney, 17, spotted behind wheel of £46,000 Audi at Man United training - after dad Wayne found out he passed his test"
+    },
+    {
+      "desc": "My Account | Tickets - Man City Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T15:00:44.063049+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
+      "published": "2026-12-06T12:11:00+00:00",
+      "publisher": "https://tickets.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "My Account | Tickets - Man City - Manchester City FC"
     },
     {
       "desc": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventr",
@@ -7340,6 +7480,16 @@
       "publisher": "https://www.arsenal.com",
       "source": "https://www.arsenal.com/rss/news",
       "title": "Lionesses reach World Cup as Smith's Canada win silverware - Arsenal.com"
+    },
+    {
+      "desc": "Maguire, Shaw, Yoro: Pochettino provides update Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T15:00:44.063169+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnN0Z1F2dmwzWktNMmpwVU5NRTVDQVZuVkp1VmpkbTJhZWNSaEtPMnIwakxIck9HZFJtTkJNUEZVdUhMc21yZzQzWUdDQ3UtZ0ZpSkh6VEVwNHNYMHMzV1dqa0VlYU5Mbmp6VWo3eDZHN0F4ZXMxd0doRC1aNE5ic1VTUGxKZWkzNkNFR29tQW9xQ2F1N1E?oc=5",
+      "published": "2026-12-06T10:14:23+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Maguire, Shaw, Yoro: Pochettino provides update - Manchester United"
     },
     {
       "desc": "FA Youth Cup reaction: 'The lads absolutely worked their socks off - we're delighted' Liverpool FC",
@@ -8390,160 +8540,9 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival"
-    },
-    {
-      "desc": "Manchester United's Premier League clash with Coventry City is set to go ahead after a day of chaos at the club's traini",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-06T02:00:46.818758+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16347211/Man-United-CHAOS-Protestors-hold-team-bus-outside-training-ground-bid-STOP-Coventry-game-Old-Trafford-Mauricio-Pochettino-confronts-fans-amid-anger-Sir-Jim-Ratcliffe-Glazer-family.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-05T20:30:46+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Man United stars show the strain after tumultuous Old Trafford journey with furious protesters BLOCKING bus at Carrington and two police off"
-    },
-    {
-      "desc": "Manchester United fans have been protesting against their owners for 21 years but the chaotic scenes at Carrington on Sa",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-05T22:00:46.809386+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13620538/man-utd-protests-why-chaotic-scenes-represent-significant-development-for-clubs-ownership",
-      "published": "2026-12-05T20:30:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Man Utd protests explained: Background, impact and what's next"
-    },
-    {
-      "desc": "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score i",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-05T21:00:49.751572+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T20:17:11+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?"
-    },
-    {
-      "desc": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of t",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-05T21:00:49.751586+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T20:10:12+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Leicester put five past non-league Dover to reach third round"
-    },
-    {
-      "desc": "England have secured their place at World Cup 2027. With just over 200 days until the tournament starts in Brazil, what ",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-05T21:00:49.751599+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13619847/england-verdict-200-days-until-the-start-of-world-cup-2027-in-brazil-how-are-the-lionesses-shaping-up",
-      "published": "2026-12-05T20:10:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "200 days until Women's World Cup 2027: What shape are England in?"
-    },
-    {
-      "desc": "Mauricio Pochettino has said it's his job to build bridges between the club's hierarchy and fans in response to the prot",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-05T22:00:46.809432+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13620580/mauricio-pochettino-expresses-desire-to-build-bridges-between-man-utd-and-fans-after-training-ground-protest",
-      "published": "2026-12-05T20:07:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Poch vows to build bridges with fans after latest chapter in Man Utd chaos"
-    },
-    {
-      "desc": "The Republic of Ireland are through to their second consecutive Women's World Cup as a record crowd in Dublin enjoyed a ",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-05T21:00:49.751610+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13620577/womens-world-cup-anna-patten-and-emily-murphy-send-ireland-through",
-      "published": "2026-12-05T20:04:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Ireland seal 2027 Women's World Cup spot"
-    },
-    {
-      "desc": "ONE fan has been arrested after two police officers were left injured in “altercations” outside Manchester United’s trai",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-05T21:00:49.751622+00:00",
-      "link": "https://www.thesun.co.uk/sport/41281978/manchester-united-training-ground-protest-fan-arrested/",
-      "published": "2026-12-05T20:03:42+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "One fan arrested and two officers injured after protests blocked Manchester Utd bus leaving training ground"
-    },
-    {
-      "desc": "Hearts continued their superb scoring form to stay in the Scottish Premiership title hunt with a 5-0 thrashing of St Mir",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-05T21:00:49.751634+00:00",
-      "link": "https://www.skysports.com/football/st-mirren-vs-hearts/report/558434",
-      "published": "2026-12-05T20:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Hearts stretch winning run with rampant win at St Mirren"
-    },
-    {
-      "desc": "9 Erling Haaland Man City Shop",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T21:00:49.751647+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU0c3OVNfVmt5dk9pbHJqN0loaFd3dTNQQ1MzVXN4QU1sU0RBZ2dkQTk3dF83RGk1eExjc0V1M29RVEVkNmh2cmFUVmhEV21adUFMaGpXRXQ2ajBTUWdnVG5RS3BpbFI5RVNLV0NrMGlIa3hLS2hDQ3RXMkRKY1JPSVZkRVB2SGFiY1B3SVBnM1lvMDRtTmVINzRfWURXODlwdW9RQXFzUURsOThrTUxZUjFmaHl1LWIwSXR0alFidGU?oc=5",
-      "published": "2026-12-05T19:55:25+00:00",
-      "publisher": "https://shop.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "9 Erling Haaland - Man City Shop"
-    },
-    {
-      "desc": "Scout Selection: Best Fantasy team for Gameweek 14 Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T23:00:53.531283+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaS02dklDODYtRU5WUHV5eUJuNXRpdHlLcGhuX0FpWXhRTGtuaVVxQmt0QlZiRU95bUtPaFZzOWNTb1FFZ2hSWXBxNGxOS094cVkyUWFNQ3JwV211cDI2bi1yQWVCN3FkN0pZY0RnMnZGNjZKelh2dU9tUEpsejU4MGw0NU1tV2Z2SmVIUnVyc19lUml6R0VGU2ZkOA?oc=5",
-      "published": "2026-12-05T19:54:49+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Scout Selection: Best Fantasy team for Gameweek 14 - Premier League"
-    },
-    {
-      "desc": "Nobody is talking about a Brighton title challenge very much these days. That is now four league matches without a goal ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-05T21:00:49.751674+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16342531/Nottingham-Forest-hold-goal-shy-Brighton-frustrating-stalemate.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-05T19:52:37+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Goal-shy Brighton struggle again in attack as Nottingham Forest hold Fabian Hurzeler's side to frustrating goalless stalemate - but Luka Vus"
-    },
-    {
-      "desc": "Nico Paz: Man Utd to accelerate superstar signing and humble Real Madrid TEAMtalk",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T20:01:03.206009+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTnMxdmZRYTEyS1BFYmNFMmEyd2twTUNzWi1hZW83LXNzU09FYjVsOVRLeXlHekN0LTliVnpWWTBmWWlkSTF3VW1yTURQdjFSaXFXdnczblVhT0tKSW10MVVxUFhyVkhDeFYwbUI0NUxPdm5KaDZ2enhlc1Bwc0xhcHRlNy1xLU5tVnhhZW5EZ2JtN0pULUpVSERyalR6cmprSXJVVWVIMG4tUzA?oc=5",
-      "published": "2026-12-05T19:48:53+00:00",
-      "publisher": "https://www.teamtalk.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Nico Paz: Man Utd to accelerate superstar signing and humble Real Madrid - TEAMtalk"
-    },
-    {
-      "desc": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-05T20:01:03.206047+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T19:40:41+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Pochettino credits players after 'tough' day"
-    },
-    {
-      "desc": "THOUSANDS of Schalke ultras packed into an open training session to roar their team on ahead of Sunday's huge clash with",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-05T20:01:03.206078+00:00",
-      "link": "https://www.thesun.co.uk/sport/41281639/german-ultras-attend-schalke-training-dortmund-derby/",
-      "published": "2026-12-05T19:34:15+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Thousands of German ultras attend Schalke training session before ‘mother of all derbies’ with Dortmund"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40961724/unai-emery-storms-tunnel-aston-villa-united",
     "https://www.thesun.co.uk/sport/40960305/man-utd-ratings-aston-villa-dalot-carrick",
     "https://www.thesun.co.uk/sport/40961879/joshua-zirkzee-gesture-diogo-dalot-manchester-united-aston-villa",
     "https://www.thesun.co.uk/sport/40962244/chelsea-sunderland-morgan-rogers-referee",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16342549/england-lionesses-world-cup-squad-chloe-kelly-lucy-bronze.html",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRjI3VS05ZGt0cjlaS1hkNjdVSF9VVUJmai1FRmVnT0l4UVN3NW5MLU11NnNaOE42Y0lwTlhhZWhGbHRvZGd4TUpIWXBWWmdQTGhIN0ZaQ1M0SHNrTUs0Wkl2U2hFcGlRTWlXWDRkdlNiNUFHa1ZudzZpX2NBUjdtTzdQTGQzYlh0Zkd2U0MtWQ",
     "https://www.thesun.co.uk/sport/41284529/man-utd-owner-avram-glazer-breaks-silence-on-protests",
-    "https://www.thesun.co.uk/sport/41284692/dominic-calvert-lewin-leeds-form-written-off-football"
+    "https://www.thesun.co.uk/sport/41284692/dominic-calvert-lewin-leeds-form-written-off-football",
+    "https://www.dailymail.com/sport/football/article-16342585/Premier-League-publish-findings-Manchester-City.html"
   ],
   "s_overflow": {},
   "schema_version": 4
