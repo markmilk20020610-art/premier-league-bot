@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2026-12-07",
     "errors": 0,
-    "input_tokens": 18773,
-    "output_tokens": 2211,
-    "requests": 3
+    "input_tokens": 24338,
+    "output_tokens": 2805,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -6843,40 +6843,40 @@
       "title": "英格兰球迷反天主教口号致英足总遭欧足联罚款并缓期关闭球场",
       "updated_at": "2026-11-20T09:01:10.478122+00:00"
     },
-    "fb01c8970fbe": {
-      "article_title": "Fans furious at missed Morgan Rogers incident in Chelsea defeat to Sunderland and ask ‘why did VAR not review this’",
+    "f90480edd919": {
+      "article_title": "The detail behind the deception in Man City 'sham' deals - over 958 pages",
       "attempts": 1,
       "chunks": [
         {
           "attempts": 1,
-          "chunk_hash": "a8be9c621f97551e",
+          "chunk_hash": "f280a8e71b6e960f",
           "chunk_index": 1,
           "chunk_total": 1,
           "delivery_status": "DELIVERED",
           "last_error": "",
-          "telegram_message_id": 96
+          "telegram_message_id": 349
         }
       ],
-      "created_at": "2026-11-08T20:05:41.326153+00:00",
+      "created_at": "2026-12-06T18:54:47.757524+00:00",
       "delivery_status": "COMMITTED",
-      "event_fingerprint": "9c9806efe0e4a393",
-      "event_id": "fb01c8970fbe",
+      "event_fingerprint": "5ab0ffc1bff2442f",
+      "event_id": "f90480edd919",
       "evidence_refs": [
         {
-          "added_at": "2026-11-08T20:05:41.326153+00:00",
+          "added_at": "2026-12-06T18:54:47.757524+00:00",
           "origin": "created",
-          "title": "Fans furious at missed Morgan Rogers incident in Chelsea defeat to Sunderland and ask ‘why did VAR not review this’",
-          "url": "https://www.thesun.co.uk/sport/40962244/chelsea-sunderland-morgan-rogers-referee"
+          "title": "The detail behind the deception in Man City 'sham' deals - over 958 pages",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o"
         }
       ],
       "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40962244/chelsea-sunderland-morgan-rogers-referee",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o",
       "last_error": "",
       "next_retry_at": "",
       "pending_text": "",
-      "telegram_message_id": 96,
-      "title": "切尔西球迷怒斥摩根·罗杰斯逃红：VAR为何不介入？",
-      "updated_at": "2026-11-08T20:05:42.127072+00:00"
+      "telegram_message_id": 349,
+      "title": "曼城958页财务违规判决细节曝光",
+      "updated_at": "2026-12-06T18:54:48.351150+00:00"
     },
     "fb33ef2a93de": {
       "article_title": "Man Utd blow with transfer target Calvin Bassey in talks over new Fulham contract as Pochettino plots defensive help",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-06",
-  "last_scan_at": "2026-12-06T18:00:44.370726+00:00",
+  "last_scan_at": "2026-12-06T18:54:43.763403+00:00",
   "last_summary_sent_at": "2026-12-05T22:01:13.234746+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,116 @@
     "updated_at": "2026-12-05T22:01:13.216989+00:00"
   },
   "news_pool": [
+    {
+      "desc": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial bre",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-06T18:54:43.765971+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T18:46:09+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "The detail behind the deception in Man City 'sham' deals - over 958 pages"
+    },
+    {
+      "desc": "SIMON PEARCE has spent nearly two decades helping transform Manchester City into a footballing superpower – but has now ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-06T18:54:43.765997+00:00",
+      "link": "https://www.thesun.co.uk/sport/41286980/simon-pearce-man-city-sham-lies/",
+      "published": "2026-12-06T18:37:11+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Who is Simon Pearce? ‘Architect and principal guiding hand’ behind £830m Man City sham who ‘lied consistently’"
+    },
+    {
+      "desc": "FREE TO WATCH: Highlights from Spurs’ match against Arsenal in the Premier League.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-06T18:54:43.766016+00:00",
+      "link": "https://www.skysports.com/watch/video/13620940/spurs-1-1-arsenal-premier-league-highlights",
+      "published": "2026-12-06T18:37:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Gabriel second-half header cancels out Kudus wonder strike in dramatic derby draw"
+    },
+    {
+      "desc": "Arsenal denied Spurs a first north London derby win since 2022 as Gabriel cancelled out a superb overhead kick from Moha",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-06T18:54:43.766033+00:00",
+      "link": "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/report/559583",
+      "published": "2026-12-06T18:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Gabriel header denies Spurs north London derby win"
+    },
+    {
+      "desc": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-06T18:54:43.766055+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T18:29:57+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings"
+    },
+    {
+      "desc": "ARSENAL recused a point in a tense North London derby as their winless streak extended to five games. The Gunners have n",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-06T18:54:43.766083+00:00",
+      "link": "https://www.thesun.co.uk/sport/41286824/arsenal-ratings-tottenham-jurrien-timber-gabriel/",
+      "published": "2026-12-06T18:26:37+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Arsenal ratings: Mr Reliable Jurrien Timber suffers rare off-day as Gabriel saves the day once again"
+    },
+    {
+      "desc": "Report: Tottenham Hotspur 1-1 Arsenal Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T18:54:43.766099+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZm1lck9CUzU3WF9sOGN5UkFWZDc5ckhNa2k4NFBCa2E5ZlJUQTk0YjBfRXJnNDRQX2tNd3F3SlQzVHhEVlp4N1dwVUwzZTV4dWs1ZWRBcXJWLUhwbkZlbGRCbGdyZmhXSmlYeHBSWEFCMUlOVDFzd1Y4bzVfajl6aG9NV2Q?oc=5",
+      "published": "2026-12-06T18:26:13+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Report: Tottenham Hotspur 1-1 Arsenal - Arsenal.com"
+    },
+    {
+      "desc": "Jack Wilshere's Luton Town reach the FA Cup third round with a 4-2 victory over National League side Fylde.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-06T18:54:43.766118+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T18:26:09+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Luton score four in FA Cup win over Fylde"
+    },
+    {
+      "desc": "AFTER four years of laughs, Arsenal finally must take Tottenham seriously again. Spurs might not have been able to get t",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-06T18:54:43.766143+00:00",
+      "link": "https://www.thesun.co.uk/sport/41288016/tottenham-1-arsenal-1-premier-league-match-report/",
+      "published": "2026-12-06T18:21:08+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Tottenham 1 Arsenal 1: Gabriel equaliser saves North London Derby but Gunners now winless in five after Kudus opener"
+    },
+    {
+      "desc": "Spurs vs Arsenal: Gabriel heads home Rice free-kick to equalise!",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-06T18:54:43.766157+00:00",
+      "link": "https://www.skysports.com/watch/video/13620920/goal-gabriel-74-tottenham-hotspur-1-1-arsenal",
+      "published": "2026-12-06T18:06:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Gabriel heads home Rice free-kick to equalise!"
+    },
+    {
+      "desc": "England, Scotland, Wales, Northern Ireland and the Republic of Ireland have been drawn in their Euro 2028 qualifying gro",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-06T18:54:43.766172+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13620212/euro-2028-qualifying-draw-england-scotland-wales-northern-ireland-and-republic-of-ireland-discover-opponents",
+      "published": "2026-12-06T18:05:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Home nations and ROI discover Euro 2028 qualifying opponents"
+    },
     {
       "desc": "Man Utd told to make bold captaincy decision amid Bruno Fernandes ‘silly money’ claim Football365",
       "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7130,6 +7240,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Man City director named in ‘Circle of Trust’ RESIGNED days after Premier League asked to interview him"
+    },
+    {
+      "desc": "MW14 VAR decisions explained: Why Sunderland were awarded a penalty Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T18:54:43.766320+00:00",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xLTdtU1NmUEpSRHZDZ1BCZTI4NDlSVS16THZSYUZiZ1ktUGpWcjlTeDdQTGgtclhJcGdZTVQ0bmdrbzVzSkxLY3dfYUktZGsyYkFiUjNHbUsxT1JrYjV6bGhub0FNYnZkUHhrMk5zSmFwYnlzUzVHVU84Tk5ZWjg?oc=5",
+      "published": "2026-12-06T16:58:37+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "MW14 VAR decisions explained: Why Sunderland were awarded a penalty - Premier League"
     },
     {
       "desc": "A FOOTBALLER was left stunned after being shown a straight red card for appearing to boot a stray rat off the pitch and ",
@@ -8420,130 +8540,9 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Rhian Cleverly appointed Brentford Women captain - Premier League"
-    },
-    {
-      "desc": "MCFC FW TONAL EMB CREST 940CAP Man City Shop",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T02:00:46.818139+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSk9hNWl5YkF5U3ZJaGJkRnBKYWhGdmlJRW5KVzYyRi1wdUs1aXZRcTVZMGlvZG9uUDhJSjh1Y3FYdEZ0NndOWVRiMmdYMF9FaVVnb2N2bUdzTUZYbGQ3Q2IwNDZSbXJVekF6QUw4V0JpNDJQdXFRZzNmek5yc1NCTmYyZXZEQVZkZVNSY2hPNDVWbUdv?oc=5",
-      "published": "2026-12-06T01:42:38+00:00",
-      "publisher": "https://shop.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "MCFC FW TONAL EMB CREST 940CAP - Man City Shop"
-    },
-    {
-      "desc": "HOW TO FOLLOW FOREST V STADE BRESTOIS 29 Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T02:25:51.041172+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ2Z0cFZkMlBmWC1FNWdWcllhcU0xbzFnUU5qalVtaFJJdzNwc1NpSk1mLUJrbmdVNVRyUEUtS3B2UUpzWHdKUVJiRlJIdUg1SnpyaGZPVEttWVJqeWdDRnktT3VEVzdacVROSHd6VHd1RF9BdVRjcWRqVG5ZQTFzUnZLSUQ2ZUhfUUltS2JVUQ?oc=5",
-      "published": "2026-12-06T01:42:01+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "HOW TO FOLLOW FOREST V STADE BRESTOIS 29 - Premier League"
-    },
-    {
-      "desc": "Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T08:00:58.979752+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
-      "published": "2026-12-06T01:22:52+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "- Arsenal Direct"
-    },
-    {
-      "desc": "Carrick: There's some character in that dressing room Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T06:00:44.106436+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQTZqWl9IOGR5UFRiMDQ4QzN0cUxmVXBnbXNDQ0tfX1hlZkFzMlREVVB4NG9BYmxnZ3hNcjUydzdhd1lXMmc1TGtoaXUtVFRuWXhtMVJhTDljSjd5TllScktZeXBqTy1XdWFGVVkxZE9aMVowX0tHZ0JXQTNRQzh3eHJmNlMwcTNuLUVMUzE4cE93MFVLSFJXcWRnZw?oc=5",
-      "published": "2026-12-06T00:50:20+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Carrick: There's some character in that dressing room - Manchester United"
-    },
-    {
-      "desc": "Cunha: 'A different but positive feeling' Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T08:00:58.979769+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORmZDbmR6WUxtaUJvTGNxZnBZd0pyS1VnWUU4NDl2ZEhfQnhnWUo5RXdYNVhUMk5hU0xVamdWdTZ5ejlES2l6LTJDYjF2Slc0ZjMxcVZPbFFpQ05PaHJxVTREaFBNR21IQ2tjVElrcXl6QjR6UHNfOW1hMjE2M2hRRHgwZ0dRdEN6Zy02a2hyYkx4M2dHZGR5c29xZHJSdHJHZmVFRjNXV0tDSFJVSVdfdFYybG9YYUpt?oc=5",
-      "published": "2026-12-06T00:45:38+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Cunha: 'A different but positive feeling' - Manchester United"
-    },
-    {
-      "desc": "Internationals: Bronze hits England milestone amid World Cup joy and heartbreak | News | Official Site Chelsea Football ",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T01:00:43.984405+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVhDc0t4bnp5am5pcFpxaUJGblFDSmVLMmFiOHBFdDdaN1phSHRIdl9Mdk03LUlXQmwyWmJya1RtRjJaZUN2MkFvQ2w5NnRwaHVzUWU2dXdGWHBOS2VINUtTZ2FyZGVmLUROLTc1bHFBQVpJbXF4S2p5bjdnX3FQbFBoSVNTN1BTTC1Mc2sxLXVFRDg1dm0xR3JIMjBFbUQtN3BUNmlFR0dyVWxEekE?oc=5",
-      "published": "2026-12-06T00:06:15+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Internationals: Bronze hits England milestone amid World Cup joy and heartbreak | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Brentford 1-1 City: 2-minute highlights Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T06:00:44.106465+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbUo5T0dEb2Jack81QVFfYjl4OFJyQTFrTjBmbVhfNmVKckNpNDBIbzNranpJR0p3OHg3Y1dvZjhId19nUmZkUDMtU3BLVE14V0JfOU0zVXU3MGpQN3NWTmJpMHFLQnUyNEhpOWphLUpnbUgtYVd2UEZKSHlwdUVxaTNKdDlKSmxSY1hXMjl5Q2I2YjR4MGtYV1dn?oc=5",
-      "published": "2026-12-06T00:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Brentford 1-1 City: 2-minute highlights - Manchester City FC"
-    },
-    {
-      "desc": "When is FA Cup draw? Date, start time, ball numbers, TV channel and live stream for third round London Evening Standard",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T06:00:44.106478+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUkpOaWZlOW9oV3hvQklRaGhkYVpuVWF4enhwSTR0Y203aDczaXB1Vm1IMmpRNmdCSWhLRlRBdWlGWGhpcEwxNDA1ckl3OWJVZDRIR1ZpTVlxUkp0bFRzcENaRmE5dHRJTTQ5MWtTcklyb2k5eXBQYmlyRzEwbktZckg1TndYRFlCdHFhMVZac2VFMGNjOElWRU9iaUw2WjI3dmFZYWp0bEdhOGFiQW9BZlNneGhRbDF6OVVTWnh6Qm15TU5IOERyWkFBUQ?oc=5",
-      "published": "2026-12-05T23:56:48+00:00",
-      "publisher": "https://www.standard.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "When is FA Cup draw? Date, start time, ball numbers, TV channel and live stream for third round - London Evening Standard"
-    },
-    {
-      "desc": "MATT BARLOW AT GTECH COMMUNITY STADIUM: Erling Haaland revived his vintage Zen celebration but Manchester City's peace w",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-06T00:01:01.882310+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16342533/Brentford-Man-City-Igor-Thiago-Erling-Haaland.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-05T23:55:40+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Bees deliver sting in the tail as Igor Thiago gleefully snatches late point for Brentford after comical sequence of Man City defending, writ"
-    },
-    {
-      "desc": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-06T00:01:01.882339+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T23:50:16+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "The lowest-quality title race in years? Man City and Co stumble again"
-    },
-    {
-      "desc": "CHRIS WHEELER: United were blockaded in their Carrington training base for several hours as demonstrators gathered outsi",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-06T00:01:01.882367+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16347999/Mauricio-Pochettino-blames-Premier-League-Leny-Yoro-injury-Man-United-boss-claims-rush-start-match-protest-chaos-safety-risk-extraordinary-bus-blockade.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-05T23:47:46+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Mauricio Pochettino blames Premier League for Leny Yoro injury: Man United boss claims rush to start match after protest chaos and bus block"
-    },
-    {
-      "desc": "67 league Cup Fantasy Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T06:00:44.106529+00:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44VUxNRF9hNXVERWhnZGFaRGQxUkp6OGRvYkFjWDhydVk1SGhXaFVDR2hDZTMtdUVoMFpQSzBNcVQ1X1V2dlVhMDNkaGFPTGVJTmpvcVVvNmxQUEJhcENZV19ycElRcklDTXhKUDYteVRta3F2ZHc?oc=5",
-      "published": "2026-12-05T23:31:34+00:00",
-      "publisher": "https://fantasy.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "67 league Cup - Fantasy Premier League"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40962244/chelsea-sunderland-morgan-rogers-referee",
     "https://www.thesun.co.uk/sport/40962137/man-utd-jaydan-kamason-wipes-out-linesman-under-21",
     "https://www.bbc.co.uk/sport/football/videos/cqj6jldpl2gyo",
     "https://www.thesun.co.uk/sport/40962840/crystal-palace-ready-to-sack-pierre-sage",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41284692/dominic-calvert-lewin-leeds-form-written-off-football",
     "https://www.dailymail.com/sport/football/article-16342585/Premier-League-publish-findings-Manchester-City.html",
     "https://www.thesun.co.uk/sport/41286175/man-city-guilty-verdict-summer-transfer-window-spree",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDJvVWN3VG05RlVDUTVsT3dCdm1tbS1UWEktNDdDS0ZHOF83TllkcTN6Uy0xTkNOOUJjQlgzVkpqMXVBUG5rUE5ENF9GZEV3emZpRUU0V2ZyZ2V1TUtzMFRwTklFamZJRXZsaGdFT2dsV3hOU0xYT09qX25hVkVOWDhuZGNoVDl3a1NibmJHVVhRRnlidzVKMEh6RHJ5TlpCSm5Sa0p4c0pGTUk1U2I5X0d4SUVrOGtBZ0JWNXp3WlRHMmFCRkdYbk9LeDNNQ2lRUU1pcA"
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDJvVWN3VG05RlVDUTVsT3dCdm1tbS1UWEktNDdDS0ZHOF83TllkcTN6Uy0xTkNOOUJjQlgzVkpqMXVBUG5rUE5ENF9GZEV3emZpRUU0V2ZyZ2V1TUtzMFRwTklFamZJRXZsaGdFT2dsV3hOU0xYT09qX25hVkVOWDhuZGNoVDl3a1NibmJHVVhRRnlidzVKMEh6RHJ5TlpCSm5Sa0p4c0pGTUk1U2I5X0d4SUVrOGtBZ0JWNXp3WlRHMmFCRkdYbk9LeDNNQ2lRUU1pcA",
+    "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o"
   ],
   "s_overflow": {},
   "schema_version": 4
