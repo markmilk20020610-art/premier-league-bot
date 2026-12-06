@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 22,
+        "calls": 23,
         "errors": 0,
-        "requests": 22
+        "requests": 23
       }
     },
-    "calls": 22,
+    "calls": 23,
     "date": "2026-12-06",
     "errors": 0,
-    "input_tokens": 135390,
-    "output_tokens": 15878,
-    "requests": 22
+    "input_tokens": 141766,
+    "output_tokens": 16497,
+    "requests": 23
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1662,6 +1662,41 @@
       "telegram_message_id": 105,
       "title": "阿隆索执教切尔西陷混乱，名记批其失败",
       "updated_at": "2026-11-09T13:01:08.017631+00:00"
+    },
+    "38b6e362c364": {
+      "article_title": "‘No one wanted to know me’ – Dominic Calvert-Lewin admits being left on football scrapheap sparked wicked Leeds form",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "25934af011eb83f4",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 340
+        }
+      ],
+      "created_at": "2026-12-06T11:00:52.560735+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "7bb4af67caaa1376",
+      "event_id": "38b6e362c364",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-06T11:00:52.560735+00:00",
+          "origin": "created",
+          "title": "‘No one wanted to know me’ – Dominic Calvert-Lewin admits being left on football scrapheap sparked wicked Leeds form",
+          "url": "https://www.thesun.co.uk/sport/41284692/dominic-calvert-lewin-leeds-form-written-off-football"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41284692/dominic-calvert-lewin-leeds-form-written-off-football",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 340,
+      "title": "卡尔弗特-勒温自曝被弃后爆发，利兹锋线状态引热议",
+      "updated_at": "2026-12-06T11:00:53.235024+00:00"
     },
     "3963e5c2fcfa": {
       "article_title": "Man United FINALLY escape Carrington: Police force furious protesters aside nearly THREE hours after team bus was blocked - with manager Mau",
@@ -3867,41 +3902,6 @@
       "telegram_message_id": 120,
       "title": "Alex Scott 转会阿森纳传闻：切尔西与利物浦也曾问价伯恩茅斯",
       "updated_at": "2026-11-12T06:00:56.277697+00:00"
-    },
-    "87e71252c4ef": {
-      "article_title": "Brobbey wins Colwill battle - player ratings for Sunderland's win over Chelsea",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "d26d040825279169",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 92
-        }
-      ],
-      "created_at": "2026-11-08T16:45:46.423862+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "1f952f33adc3d4df",
-      "event_id": "87e71252c4ef",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-08T16:45:46.423862+00:00",
-          "origin": "created",
-          "title": "Brobbey wins Colwill battle - player ratings for Sunderland's win over Chelsea",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c94g1n4pzev3o"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/c94g1n4pzev3o",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 92,
-      "title": "桑德兰争议点球绝杀切尔西，蓝军进攻哑火引质疑",
-      "updated_at": "2026-11-08T16:45:47.233446+00:00"
     },
     "8890bd655bf0": {
       "article_title": "Raheem Sterling avoids jail for £270,000 Lamborghini crash: England star handed suspended prison sentence after telling court he underwent 1",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-06",
-  "last_scan_at": "2026-12-06T10:44:16.717923+00:00",
+  "last_scan_at": "2026-12-06T11:00:48.004854+00:00",
   "last_summary_sent_at": "2026-12-05T22:01:13.234746+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,16 @@
   },
   "news_pool": [
     {
+      "desc": "DOMINIC CALVERT-LEWIN reckons being written off and placed on the football scrapheap 18 months ago is fuelling his rich ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-06T11:00:48.007333+00:00",
+      "link": "https://www.thesun.co.uk/sport/41284692/dominic-calvert-lewin-leeds-form-written-off-football/",
+      "published": "2026-12-06T10:45:56+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘No one wanted to know me’ – Dominic Calvert-Lewin admits being left on football scrapheap sparked wicked Leeds form"
+    },
+    {
       "desc": "Lionesses reach World Cup as Smith's Canada win silverware Arsenal.com",
       "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-06T10:44:16.720520+00:00",
@@ -7060,6 +7070,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "‘Disappointed’ – Man Utd owner Avram Glazer breaks silence on protests and denies claims he’s ‘choking life out of club’"
+    },
+    {
+      "desc": "When is the FA Cup third-round draw? Ball numbers, time and how to watch The Independent",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T11:00:48.007408+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNEVISkt3bzZMYWh4MlFQNGxQQjNDLV9tVzRMelJQM1JDNHd6SXBTbElwSFJjNk9pUjB6bVZXVVhMLVNlYjVqQXVaSkMxZDBSd1JQOHJxSllYUEpZdzg5ZWV2MDVoeGZ5Nm5DUFNKNHNlZWJMUkJtVE5raGJLRkJzMDhZYmd0aUtweVVYUDJRbVRubU5zQVg1cnIzcU1kbUFKZVE?oc=5",
+      "published": "2026-12-06T09:56:00+00:00",
+      "publisher": "https://www.independent.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "When is the FA Cup third-round draw? Ball numbers, time and how to watch - The Independent"
     },
     {
       "desc": "The top stories and transfer rumours from Sunday's newspapers...",
@@ -7130,6 +7150,16 @@
       "publisher": "https://www.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "Barcelona v City: Kick-off time and TV information - Manchester City FC"
+    },
+    {
+      "desc": "Spurs Mens White Contrast Sleeve Pique Polo I Spurs Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T11:00:48.007520+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObFN3Y3NNYmFjUkJNQTNISmtuNHFwNWhhUVlLUnY0OHc0VVB3eGFUb2I5aVJBb21acGNTNEpoUV9QYmYzdmQtTHJTMWhOeW14WGJIdjFLbXNkaVVXNTdfT1VxcjQ5OWc0cXFOeUJpNzRDd1NCVVE1VnlFMVBQMHU2QWtWbENDX1Z0eGR2VWVGNzR6cGlPb0h4NUlIMmh5UU0?oc=5",
+      "published": "2026-12-06T08:54:21+00:00",
+      "publisher": "https://shop.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Spurs Mens White Contrast Sleeve Pique Polo I Spurs - Tottenham Hotspur"
     },
     {
       "desc": "Could this come back to haunt him? Fan video may land Liverpool star Bradley Barcola in more trouble شبكة تواصل الإخباري",
@@ -8510,40 +8540,9 @@
       "publisher": "https://anfieldindex.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "David Lynch’s 5 Key Takeaways from Liverpool’s 0-3 Loss at Chelsea - Anfield Index"
-    },
-    {
-      "desc": "Tom Sang ensures Shrewsbury reach FA Cup third round with win over Burton Exmouth Journal",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T21:00:49.751949+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOXptY3pOTnNiTE9qTmEtY2JBU0tqUFdScU1UTWxzeWo4bUh3UzUydFZnVE9CX3lkOVpWSjNpVnBTaWs0T1RFRHdHejltYl9fZGxCSjc3TjNIempVNkxkY1BrZGRsRHR0NWZ4QzkxMXpKUVl0X0s4ejFjcjAzcW5sRlZvSGd6T1BBRjZNR1lVWHFzYWJGRXNoaVVYQ3YyNVhGWl81bEhaYWFwRDBDZ1ByRDQydHJaNjI0WHNSS3Fn?oc=5",
-      "published": "2026-12-05T17:31:55+00:00",
-      "publisher": "https://www.exmouthjournal.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Tom Sang ensures Shrewsbury reach FA Cup third round with win over Burton - Exmouth Journal"
-    },
-    {
-      "desc": "Josh Stokes scores twice against his former club, as Reading beat Stockport City 2-1 to progress to the third round of t",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-05T18:01:12.401962+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T17:30:38+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Former Stockport County player Stokes hits double to send Reading through"
-    },
-    {
-      "desc": "Crystal Palace suffered a second late collapse in four days as they conspired to blow a three-goal lead in the final 16 ",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-05T18:01:12.401975+00:00",
-      "link": "https://www.skysports.com/football/aston-villa-vs-crystal-palace/report/559574",
-      "published": "2026-12-05T17:25:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Palace crumble again to surrender three-goal lead at Villa"
     }
   ],
   "processed_urls": [
-    "https://www.bbc.co.uk/sport/football/articles/c94g1n4pzev3o",
     "https://www.thesun.co.uk/sport/40961724/unai-emery-storms-tunnel-aston-villa-united",
     "https://www.thesun.co.uk/sport/40960305/man-utd-ratings-aston-villa-dalot-carrick",
     "https://www.thesun.co.uk/sport/40961879/joshua-zirkzee-gesture-diogo-dalot-manchester-united-aston-villa",
@@ -8742,7 +8741,8 @@
     "https://www.skysports.com/football/aston-villa-vs-crystal-palace/report/559574",
     "https://www.dailymail.com/sport/football/article-16342549/england-lionesses-world-cup-squad-chloe-kelly-lucy-bronze.html",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRjI3VS05ZGt0cjlaS1hkNjdVSF9VVUJmai1FRmVnT0l4UVN3NW5MLU11NnNaOE42Y0lwTlhhZWhGbHRvZGd4TUpIWXBWWmdQTGhIN0ZaQ1M0SHNrTUs0Wkl2U2hFcGlRTWlXWDRkdlNiNUFHa1ZudzZpX2NBUjdtTzdQTGQzYlh0Zkd2U0MtWQ",
-    "https://www.thesun.co.uk/sport/41284529/man-utd-owner-avram-glazer-breaks-silence-on-protests"
+    "https://www.thesun.co.uk/sport/41284529/man-utd-owner-avram-glazer-breaks-silence-on-protests",
+    "https://www.thesun.co.uk/sport/41284692/dominic-calvert-lewin-leeds-form-written-off-football"
   ],
   "s_overflow": {},
   "schema_version": 4
