@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 27,
+        "calls": 1,
         "errors": 0,
-        "requests": 27
+        "requests": 1
       }
     },
-    "calls": 27,
-    "date": "2026-12-06",
+    "calls": 1,
+    "date": "2026-12-07",
     "errors": 0,
-    "input_tokens": 167660,
-    "output_tokens": 19597,
-    "requests": 27
+    "input_tokens": 6426,
+    "output_tokens": 612,
+    "requests": 1
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1732,6 +1732,41 @@
       "telegram_message_id": 333,
       "title": "曼联球迷围堵训练基地大巴，卡灵顿抗议致比赛延迟",
       "updated_at": "2026-12-05T16:01:06.089884+00:00"
+    },
+    "398202a5164a": {
+      "article_title": "Man City KNEW they had been found guilty of over 100 Premier League rule breaches before £450million transfer splurge",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "a836a28111c03452",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 347
+        }
+      ],
+      "created_at": "2026-12-06T16:00:59.525851+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "e4cb668080d82a1b",
+      "event_id": "398202a5164a",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-06T16:00:59.525851+00:00",
+          "origin": "created",
+          "title": "Man City KNEW they had been found guilty of over 100 Premier League rule breaches before £450million transfer splurge",
+          "url": "https://www.thesun.co.uk/sport/41286175/man-city-guilty-verdict-summer-transfer-window-spree"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41286175/man-city-guilty-verdict-summer-transfer-window-spree",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 347,
+      "title": "曼城在得知违规判决后仍豪掷4.5亿镑引援",
+      "updated_at": "2026-12-06T16:01:00.231706+00:00"
     },
     "39d08f5eaf22": {
       "article_title": "Man Utd ratings: Senne Lammens’ mistakes are simply inexcusable as Bruno Fernandes bails out flops once again",
@@ -5513,41 +5548,6 @@
       "title": "纽卡沙特老板启动出售25%股份程序，为6.5万座新球场筹资",
       "updated_at": "2026-11-25T16:01:01.996144+00:00"
     },
-    "cc210ac0d702": {
-      "article_title": "Man Utd ratings: Senne Lammens suffers worst outing since joining as Diogo Dalot booed off after horror display",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "be5d0ee3d03e896f",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 94
-        }
-      ],
-      "created_at": "2026-11-08T19:25:39.480393+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "5363be9fc914575d",
-      "event_id": "cc210ac0d702",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-08T19:25:39.480393+00:00",
-          "origin": "created",
-          "title": "Man Utd ratings: Senne Lammens suffers worst outing since joining as Diogo Dalot booed off after horror display",
-          "url": "https://www.thesun.co.uk/sport/40960305/man-utd-ratings-aston-villa-dalot-carrick"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40960305/man-utd-ratings-aston-villa-dalot-carrick",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 94,
-      "title": "曼联4-4维拉创耻辱纪录，球员评分惨淡",
-      "updated_at": "2026-11-08T19:25:40.217533+00:00"
-    },
     "cc6b3d5d1944": {
       "article_title": "Man Utd ‘plotting shock January transfer for banished Tottenham forward Richarlison’ in relegation battle",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-06",
-  "last_scan_at": "2026-12-06T15:00:44.060888+00:00",
+  "last_scan_at": "2026-12-06T16:00:54.850138+00:00",
   "last_summary_sent_at": "2026-12-05T22:01:13.234746+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,76 @@
   },
   "news_pool": [
     {
+      "desc": "AMAR DEDIC needs more than his trusted bow and arrows to protect him from a Geordie backlash after his derby day disaste",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-06T16:00:54.852001+00:00",
+      "link": "https://www.thesun.co.uk/sport/41287019/newcastle-0-sunderland-1-premier-league-match-report/",
+      "published": "2026-12-06T15:58:16+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Newcastle 0 Sunderland 1: Amar Dedic’s red card proves fatal as Trai Hume penalty settles Tyne-Wear derby"
+    },
+    {
+      "desc": "EVERTON and Fulham played out an entertaining 2-2 Premier League draw at Hill Dickinson Stadium. Thierno Barry extended ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-06T16:00:54.852034+00:00",
+      "link": "https://www.thesun.co.uk/sport/41287335/fulham-everton-thierno-barry-kiernan-dewsbury-hall-tete/",
+      "published": "2026-12-06T15:55:03+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Everton 2 Fulham 2: Cottagers ravaged by injuries as winless run shows no signs of stopping"
+    },
+    {
+      "desc": "Tottenham vs Arsenal Confirmed Lineups: Saliba Benched, Maddison Starts thefalse9.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T16:00:54.852050+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORlhudUVNWXZMdS0wQjdGaFZPNGdzQzJRbUsyWkdvZlBleXYzOFZtaC1hb2oyS0c5dnRXTElDWWJ5ZlBmbE9KU2tnUlNlWXItOVVXNmV1ZGpCUWF1OGxXcEtXMGhkdTg3ZEJKMUVsZlQwS2I0b05QYmV4YVMwWW9ib2ZoRmJqSTBDeUpRTTM5SWh6bTM2bUJxU2VaMnRRQjZK?oc=5",
+      "published": "2026-12-06T15:46:36+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Tottenham vs Arsenal Confirmed Lineups: Saliba Benched, Maddison Starts - thefalse9.com"
+    },
+    {
+      "desc": "Manchester United's Premier League clash with Coventry City is set to go ahead after a day of chaos at the club's traini",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-06T16:00:54.852086+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16347211/Man-United-CHAOS-Protestors-hold-team-bus-outside-training-ground-bid-STOP-Coventry-game-Old-Trafford-Mauricio-Pochettino-confronts-fans-amid-anger-Sir-Jim-Ratcliffe-Glazer-family.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-06T15:38:10+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Man United stars show the strain after tumultuous Old Trafford journey with furious protesters BLOCKING bus at Carrington and two police off"
+    },
+    {
+      "desc": "AMAR DEDIC wrote his name into the Premier League record books for all the wrong reasons with a derby day disaster for N",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-06T16:00:54.852125+00:00",
+      "link": "https://www.thesun.co.uk/sport/41286947/chris-sutton-amar-dedic-red-card-sunderland-newcastle/",
+      "published": "2026-12-06T15:36:36+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘What an idiot’ – Sky Sports commentator blasts Dedic as Newcastle star sent off for moment of madness vs Sunderland"
+    },
+    {
+      "desc": "Team news: Rice, Havertz and Eze start the derby Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T16:00:54.852155+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbTBucGNEMHRRTFdTSUEtOElPNXUtSHByN01zOVRsUWFLYWVvSEQ2TGVBdXgybGNaQUh2NWVveFItRlZxUnZNVXY2Y0pMRktkaWl6Snc2QUdjS1VRM2o5dWdxWE54anc2SE5XTWl6TzZOVkstdWpHWlpaWFZJR1BoUEJxQllJRXJOY1lQMkdlMEFPdw?oc=5",
+      "published": "2026-12-06T15:25:38+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Team news: Rice, Havertz and Eze start the derby - Arsenal.com"
+    },
+    {
+      "desc": "Man City ruling questions answered: Who is mentioned in 958-page doc? Who’s not? What happens next? The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T16:00:54.852171+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRDMydXphNXlQQjhoUDh0ZWx4NV9DeHMwYU42UXc2LVMwZDhZbF9YS0tVcjhPLW9wa21tU3VnQ3UwZVZ1dXM3X3B5SXFUSVUyU2VRNHlBZW82UVBUSGpsTWp1VFlXRUVMZENwQzZDMklvSVlMVGNrNFhOako4dHA3NGlObHNmb2hNNGJoSUdUMjBNanl0WUg3ZlhUZTZhVldnU2c?oc=5",
+      "published": "2026-12-06T15:22:26+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Man City ruling questions answered: Who is mentioned in 958-page doc? Who’s not? What happens next? - The New York Times"
+    },
+    {
       "desc": "A MANCHESTER City director \"lied consistently\" as he helped mastermind an alleged £900million funding scheme, an indepen",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-06T15:00:44.062668+00:00",
@@ -7062,6 +7132,16 @@
       "title": "Roberto Mancini stayed in Man City CEO’s spare room to hide secret talks while Mark Hughes was still manager"
     },
     {
+      "desc": "Blackpool are into the third round of the FA cup with a 3-0 victory over Salisbury, despite a spirited effort from the s",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-06T16:00:54.852218+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmrlgeyjj9dro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T14:35:30+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Blackpool into round three with victory over Salisbury"
+    },
+    {
       "desc": "Soccer Wiretap RealGM",
       "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-06T15:00:44.062728+00:00",
@@ -7080,6 +7160,26 @@
       "publisher": "https://www.yardbarker.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "Watch: Ornstein: Premier League release full 958-page decision on Man City, appeal to be heard this week - Yardbarker"
+    },
+    {
+      "desc": "Ornstein: PL release full 958-page decision on MC NBC Sports",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T16:00:54.852244+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV0d4Znh4ejZlRFMwUklWc0ZZaUNLVjdTYXlDcDBVamNFaXp6SUF2aE91Y0g1Z0RyaWtIZ3pVTFMteUkyMTdydm9GQ3NiR2pPM3BuMVhQMXpWX0wzd1hhMko5T1pkSkN0WndSTXpEemMzV0QtQmpYSEJGY1RweENCX1otS25tSFQweXowZnpPZW9Ub21SRjRZbFJSSDJCN2JBNzFyTjJKM3NZRy02LXdBckh2OUhBQ24yMTRnajhubmEzSHdOYWc?oc=5",
+      "published": "2026-12-06T14:27:02+00:00",
+      "publisher": "https://www.nbcsports.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Ornstein: PL release full 958-page decision on MC - NBC Sports"
+    },
+    {
+      "desc": "Premier League publishes 958-page Manchester City report Operativ Məlumat Mərkəzi",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T16:00:54.852257+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlJFNFo5OF9CODR4NlFTS3BSWVQyejctMGlLM2RiRllQdFU1V2RKTkpLbERTQldsV0JRRXVYMG9nMExYZzJlVGttRzdlRmN1dTM3QmVRdHJ6X2tGaHozbmxxeGVieWU3Zk1CbnRFMlhhZEtxaGVBZWRjUWVSS0FxYW03cnVCTUlNVFFGV3pJbVhDaFYzdy1B?oc=5",
+      "published": "2026-12-06T14:21:53+00:00",
+      "publisher": "https://operativmm.az",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Premier League publishes 958-page Manchester City report - Operativ Məlumat Mərkəzi"
     },
     {
       "desc": "MANCHESTER CITY went on a £450million shopping spree AFTER finding out the Premier League had found them guilty. The Pre",
@@ -7110,6 +7210,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "All you need to know about 2027 Women's World Cup"
+    },
+    {
+      "desc": "When is the FA Cup third round draw and what number are MK Dons? Milton Keynes Citizen",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T16:00:54.852326+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNjAyQXllSm1qWDJhVnlHSXZqNDNMWGNCanRvQUU5VFpUSHFoTEg4WnlRRDgwaW1uSW4wVkZpbE5nck9mLVlFdng3dnZoZFVZWk1lUE85cjhweG9FbnFGRlF0TmtyNTRYZ1FOSU5ySlZQc0RCbFlqRDJpZjJkOU1jVGNvTTlYYzN4LTlIcnc4ZHU1eXJieERPMWVnVVY4d2ZpOFFDU3k0YTl1MG90ZTIxbXl4Rng5d2t3NW1aaTNTYy0xWDA?oc=5",
+      "published": "2026-12-06T14:00:00+00:00",
+      "publisher": "https://www.miltonkeynes.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "When is the FA Cup third round draw and what number are MK Dons? - Milton Keynes Citizen"
     },
     {
       "desc": "Premier League releases full written reasons of Man City charges guilty verdict judgement Sky Sports",
@@ -7362,6 +7472,16 @@
       "title": "Eric Cantona reveals who he would support in England now as he warns Man Utd about ‘losing their soul’ in new stadium"
     },
     {
+      "desc": "Chelsea reach final decision on selling Estevao to PSG as Romano gives key update TEAMtalk",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T16:00:54.852485+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY0VxOUxKVGpXQlV6MkJzSkh3SDdXb1pOUFdwRWdHbDFTRUhkLU8tZjF2NUFZYkhFQUVRbE1Xc3pRY1M0NjBvc0ItMUhTNVI3VWZhQWVOaDJBWldTeG5GWkxsUjVIa3hoSy1xdVpxVE01RmNlZ3dMdXhpdmRTMW5iN19hMlBSNG5acGNXMmUzd0xxbS1lMkRoVzFGQnhIQQ?oc=5",
+      "published": "2026-12-06T12:31:44+00:00",
+      "publisher": "https://www.teamtalk.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Chelsea reach final decision on selling Estevao to PSG as Romano gives key update - TEAMtalk"
+    },
+    {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-06T13:00:59.693413+00:00",
@@ -7550,6 +7670,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Who has qualified for 2027 Women's World Cup?"
+    },
+    {
+      "desc": "Rose crowned CONCACAF champion Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T16:00:54.852611+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMTZsYUowV0dydXVxdHkxWWVaMUxCOHMzNDh3eVhaZGZCRHF6MjRGSnZmM1NraHVjenVZdGdRNGlLSmx1T1QwTl8wc3NCa0FUWWxxODAzTkJacWo4U2tiT2pIZzU5NFByRkdDbEhSbGVObDllZGVFRVRjdWFsZ2JFT3NxOGZpZw?oc=5",
+      "published": "2026-12-06T09:30:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Rose crowned CONCACAF champion - Manchester City FC"
     },
     {
       "desc": "Internationals | Defeat for Spence and Jamaica in CONCACAF Championship final Tottenham Hotspur",
@@ -8410,140 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Brentford 1 Man City 1: Thiago’s calamitous late equaliser maintains Arsenal’s gap at top after late Marc Guehi gaffe"
-    },
-    {
-      "desc": "MAURICIO POCHETTINO has vowed to be a “bridge” between Manchester United and their supporters after a fraught fan protes",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-05T22:00:46.809252+00:00",
-      "link": "https://www.thesun.co.uk/sport/41282226/man-utd-news-fan-protest-carrington-mauricio-pochettino/",
-      "published": "2026-12-05T21:43:38+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Mauricio Pochettino vows to be ‘bridge’ between Man Utd and their fans after protest nearly KO’d Coventry clash"
-    },
-    {
-      "desc": "Ticketing Account - Tickets - Liverpool FC Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T00:01:01.882789+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FR2xESk1GeVdyRWxnbTJDcFZxcUowREJXQzJkN1JRSVdleDJwd3M3LWNTVFFTd3YtNUxVeXRzR2R5TERISFJrT0d6UWFxcE1URjdyeTVkVQ?oc=5",
-      "published": "2026-12-05T21:36:40+00:00",
-      "publisher": "https://ticketing.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Ticketing Account - Tickets - Liverpool FC - Liverpool FC"
-    },
-    {
-      "desc": "THOMAS FRANK claims he's been \"scarred for life\" by Crystal Palace's late collapses this week. The Eagles conceded 94th ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-05T22:00:46.809266+00:00",
-      "link": "https://www.thesun.co.uk/sport/41282467/crystal-palace-thomas-frank-aston-villa/",
-      "published": "2026-12-05T21:25:07+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Thomas Frank ‘scarred for life’ by Crystal Palace’s week from hell and candidly admits ‘I’ll never forget this’"
-    },
-    {
-      "desc": "THE home nations will learn their fate for Euro 2028 qualifying on Sunday. England, Wales, Scotland, Northern Ireland an",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-05T22:00:46.809279+00:00",
-      "link": "https://www.thesun.co.uk/sport/41241151/euro-2028-qualifying-draw-time-live-stream-format-pots/",
-      "published": "2026-12-05T21:11:50+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "When is Euro 2028 qualifying draw? Start time, TV channel, FREE live stream, format and pots as England learn fate"
-    },
-    {
-      "desc": "Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T02:25:51.041895+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xLWpxd1J6N2huQUduSnc2NnpDbE5OcHJfWFhRd2tCbXdKNjZ1M3drNHRDS3hSeDdQUUxqT2V4czVKMFlyZHd6VHNyYWlPT0hqdjdsUzNWeGctSjhqdmFEcg?oc=5",
-      "published": "2026-12-05T21:07:24+00:00",
-      "publisher": "https://ticketing.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "- Liverpool FC"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-05T22:00:46.809289+00:00",
-      "link": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "published": "2026-12-05T21:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Brighton latest: Hurzeler: No panic over goal drought"
-    },
-    {
-      "desc": "Haaland into top 20 all-time Premier League scorers outright Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T02:00:46.818680+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSGRoNjg1R1JxTDMzX1RyTksyTmJ4SG5VcTVnTExqQ2dlWlRKYTNxSTZCank4cW9VdzljcUJfMDloNE5DUFQ0X2RtdkdpdGlNbE5xMnVmZEJWQXBzRWZnZ0VHLTk0ZEpGRGlrWUlUS0ZfYm5UQ1Y5Z3F5cTlDNml0aU5FWUVieGFRU0RyUUt5NA?oc=5",
-      "published": "2026-12-05T21:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Haaland into top 20 all-time Premier League scorers outright - Manchester City FC"
-    },
-    {
-      "desc": "Now that England have qualified for next summer's World Cup, Daily Mail Sport's women's football reporter Tara Anson-Wal",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-05T21:00:49.751488+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16342549/england-lionesses-world-cup-squad-chloe-kelly-lucy-bronze.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-05T20:47:23+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Lucy Bronze's last dance, Chloe Kelly sweating and a goalkeeper dilemma: Who makes Daily Mail Sport's England World Cup squad after the Lion"
-    },
-    {
-      "desc": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-05T21:14:17.250158+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T20:45:30+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Why latest Scotland heartache feels different for 'numb' Cuthbert"
-    },
-    {
-      "desc": "Pochettino credits players on a difficult day Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T00:01:01.882869+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORmNXZUFZMnpXZXE0UjhscW1kdUZlQVhVZXBEcEs1cFVPdng0c3ZIcFRtUEd0bFhvXzY3TjFTTGhYV0pMeXQzb3hwbWNkc0pKR3JuakVnWGFuZTlhYTNZTVRnbW4yV3NGeERuRmF0YVZMb2RiT3hDa0k0bmNCelBLNURJR2V5WGUzMklMMw?oc=5",
-      "published": "2026-12-05T20:40:47+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Pochettino credits players on a difficult day - Manchester United"
-    },
-    {
-      "desc": "DEAN HENDERSON offered a straightforward explanation after being spotted shouting into the away end following Crystal Pa",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-05T21:00:49.751507+00:00",
-      "link": "https://www.thesun.co.uk/sport/41282035/crystal-palace-dean-henderson-fans-villa/",
-      "published": "2026-12-05T20:40:27+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Dean Henderson explains shouting into Crystal Palace away end after throwing three-goal lead away to Aston Villa"
-    },
-    {
-      "desc": "IAN LADYMAN AT OLD TRAFFORD: By the time the lights went down on this longest of Manchester days, some had been inside O",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-05T21:00:49.751528+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16342523/At-long-Man-United-showed-heartbeat-lifted-Old-Traffords-sense-defiance-beat-Coventry-City-strangest-afternoons-writes-IAN-LADYMAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-05T20:34:48+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "At long last, Man United showed a heartbeat and were lifted by Old Trafford's sense of defiance to beat Coventry City on the strangest of af"
-    },
-    {
-      "desc": "When Dominic Calvert-Lewin arrived at Elland Road in August 2025, few could have imagined that he would transform Leeds'",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-05T21:00:49.751544+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T20:32:02+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40960305/man-utd-ratings-aston-villa-dalot-carrick",
     "https://www.thesun.co.uk/sport/40961879/joshua-zirkzee-gesture-diogo-dalot-manchester-united-aston-villa",
     "https://www.thesun.co.uk/sport/40962244/chelsea-sunderland-morgan-rogers-referee",
     "https://www.thesun.co.uk/sport/40962137/man-utd-jaydan-kamason-wipes-out-linesman-under-21",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRjI3VS05ZGt0cjlaS1hkNjdVSF9VVUJmai1FRmVnT0l4UVN3NW5MLU11NnNaOE42Y0lwTlhhZWhGbHRvZGd4TUpIWXBWWmdQTGhIN0ZaQ1M0SHNrTUs0Wkl2U2hFcGlRTWlXWDRkdlNiNUFHa1ZudzZpX2NBUjdtTzdQTGQzYlh0Zkd2U0MtWQ",
     "https://www.thesun.co.uk/sport/41284529/man-utd-owner-avram-glazer-breaks-silence-on-protests",
     "https://www.thesun.co.uk/sport/41284692/dominic-calvert-lewin-leeds-form-written-off-football",
-    "https://www.dailymail.com/sport/football/article-16342585/Premier-League-publish-findings-Manchester-City.html"
+    "https://www.dailymail.com/sport/football/article-16342585/Premier-League-publish-findings-Manchester-City.html",
+    "https://www.thesun.co.uk/sport/41286175/man-city-guilty-verdict-summer-transfer-window-spree"
   ],
   "s_overflow": {},
   "schema_version": 4
