@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 18,
+        "calls": 19,
         "errors": 0,
-        "requests": 18
+        "requests": 19
       }
     },
-    "calls": 18,
+    "calls": 19,
     "date": "2026-12-06",
     "errors": 0,
-    "input_tokens": 110017,
-    "output_tokens": 12986,
-    "requests": 18
+    "input_tokens": 116000,
+    "output_tokens": 13797,
+    "requests": 19
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1592,41 +1592,6 @@
       "telegram_message_id": 274,
       "title": "曼联主场0-4惨败布伦特福德，波切蒂诺帅位告急",
       "updated_at": "2026-11-29T03:01:04.812390+00:00"
-    },
-    "35028ee43162": {
-      "article_title": "Granit Xhaka forced off after just THREE MINUTES in Sunderland vs Chelsea clash and heads straight down tunnel",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "13650bff5451592f",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 90
-        }
-      ],
-      "created_at": "2026-11-08T14:25:32.450392+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "67275053f17bf329",
-      "event_id": "35028ee43162",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-08T14:25:32.450392+00:00",
-          "origin": "created",
-          "title": "Granit Xhaka forced off after just THREE MINUTES in Sunderland vs Chelsea clash and heads straight down tunnel",
-          "url": "https://www.thesun.co.uk/sport/40958869/granit-xhaka-forced-off-sunderland-chelsea-injury"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40958869/granit-xhaka-forced-off-sunderland-chelsea-injury",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 90,
-      "title": "扎卡开场3分钟伤退，桑德兰vs切尔西突发变故",
-      "updated_at": "2026-11-08T14:25:33.228282+00:00"
     },
     "35b9dfceb9b1": {
       "article_title": "‘Get out my face!’ – O’Hara in wild meltdown live on talkSPORT after Fulham score vs Spurs before throwing CAKE at Cundy",
@@ -5233,6 +5198,41 @@
       "title": "尼基·巴特炮轰曼联为队史最差并称俱乐部从上到下都是灾难",
       "updated_at": "2026-11-24T07:00:59.459587+00:00"
     },
+    "c20760bd8332": {
+      "article_title": "Phil Foden Man City Exit: The Sun Says He Might Leave in January Window - The False 9",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "bff90780a9e4b77c",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 338
+        }
+      ],
+      "created_at": "2026-12-06T08:01:05.246165+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "5f848beddfc03e7a",
+      "event_id": "c20760bd8332",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-06T08:01:05.246165+00:00",
+          "origin": "created",
+          "title": "Phil Foden Man City Exit: The Sun Says He Might Leave in January Window - The False 9",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRjI3VS05ZGt0cjlaS1hkNjdVSF9VVUJmai1FRmVnT0l4UVN3NW5MLU11NnNaOE42Y0lwTlhhZWhGbHRvZGd4TUpIWXBWWmdQTGhIN0ZaQ1M0SHNrTUs0Wkl2U2hFcGlRTWlXWDRkdlNiNUFHa1ZudzZpX2NBUjdtTzdQTGQzYlh0Zkd2U0MtWQ"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRjI3VS05ZGt0cjlaS1hkNjdVSF9VVUJmai1FRmVnT0l4UVN3NW5MLU11NnNaOE42Y0lwTlhhZWhGbHRvZGd4TUpIWXBWWmdQTGhIN0ZaQ1M0SHNrTUs0Wkl2U2hFcGlRTWlXWDRkdlNiNUFHa1ZudzZpX2NBUjdtTzdQTGQzYlh0Zkd2U0MtWQ",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 338,
+      "title": "太阳报爆料：菲尔·福登或于一月冬窗离开曼城",
+      "updated_at": "2026-12-06T08:01:06.033047+00:00"
+    },
     "c364c0b835a9": {
       "article_title": "Wenger decides not to challenge Fifa chief Infantino",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-06",
-  "last_scan_at": "2026-12-06T07:00:48.119278+00:00",
+  "last_scan_at": "2026-12-06T08:00:58.976943+00:00",
   "last_summary_sent_at": "2026-12-05T22:01:13.234746+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,56 @@
     "updated_at": "2026-12-05T22:01:13.216989+00:00"
   },
   "news_pool": [
+    {
+      "desc": "WAYNE ROONEY was brought back down to reality by his son Cass during an emotional reunion on I’m A Celebrity. The Manche",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-06T08:00:58.979431+00:00",
+      "link": "https://www.thesun.co.uk/sport/41283982/wayne-rooneys-son-manchester-united-im-a-celebrity/",
+      "published": "2026-12-06T07:58:55+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Brutal moment Rooney’s son tells him ‘you don’t want to know’ how bad Man Utd have been while he’s been on I’m A Celeb"
+    },
+    {
+      "desc": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not b",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-06T08:00:58.979473+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T07:45:34+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "How Kinsky became Tottenham's 'warrior' goalkeeper"
+    },
+    {
+      "desc": "Buchanan lifts Concacaf W Championship trophy on night of mixed emotions for Blues | News | Official Site Chelsea Footba",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T08:00:58.979497+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTm5pdkczVGZUTXJsOWhFeXkyaTRDVlptQklFR1NteFp5NGpQMTZsN1ZwYWw3RHVwRVlDdWo2RTNwUE1QY21OSGxzb1dKQjhaZWRRQTJwUVd1SEFnMGpqczRqQUl6WHF6RHhpWDhFX29XSWEwdUlFbU1kTUo1a1J6eEhpRGN6OU1uNlVFRA?oc=5",
+      "published": "2026-12-06T07:30:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Buchanan lifts Concacaf W Championship trophy on night of mixed emotions for Blues | News | Official Site - Chelsea Football Club"
+    },
+    {
+      "desc": "Phil Foden Man City Exit: The Sun Says He Might Leave in January Window The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T08:00:58.979515+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRjI3VS05ZGt0cjlaS1hkNjdVSF9VVUJmai1FRmVnT0l4UVN3NW5MLU11NnNaOE42Y0lwTlhhZWhGbHRvZGd4TUpIWXBWWmdQTGhIN0ZaQ1M0SHNrTUs0Wkl2U2hFcGlRTWlXWDRkdlNiNUFHa1ZudzZpX2NBUjdtTzdQTGQzYlh0Zkd2U0MtWQ?oc=5",
+      "published": "2026-12-06T07:23:49+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Phil Foden Man City Exit: The Sun Says He Might Leave in January Window - The False 9"
+    },
+    {
+      "desc": "TOTTENHAM and Arsenal collide in the Premier League's first north London derby of the season on Sunday. SunSport’s betti",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-06T08:00:58.979534+00:00",
+      "link": "https://www.thesun.co.uk/sport/41261649/tottenham-arsenal-derby-predictions-bets/",
+      "published": "2026-12-06T07:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Tottenham vs Arsenal | Premier League predictions, preview and free bets for North London derby"
+    },
     {
       "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -7192,6 +7242,16 @@
       "title": "HOW TO FOLLOW FOREST V STADE BRESTOIS 29 - Premier League"
     },
     {
+      "desc": "Arsenal Direct",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T08:00:58.979752+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
+      "published": "2026-12-06T01:22:52+00:00",
+      "publisher": "https://arsenaldirect.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "- Arsenal Direct"
+    },
+    {
       "desc": "Carrick: There's some character in that dressing room Manchester United",
       "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-06T06:00:44.106436+00:00",
@@ -7200,6 +7260,16 @@
       "publisher": "https://www.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Carrick: There's some character in that dressing room - Manchester United"
+    },
+    {
+      "desc": "Cunha: 'A different but positive feeling' Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T08:00:58.979769+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORmZDbmR6WUxtaUJvTGNxZnBZd0pyS1VnWUU4NDl2ZEhfQnhnWUo5RXdYNVhUMk5hU0xVamdWdTZ5ejlES2l6LTJDYjF2Slc0ZjMxcVZPbFFpQ05PaHJxVTREaFBNR21IQ2tjVElrcXl6QjR6UHNfOW1hMjE2M2hRRHgwZ0dRdEN6Zy02a2hyYkx4M2dHZGR5c29xZHJSdHJHZmVFRjNXV0tDSFJVSVdfdFYybG9YYUpt?oc=5",
+      "published": "2026-12-06T00:45:38+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Cunha: 'A different but positive feeling' - Manchester United"
     },
     {
       "desc": "Internationals: Bronze hits England milestone amid World Cup joy and heartbreak | News | Official Site Chelsea Football ",
@@ -8470,80 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Protesting Man Utd fans vow ‘there will be no more home games until Berrada and Jim are gone’ at Carrington"
-    },
-    {
-      "desc": "Roberto Fernandez offered to Man Utd: Romano’s update Dave.Sport",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T17:00:51.549615+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1NUItUElGVHNkT1Z4b2I3a2xiSDNBS0dqcGFlbG5ybERWbUJNOXpNYXM1ZG1vWkdnR3g0NjZLLXAyYjdmRXpRd0JPSU9mWkcxcGxhV0hSZEcyNXF1MC1r?oc=5",
-      "published": "2026-12-05T16:10:47+00:00",
-      "publisher": "https://dave.sport",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Roberto Fernandez offered to Man Utd: Romano’s update - Dave.Sport"
-    },
-    {
-      "desc": "Official Spurs Website Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T19:00:49.274799+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN3VtNXBnSTQwVUM5aWpxTi11bXduYm5YaGtnUS1jSjZrREFhNkxnLUw1SUNyOTc4RmRKeTk1STBDZGFWMTFDWGRMSGNjWTNhZFZKWXlRSUVqdEFWdHcwT0ZobUhGNTdtelNoWTNobmxNQ2lleE9aenBicV9SeTNQZHln?oc=5",
-      "published": "2026-12-05T16:04:27+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Official Spurs Website - Tottenham Hotspur"
-    },
-    {
-      "desc": "BRUNO FERNANDES has spoken out after Manchester United's clash with Coventry was delayed by protests outside the club's ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-05T17:00:51.549641+00:00",
-      "link": "https://www.thesun.co.uk/sport/41277758/bruno-fernandes-message-manchester-united-fans-coventry-premier-league/",
-      "published": "2026-12-05T16:02:48+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "‘Nothing to say’ – Bruno Fernandes breaks Man Utd players’ silence on Carrington chaos with game to go ahead"
-    },
-    {
-      "desc": "Welcome to Daily Mail Sport's live coverage of Saturday's Premier League action, including Chelsea vs Liverpool and Manc",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-05T16:01:00.547100+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16342183/Chelsea-vs-Liverpool-Premier-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-05T15:54:30+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Premier League: Man United kick-off set for 4.35pm after furious clashes between protesters and police - while Crystal Palace go THREE up at"
-    },
-    {
-      "desc": "Former Swansea City manager Alan Sheehan is close to being named as Lincoln City's new head coach.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-05T16:01:00.547125+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq4gnjmkz9edo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T15:49:22+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Former Swansea boss Sheehan close to Lincoln job"
-    },
-    {
-      "desc": "Andoni Iraola press conference: Chelsea 3-0 Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-05T17:00:51.549666+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcklhQmJkNXhRN2trdGdraW5STFdiWWgxd0ZwVFpDLVV2Q2F0cWhGVUpsUGhYQ0xQUVI5YTNHMnplbmZ5VkFtMy1vZUc2M2xGQTBud01hUDY4WThzZHhjQzk4TG9FcFNlal81ZUN5bFI0WEhiNmcxU0Q3UWktaXZNMm41ZmYzU3V0UFZZR2xNbEd5YXdwZ3c?oc=5",
-      "published": "2026-12-05T15:48:21+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Andoni Iraola press conference: Chelsea 3-0 Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "MANCHESTER UNITED'S clash against Coventry has been delayed after fans stopped the team bus from leaving the training gr",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-05T16:01:00.547146+00:00",
-      "link": "https://www.thesun.co.uk/sport/41276453/when-will-man-utd-vs-coventry-kick-off-delayed-protest/",
-      "published": "2026-12-05T15:46:48+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "When will Man Utd vs Coventry kick-off? New start time CONFIRMED as Premier League clash delayed amid fan protest"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40958869/granit-xhaka-forced-off-sunderland-chelsea-injury",
     "https://www.thesun.co.uk/sport/40959448/sunderland-beat-chelsea-enzo-le-fee",
     "https://www.bbc.co.uk/sport/football/articles/c94g1n4pzev3o",
     "https://www.thesun.co.uk/sport/40961724/unai-emery-storms-tunnel-aston-villa-united",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16347211/Man-United-CHAOS-Protestors-hold-team-bus-outside-training-ground-bid-STOP-Coventry-game-Old-Trafford-Mauricio-Pochettino-confronts-fans-amid-anger-Sir-Jim-Ratcliffe-Glazer-family.html",
     "https://www.thesun.co.uk/sport/41279417/man-utd-leny-yoro-injured",
     "https://www.skysports.com/football/aston-villa-vs-crystal-palace/report/559574",
-    "https://www.dailymail.com/sport/football/article-16342549/england-lionesses-world-cup-squad-chloe-kelly-lucy-bronze.html"
+    "https://www.dailymail.com/sport/football/article-16342549/england-lionesses-world-cup-squad-chloe-kelly-lucy-bronze.html",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRjI3VS05ZGt0cjlaS1hkNjdVSF9VVUJmai1FRmVnT0l4UVN3NW5MLU11NnNaOE42Y0lwTlhhZWhGbHRvZGd4TUpIWXBWWmdQTGhIN0ZaQ1M0SHNrTUs0Wkl2U2hFcGlRTWlXWDRkdlNiNUFHa1ZudzZpX2NBUjdtTzdQTGQzYlh0Zkd2U0MtWQ"
   ],
   "s_overflow": {},
   "schema_version": 4
