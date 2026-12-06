@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 4,
+        "calls": 5,
         "errors": 0,
-        "requests": 4
+        "requests": 5
       }
     },
-    "calls": 4,
+    "calls": 5,
     "date": "2026-12-07",
     "errors": 0,
-    "input_tokens": 24338,
-    "output_tokens": 2805,
-    "requests": 4
+    "input_tokens": 29663,
+    "output_tokens": 3485,
+    "requests": 5
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -892,41 +892,6 @@
       "telegram_message_id": 266,
       "title": "阿隆索首发福法纳遭切尔西球迷嘘声，邮报批其用人失误",
       "updated_at": "2026-11-28T09:00:59.707649+00:00"
-    },
-    "19acf61deebb": {
-      "article_title": "Man Utd wonderkid Jaydan Kamason accidentally wipes out linesman as u21s clash marred by red card drama",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "d495d0e3ee68ae88",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 97
-        }
-      ],
-      "created_at": "2026-11-08T20:20:41.626957+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "ec2ca1b552111c19",
-      "event_id": "19acf61deebb",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-08T20:20:41.626957+00:00",
-          "origin": "created",
-          "title": "Man Utd wonderkid Jaydan Kamason accidentally wipes out linesman as u21s clash marred by red card drama",
-          "url": "https://www.thesun.co.uk/sport/40962137/man-utd-jaydan-kamason-wipes-out-linesman-under-21"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40962137/man-utd-jaydan-kamason-wipes-out-linesman-under-21",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 97,
-      "title": "曼联U21小将卡马森意外撞倒边裁",
-      "updated_at": "2026-11-08T20:20:42.327782+00:00"
     },
     "1dc06d8c42ff": {
       "article_title": "Man Utd fans group tries to block team from leaving training ground",
@@ -6493,6 +6458,41 @@
       "title": "加里·内维尔断言哈兰德18个月内离队加盟皇马",
       "updated_at": "2026-11-27T20:01:03.980294+00:00"
     },
+    "eb16dfd7a8f1": {
+      "article_title": "Who is Simon Pearce? ‘Architect and principal guiding hand’ behind £830m Man City sham who ‘lied consistently’",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "a19cff7ece1936e4",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 350
+        }
+      ],
+      "created_at": "2026-12-06T19:00:56.256766+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "9797f0bc0421a409",
+      "event_id": "eb16dfd7a8f1",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-06T19:00:56.256766+00:00",
+          "origin": "created",
+          "title": "Who is Simon Pearce? ‘Architect and principal guiding hand’ behind £830m Man City sham who ‘lied consistently’",
+          "url": "https://www.thesun.co.uk/sport/41286980/simon-pearce-man-city-sham-lies"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41286980/simon-pearce-man-city-sham-lies",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 350,
+      "title": "太阳报独家：曼城8.3亿镑财务案关键人物Simon Pearce被指'持续撒谎'",
+      "updated_at": "2026-12-06T19:00:56.929778+00:00"
+    },
     "eb3774fe3791": {
       "article_title": "‘Disgraceful.. shambles’ – Fans furious as Man Utd ‘allow Pochettino to finish international break’ as Liverpool looms",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-06",
-  "last_scan_at": "2026-12-06T18:54:43.763403+00:00",
+  "last_scan_at": "2026-12-06T19:00:49.578141+00:00",
   "last_summary_sent_at": "2026-12-05T22:01:13.234746+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,26 @@
     "updated_at": "2026-12-05T22:01:13.216989+00:00"
   },
   "news_pool": [
+    {
+      "desc": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the ",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-06T19:00:49.581813+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T18:56:29+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents"
+    },
+    {
+      "desc": "Spurs Player Ratings vs Arsenal: 1-1, Kudus 8 as Gabriel Header Denies De Zerbi thefalse9.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T19:00:49.581850+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3lHTnV1WVlwejZTM1NLT2NxZDZNUHd5NTdydTBIQXhJT2YtdzRiR1J2RmJNZzRneldxcGdpUENHZURqS1QyOVVJSG1VVnV6enQyXzN4ckZHOFRXNTdpN0hhcW1ralRNV09Jb2RyYW5CcGZsMnpqUzR5emFIQ05mOE1zRW1rc1RiOVVrUEFlaFE?oc=5",
+      "published": "2026-12-06T18:52:52+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Spurs Player Ratings vs Arsenal: 1-1, Kudus 8 as Gabriel Header Denies De Zerbi - thefalse9.com"
+    },
     {
       "desc": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial bre",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -7182,6 +7202,16 @@
       "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision"
     },
     {
+      "desc": "Manchester City ruling is out. A final outcome isn’t. Digg",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T19:00:49.582243+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9EUlJ4ZE9pUHcxMkRHZDZWQnJycElReDVBSjhzSmxFVHFtNzJrdGFNVmpndHRQYkJhT3haS0YyNGZFeXZBdkpz?oc=5",
+      "published": "2026-12-06T17:05:10+00:00",
+      "publisher": "https://digg.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Manchester City ruling is out. A final outcome isn’t. - Digg"
+    },
+    {
       "desc": "GARY NEVILLE hailed how Mauricio Pochettino put Manchester United's owners to shame. The Argentine manager was in the th",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-06T18:00:44.374479+00:00",
@@ -7200,6 +7230,16 @@
       "publisher": "https://sports.yahoo.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "Full 958-page decision on Manchester City guilty verdict released: Key findings, details on next steps - Yahoo Sports"
+    },
+    {
+      "desc": "Arsenal Direct",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T19:00:49.582312+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
+      "published": "2026-12-06T17:01:51+00:00",
+      "publisher": "https://arsenaldirect.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "- Arsenal Direct"
     },
     {
       "desc": "Morgan Rogers says critics of his Chelsea team-mate Cole Palmer \"don't know what they're talking about\".",
@@ -7372,6 +7412,16 @@
       "title": "‘What an idiot’ – Sky Sports commentator blasts Dedic as Newcastle star sent off for moment of madness vs Sunderland"
     },
     {
+      "desc": "CHRIS WHEELER: United were blockaded in their Carrington training base for several hours as demonstrators gathered outsi",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-06T19:00:49.582712+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16347999/Mauricio-Pochettino-blames-Premier-League-Leny-Yoro-injury-Man-United-boss-claims-rush-start-match-protest-chaos-safety-risk-extraordinary-bus-blockade.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-06T15:25:48+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Mauricio Pochettino blames Premier League for Leny Yoro injury: Man United boss claims rush to start match after protest chaos and bus block"
+    },
+    {
       "desc": "Team news: Rice, Havertz and Eze start the derby Arsenal.com",
       "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-06T16:00:54.852155+00:00",
@@ -7440,6 +7490,16 @@
       "publisher": "https://www.tottenhamhotspur.com",
       "source": "https://rsshub.app/twitter/user/SpursOfficial",
       "title": "Confirmed line-ups: Spurs vs Arsenal - Tottenham Hotspur"
+    },
+    {
+      "desc": "Luca Williams-Barnett Men's Elite Premier League Tottenham Hotspur Away Shirt 2026/27 I Spurs Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T19:00:49.582861+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVTdpVHZoOE1sNWl2MVhCcWczVXM3cFN2Y2EzTGRudWNDRnZxNTZLT1JRN1NQV0JFenQ4RUpBMVllOXFWVGF0WjBvaGFpd2tQYVZieW5CY0hGbGRzVElpSThtOUM0T2NPcklCQUlMYUxWRzVsRXBXVnVXeVJSZmxGZDhRZTBVWjlMV0VVczVnM0FHM0Z0Wl9uMkxWaW5Dd3lkWVNVbVMtMVVBN3FULUViN3ZnVzdFak93MURieVBFMTBROVh1MG11dW5MMF9JS1ZNSDZ4NWhSNA?oc=5",
+      "published": "2026-12-06T14:48:38+00:00",
+      "publisher": "https://shop.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Luca Williams-Barnett Men's Elite Premier League Tottenham Hotspur Away Shirt 2026/27 I Spurs - Tottenham Hotspur"
     },
     {
       "desc": "ROBERTO MANCINI stayed in Garry Cook's spare room to hide Manchester City's secret talks with the manager. The Premier L",
@@ -7782,6 +7842,16 @@
       "title": "- Chelsea Football Club"
     },
     {
+      "desc": "Cunha: 'A different but positive feeling' Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T19:00:49.583142+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORmZDbmR6WUxtaUJvTGNxZnBZd0pyS1VnWUU4NDl2ZEhfQnhnWUo5RXdYNVhUMk5hU0xVamdWdTZ5ejlES2l6LTJDYjF2Slc0ZjMxcVZPbFFpQ05PaHJxVTREaFBNR21IQ2tjVElrcXl6QjR6UHNfOW1hMjE2M2hRRHgwZ0dRdEN6Zy02a2hyYkx4M2dHZGR5c29xZHJSdHJHZmVFRjNXV0tDSFJVSVdfdFYybG9YYUpt?oc=5",
+      "published": "2026-12-06T12:52:47+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Cunha: 'A different but positive feeling' - Manchester United"
+    },
+    {
       "desc": "A RESTAURANT where Leicester City celebrated their Premier League win has closed down. San Carlo hosted the team’s title",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-06T13:00:59.693319+00:00",
@@ -7830,6 +7900,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Eric Cantona reveals who he would support in England now as he warns Man Utd about ‘losing their soul’ in new stadium"
+    },
+    {
+      "desc": "Romano: Omar Berrada not leaving Man Utd now, but position under scrutiny after protests 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-06T19:00:49.583190+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Qanp3VUNtd3pveEllZUNSdEYwM25zenE3bUo4cnhIWllQcUNFZXY5QXAtRXliOWtpRWVvalE5eXRybzRfRl81TTNKaWtHWHc?oc=5",
+      "published": "2026-12-06T12:35:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano: Omar Berrada not leaving Man Utd now, but position under scrutiny after protests - 懂球帝"
     },
     {
       "desc": "Chelsea reach final decision on selling Estevao to PSG as Romano gives key update TEAMtalk",
@@ -8460,90 +8540,9 @@
       "publisher": "https://soccer.realgm.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "Pellegrino Matarazzo Turns Down USMNT Inquiry To Stay At Real Sociedad - RealGM"
-    },
-    {
-      "desc": "Carrick reveals Rashford picked up an \"issue\" Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T09:00:47.986863+00:00",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KbWdjVUlVczdrbExjWm1TLVBPZ0M2SW43UlF3ZVZZS0tmQzA2ZjdLYkpIOUd1RGxZUFVwblZmdGJZZTJvWXh1RVRuNWRiT2h6RXZqX1lZTzZsRFRGTnVlY2pmUUphSGhha1ZxX3dVRlMtR0hYaGZhTWI2YzFUeEU?oc=5",
-      "published": "2026-12-06T03:36:11+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Carrick reveals Rashford picked up an \"issue\" - Manchester United"
-    },
-    {
-      "desc": "Alejandro Panach Olmo Videos & Best Moments Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T05:00:45.943173+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdWU3Q0xjMXdoRDBCZ0NpTXNlX3FuWFZLOTFNSTFOZkJxUHNSelk5X2Znc3JRUlkzNzJxalh4Sjg4dloxQWpRQy0tMnJJYWU0dDEyUVk0V1pFdXNXb3NFcHpFTldMb2hWalEzaWtIX2JrTkFXUXgtRVRyYkNac2RWMg?oc=5",
-      "published": "2026-12-06T02:57:08+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Alejandro Panach Olmo Videos & Best Moments - Premier League"
-    },
-    {
-      "desc": "Watch a full match replay of our draw with Villa Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T07:00:48.121345+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSllrUmJHYVJtZEEzUU1YX0xJSHdTR0RpSnJZOEQ1d2pwTlJnMWhsd3oxeTlqN1BLR3ZJRjB1TnVRY3VsRzNUY1NlSzBfSEJSUWxYYkpINEhnakN1azVkUFd2UGo4NjZLYS1SbzVwZTd5cnBnMVFrQjhLYmpQMEFUT1FiNUhmNXJIT0lJOUdmZEpQcWE4VFlWVy13?oc=5",
-      "published": "2026-12-06T02:44:11+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Watch a full match replay of our draw with Villa - Premier League"
-    },
-    {
-      "desc": "Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T07:00:48.121366+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02Q2ZFLUpXR0ZUNFFYRzg1VGR3bmN1NlVKTUFrVDd1cEFvX3JLNnEwS0E5RmVFSUZzRkk5M1VpNFlwUjJMUmRUTjE0Ny1lRTV3UEw2VlNhOTU?oc=5",
-      "published": "2026-12-06T02:27:47+00:00",
-      "publisher": "https://login.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "- Manchester City FC"
-    },
-    {
-      "desc": "Matarazzo Turns Down USMNT Approach, Report Says RG.org",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T03:01:00.039928+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQklhY1VxaGxwYlJMdGdWenJTSXIwYTBnNGh1cy05dnFUUGFqbnBiQXlFQjU5YTRjem1sVjlFbUV4a1J6akxQU0ZQVTdKVng0eWR6SHVsWjJjNGNnWXdFVVBRTXZDemZ1TURBQnZ6Ung0WmlwMG5SZXhoVXg0SXdDWF9Ic1FVR042VXZ3U0RtMU5DWGZJUm1hMlZR?oc=5",
-      "published": "2026-12-06T02:26:37+00:00",
-      "publisher": "https://rg.org",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Matarazzo Turns Down USMNT Approach, Report Says - RG.org"
-    },
-    {
-      "desc": "Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T06:00:44.106399+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUEx2ajVLWTBkcU9tWWRGVlFxcUNtT2N3MjBVampEY1BubG9QckpiVXI1Ny10ZW5XQ3lpeXZXdGNHTkx4YkhjcUx3WHo2LTR6ODdRTmxjdE1HMHNFbWxUSVpYQXNFM2VyTTJBTXFYVHk2dEYxT2pOcWlGcGxLejY1M2JTNmdSYWNMM2F5X290clVibUxJWVpGQQ?oc=5",
-      "published": "2026-12-06T02:17:13+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "On this day: Jo Potter announced as Palace Manager Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T07:00:48.121386+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWThncG5ScTFoNVgtNGs4R2NpRVFmR243ZUppbmxvLUJMYmN5ZzNlYmNRcHhlTGV1eE5nRGF2YVNEcWdaZ3hmcFNGMFNDUGhFZW9ZSmRxczlaV2FaUUNwRWNyVVVhMHZSRGtNakQ1N19GSGJFbkVLWXZ0TG8xMVlRQkNlM2JMVjBIVE5wV2g2eGtpZW9uZEhNTUNhcw?oc=5",
-      "published": "2026-12-06T01:45:45+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "On this day: Jo Potter announced as Palace Manager - Premier League"
-    },
-    {
-      "desc": "Rhian Cleverly appointed Brentford Women captain Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T09:00:47.986995+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDJKT2FKU2x0amRUTVJxSE83QWNKbVR3bVdOTlFMRzBBR2o3VHNnV1FzREV2LVducEN5X2J5STd0bXgzVThDTDA4c0xSSzBJcGkybWN3azVZZ2tQazc4cTdDUDRPeWNuTEV0OTBoalZ6UmtmWWVES3JCcXY4YTJnX0ZrRkJmeHduUXpyQ3FLZ0xDOXg1S21WdUpn?oc=5",
-      "published": "2026-12-06T01:44:23+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Rhian Cleverly appointed Brentford Women captain - Premier League"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40962137/man-utd-jaydan-kamason-wipes-out-linesman-under-21",
     "https://www.bbc.co.uk/sport/football/videos/cqj6jldpl2gyo",
     "https://www.thesun.co.uk/sport/40962840/crystal-palace-ready-to-sack-pierre-sage",
     "https://www.bbc.co.uk/sport/football/articles/c623dpeey3e4o",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16342585/Premier-League-publish-findings-Manchester-City.html",
     "https://www.thesun.co.uk/sport/41286175/man-city-guilty-verdict-summer-transfer-window-spree",
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDJvVWN3VG05RlVDUTVsT3dCdm1tbS1UWEktNDdDS0ZHOF83TllkcTN6Uy0xTkNOOUJjQlgzVkpqMXVBUG5rUE5ENF9GZEV3emZpRUU0V2ZyZ2V1TUtzMFRwTklFamZJRXZsaGdFT2dsV3hOU0xYT09qX25hVkVOWDhuZGNoVDl3a1NibmJHVVhRRnlidzVKMEh6RHJ5TlpCSm5Sa0p4c0pGTUk1U2I5X0d4SUVrOGtBZ0JWNXp3WlRHMmFCRkdYbk9LeDNNQ2lRUU1pcA",
-    "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o"
+    "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o",
+    "https://www.thesun.co.uk/sport/41286980/simon-pearce-man-city-sham-lies"
   ],
   "s_overflow": {},
   "schema_version": 4
