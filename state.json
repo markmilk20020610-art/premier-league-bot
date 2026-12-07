@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 21,
+        "calls": 22,
         "errors": 0,
-        "requests": 21
+        "requests": 22
       }
     },
-    "calls": 21,
+    "calls": 22,
     "date": "2026-12-07",
     "errors": 0,
-    "input_tokens": 130294,
-    "output_tokens": 15907,
-    "requests": 21
+    "input_tokens": 136635,
+    "output_tokens": 16700,
+    "requests": 22
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -858,6 +858,41 @@
       "title": "阿隆索首发福法纳遭切尔西球迷嘘声，邮报批其用人失误",
       "updated_at": "2026-11-28T09:00:59.707649+00:00"
     },
+    "1d2eb1c91d9d": {
+      "article_title": "Who decides Man City’s fate? Meet the three judges tasked with hearing Etihad side’s appeal after 958-page ruling",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "955e7174b432adef",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 357
+        }
+      ],
+      "created_at": "2026-12-07T10:01:03.398380+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "ffbed60417d4a922",
+      "event_id": "1d2eb1c91d9d",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-07T10:01:03.398380+00:00",
+          "origin": "created",
+          "title": "Who decides Man City’s fate? Meet the three judges tasked with hearing Etihad side’s appeal after 958-page ruling",
+          "url": "https://www.thesun.co.uk/sport/41291074/man-city-judges-appeal-premier-league-charges-ruling"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41291074/man-city-judges-appeal-premier-league-charges-ruling",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 357,
+      "title": "曼城财务违规案958页裁决出炉：几乎全部指控成立，三名法官组成上诉合议庭",
+      "updated_at": "2026-12-07T10:01:04.046571+00:00"
+    },
     "1d32672652b4": {
       "article_title": "Late Gabriel header rescues point for Arsenal against Spurs",
       "attempts": 1,
@@ -1417,41 +1452,6 @@
       "telegram_message_id": 270,
       "title": "曼联主场0-4惨败布伦特福德，波切蒂诺执教首秀遭羞辱",
       "updated_at": "2026-11-28T20:00:55.813591+00:00"
-    },
-    "328b8bfb8327": {
-      "article_title": "Bizarre moment Emery goes completely silent and gives reporter death stare in explosive interview after Man Utd draw",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "b9aa1eb7a8e051e6",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 104
-        }
-      ],
-      "created_at": "2026-11-09T11:40:47.909162+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "4af1ee6c771a5232",
-      "event_id": "328b8bfb8327",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-09T11:40:47.909162+00:00",
-          "origin": "created",
-          "title": "Bizarre moment Emery goes completely silent and gives reporter death stare in explosive interview after Man Utd draw",
-          "url": "https://www.thesun.co.uk/sport/40966075/unai-emery-interview-man-utd-sky-sports-video"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40966075/unai-emery-interview-man-utd-sky-sports-video",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 104,
-      "title": "埃梅里赛后采访全程沉默死盯记者，球迷称其制造“世代级梗图”",
-      "updated_at": "2026-11-09T11:40:48.531488+00:00"
     },
     "32b35c9fb3ad": {
       "article_title": "Manchester United 0-4 Brentford PLAYER RATINGS: Who was all over the place? Which players scored just 3/10? And how did Mauricio Pochettino",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-07",
-  "last_scan_at": "2026-12-07T09:42:59.388619+00:00",
+  "last_scan_at": "2026-12-07T10:00:57.292299+00:00",
   "last_summary_sent_at": "2026-12-06T22:01:23.021608+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,16 @@
     "updated_at": "2026-12-06T22:01:23.005442+00:00"
   },
   "news_pool": [
+    {
+      "desc": "BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's Wo",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-07T10:00:57.294275+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cke8reg63q6qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T09:56:51+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "The young Lionesses with a point to prove before Brazil 2027"
+    },
     {
       "desc": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship c",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -7120,6 +7130,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "FA Cup 3rd round ball numbers: Man Utd, Arsenal, Liverpool and Chelsea in hat for TONIGHT’S huge draw"
+    },
+    {
+      "desc": "England have been drawn against Northern Ireland, Tonga and Namibia in the pool stages of the 2027 Netball World Cup.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-07T10:00:57.294429+00:00",
+      "link": "https://www.skysports.com/netball/news/12040/13621081/netball-world-cup-2027-england-drawn-against-northern-ireland-in-group-stages-scotland-to-play-defending-champions-australia",
+      "published": "2026-12-07T08:51:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "England draw Northern Ireland at 2027 Netball World Cup"
     },
     {
       "desc": "HARRY KANE headlines the six-strong shortlist for the BBC Sports Personality of the Year award after a sensational year ",
@@ -7210,6 +7230,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "The sordid details of the disgraced Manchester City executives who cooked the books: IAN HERBERT reveals all after poring over damning 958-p"
+    },
+    {
+      "desc": "Chelsea travelling squad for Barcelona Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T10:00:57.294540+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZEZwMHlmdlFmeGpiaWNhTWNNUFpRNk5ILU5ETG5jYWhaT1o0ZFhhY2NHY3JSMk0zTjBJcjdsa1hFMzltUER3NzFPT2lxMi1QaEEtSU5SalVfbURMNHFoeDczZGRmbXVtdFBKQzA2eE9fQ2hDUXFwUXdsMktWRXZtZzJhNFJBZWtMZ3hvNA?oc=5",
+      "published": "2026-12-07T07:56:15+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Chelsea travelling squad for Barcelona - Premier League"
     },
     {
       "desc": "Wright names two Arsenal stars who ‘didn’t give enough’ in draw with Tottenham Football365",
@@ -7310,6 +7340,16 @@
       "publisher": "https://soccer.realgm.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "City Execs Accused Of Giving False Evidence In Full EPL Ruling - RealGM"
+    },
+    {
+      "desc": "Ticketing Account - Tickets - Liverpool FC Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T10:00:57.294658+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FR2xESk1GeVdyRWxnbTJDcFZxcUowREJXQzJkN1JRSVdleDJwd3M3LWNTVFFTd3YtNUxVeXRzR2R5TERISFJrT0d6UWFxcE1URjdyeTVkVQ?oc=5",
+      "published": "2026-12-07T02:28:40+00:00",
+      "publisher": "https://ticketing.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Ticketing Account - Tickets - Liverpool FC - Liverpool FC"
     },
     {
       "desc": "James Dawson Liverpool FC",
@@ -8500,50 +8540,9 @@
       "publisher": "https://shop.tottenhamhotspur.com",
       "source": "https://rsshub.app/twitter/user/SpursOfficial",
       "title": "Mens Stadium Tottenham Hotspur Home Shirt 2026/27 - Tottenham Hotspur"
-    },
-    {
-      "desc": "Everything Pochettino said after Coventry Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T21:00:54.280232+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNFlWZ3VpWmlnb2xPdXFoaU9ybXNEWlpLaW9vUzR3bENkN3pZTlFXeGVnall4czBJUnN2QkM5NUhONDNkUVNiSXJVRkJWTVR4a3NiN1Foc05JVUw0aWhqMWVEUll2aTVFVVE2SE9Ta01HaFUwS3dGcTVLMGhXYnRHZmpFZ2Itdl8t?oc=5",
-      "published": "2026-12-06T15:26:28+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Everything Pochettino said after Coventry - Manchester United"
-    },
-    {
-      "desc": "CHRIS WHEELER: United were blockaded in their Carrington training base for several hours as demonstrators gathered outsi",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-06T19:00:49.582712+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16347999/Mauricio-Pochettino-blames-Premier-League-Leny-Yoro-injury-Man-United-boss-claims-rush-start-match-protest-chaos-safety-risk-extraordinary-bus-blockade.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-06T15:25:48+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Mauricio Pochettino blames Premier League for Leny Yoro injury: Man United boss claims rush to start match after protest chaos and bus block"
-    },
-    {
-      "desc": "Team news: Rice, Havertz and Eze start the derby Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T16:00:54.852155+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbTBucGNEMHRRTFdTSUEtOElPNXUtSHByN01zOVRsUWFLYWVvSEQ2TGVBdXgybGNaQUh2NWVveFItRlZxUnZNVXY2Y0pMRktkaWl6Snc2QUdjS1VRM2o5dWdxWE54anc2SE5XTWl6TzZOVkstdWpHWlpaWFZJR1BoUEJxQllJRXJOY1lQMkdlMEFPdw?oc=5",
-      "published": "2026-12-06T15:25:38+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Team news: Rice, Havertz and Eze start the derby - Arsenal.com"
-    },
-    {
-      "desc": "Man City ruling questions answered: Who is mentioned in 958-page doc? Who’s not? What happens next? The New York Times",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T16:00:54.852171+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRDMydXphNXlQQjhoUDh0ZWx4NV9DeHMwYU42UXc2LVMwZDhZbF9YS0tVcjhPLW9wa21tU3VnQ3UwZVZ1dXM3X3B5SXFUSVUyU2VRNHlBZW82UVBUSGpsTWp1VFlXRUVMZENwQzZDMklvSVlMVGNrNFhOako4dHA3NGlObHNmb2hNNGJoSUdUMjBNanl0WUg3ZlhUZTZhVldnU2c?oc=5",
-      "published": "2026-12-06T15:22:26+00:00",
-      "publisher": "https://www.nytimes.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Man City ruling questions answered: Who is mentioned in 958-page doc? Who’s not? What happens next? - The New York Times"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40966075/unai-emery-interview-man-utd-sky-sports-video",
     "https://www.dailymail.com/sport/football/article-16277759/xabi-alonso-chelsea-carrick-premier-league.html",
     "https://www.thesun.co.uk/sport/40967824/man-utd-hit-relegation-zone-low-points",
     "https://www.dailymail.com/sport/football/article-16279525/Tom-Brady-QUITS-Birmingham-City.html",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41289739/man-city-premier-league-charges-yaya-toure-mancini",
     "https://www.thesun.co.uk/sport/41289638/man-city-directors-boast-fiddling-sponsor-data",
     "https://www.dailymail.com/sport/football/article-16349199/man-city-premier-league-andy-burnham-oliver-holt.html",
-    "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo"
+    "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo",
+    "https://www.thesun.co.uk/sport/41291074/man-city-judges-appeal-premier-league-charges-ruling"
   ],
   "s_overflow": {},
   "schema_version": 4
