@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 2,
+        "calls": 3,
         "errors": 0,
-        "requests": 2
+        "requests": 3
       }
     },
-    "calls": 2,
+    "calls": 3,
     "date": "2026-12-08",
     "errors": 0,
-    "input_tokens": 12435,
-    "output_tokens": 1535,
-    "requests": 2
+    "input_tokens": 18846,
+    "output_tokens": 2273,
+    "requests": 3
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2257,41 +2257,6 @@
       "telegram_message_id": 168,
       "title": "英超单轮出现六次裁判误判，追平历史纪录",
       "updated_at": "2026-11-18T13:01:15.375823+00:00"
-    },
-    "4c44a911b5ef": {
-      "article_title": "Tom Brady QUITS Birmingham City just three years after investing in the club - with Blues top of the Championship",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "164fc58df2b83a06",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 108
-        }
-      ],
-      "created_at": "2026-11-10T03:01:11.229427+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "f5d0d9ecaf514ba8",
-      "event_id": "4c44a911b5ef",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-10T03:01:11.229427+00:00",
-          "origin": "created",
-          "title": "Tom Brady QUITS Birmingham City just three years after investing in the club - with Blues top of the Championship",
-          "url": "https://www.dailymail.com/sport/football/article-16279525/Tom-Brady-QUITS-Birmingham-City.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16279525/Tom-Brady-QUITS-Birmingham-City.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 108,
-      "title": "汤姆·布雷迪结束伯明翰城俱乐部关联",
-      "updated_at": "2026-11-10T03:01:11.828753+00:00"
     },
     "4eadf4ce7089": {
       "article_title": "Ref chief Webb backs process around Yoro sending off despite successful appeal",
@@ -5443,6 +5408,41 @@
       "title": "波切蒂诺接近曼联帅位，旧日言论被翻出",
       "updated_at": "2026-11-12T15:01:10.441868+00:00"
     },
+    "c9d527ac8dac": {
+      "article_title": "Man Utd’s Old Trafford to host Nations League final… but only if England beat Erling Haaland’s Norway",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "7afb251fe9c66052",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 360
+        }
+      ],
+      "created_at": "2026-12-07T18:00:56.011358+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "319b700b691d4948",
+      "event_id": "c9d527ac8dac",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-07T18:00:56.011358+00:00",
+          "origin": "created",
+          "title": "Man Utd’s Old Trafford to host Nations League final… but only if England beat Erling Haaland’s Norway",
+          "url": "https://www.thesun.co.uk/sport/41296520/old-trafford-host-nations-league-final-england-norway"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41296520/old-trafford-host-nations-league-final-england-norway",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 360,
+      "title": "太阳报：若英格兰击败挪威，老特拉福德将承办欧国联决赛",
+      "updated_at": "2026-12-07T18:00:56.657591+00:00"
+    },
     "c9e8d372ff63": {
       "article_title": "Carragher: Poch doesn't know Man Utd squad and it's costing them",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-07",
-  "last_scan_at": "2026-12-07T17:01:12.830984+00:00",
+  "last_scan_at": "2026-12-07T18:00:50.550101+00:00",
   "last_summary_sent_at": "2026-12-06T22:01:23.021608+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,46 @@
     "updated_at": "2026-12-06T22:01:23.005442+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Erling Haaland and Barça: Maresca says he is happy at City Tu Futbolero",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T18:00:50.552663+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEdPSkxGbmF2aVo5NE1sbmV6MS13VDBIbEJaQXNpRDJ6R1pPN0FLS0tsMWVIOHQwdFhXQUpEN2lIQjBrSWMwejVNVDY2UXppZHgyWUdyTjg4RENDdVhuaW5GUjJ1czFiR0tqYkV2aGF0SFhBeUpOZW9nR0tNV3dudGdCQ2RsWGpickdhdG04cjVzckpDc2Z1bkJqU1pSaW1EUFE?oc=5",
+      "published": "2026-12-07T17:03:50+00:00",
+      "publisher": "https://www.tufutbolero.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Erling Haaland and Barça: Maresca says he is happy at City - Tu Futbolero"
+    },
+    {
+      "desc": "Fabrizio Romano reveals Real Madrid decision on Jose Mourinho before Arsenal clash now.arsenal",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T18:00:50.552688+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORGlVZmstcXZYOVBHaTZGUUNmQ2RFNk1STUhaTm9xVWNKa28xRDhyWlBhZThnczB5bVhHaDlweGRQUFA2SE1VeFdlSkZrdzVaNUFmOGZTclJtN2o4emtqQ080RDBzRzZ2M1ZIWTBhUVVOaXMtNUNCNC1RaDBLQzhpbElZUld0TW5zQ3YyNWlmemtwaWZ1YTBua0Z3dlMxUktHWlFnR3FpMi1weDRyVjJvUDFhcmlyOUgya2JxcUM2NA?oc=5",
+      "published": "2026-12-07T17:03:14+00:00",
+      "publisher": "https://www.nowarsenal.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano reveals Real Madrid decision on Jose Mourinho before Arsenal clash - now.arsenal"
+    },
+    {
+      "desc": "Analysis: Midfield dominance, attacking movement and all-action full-backs key to Liverpool win Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T18:00:50.552736+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNl8xRlFoYWtXcDBSTnFscU05cVhUXzgtc0J6QjBHajFDUFNlN0ZCVTNNaFpvTDlKd2xBdy1vR1lYZ1YwdHJIQTBhVDdUSTdyU0djMkpPRlVOYVlmd2VtRklTc3dFU25TWGUtcGp3RFFnOE1tU2x3eVZaOEtkYU83R3NseTlSRHZqZEdiRVVIaHhtdlhRT0FuQ3cwTzdkbjkzVWJ6QjlXaW9pWlJKa2tISmk0dlk?oc=5",
+      "published": "2026-12-07T17:00:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Analysis: Midfield dominance, attacking movement and all-action full-backs key to Liverpool win - Chelsea Football Club"
+    },
+    {
+      "desc": "Marcus Rashford: Fabrizio Romano reveals Mauricio Pochettino’s private feelings on Man Utd winger Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T18:00:50.552758+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT0RvOThmMFU1YkhxblZuSmdBSmxoY3NzRndQN0ljT2R5a0w5YU8xN08zOXBxWThKUW9MU0lMOHZyYWJvNWxNTjYycWRlaURGMkpVeW1lcXlkZDBpQ0ZGa19xNkVUUzhpakhHUmVlWnNZem5mUXJGUXo1ejN0MmxPU19GRElRVGVDLUR4MHdZVnBvNHYyV0JiYnE4Z3NZRE1uanQ2VnpQOGg0QjBpa0k4dDFCaVUyd3JLRXc?oc=5",
+      "published": "2026-12-07T16:50:53+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Marcus Rashford: Fabrizio Romano reveals Mauricio Pochettino’s private feelings on Man Utd winger - Football365"
+    },
     {
       "desc": "This is the shocking moment an intruder approaches the property of a sports agent and pours petrol over his £250,000 lux",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
@@ -7092,6 +7132,16 @@
       "title": "The latest Man City bombshell has stripped the club of any remaining dignity, proved it was rotten at the top and will make very difficult r"
     },
     {
+      "desc": "FA apologises as England vs Norway ticket sale cancelled again over website crash 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T18:00:50.552879+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JU0dCNzA3dWNYWG5SOWNpWGVGOVRuRjItclh4aHhWLUhxQm5MaHo1Q1kzR2tqcm5rcHpBbFBOcm5Ma1RocGhBQ2ktempYVWM?oc=5",
+      "published": "2026-12-07T16:04:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "FA apologises as England vs Norway ticket sale cancelled again over website crash - 懂球帝"
+    },
+    {
       "desc": "Liverpool Liverpool FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-07T17:01:12.833141+00:00",
@@ -7120,6 +7170,26 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Enzo Maresca had no idea Man City had been found guilty as he breaks silence on Premier League’s 958-page verdict"
+    },
+    {
+      "desc": "Ex-Northampton boss Hogg 'laid honest foundations' BBC",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T18:00:50.552959+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tT1JFeTdFZ1UzY2NFVnVzWXlqQUhVNUZOeUctWmJwa1RXcThPN1dQajJXQ3pjb1pxUElzdkxMS1VjR1YtNlJfczRiRWY4N05qUHduYXZwLVJ6aXNWLWJFUjlfR09lWjNu?oc=5",
+      "published": "2026-12-07T16:00:04+00:00",
+      "publisher": "https://www.bbc.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Ex-Northampton boss Hogg 'laid honest foundations' - BBC"
+    },
+    {
+      "desc": "How Arsenal Changed Football: More than a match Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T18:00:50.553005+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNazJXYUk4VEd1TXBFSkZqd3VfSUxsTGFiX05lWjVoS2pzdnlHaE41aW1ZT1Z1M2dfOEpMczA4d3NfNGxqTEViSWtzZnZmbEtHeEpQaGJuU3N2VVc4UjdSY0ZXZTgwR3ZoYmVSUm5fcWxWV2tYR0hiMkFDdHFmUE96LThKMHA5SnFQZmY0SXBEc0xfSXZwMVE?oc=5",
+      "published": "2026-12-07T15:50:21+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "How Arsenal Changed Football: More than a match - Arsenal.com"
     },
     {
       "desc": "Haaland to Barcelona: Maresca Says Man City Striker Is Very Happy (7 December) The False 9",
@@ -7212,6 +7282,26 @@
       "title": "Furious Mauricio Pochettino blasts Premier League over Leny Yoro injury and fumes Man Utd players ‘aren’t robots’"
     },
     {
+      "desc": "FPL GW15 Template Team: Haaland on 77%, Rogers and Bournemouth Face a 5 The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T18:00:50.553147+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rcE9ZdjdSdmtkZFNvYlNDU243eTR1ejNrZFhCcE95ZDZEaUkwWWZHdWZheWtDZk5QcTVYZ3pCdjA2R2FoSWlnR2syUHRyQndoeGl1Nm83YUpZNGhuY2lVdTc0ZExlMmZL?oc=5",
+      "published": "2026-12-07T15:16:40+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "FPL GW15 Template Team: Haaland on 77%, Rogers and Bournemouth Face a 5 - The False 9"
+    },
+    {
+      "desc": "VOTE: Who was the best player of Matchweek 14? Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T18:00:50.553165+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVGNkRW54YzlkaDBkeDVoUTZOaWxaYl9IRmdSbVVGOFBMRzFsT0N4a1pfeTZOVVB5bjlTMjREWmNYT051Q1BxbzhYdkZFN2ZnWXcyU0lLcEQ2Nm9MeVpKenRpUXJoS3RMRlpVaVFaaUxHdlVOZ00zdlUtS1B3ZTBRZ3Z3VXVMUXRkNkgxWGlxTHVpbmps?oc=5",
+      "published": "2026-12-07T15:14:35+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "VOTE: Who was the best player of Matchweek 14? - Premier League"
+    },
+    {
       "desc": "PRIOR to Gameweek 1, claiming that Bruno Fernandes (£7m) would be Dream Team's leading midfielder come the Christmas rus",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-07T16:01:04.748038+00:00",
@@ -7220,6 +7310,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Relegation-threatened Bruno Fernandes becomes Dream Team’s top midfielder this season"
+    },
+    {
+      "desc": "Gyokeres stunner wins November's Goal of the Month Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T18:00:50.553194+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZzVaM1VQNURaVV9nZlBTRkVrRjZ3UzdKQTVoZDBIUVJ4ZGY1T1E5VmlfTHFnaVI4MGNSM0d4bjdlanpydHJubjFteVNNMEtPd25uYWtodnRpc0phejhfWllkU2QtVkk1NjJsdjhzNjR3SkxHNV94bWN1UE5la1NiT3dBZl9RUzJhV3d0NXdMZTlQVzBSMXc?oc=5",
+      "published": "2026-12-07T15:09:47+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Gyokeres stunner wins November's Goal of the Month - Arsenal.com"
     },
     {
       "desc": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pe",
@@ -7430,6 +7530,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Manchester United reviewing pre-match travel plans for RB Leipzig amid FORFEIT fears after fan protests"
+    },
+    {
+      "desc": "Man City charges update as new decision reached and bombshell statement issued Daily Express",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T18:00:50.553443+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOODB2bkZTVFhyX25HeWhNMjJYV3BrYTBWQ0V2Mm1VbHVrQS1qdkhQYjlIcU40RlZoZWl4blp2Z2l4RnpDdzBlMmdQWGdOWVVOWjVYREZaRThBdVZVT005bkFXbVpjY09pNkdtcklJbFFwU1VfU185aDFjTUp2QjlIZjVyMWVXems2S2RuNzYyODZ2M1RPb2xjYUoxTdIBmwFBVV95cUxOODB2bkZTVFhyX25HeWhNMjJYV3BrYTBWQ0V2Mm1VbHVrQS1qdkhQYjlIcU40RlZoZWl4blp2Z2l4RnpDdzBlMmdQWGdOWVVOWjVYREZaRThBdVZVT005bkFXbVpjY09pNkdtcklJbFFwU1VfU185aDFjTUp2QjlIZjVyMWVXems2S2RuNzYyODZ2M1RPb2xjYUoxTQ?oc=5",
+      "published": "2026-12-07T13:26:00+00:00",
+      "publisher": "https://www.express.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Man City charges update as new decision reached and bombshell statement issued - Daily Express"
     },
     {
       "desc": "Adam Wharton to Arsenal: CaughtOffside Reports £75m Price, No Contact Yet The False 9",
@@ -7850,6 +7960,16 @@
       "publisher": "https://ca.sports.yahoo.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "When could Manchester City be punished? - Yahoo"
+    },
+    {
+      "desc": "Souness reveals stunning Man Utd takeover story as new manager claim is made Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T18:00:50.553809+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWHZ5dnhmS1NnS2lfeTJxQzNVNXJxbEgxUXNhUDE4a0JWOUtJLXJKY3E3alFjbTRNY0RPTUNrWWZUV2FaNVZBZ0o4UGZNRnZ5MHpiWExGdkxvcXlhSUVxRFIzS3Jrd0pSblgwUDFTbTEwYmNYZG44bEJjbE1uVWZrM1E4NHdNejlmZE1Ed25yVDlUTDR6ZEE?oc=5",
+      "published": "2026-12-07T10:50:53+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Souness reveals stunning Man Utd takeover story as new manager claim is made - Football365"
     },
     {
       "desc": "Buy Manchester United x adidas Terrace Icons Jersey Red Manchester United Store",
@@ -8420,130 +8540,9 @@
       "publisher": "https://utdreport.co.uk",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Man Utd star now facing hugely uncertain future after weekend developments as Romano confirms transfer plans - utdreport"
-    },
-    {
-      "desc": "Liverpool want to sign €100m-rated ‘next Sergio Busquets’ Read Liverpool",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T13:01:12.161233+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTndiYXJkSjFxX2lPVEZYRHpLNHl0cFBoWl9BR1BNVzFCbjBoa0pPYllRamlrcmlPajNRNnlXWjl1azJ0NDhEQlVIRy1fY09NMXlEWE9hMzZaS0xLd0x4V29wdWRyMXkybERmbkNiZ3ZVczdSUFFReXoxQWh6c2EydzU0RDItOUM3QUc3cVZVNUNJNnM?oc=5",
-      "published": "2026-12-07T06:24:16+00:00",
-      "publisher": "https://readliverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Liverpool want to sign €100m-rated ‘next Sergio Busquets’ - Read Liverpool"
-    },
-    {
-      "desc": "Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T14:00:56.185154+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51WjdBR3JKalVacWNDNDJlNUpSLWMtdkdKQkhRNGRtblQxRG50TXc3U2I3VllUbVRBd3NxNGRJSEhoVHNlRFdGbmFQdEdQakJTX0FVNTJ5Vkg?oc=5",
-      "published": "2026-12-07T06:17:10+00:00",
-      "publisher": "https://theshed.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "- Chelsea Football Club"
-    },
-    {
-      "desc": "Nightmare on St James St Fantasy Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T11:00:51.384509+00:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aRjZaQ2NaSEdsdktScWdseWFSbXZLRFZiZUE0RHUwb0Nqa2tXeHlValRKNnVpcVg1VU1haTRmcnFIMnVsWmZyQ2VkUTRxaVhRNjNXZ3AtZmVsT2NmRW5EMHdNaDNwbGp0bGpFM0ZsU2U?oc=5",
-      "published": "2026-12-07T06:01:08+00:00",
-      "publisher": "https://fantasy.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Nightmare on St James St - Fantasy Premier League"
-    },
-    {
-      "desc": "Chelsea Diary: FA Cup, a derby at the Bridge and a trip to Man City | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T09:00:58.607044+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOei1lVEh3MlJJQ0h0V2h4aXc5d1BSSzZ4WERybjFfVjJkWFhGQzZZdEd1aUc5VVZhQXJ6ZnRUNGo2SUZDcnh2SVJCdXhzUkkyR2d1MUNlWWxnOFo1NzRKTGZmQ2x1X29PcjJHWDBGdVdrMXhjVU1IVk82OE5Yb0pwZEJsWmhhU09LWXdMa0owRFdkSTNWcFpXUzh1ME5tVnlSR291aGtKcGNwUWM?oc=5",
-      "published": "2026-12-07T06:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Chelsea Diary: FA Cup, a derby at the Bridge and a trip to Man City | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Chelsea Cup Nike Third Stadium Shirt 2026-27 with Anselmino 30 printing Chelsea FC Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T12:00:54.824325+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPTm9WSV9BamduNVR3OHlGdlFSN0FKVm9qRVdCMkRNT0hLX2o1X05YS1FSTEdzdkFBUGJtOU93aVkwUEkwVVNCNUpxS1JxNUxaa3o2Y1VjbmJRdGwtT0Q3SElod3VSOHBwU2JqN3NTaXJPTlJ5em5UZ0R3NjRZV3BsT2ZjWFRXT3c2ZDZfZkxjanBsbDROUTMwTFEtYjBWOXBnRVlNMTAwWE9SVlNMWGI0ZTNrOC1IVjNBcmdqU2diYWVmck9yS0NRZlVyd3o0UkNvSFpOVGdhNDZDU1BJaWRHSnBLQi1pVFpMMnFidEtFVzZFVGdHRWhFcHVJZ1ZadlJuazN5aHM5Vm4wXzloT2ZGRGJlbw?oc=5",
-      "published": "2026-12-07T05:56:01+00:00",
-      "publisher": "https://store.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea Cup Nike Third Stadium Shirt 2026-27 with Anselmino 30 printing - Chelsea FC Store"
-    },
-    {
-      "desc": "Man City Points Deduction: Worst Breach £282m, 14 Times Everton’s (7 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T06:00:46.046540+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUE5JbEFXR2tmVE5rZ1hLOXJDbnBxcW5hQzhSMWNhYkcxb2didEtBc1dxMERZbGlaT25CeFBIVEFqT2M1UFYyS3BocWk2VDJISUtSQmJvTjVfdmJIT2JrQlRSNzRuNHZmd29sa2hULXZkcG1EVGU3dVJRNWhEV2NRQjBOeTVBRktZY09tOHFDV21SOUpYQ1E?oc=5",
-      "published": "2026-12-07T05:49:02+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Man City Points Deduction: Worst Breach £282m, 14 Times Everton’s (7 December) - The False 9"
-    },
-    {
-      "desc": "Cottage Tactico: New faces, same Villa Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T06:00:46.046558+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTGhkVGtvN2ZKSFFKdS14T19NWHhvNlF5VGpyaTcwdGpkamNPc0ZveUtqMzhYdkVhd3Rpd3N4QVpvNGtXbzgxUXlCQzU0SDdHbWQwV0N5cEtScUhwNkZWOUhZM3dsNWo2cDllR3JiZDZNOVR2UEpoMVBlRktGZEI1bkVaN0VQM3dzQ3c?oc=5",
-      "published": "2026-12-07T04:21:30+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Cottage Tactico: New faces, same Villa - Premier League"
-    },
-    {
-      "desc": "City Execs Accused Of Giving False Evidence In Full EPL Ruling RealGM",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T03:00:59.750941+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbGxMeGRKdkdSbFRNbFJFcno1MzVKTkNzOS02NHQ5d1Q2dGdtV1U2V0RRelV6eVRBR0JRT25JQ1VKMU5lbDZndVpRZUY0VjZhSFZWYmljWk1RcDg0NmxSdkE3S3l6ZzBHV1NxUHcxWG9QdnB0TWFHRGVfUUNsQTQ0YkRuMTZtN2pUUFBBQVVmRWkxTWN5cElQdGwxTHl5ellTT1R2cA?oc=5",
-      "published": "2026-12-07T02:57:55+00:00",
-      "publisher": "https://soccer.realgm.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "City Execs Accused Of Giving False Evidence In Full EPL Ruling - RealGM"
-    },
-    {
-      "desc": "Ticketing Account - Tickets - Liverpool FC Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T10:00:57.294658+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FR2xESk1GeVdyRWxnbTJDcFZxcUowREJXQzJkN1JRSVdleDJwd3M3LWNTVFFTd3YtNUxVeXRzR2R5TERISFJrT0d6UWFxcE1URjdyeTVkVQ?oc=5",
-      "published": "2026-12-07T02:28:40+00:00",
-      "publisher": "https://ticketing.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Ticketing Account - Tickets - Liverpool FC - Liverpool FC"
-    },
-    {
-      "desc": "James Dawson Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T09:42:59.392929+00:00",
-      "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNWVF0Rk81OHllakc4dHRVM1RWU2NoMVQ2My13bDgtbjgzWkxYRFU3V2d2Sk1tRkd6UnhXd0VXM09pVUNCNTVZblA1ZlpabHNpTUp0TDF0VXg2X3pHMGVoQTQ0aTVqaWFQdy1iV0hMajFGWEF0RjNMX1Y3dGJnV0hGOWZaV0RMeTNaRFFFaDJtYjNWU3NjU2VXVUNFalBNTkhGWjVvTE9mci1Yc29pSXFKR2hGLWt6b19RWFljNjRWLS1yTmFqMkxDcmx2SGpCSTE0UlFHamR6R2N2QzNDNzZfQklWR24yd0JtaGRCRDJvZDhDNDNfMHhSTkRXSnE0MXNIZ29lZXd1Z1UyMHp3XzJfWGtfWGJoY0hwZVY5MVZrNVJrVHB4YXk5bHlhUWdlbzI3aEtHal9QSEtYanUwTmxpalpiaWRQN1lXWEE3TUlLUnFLQmZvMVd5ekNfOWp4akp4S2VtUXNqenpiWDBlWm8xWEtBYzBhNG9IbUtvdVVZUkpfeFJXczJOQ1gzdGhGY1RCX2h0dC1yaURXakxHWUlXZ180QkJPeEZaNTNHaUZ2U29VcGVZY3kzR3FkeFktbG5RdEdOb1RVRlJfVkVzbkZRemlKSmFSYlhtWU5qY1dJam1rZ0hrMTRTQWJRZTBaeUVQc1lRT0hCeTJRdW1oQkVYYTduOWNnaUdlcGdTRnprUjR5RGVCWjAxbjlaTl9UWjgxOEt5U2ktUVJobkMxdENiQUVkTTlKWU1tRWhpU25FcGJrTVFLNmlYU3lYTEJMM1k?oc=5",
-      "published": "2026-12-07T02:06:54+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "James Dawson - Liverpool FC"
-    },
-    {
-      "desc": "Chelsea complete Marco Palestra signing from Atalanta Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T08:01:00.013469+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWm5ZeWtLOExkVEQydzN3bU9zQzNwNnVOalh3M1lnNEtRUUh4Vy1xR0RnVU9DdHlJRFN3cXNDUEY5c056aFZEMVVsYWZ3VnZoTDBUODV6ZzRGLWh0RHdmeWlBZEVJd0h4VkhnY1RXUWlrVndKRHF1TU9CZ1V3dFNuMl9QbGs3Z1lNNEdsSWJZdDk3Q0lHQm81SWF5OHdmVE1C?oc=5",
-      "published": "2026-12-07T02:03:31+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Chelsea complete Marco Palestra signing from Atalanta - Premier League"
-    },
-    {
-      "desc": "Chelsea Diary: Huge European night ahead Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T04:00:55.355880+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWE80N2NXekxCRVlucUZBLUtHek5KWURiMklCbVRYczJHNUE0U2kwN3RWNGpyMmtFX2tKNGFCelpXVXo2NWUxelBKLXdrS1ZzNlVST1FFUVROOFQyT2xCeVNLWU5ycGV5Z1hXUzhsVVhDQnZMUXpRNXhlS1JCZHVyYXo5Ml80dHlRWV82aHNR?oc=5",
-      "published": "2026-12-07T01:37:27+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Chelsea Diary: Huge European night ahead - Premier League"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16279525/Tom-Brady-QUITS-Birmingham-City.html",
     "https://www.thesun.co.uk/sport/40976073/man-utd-pay-millions-for-mauricio-pochettino",
     "https://www.dailymail.com/sport/football/article-16280409/Mauricio-Pochettino-leads-bookmakers-favourites-named-new-Man-United-manager-Michael-Carrick-faces-sack.html",
     "https://www.thesun.co.uk/sport/40980935/kevin-de-bruyne-quit-napoli-rasmus-hojlund-clash",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo",
     "https://www.thesun.co.uk/sport/41291074/man-city-judges-appeal-premier-league-charges-ruling",
     "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o",
-    "https://www.dailymail.com/sport/football/article-16351041/Man-Citys-execs-kicked-football-Independent-Football-Regulator-open-investigation-following-bombshell-958-page-publication.html"
+    "https://www.dailymail.com/sport/football/article-16351041/Man-Citys-execs-kicked-football-Independent-Football-Regulator-open-investigation-following-bombshell-958-page-publication.html",
+    "https://www.thesun.co.uk/sport/41296520/old-trafford-host-nations-league-final-england-norway"
   ],
   "s_overflow": {},
   "schema_version": 4
