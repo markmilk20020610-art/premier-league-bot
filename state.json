@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 12,
+        "calls": 13,
         "errors": 0,
-        "requests": 12
+        "requests": 13
       }
     },
-    "calls": 12,
+    "calls": 13,
     "date": "2026-12-07",
     "errors": 0,
-    "input_tokens": 76176,
-    "output_tokens": 9055,
-    "requests": 12
+    "input_tokens": 82995,
+    "output_tokens": 9670,
+    "requests": 13
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -4043,6 +4043,41 @@
       "title": "FIFA确认遭黑客网络攻击，内部数据被盗",
       "updated_at": "2026-11-26T11:41:18.708280+00:00"
     },
+    "8f323a2d86cb": {
+      "article_title": "Latest Man City bombshell has stripped the club of any remaining dignity, proved it was rotten at the top and will make very difficult readi",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "866cb3bf322b80d7",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 355
+        }
+      ],
+      "created_at": "2026-12-07T02:00:56.480069+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "5e5ca715bc03f142",
+      "event_id": "8f323a2d86cb",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-07T02:00:56.480069+00:00",
+          "origin": "created",
+          "title": "Latest Man City bombshell has stripped the club of any remaining dignity, proved it was rotten at the top and will make very difficult readi",
+          "url": "https://www.dailymail.com/sport/football/article-16349199/man-city-premier-league-andy-burnham-oliver-holt.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16349199/man-city-premier-league-andy-burnham-oliver-holt.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 355,
+      "title": "曼城财务案再爆猛料：英超公布完整裁决，邮报称俱乐部尊严扫地",
+      "updated_at": "2026-12-07T02:00:57.792265+00:00"
+    },
     "92d9c243555f": {
       "article_title": "Tottenham 2 Ipswich 0: Luca Williams-Barnett steals show as he becomes Spurs’ third-youngest ever Prem scorer",
       "attempts": 1,
@@ -5758,41 +5793,6 @@
       "title": "阿森纳中场苏比门迪国家队比赛疑似腿筋受伤",
       "updated_at": "2026-11-15T23:00:59.218056+00:00"
     },
-    "d60aad727d8c": {
-      "article_title": "Manchester United book Michael Carrick sack decision meeting - inkl",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "02bddc88069973e5",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 102
-        }
-      ],
-      "created_at": "2026-11-08T23:40:49.984914+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "5bfa8161504ba323",
-      "event_id": "d60aad727d8c",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-08T23:40:49.984914+00:00",
-          "origin": "created",
-          "title": "Manchester United book Michael Carrick sack decision meeting - inkl",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTEMtZ01BcEd4emZpd2ZMbVpMMWVaSjYwcTFLbnJWWEdneUNRQkZXdklHdVEtY3RFdzJhQTRXZG5jUjNydGpwV3RHQ1o4Rm1oMWZwUXVHTzh0bW5fYk5HV3VsWTJqWklnd3llNlNoa2xnTWo1MWVVX0ZCdTQxeUZOQWtRYlRBV0owU25HNkh6NA"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTEMtZ01BcEd4emZpd2ZMbVpMMWVaSjYwcTFLbnJWWEdneUNRQkZXdklHdVEtY3RFdzJhQTRXZG5jUjNydGpwV3RHQ1o4Rm1oMWZwUXVHTzh0bW5fYk5HV3VsWTJqWklnd3llNlNoa2xnTWo1MWVVX0ZCdTQxeUZOQWtRYlRBV0owU25HNkh6NA",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 102,
-      "title": "曼联为卡里克安排解雇决定会议",
-      "updated_at": "2026-11-08T23:40:50.622616+00:00"
-    },
     "d7c8773b78bc": {
       "article_title": "Bungling Chelsea break three unwanted records in Forest defeat with Alonso losing same as Rosenior in fewer games",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-07",
-  "last_scan_at": "2026-12-07T01:00:47.262253+00:00",
+  "last_scan_at": "2026-12-07T02:00:51.598519+00:00",
   "last_summary_sent_at": "2026-12-06T22:01:23.021608+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,26 @@
     "updated_at": "2026-12-06T22:01:23.005442+00:00"
   },
   "news_pool": [
+    {
+      "desc": "What happened to Carson Schwesinger? Browns LB out for season with broken right leg Nacionale",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T02:00:51.601078+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0FyS3FoVzVCYzI1dERjNU1tb1dTNXVxX1pFejFCUVlKdXZQVVppMy1QNTR2eVBFOXJ2bXBFRkJ5ekdIZ1V5a0FvUW1DNUZ5THIzdkhremp2Z3VpNEdKNFBlc3p2Q1hiUFJCMlRaeEtYRTFDQllhVW9XRXpsdmlqUjhNWUxZeUVVanF6eWdERzdKQ2VTektvWTVWRVYzUjFlQ25TRzVVdHFSdjFRYnc?oc=5",
+      "published": "2026-12-07T00:59:00+00:00",
+      "publisher": "https://www.nacionale.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "What happened to Carson Schwesinger? Browns LB out for season with broken right leg - Nacionale"
+    },
+    {
+      "desc": "A 958-page dossier exposes Man City's secrets. Vietnam.vn",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T02:00:51.601100+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR29VTmFmYWlzMGpkTVZQYTROaDdmMjF1cEdhSDdJOUdleXI5bGdDSWdoeUFvZjAyaXA1eHk4akw5QUpsUjkwcFF1NkNDZ2ViVzNUbnNBcTJnZTUtbjR3X2RXSjlkSEtpSnl0Z29hN0I1dXRJZTEtWl83TFpNenRWYmpB?oc=5",
+      "published": "2026-12-07T00:40:15+00:00",
+      "publisher": "https://www.vietnam.vn",
+      "source": "https://www.thefa.com/rss",
+      "title": "A 958-page dossier exposes Man City's secrets. - Vietnam.vn"
+    },
     {
       "desc": "In a brutal 958-page ruling, Manchester City bosses were condemned for lying and misleading after being found guilty of ",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
@@ -8520,30 +8540,9 @@
       "publisher": "https://www.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Lavia: We fought as one - the energy made us feel unstoppable | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T18:00:44.375424+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kRUk1aThzZFJBOXhiZXhOa3Y4d254UjZwQk9yZ0xKRlE1bVM3cW1fa3dsVnRDSUc2RXhpclhaLWtvSHAyWXFtdHRucjZmeGdMdWFPTWJxMTRIcUlVSW0xR0wxWnFCb3RRbnlXZlkyOWw0ZWkwYUFRYkVB?oc=5",
-      "published": "2026-12-06T12:55:02+00:00",
-      "publisher": "https://theshed.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "- Chelsea Football Club"
-    },
-    {
-      "desc": "Cunha: 'A different but positive feeling' Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T19:00:49.583142+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORmZDbmR6WUxtaUJvTGNxZnBZd0pyS1VnWUU4NDl2ZEhfQnhnWUo5RXdYNVhUMk5hU0xVamdWdTZ5ejlES2l6LTJDYjF2Slc0ZjMxcVZPbFFpQ05PaHJxVTREaFBNR21IQ2tjVElrcXl6QjR6UHNfOW1hMjE2M2hRRHgwZ0dRdEN6Zy02a2hyYkx4M2dHZGR5c29xZHJSdHJHZmVFRjNXV0tDSFJVSVdfdFYybG9YYUpt?oc=5",
-      "published": "2026-12-06T12:52:47+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Cunha: 'A different but positive feeling' - Manchester United"
     }
   ],
   "processed_urls": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTEMtZ01BcEd4emZpd2ZMbVpMMWVaSjYwcTFLbnJWWEdneUNRQkZXdklHdVEtY3RFdzJhQTRXZG5jUjNydGpwV3RHQ1o4Rm1oMWZwUXVHTzh0bW5fYk5HV3VsWTJqWklnd3llNlNoa2xnTWo1MWVVX0ZCdTQxeUZOQWtRYlRBV0owU25HNkh6NA",
     "https://www.thesun.co.uk/sport/40964075/forest-green-owner-dale-vince-remembrance-day-mistake",
     "https://www.thesun.co.uk/sport/40966075/unai-emery-interview-man-utd-sky-sports-video",
     "https://www.dailymail.com/sport/football/article-16277759/xabi-alonso-chelsea-carrick-premier-league.html",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41286980/simon-pearce-man-city-sham-lies",
     "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo",
     "https://www.thesun.co.uk/sport/41289739/man-city-premier-league-charges-yaya-toure-mancini",
-    "https://www.thesun.co.uk/sport/41289638/man-city-directors-boast-fiddling-sponsor-data"
+    "https://www.thesun.co.uk/sport/41289638/man-city-directors-boast-fiddling-sponsor-data",
+    "https://www.dailymail.com/sport/football/article-16349199/man-city-premier-league-andy-burnham-oliver-holt.html"
   ],
   "s_overflow": {},
   "schema_version": 4
