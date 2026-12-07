@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 20,
+        "calls": 21,
         "errors": 0,
-        "requests": 20
+        "requests": 21
       }
     },
-    "calls": 20,
+    "calls": 21,
     "date": "2026-12-07",
     "errors": 0,
-    "input_tokens": 124174,
-    "output_tokens": 15386,
-    "requests": 20
+    "input_tokens": 130294,
+    "output_tokens": 15907,
+    "requests": 21
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1102,41 +1102,6 @@
       "telegram_message_id": 149,
       "title": "水晶宫接近任命托马斯·弗兰克为主帅",
       "updated_at": "2026-11-16T16:01:03.290052+00:00"
-    },
-    "299a502280a8": {
-      "article_title": "Forest Green owner explains why they failed to commemorate Remembrance Day as English football falls silent",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "6ad58045f389c9ff",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 103
-        }
-      ],
-      "created_at": "2026-11-09T09:20:39.183592+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "25d25fc27a180bfa",
-      "event_id": "299a502280a8",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-09T09:20:39.183592+00:00",
-          "origin": "created",
-          "title": "Forest Green owner explains why they failed to commemorate Remembrance Day as English football falls silent",
-          "url": "https://www.thesun.co.uk/sport/40964075/forest-green-owner-dale-vince-remembrance-day-mistake"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40964075/forest-green-owner-dale-vince-remembrance-day-mistake",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 103,
-      "title": "森林绿流浪者老板就未纪念阵亡将士道歉",
-      "updated_at": "2026-11-09T09:20:39.779898+00:00"
     },
     "29b8b96a642f": {
       "article_title": "Nottingham Forest 3 Chelsea 2: Alonso clinging on to his job as baffling XI and Fofana horror show blow up in his face",
@@ -6633,6 +6598,41 @@
       "title": "曼联与皇马就16岁新星JJ Gabriel展开法律战",
       "updated_at": "2026-11-18T12:00:57.916547+00:00"
     },
+    "efad1723743d": {
+      "article_title": "Norwich boss Clement to take medical leave from club",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "23a601ce14837c43",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 356
+        }
+      ],
+      "created_at": "2026-12-07T09:43:02.918728+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "011809e060db7c09",
+      "event_id": "efad1723743d",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-07T09:43:02.918728+00:00",
+          "origin": "created",
+          "title": "Norwich boss Clement to take medical leave from club",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 356,
+      "title": "诺维奇主帅克莱门特因病休养离队",
+      "updated_at": "2026-12-07T09:43:03.530808+00:00"
+    },
     "f0512b643277": {
       "article_title": "Harry Kane out for MONTHS after tearing ankle ligament as Bayern Munich release worrying injury statement",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-07",
-  "last_scan_at": "2026-12-07T09:00:58.604889+00:00",
+  "last_scan_at": "2026-12-07T09:42:59.388619+00:00",
   "last_summary_sent_at": "2026-12-06T22:01:23.021608+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,86 @@
     "updated_at": "2026-12-06T22:01:23.005442+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship c",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-07T09:42:59.392181+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T09:38:54+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Norwich boss Clement to take medical leave from club"
+    },
+    {
+      "desc": "NORWICH CITY have announced that manager Philippe Clement has been placed on medical leave after being struck down by il",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-07T09:42:59.392216+00:00",
+      "link": "https://www.thesun.co.uk/sport/41292101/philippe-clement-illness-medical-leave-norwich-city/",
+      "published": "2026-12-07T09:38:03+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Norwich confirm boss Philippe Clement on ‘medical leave’ and will return to Belgium for expert tests on illness"
+    },
+    {
+      "desc": "When is the FA Cup third round draw? Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T09:42:59.392365+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckhvUGgyaVoyMElYUVBENXhVanFDVHhETXNaTzA0Rlh1ckRTNFRPY1ZHZXlWZER0bFFtWWxhekJXWXJHMkZhUUdqQ3hHREk5MTQ4elZqUmNUQXVEeHcxMHZNQWFSWHVPZXRWYWxHTkVPZUxuTEdXWkVRczhpWlYtdURHaw?oc=5",
+      "published": "2026-12-07T09:17:48+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "When is the FA Cup third round draw? - Arsenal.com"
+    },
+    {
+      "desc": "THE judging panel deciding Manchester City's fate has been revealed after their Premier League guilty verdict. City have",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-07T09:42:59.392396+00:00",
+      "link": "https://www.thesun.co.uk/sport/41291074/man-city-judges-appeal-premier-league-charges-ruling/",
+      "published": "2026-12-07T09:15:32+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Who decides Man City’s fate? Meet the three judges tasked with hearing Etihad side’s appeal after 958-page ruling"
+    },
+    {
+      "desc": "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing ",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-07T09:42:59.392426+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck9d79l63e0yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T09:13:26+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "The no pros - the EFL managers bucking the trend"
+    },
+    {
+      "desc": "THE FA Cup third round draw takes place this evening. Premier League and Championship clubs are in the hat for the first",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-07T09:42:59.392452+00:00",
+      "link": "https://www.thesun.co.uk/sport/41236807/fa-cup-3rd-round-draw-date-start-time-live-stream/",
+      "published": "2026-12-07T09:08:47+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "When is FA Cup 3rd round draw? Date, start time, TV channel and FREE live stream as Premier League sides learn opponents"
+    },
+    {
+      "desc": "When is FA Cup 3rd round draw? Date, start time, TV channel and FREE live stream The Sun",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T09:42:59.392481+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQUduMFNMLUVmNjgxb0NfTXZmMUtUM1lZRGxLeUFCVnhIRGxNRkQ2Qk1JM3YyckNFMVVmWUQ2X3B6LVlGNjg5emsxU3RuSWhSb0RJVWlvOXQxMjJKZy1YSnhJd19rR0hyWmd5MHZPNUh3T1dJN0g4bzZ3ZS0tTUEzOVdNc19oZ1RFMGlTemVBcUNUYWdl?oc=5",
+      "published": "2026-12-07T09:08:00+00:00",
+      "publisher": "https://www.thesun.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "When is FA Cup 3rd round draw? Date, start time, TV channel and FREE live stream - The Sun"
+    },
+    {
+      "desc": "THE FA Cup third round draw will take place TONIGHT - and the ball numbers have been confirmed. Manchester United, Arsen",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-07T09:42:59.392507+00:00",
+      "link": "https://www.thesun.co.uk/sport/41282172/fa-cup-3rd-round-draw-ball-numbers/",
+      "published": "2026-12-07T09:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "FA Cup 3rd round ball numbers: Man Utd, Arsenal, Liverpool and Chelsea in hat for TONIGHT’S huge draw"
+    },
     {
       "desc": "HARRY KANE headlines the six-strong shortlist for the BBC Sports Personality of the Year award after a sensational year ",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7230,6 +7310,16 @@
       "publisher": "https://soccer.realgm.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "City Execs Accused Of Giving False Evidence In Full EPL Ruling - RealGM"
+    },
+    {
+      "desc": "James Dawson Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T09:42:59.392929+00:00",
+      "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNWVF0Rk81OHllakc4dHRVM1RWU2NoMVQ2My13bDgtbjgzWkxYRFU3V2d2Sk1tRkd6UnhXd0VXM09pVUNCNTVZblA1ZlpabHNpTUp0TDF0VXg2X3pHMGVoQTQ0aTVqaWFQdy1iV0hMajFGWEF0RjNMX1Y3dGJnV0hGOWZaV0RMeTNaRFFFaDJtYjNWU3NjU2VXVUNFalBNTkhGWjVvTE9mci1Yc29pSXFKR2hGLWt6b19RWFljNjRWLS1yTmFqMkxDcmx2SGpCSTE0UlFHamR6R2N2QzNDNzZfQklWR24yd0JtaGRCRDJvZDhDNDNfMHhSTkRXSnE0MXNIZ29lZXd1Z1UyMHp3XzJfWGtfWGJoY0hwZVY5MVZrNVJrVHB4YXk5bHlhUWdlbzI3aEtHal9QSEtYanUwTmxpalpiaWRQN1lXWEE3TUlLUnFLQmZvMVd5ekNfOWp4akp4S2VtUXNqenpiWDBlWm8xWEtBYzBhNG9IbUtvdVVZUkpfeFJXczJOQ1gzdGhGY1RCX2h0dC1yaURXakxHWUlXZ180QkJPeEZaNTNHaUZ2U29VcGVZY3kzR3FkeFktbG5RdEdOb1RVRlJfVkVzbkZRemlKSmFSYlhtWU5qY1dJam1rZ0hrMTRTQWJRZTBaeUVQc1lRT0hCeTJRdW1oQkVYYTduOWNnaUdlcGdTRnprUjR5RGVCWjAxbjlaTl9UWjgxOEt5U2ktUVJobkMxdENiQUVkTTlKWU1tRWhpU25FcGJrTVFLNmlYU3lYTEJMM1k?oc=5",
+      "published": "2026-12-07T02:06:54+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "James Dawson - Liverpool FC"
     },
     {
       "desc": "Chelsea complete Marco Palestra signing from Atalanta Premier League",
@@ -8450,100 +8540,9 @@
       "publisher": "https://www.nytimes.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Man City ruling questions answered: Who is mentioned in 958-page doc? Who’s not? What happens next? - The New York Times"
-    },
-    {
-      "desc": "When John W Henry first set foot inside Anfield, he said financial sustainability rules were necessary as 'I don't have ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-06T17:00:57.401959+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16192495/Khaldoon-Al-Mubarak-Manchester-City-UAE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-06T15:16:38+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Khaldoon Al Mubarak has been unmasked as the driver of Man City's secret funding. With fearsome UAE paymasters, childhood tragedy and seismi"
-    },
-    {
-      "desc": "Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T17:00:57.401998+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYS0teHgyWVEzS1FzMVFCZUpuNDBINUdIUDRnMnluZklZU0E5QkNSWXR4ejlxd19nS0dNR3NmTVZSREVjUUEtcVJoRnlMTmRMbjY5a3Q3UmhXbnR5MlZUWDc3eEFGejE2anhnZVlDQkZMMUl5bVJIWTlNcmZndTVDNk8xN0V3RUFody1JWE1tN2dJM1ZTX2gwYW9QdW1Edw?oc=5",
-      "published": "2026-12-06T15:14:34+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T20:00:48.956964+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02Q2ZFLUpXR0ZUNFFYRzg1VGR3bmN1NlVKTUFrVDd1cEFvX3JLNnEwS0E5RmVFSUZzRkk5M1VpNFlwUjJMUmRUTjE0Ny1lRTV3UEw2VlNhOTU?oc=5",
-      "published": "2026-12-06T15:09:32+00:00",
-      "publisher": "https://login.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "- Manchester City FC"
-    },
-    {
-      "desc": "Chelsea: Romano makes Estevao January transfer claim – ‘I wouldn’t be surprised’ Football365",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T17:00:57.402027+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQlVrN0x1bUU5bUZGVkZxSi1MWERCczhmRklicDdmUUh4SVM0eXh1YzR6QXVEaXN4bkVBODhodl9BaXpISEtId1VrZ08xUDI3cTdtQkVPZ2h1czFFTFlteV9DS19TaVJpY1p1NkttRmxDTnhqV2dVc0hHZXBLanJZREkwVWM?oc=5",
-      "published": "2026-12-06T15:02:40+00:00",
-      "publisher": "https://www.football365.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Chelsea: Romano makes Estevao January transfer claim – ‘I wouldn’t be surprised’ - Football365"
-    },
-    {
-      "desc": "A MANCHESTER City director \"lied consistently\" as he helped mastermind an alleged £900million funding scheme, an indepen",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-06T15:00:44.062668+00:00",
-      "link": "https://www.thesun.co.uk/sport/41286581/man-city-director-lied-disguised-funding/",
-      "published": "2026-12-06T15:00:09+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man City director ‘repeatedly lied’ to independent panel & was the ‘guiding hand behind the club’s disguised funding’"
-    },
-    {
-      "desc": "Confirmed line-ups: Spurs vs Arsenal Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T18:00:44.375117+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaV9VMnVrc0ZqVEN2bTkzd2hqZ0hFQ1hDOVRJZDBhYWplZjdDRnZQWWtKQWV4clNCXzVhNldkOURLTDdMQTVsczlGUzhoUTZicHlMbmdlVXRHclZlQXhfbk5xY1NodWp3NEIyZWE2YnpQQWRpRmxNcFBOdkZtal9leVV6YllxY0dKdUlQaDJYSy1Va051MldVS2RscEVJd3BVZVZObFBTWGVmcFN4MEI4?oc=5",
-      "published": "2026-12-06T14:56:13+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Confirmed line-ups: Spurs vs Arsenal - Tottenham Hotspur"
-    },
-    {
-      "desc": "Luca Williams-Barnett Men's Elite Premier League Tottenham Hotspur Away Shirt 2026/27 I Spurs Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T19:00:49.582861+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVTdpVHZoOE1sNWl2MVhCcWczVXM3cFN2Y2EzTGRudWNDRnZxNTZLT1JRN1NQV0JFenQ4RUpBMVllOXFWVGF0WjBvaGFpd2tQYVZieW5CY0hGbGRzVElpSThtOUM0T2NPcklCQUlMYUxWRzVsRXBXVnVXeVJSZmxGZDhRZTBVWjlMV0VVczVnM0FHM0Z0Wl9uMkxWaW5Dd3lkWVNVbVMtMVVBN3FULUViN3ZnVzdFak93MURieVBFMTBROVh1MG11dW5MMF9JS1ZNSDZ4NWhSNA?oc=5",
-      "published": "2026-12-06T14:48:38+00:00",
-      "publisher": "https://shop.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Luca Williams-Barnett Men's Elite Premier League Tottenham Hotspur Away Shirt 2026/27 I Spurs - Tottenham Hotspur"
-    },
-    {
-      "desc": "ROBERTO MANCINI stayed in Garry Cook's spare room to hide Manchester City's secret talks with the manager. The Premier L",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-06T15:00:44.062699+00:00",
-      "link": "https://www.thesun.co.uk/sport/41286226/roberto-mancini-man-city-talks-garry-cook-spare-room/",
-      "published": "2026-12-06T14:47:24+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Roberto Mancini stayed in Man City CEO’s spare room to hide secret talks while Mark Hughes was still manager"
-    },
-    {
-      "desc": "Blackpool are into the third round of the FA cup with a 3-0 victory over Salisbury, despite a spirited effort from the s",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-06T16:00:54.852218+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmrlgeyjj9dro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T14:35:30+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Blackpool into round three with victory over Salisbury"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40964075/forest-green-owner-dale-vince-remembrance-day-mistake",
     "https://www.thesun.co.uk/sport/40966075/unai-emery-interview-man-utd-sky-sports-video",
     "https://www.dailymail.com/sport/football/article-16277759/xabi-alonso-chelsea-carrick-premier-league.html",
     "https://www.thesun.co.uk/sport/40967824/man-utd-hit-relegation-zone-low-points",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo",
     "https://www.thesun.co.uk/sport/41289739/man-city-premier-league-charges-yaya-toure-mancini",
     "https://www.thesun.co.uk/sport/41289638/man-city-directors-boast-fiddling-sponsor-data",
-    "https://www.dailymail.com/sport/football/article-16349199/man-city-premier-league-andy-burnham-oliver-holt.html"
+    "https://www.dailymail.com/sport/football/article-16349199/man-city-premier-league-andy-burnham-oliver-holt.html",
+    "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo"
   ],
   "s_overflow": {},
   "schema_version": 4
