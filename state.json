@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2026-12-08",
     "errors": 0,
-    "input_tokens": 18846,
-    "output_tokens": 2273,
-    "requests": 3
+    "input_tokens": 25283,
+    "output_tokens": 2828,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3343,41 +3343,6 @@
       "title": "贝索斯财团获批收购利物浦少数股权，交易金额达20亿英镑",
       "updated_at": "2026-12-07T12:01:02.606997+00:00"
     },
-    "78e97bfc9ce8": {
-      "article_title": "Man Utd will have to pay MILLIONS to land Mauricio Pochettino as USA manager’s buyout clause is revealed",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "46a8f9c83d426168",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 109
-        }
-      ],
-      "created_at": "2026-11-10T11:24:22.622047+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "c14bc6fa2982ea27",
-      "event_id": "78e97bfc9ce8",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-10T11:24:22.622047+00:00",
-          "origin": "created",
-          "title": "Man Utd will have to pay MILLIONS to land Mauricio Pochettino as USA manager’s buyout clause is revealed",
-          "url": "https://www.thesun.co.uk/sport/40976073/man-utd-pay-millions-for-mauricio-pochettino"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40976073/man-utd-pay-millions-for-mauricio-pochettino",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 109,
-      "title": "曼联换帅传闻：波切蒂诺成候选，需支付买断费",
-      "updated_at": "2026-11-10T11:24:23.268201+00:00"
-    },
     "78f35ab1d28d": {
       "article_title": "Furious Eckert not impressed with Southampton mocking as Middlesbrough boss confronts Azaz in fiery Spygate clash",
       "attempts": 1,
@@ -3482,6 +3447,41 @@
       "telegram_message_id": 290,
       "title": "拜仁传奇诺伊尔切蛋糕意外割伤手指，暗示赛季末或退役",
       "updated_at": "2026-11-30T08:00:58.373390+00:00"
+    },
+    "7f0307f1e8f6": {
+      "article_title": "FA Cup third round draw in full: Chelsea to host Man Utd as Arsenal visit former winners with huge derby to take place",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "361e7198f8fb0f62",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 361
+        }
+      ],
+      "created_at": "2026-12-07T19:00:59.850997+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "5fa00b78c99b9f70",
+      "event_id": "7f0307f1e8f6",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-07T19:00:59.850997+00:00",
+          "origin": "created",
+          "title": "FA Cup third round draw in full: Chelsea to host Man Utd as Arsenal visit former winners with huge derby to take place",
+          "url": "https://www.thesun.co.uk/sport/41298871/fa-cup-third-round-draw-full-chelsea-man-utd"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://www.thesun.co.uk/sport/41298871/fa-cup-third-round-draw-full-chelsea-man-utd",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 361,
+      "title": "足总杯第三轮抽签出炉：切尔西主场迎战曼联，阿森纳客战前冠军",
+      "updated_at": "2026-12-07T19:01:00.598495+00:00"
     },
     "7fbd9c251456": {
       "article_title": "Tottenham vs Fulham - Premier League: Spurs held to disappointing draw as Bergvall equaliser saves Roberto De Zerbi's side",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-07",
-  "last_scan_at": "2026-12-07T18:00:50.550101+00:00",
+  "last_scan_at": "2026-12-07T19:00:56.065871+00:00",
   "last_summary_sent_at": "2026-12-06T22:01:23.021608+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,76 @@
     "updated_at": "2026-12-06T22:01:23.005442+00:00"
   },
   "news_pool": [
+    {
+      "desc": "THE one we've all been waiting for is finally here, the FA Cup third round draw. Minnows have the chance to take on tita",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-07T19:00:56.067647+00:00",
+      "link": "https://www.thesun.co.uk/sport/41298871/fa-cup-third-round-draw-full-chelsea-man-utd/",
+      "published": "2026-12-07T19:00:15+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "FA Cup third round draw in full: Chelsea to host Man Utd as Arsenal visit former winners with huge derby to take place"
+    },
+    {
+      "desc": "Follow Daily Mail Sport's live blog of the third round draw for the FA Cup as Premier League and Championship sides join",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-07T19:00:56.067669+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16350665/FA-Cup-round-draw-Premier-League-sides.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-07T18:58:11+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "FA Cup third-round draw: Premier League giants Arsenal, Man United, Liverpool and Co join the competition - as non-league minnows Barrow and"
+    },
+    {
+      "desc": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden with",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-07T19:00:56.067687+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T18:37:10+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "The unexpected and surprising details in the 958-page Man City document"
+    },
+    {
+      "desc": "Kilmarnock appoint David Gray as their new manager, three months on from his sacking as Hibernian head coach.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-07T19:00:56.067716+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckdd1qp7q23jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T18:23:54+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Kilmarnock appoint ex-Hibs boss Gray as manager"
+    },
+    {
+      "desc": "FPL captain strategy: what 14 gameweeks of Haaland say The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T19:00:56.067729+00:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3MENYQlRiYWRkWWFPV1p3X3J3VUlSWXdnc1RGYjFwS2JOMnZrTHNYQkowTjlqNDQ4MmZSVkxWZlBfTUg5eUZnRU1qaXdHZDJ6SVlIUnQ0dmkxUEEwM0hENmI0c2M0WXlRcnNSRjJIUQ?oc=5",
+      "published": "2026-12-07T18:23:31+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "FPL captain strategy: what 14 gameweeks of Haaland say - The False 9"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-07T19:00:56.067754+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13621105/fa-cup-third-round-draw-live-fixtures-dates-and-ball-numbers-as-premier-league-and-championship-teams-enter-competition",
+      "published": "2026-12-07T18:12:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Chelsea to host Man Utd in FA Cup third round LIVE!"
+    },
+    {
+      "desc": "England to host Nations League finals on one condition - with two Premier League stadiums to get matches talkSPORT",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T19:00:56.067783+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTzNTQVZHR3hYd0JCSFc0LVdWaGFoSjlzSkc0X3JyNHdZcjJ6UFIzOTN4aERYdkJiS3ZJa1pfaDZpaUVnMVhvUzRKVHk0ZWxGcF95ZmJmU2xOTDJROURuRWE0cFdFenZ1VnNHeUpYQWZfQWVJc1BhM0hQMTBaOWRjY0VRbHJ1bXlrdllvekZ2UjBZbjdNbEFwVWtGcUV1eDlKcE1Sd0Jac1daWDFTdTlCeVFB?oc=5",
+      "published": "2026-12-07T17:33:41+00:00",
+      "publisher": "https://talksport.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "England to host Nations League finals on one condition - with two Premier League stadiums to get matches - talkSPORT"
+    },
     {
       "desc": "Erling Haaland and Barça: Maresca says he is happy at City Tu Futbolero",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7102,6 +7172,16 @@
       "title": "Interview | Giovanni Leoni 'happy and positive' after return to match action - Liverpool FC"
     },
     {
+      "desc": "Ruben Amorim pushing AC Milan to sign Bruno Fernandes TheHardTackle.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T19:00:56.067851+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWHdaQWVhR3FsUGpZZlRnOGR3cWhtcU9GS1F3T20tN3ZadWxSSDRkWjg4MU0wR3lsaEw2cmZGb2pmRkhCZi16M2toUmFsNDFFajBndVZ4a2hLdnk5d0NSaGNTWk5hX2psTFZmbzdGUV9ya2UtSkVfTGlKUWxXdFA3WDZwREdGZnYzaFd2QkxmeTZ5enFoZExXOGxyc3Z2MDlONFZta2VUSWpLX295QVHSAa4BQVVfeXFMUFh3WkFlYUdxbFBqWWZUZzhkd3FobXFPRktRd09tLTd2WnVsUkg0ZFo4ODFNMEd5bGhMNnJmRm9qZkZIQmYtejNraFJhbDQxRWowZ3VWeGtoS3Z5OXdDUmhjU1pOYV9qbExWZm83RlFfcmtlLUpFX0xpSlFsV3RQN1g2cERHRmZ2M2hXdkJMZnk2eXpxaGRMVzhscnN2djA5TjRWbWtlVElqS19veUFR?oc=5",
+      "published": "2026-12-07T16:26:31+00:00",
+      "publisher": "https://thehardtackle.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Ruben Amorim pushing AC Milan to sign Bruno Fernandes - TheHardTackle.com"
+    },
+    {
       "desc": "NATHAN SALT: Yoro was forced off with a hamstring issue, the first muscle injury of his career, four minutes in against ",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-07T17:01:12.833086+00:00",
@@ -7120,6 +7200,16 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "Liverpool - Liverpool FC"
+    },
+    {
+      "desc": "Pick the Official Premier League Fan Team of the Week Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T19:00:56.067889+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02ZEh6T3lfN0MwS01IdnZlUnNqSGNfTTVGMW05NUJfcjB6aXl1R3gzTkZZd1B2Z1Job1dXTlE1aDJOZWxsWEJoS0hzU2dzbVhpZzRNN3ItUGlHaVd0RERNMUszNA?oc=5",
+      "published": "2026-12-07T16:10:12+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Pick the Official Premier League Fan Team of the Week - Premier League"
     },
     {
       "desc": "OLIVER HOLT: On Sunday, the league turned the screw. It published the Commission's full, unredacted decision. It felt li",
@@ -7502,6 +7592,16 @@
       "title": "As regulator investigates, who's in the Man City 'circle of trust'?"
     },
     {
+      "desc": "Arsenal Classics Navy Heritage Hoodie Arsenal Direct",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T19:00:56.068192+00:00",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdlh0c2NTRm9QT1NSZkEtUjZxNm9ncmNSYk1CLTN3TlBkVFhGMUdZSXBnRTFNNzAtVlBVMnVmM0VLZDItTXdzX01kRDAzM0FVNUo4R255Rm81UWVJOENrdm93cE5hR0NUX1FlQTBpWUNXSW50bTJDSk9ZNW85LWlGc2NEQ1pod1V0WE9OYzhPZWVTYmRZeVVKeHJtQnRmWnR1MEMwNk1SSzdEd21Db25fWTNPNndJdlhTNEV6c1NoSWQ5MzZqYm5xbDFLdE4?oc=5",
+      "published": "2026-12-07T13:56:34+00:00",
+      "publisher": "https://arsenaldirect.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Arsenal Classics Navy Heritage Hoodie - Arsenal Direct"
+    },
+    {
       "desc": "In that number | Derby day in N17 Tottenham Hotspur",
       "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-07T15:00:54.876515+00:00",
@@ -7652,6 +7752,16 @@
       "title": "Manchester City execs accused of lying in full 958-page report on financial breaches case - The Athletic - The New York Times"
     },
     {
+      "desc": "Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T19:00:56.068287+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43RGFYMnIxYVNsN0FtWHY5VHRoNUFXLXJaMFVzVzdZQTh6NlZwZlFNNXY2R1o0cGlJQkp6bWxwODZpWWlZdkg4d1oyV3Azc1RXbUtmVg?oc=5",
+      "published": "2026-12-07T12:43:14+00:00",
+      "publisher": "https://tickets.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "- Manchester United"
+    },
+    {
       "desc": "Liverpool v Porto: TV channels, how to follow and Champions League highlights Liverpool FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-07T14:00:56.184345+00:00",
@@ -7770,6 +7880,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "My 2025 ranking of all 92 Football League grounds from worst to best and where YOUR club ranks"
+    },
+    {
+      "desc": "Bruno Fernandes: Man Utd captain makes next destination decision as ‘one element’ is key Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T19:00:56.068345+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzFNRWhudUpFZlR0eGE0cTF0U2lxVElTcnRQSWNqLXJULW5uejhXT3NpZWRsdHB1eWRheWliT2Q0MFY0a1NMWkNFSnA0dXBpN2dhWTlHMEI5am5BLWQ4OUx0d25QdVdxUndRaGVxcU5lZ0F0ODBVSFc0M2szekx5SzJIU243bVlxcGc?oc=5",
+      "published": "2026-12-07T12:01:44+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Bruno Fernandes: Man Utd captain makes next destination decision as ‘one element’ is key - Football365"
     },
     {
       "desc": "Referee and match officials announced for Liverpool v Porto Liverpool FC",
@@ -8420,130 +8540,9 @@
       "publisher": "https://www.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "Monday Marker: Your guide to City's week ahead - Manchester City FC"
-    },
-    {
-      "desc": "MATT BARLOW: The easier option for Roberto De Zerbi might have been to start with Luca Williams-Barnett on the bench in ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-07T09:00:58.606891+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16342571/tottenham-luca-williams-barnett-arsenal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-07T07:59:18+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Luca Williams-Barnett passes another stern test of his wonderkid credentials as creative Spurs starlet shows maturity beyond his years with "
-    },
-    {
-      "desc": "Five consecutive draws, the Gunners' last win dating back to a 1-0 victory over Hull on November 7 - a whole month ago -",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-07T09:00:58.606908+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16342577/kai-havertz-arsenal-viktor-gyokeres-mikel-arteta.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-07T07:58:56+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Neither Kai Havertz nor Viktor Gyokeres can solve Arsenal's goalscoring woes - Mikel Arteta must sign a striker in January or Arsenal risk b"
-    },
-    {
-      "desc": "IAN HERBERT: The club have painted themselves as paragons of virtue for more than 15 years, but a picture has emerged of",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-07T09:00:58.606942+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16349391/The-sordid-details-disgraced-Manchester-City-executives-cooked-books-IAN-HERBERT-reveals-poring-damning-958-page-dossier.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-07T07:57:29+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "The sordid details of the disgraced Manchester City executives who cooked the books: IAN HERBERT reveals all after poring over damning 958-p"
-    },
-    {
-      "desc": "Chelsea travelling squad for Barcelona Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T10:00:57.294540+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZEZwMHlmdlFmeGpiaWNhTWNNUFpRNk5ILU5ETG5jYWhaT1o0ZFhhY2NHY3JSMk0zTjBJcjdsa1hFMzltUER3NzFPT2lxMi1QaEEtSU5SalVfbURMNHFoeDczZGRmbXVtdFBKQzA2eE9fQ2hDUXFwUXdsMktWRXZtZzJhNFJBZWtMZ3hvNA?oc=5",
-      "published": "2026-12-07T07:56:15+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Chelsea travelling squad for Barcelona - Premier League"
-    },
-    {
-      "desc": "Buy Manchester United x adidas Terrace Icons Jersey Black Manchester United Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T13:01:12.161180+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ2I4ZkFBOFVtM0VXQWk2YUt5dTR1aW4xaURtYmNXWDlHVjY2dlRNcjdhelRxSTJCNVZZRGYtZmN6SnhNUUdQUms0UU0tWVRGRXNyY01vRDFqeTRfZTROUVNUOTJlWEQ1VnpYWVR0V01FTzc4TXUzX2VteEdGSmNiRlp1aFRQY2hCUnFKUGw5ak5QQQ?oc=5",
-      "published": "2026-12-07T07:47:17+00:00",
-      "publisher": "https://store.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Buy Manchester United x adidas Terrace Icons Jersey Black - Manchester United Store"
-    },
-    {
-      "desc": "Wright names two Arsenal stars who ‘didn’t give enough’ in draw with Tottenham Football365",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T09:00:58.606967+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaEVRcVl4MV9UQUxjemQ0YkNybHlaVXMzUE9IZkg3T1JwQ0ctMEpCRHBwWl9IeVNEWjVfb1ZCYkt2SklvRmJ5SWs1VDNfLUhhWXQ0TW9OMndtUmhtOHBNTlQ2N0tLWjZack9ZMWtrMHV2MjJuRURJaElTMjRyYkh2bHY2MmJQSlN0UlZjRW1hU0FXYWNqblpB?oc=5",
-      "published": "2026-12-07T07:44:53+00:00",
-      "publisher": "https://www.football365.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Wright names two Arsenal stars who ‘didn’t give enough’ in draw with Tottenham - Football365"
-    },
-    {
-      "desc": "ERIC CANTONA broke down in tears over what Sir Alex Ferguson said about him in a new film. The Manchester United legend'",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-07T08:01:00.013318+00:00",
-      "link": "https://www.thesun.co.uk/sport/41291064/man-utd-eric-cantona-sir-alex/",
-      "published": "2026-12-07T07:38:31+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Eric Cantona breaks down in tears over what Sir Alex Ferguson said about him in new film about his life"
-    },
-    {
-      "desc": "Bassirou N'diaye Videos & Best Moments Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T09:00:58.606989+00:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rRDl0X3UyZmk2eDFUZ0hLcG9tSVVSZl9WQ0ZSN0RCbWJlWTBWaEg0d3puNGVIcVBKeDlTdnlhT1UyQ0RJcXpacS1BT0ZrVWQ2WUxiWU11S291V1NhSlc1REhDV0lkNklISjNsTUZady1zTVBaYWlKQg?oc=5",
-      "published": "2026-12-07T07:27:27+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Bassirou N'diaye Videos & Best Moments - Premier League"
-    },
-    {
-      "desc": "Man Utd: £29m striker says YES to January move as Romano grants green light for exciting first Pochettino signing TEAMta",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T12:00:54.824261+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczVrMHo2eGVVOU51blZUdlpaWm0xVUdhZGxTbFF2WktUTXF5VER5aktFTG1FSWstT2NnUjNoSHVsQkxZZ1FFd3VDRVBOaE5LdmR5aGpjeHI0VzFMSVVnTEJ6LXpzUDZtX2ZaX0pYUjRZc091WmtDUlRvczQ4UGg0eTM2N3VoX05CUWhEZGdGWTQ0a1REV0JPNElCWEJycTNQN1ZvQw?oc=5",
-      "published": "2026-12-07T07:19:47+00:00",
-      "publisher": "https://www.teamtalk.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Man Utd: £29m striker says YES to January move as Romano grants green light for exciting first Pochettino signing - TEAMtalk"
-    },
-    {
-      "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-07T07:01:00.216605+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr930jd78dzeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T06:55:24+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Who am I? Plus today's other quizzes"
-    },
-    {
-      "desc": "Barcelona vs Manchester City Lineups and Team News: Pedri Out, Kovacic Doubt The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T07:01:00.216629+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWcxLUl3bWliMTZucnhBR0FUb3poYUZHc2tJeDdtYzN2NFFZMVh6Y1p1NE5rQU91X1ZjSE9GQS1pakFQdTlJRUNJdjlrOG5penRNUVp3empzdXJvVkZwRTY2NkxBaHhEbWlxbVFqQkIxRmdFOXFEMndfVmRja3BjcXEwbmFtQVhzV3N4UF9XdTN5b0RpS2lpaUxB?oc=5",
-      "published": "2026-12-07T06:49:53+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Barcelona vs Manchester City Lineups and Team News: Pedri Out, Kovacic Doubt - The False 9"
-    },
-    {
-      "desc": "Man Utd star now facing hugely uncertain future after weekend developments as Romano confirms transfer plans utdreport",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T08:01:00.013402+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTTlqckVJYWtkMXNGTTFnVEVwS0Q4VU9iSzZ0X2tYUFhxWGdqWjZNR0NnN2RXdmZuTW9LZ2lBQm1JMmtTLUdRZm4xTzNDTGN1UWlHWl80eVJrV1FiWHhOc0hTMEdqUEN0ZHZZSkxTZXcyUnVTSmtTNUxNd1c3WnoyRHhYYzVwQ1FjNjZCUFZaVnR6R1hLM0pxbXROOGVpa2RGWXNkLdIBqgFBVV95cUxQNGMzMFlmYTFuYU9CUkNDbEtRNXNHQ2VFRTNoQnRMWW1iUzl0ZHU4X2Rmd2JvNmV4Vm83SjBNLVE3OUwwakVnUjluazJrYTNxdmFYcGxCenltWG9XdzlScjB1b1dyUDh5MTE0cHlsNmFhcHd6eUctRzdQdTZCelZ0c0V4RkpqQk9kUVJmbGJUbTNGWGd4cGlGaTFOZ3I3ZDJLbll1TWF3SThlZw?oc=5",
-      "published": "2026-12-07T06:31:48+00:00",
-      "publisher": "https://utdreport.co.uk",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Man Utd star now facing hugely uncertain future after weekend developments as Romano confirms transfer plans - utdreport"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40976073/man-utd-pay-millions-for-mauricio-pochettino",
     "https://www.dailymail.com/sport/football/article-16280409/Mauricio-Pochettino-leads-bookmakers-favourites-named-new-Man-United-manager-Michael-Carrick-faces-sack.html",
     "https://www.thesun.co.uk/sport/40980935/kevin-de-bruyne-quit-napoli-rasmus-hojlund-clash",
     "https://www.thesun.co.uk/sport/40984328/man-utd-risk-caretaker-manager-liverpool-michael-carrick",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41291074/man-city-judges-appeal-premier-league-charges-ruling",
     "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o",
     "https://www.dailymail.com/sport/football/article-16351041/Man-Citys-execs-kicked-football-Independent-Football-Regulator-open-investigation-following-bombshell-958-page-publication.html",
-    "https://www.thesun.co.uk/sport/41296520/old-trafford-host-nations-league-final-england-norway"
+    "https://www.thesun.co.uk/sport/41296520/old-trafford-host-nations-league-final-england-norway",
+    "https://www.thesun.co.uk/sport/41298871/fa-cup-third-round-draw-full-chelsea-man-utd"
   ],
   "s_overflow": {},
   "schema_version": 4
