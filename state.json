@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 10,
+        "calls": 11,
         "errors": 0,
-        "requests": 10
+        "requests": 11
       }
     },
-    "calls": 10,
+    "calls": 11,
     "date": "2026-12-07",
     "errors": 0,
-    "input_tokens": 63800,
-    "output_tokens": 7486,
-    "requests": 10
+    "input_tokens": 69993,
+    "output_tokens": 8280,
+    "requests": 11
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -157,41 +157,6 @@
       "telegram_message_id": 245,
       "title": "曼联客场2-2葡萄牙体育，门将拉门斯两次低级失误葬送胜局",
       "updated_at": "2026-11-25T22:00:58.664304+00:00"
-    },
-    "07108e930de1": {
-      "article_title": "Crystal Palace ‘ready to sack Pierre Sage’ after woeful start to season with two immediate frontrunners to replace him",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "ffced79f22c1efa4",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 99
-        }
-      ],
-      "created_at": "2026-11-08T21:20:38.853508+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "3dfea6ffb8817e67",
-      "event_id": "07108e930de1",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-08T21:20:38.853508+00:00",
-          "origin": "created",
-          "title": "Crystal Palace ‘ready to sack Pierre Sage’ after woeful start to season with two immediate frontrunners to replace him",
-          "url": "https://www.thesun.co.uk/sport/40962840/crystal-palace-ready-to-sack-pierre-sage"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40962840/crystal-palace-ready-to-sack-pierre-sage",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 99,
-      "title": "水晶宫考虑解雇皮埃尔·萨热，托马斯·弗兰克成候选",
-      "updated_at": "2026-11-08T21:20:39.462003+00:00"
     },
     "085dee943874": {
       "article_title": "Arsenal head coach Slegers leaves by mutual consent",
@@ -5723,6 +5688,41 @@
       "title": "巴尼特中场伊赛亚·诺埃尔-威廉姆斯被控三项强奸罪及一项与儿童进行性交流罪",
       "updated_at": "2026-11-24T14:00:56.286932+00:00"
     },
+    "d406549a7eee": {
+      "article_title": "Why Man City believe they will WIN Premier League fight despite 958-page dossier accusing 9 chiefs of £830m ‘sham’ plot",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "1b56e6e6c6261be6",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 353
+        }
+      ],
+      "created_at": "2026-12-07T01:00:13.368675+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "2cccd0ed2d391ede",
+      "event_id": "d406549a7eee",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-07T01:00:13.368675+00:00",
+          "origin": "created",
+          "title": "Why Man City believe they will WIN Premier League fight despite 958-page dossier accusing 9 chiefs of £830m ‘sham’ plot",
+          "url": "https://www.thesun.co.uk/sport/41289739/man-city-premier-league-charges-yaya-toure-mancini"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41289739/man-city-premier-league-charges-yaya-toure-mancini",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 353,
+      "title": "曼城958页裁决书曝光：9名高管被指8300万镑虚假赞助",
+      "updated_at": "2026-12-07T01:00:13.910488+00:00"
+    },
     "d52c8774d889": {
       "article_title": "Arsenal suffer huge injury blow as star goes off holding hamstring during Spain vs England clash",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-07",
-  "last_scan_at": "2026-12-07T00:00:51.984351+00:00",
+  "last_scan_at": "2026-12-07T01:00:06.771623+00:00",
   "last_summary_sent_at": "2026-12-06T22:01:23.021608+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,26 @@
   },
   "news_pool": [
     {
+      "desc": "In a brutal 958-page ruling, Manchester City bosses were condemned for lying and misleading after being found guilty of ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-07T01:00:06.773752+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16349529/man-city-cheating-premier-league.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-07T00:01:48+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "The architect of Man City's 'cheating' who boasted 'we can do what we want', the 'liars' exposed in Premier League's damning 958-page dossie"
+    },
+    {
+      "desc": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with oth",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-07T01:00:06.773774+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T23:45:07+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Can anyone catch Arsenal in Premier League title race?"
+    },
+    {
       "desc": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouragi",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "first_seen": "2026-12-07T00:00:51.987253+00:00",
@@ -7060,6 +7080,16 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Key talking points from Sunday's matches - Premier League"
+    },
+    {
+      "desc": "The Three Lions were drawn into two possible qualifying groups during Sunday's draw in Belfast, with their final fixture",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-07T01:00:06.773811+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16342583/england-israel-euro-2028-qualifiers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-06T23:09:29+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "England could face controversial showdown with Israel in Euro 2028 qualifying group and be forced to play at a neutral venue - as Thomas Tuc"
     },
     {
       "desc": "Arsenal Winless Run: Five Straight Draws, Still Four Points Clear (6 December) The False 9",
@@ -7110,6 +7140,26 @@
       "publisher": "https://paininthearsenal.com",
       "source": "https://www.thefa.com/rss",
       "title": "FA Cup third round draw: Date, how to watch, ball number and who could Arsenal face? - Pain in the Arsenal"
+    },
+    {
+      "desc": "OLIVER HOLT: The end of the North London derby at the Tottenham Hotspur Stadium on a dank Sunday evening brought them so",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-07T01:00:06.773904+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16342563/Arsenal-outplayed-ropes-against-Spurs-way-earn-precious-point.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-06T22:11:24+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Arsenal were outplayed, outfought and on the ropes against impressive rivals Spurs - but Mikel Arteta's champions found a way to salvage a p"
+    },
+    {
+      "desc": "OLIVER HOLT: On Sunday, the league turned the screw. It published the Commission's full, unredacted decision. It felt li",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-07T01:00:06.773925+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16349199/man-city-premier-league-andy-burnham-oliver-holt.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-06T22:03:47+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Latest Man City bombshell has stripped the club of any remaining dignity, proved it was rotten at the top and will make very difficult readi"
     },
     {
       "desc": "A MAN City board member accused by the Premier League of lying has long-standing links to Prime Minister Andy Burnham’s ",
@@ -7260,6 +7310,16 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Man City Appeal: £420m Spent After Club Saw Draft Guilty Verdict (6 December) - The False 9"
+    },
+    {
+      "desc": "ISAAN KHAN: Gabriel's header from a superb Declan Rice free-kick salvaged a point for Arteta's men, who are four clear a",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-07T01:00:06.774139+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16349511/Roberto-Zerbi-APOLOGISES-Mikel-Arteta-appearing-anger-Arsenal-boss-celebrating-Spurs-goal-Arsenal-bench-mistake.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-06T20:33:02+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Roberto De Zerbi APOLOGISES to Mikel Arteta after appearing to anger Arsenal boss by celebrating Spurs goal in front of Arsenal bench: 'I ma"
     },
     {
       "desc": "DESPERATE times call for desperate measures. The Siege of Carrington was a long time coming. Twenty years in the making,",
@@ -7472,6 +7532,16 @@
       "title": "Man City spent £420m on players after learning of charges verdict"
     },
     {
+      "desc": "Daily Mail Sport's MATT BARLOW and ISAAN KHAN were on hand at the Tottenham Hotspur Stadium to bring you our player rati",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-07T01:00:06.774326+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16342051/tottenham-arsenal-premier-league-player-ratings.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-06T19:23:49+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Tottenham 1-1 Arsenal PLAYER RATINGS: Which Gunners star 'underwhelmed' once again? Who 'continually failed' in his duties? And which Spurs "
+    },
+    {
       "desc": "Lee Bell admits Crewe rode their luck to beat Plymouth in FA Cup Exmouth Journal",
       "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-06T22:00:48.226443+00:00",
@@ -7500,6 +7570,16 @@
       "publisher": "https://ticketing.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "- Liverpool FC"
+    },
+    {
+      "desc": "MIKE WHALLEY AT THE HILL DICKINSON STADIUM: Alvaro Arbeloa dared not say what he really thought about the brutal tackle ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-07T01:00:06.774385+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16349283/Everton-2-2-Fulham-Premier-League-2026-27-Result.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-06T19:08:02+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Alvaro Arbeloa is left seething with Josh King injury - as Everton fans boo team off after Fulham draw: 'If I say what I think, they'll send"
     },
     {
       "desc": "MORGAN ROGERS revealed “ruthless” clear-the-air meetings paved the way for Chelsea to deliver their best performance of ",
@@ -7652,6 +7732,16 @@
       "title": "Gabriel heads home Rice free-kick to equalise!"
     },
     {
+      "desc": "A year on, Lammens is handling the pressure Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T01:00:06.774492+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85Z0JvMmE3N1FsVXNjbk1FazdpcHVjSExhTFhPRUhHUlNxSVgyLVA5TUZHeDZfcF90aEVmOTRybWsxalN6YjIxelU0bFZqdldndFJBZkpLVEgzdDhGS3dCelF5bktobnoyMVVHeklraUw2aWlhdldsNWJmV2R1Zw?oc=5",
+      "published": "2026-12-06T18:05:13+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "A year on, Lammens is handling the pressure - Manchester United"
+    },
+    {
       "desc": "England, Scotland, Wales, Northern Ireland and the Republic of Ireland have been drawn in their Euro 2028 qualifying gro",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-06T18:54:43.766172+00:00",
@@ -7680,6 +7770,16 @@
       "publisher": "https://www.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Bruno joins exclusive Premier League club - Manchester United"
+    },
+    {
+      "desc": "Report, reaction, highlights: United 3 Coventry 1 Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-07T01:00:06.774517+00:00",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaQlpHelNZbm9qMzk2WFRwQ0FXRlVJcVAyZ0JvWktxU29RdC0tbVdHakJoUnVIaUVJTmNXRzBYd1V3Q0JLcDE1LUVDNGVJZmV4SFFzRzNzeWgzZWxINFlWWXFOUVhPTi1WMXR1TzZfa1NsY2tCT05ETTNGZnA2ODA?oc=5",
+      "published": "2026-12-06T17:27:39+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Report, reaction, highlights: United 3 Coventry 1 - Manchester United"
     },
     {
       "desc": "Man Utd told to make bold captaincy decision amid Bruno Fernandes ‘silly money’ claim Football365",
@@ -8440,110 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Swanky Italian restaurant where Leicester City celebrated Premier League title win closes after 26 years"
-    },
-    {
-      "desc": "Samuel Martinez's Colombia knocked out of U17 World Cup Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T15:00:44.062994+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdFRXdzRrcW5wb3BON3ZTZTJrU1BISVYxQkRHbWpJUHIyZ1E0dFdZd1pzbko5Sm42MVFTNmhDY2tkdjk0R0dCZjhuczJmQ1QwMHBoQVNqU3pSWUNTSGV2cXE3c3VUei1aUldSSVN5TEFKODlBMUc4ZExCNkNFZFNZVmx5N3FpOXpCeUE5QmF1UQ?oc=5",
-      "published": "2026-12-06T12:49:34+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Samuel Martinez's Colombia knocked out of U17 World Cup - Liverpool FC"
-    },
-    {
-      "desc": "CHRIS WHEELER AT OLD TRAFFORD: At the end of another crazy, chaotic day at Manchester United, Mauricio Pochettino still ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-06T14:00:56.058807+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16342525/Mauricio-Pochettinos-sense-humour-come-handy-civil-war-Man-United-walked-Red-Devils-biggest-headache-stop-fan-protest-debacle-happening-again.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-06T12:49:04+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Mauricio Pochettino is caught in the middle of a Man United civil war and already conducted hostage negotiations - the biggest headache now "
-    },
-    {
-      "desc": "ROSS HEPPENSTALL AT ELLAND ROAD: Heaven knows Leeds United supporters have been through the mill during the past three d",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-06T14:00:56.058832+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16342529/Leeds-United-palpable-right-Dominic-Calvert-Lewin-peak-powers-dream-qualifying-Europe-season-writes-ROSS-HEPPENSTALL.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-06T12:43:32+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "The feelgood factor around Leeds United is palpable right now and with Dominic Calvert-Lewin at the peak of his powers they can dream of qua"
-    },
-    {
-      "desc": "ERIC CANTONA has revealed he would support a lower-league club if he had to choose an English team to follow today. The ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-06T13:00:59.693387+00:00",
-      "link": "https://www.thesun.co.uk/sport/41285350/eric-cantona-warns-english-clubs-about-losing-their-soul/",
-      "published": "2026-12-06T12:42:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Eric Cantona reveals who he would support in England now as he warns Man Utd about ‘losing their soul’ in new stadium"
-    },
-    {
-      "desc": "Romano: Omar Berrada not leaving Man Utd now, but position under scrutiny after protests 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T19:00:49.583190+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Qanp3VUNtd3pveEllZUNSdEYwM25zenE3bUo4cnhIWllQcUNFZXY5QXAtRXliOWtpRWVvalE5eXRybzRfRl81TTNKaWtHWHc?oc=5",
-      "published": "2026-12-06T12:35:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano: Omar Berrada not leaving Man Utd now, but position under scrutiny after protests - 懂球帝"
-    },
-    {
-      "desc": "Chelsea reach final decision on selling Estevao to PSG as Romano gives key update TEAMtalk",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T16:00:54.852485+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY0VxOUxKVGpXQlV6MkJzSkh3SDdXb1pOUFdwRWdHbDFTRUhkLU8tZjF2NUFZYkhFQUVRbE1Xc3pRY1M0NjBvc0ItMUhTNVI3VWZhQWVOaDJBWldTeG5GWkxsUjVIa3hoSy1xdVpxVE01RmNlZ3dMdXhpdmRTMW5iN19hMlBSNG5acGNXMmUzd0xxbS1lMkRoVzFGQnhIQQ?oc=5",
-      "published": "2026-12-06T12:31:44+00:00",
-      "publisher": "https://www.teamtalk.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Chelsea reach final decision on selling Estevao to PSG as Romano gives key update - TEAMtalk"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-06T13:00:59.693413+00:00",
-      "link": "https://www.skysports.com/football/newcastle-united-vs-sunderland/live/559581",
-      "published": "2026-12-06T12:20:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Livramento starts for Magpies | Sunderland without Brobbey LIVE!"
-    },
-    {
-      "desc": "He may have just passed his test, but Kai Rooney has snubbed the typical second-hand hatchbacks for a comfortable Audi a",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-06T13:00:59.693453+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16347175/kai-rooney-driving-audi-manchester-united.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-06T12:11:19+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Driving in style! Kai Rooney, 17, spotted behind wheel of £46,000 Audi at Man United training - after dad Wayne found out he passed his test"
-    },
-    {
-      "desc": "My Account | Tickets - Man City Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-06T15:00:44.063049+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
-      "published": "2026-12-06T12:11:00+00:00",
-      "publisher": "https://tickets.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "My Account | Tickets - Man City - Manchester City FC"
-    },
-    {
-      "desc": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventr",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-06T13:00:59.693487+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T11:59:19+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40962840/crystal-palace-ready-to-sack-pierre-sage",
     "https://www.bbc.co.uk/sport/football/articles/c623dpeey3e4o",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTEMtZ01BcEd4emZpd2ZMbVpMMWVaSjYwcTFLbnJWWEdneUNRQkZXdklHdVEtY3RFdzJhQTRXZG5jUjNydGpwV3RHQ1o4Rm1oMWZwUXVHTzh0bW5fYk5HV3VsWTJqWklnd3llNlNoa2xnTWo1MWVVX0ZCdTQxeUZOQWtRYlRBV0owU25HNkh6NA",
     "https://www.thesun.co.uk/sport/40964075/forest-green-owner-dale-vince-remembrance-day-mistake",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDJvVWN3VG05RlVDUTVsT3dCdm1tbS1UWEktNDdDS0ZHOF83TllkcTN6Uy0xTkNOOUJjQlgzVkpqMXVBUG5rUE5ENF9GZEV3emZpRUU0V2ZyZ2V1TUtzMFRwTklFamZJRXZsaGdFT2dsV3hOU0xYT09qX25hVkVOWDhuZGNoVDl3a1NibmJHVVhRRnlidzVKMEh6RHJ5TlpCSm5Sa0p4c0pGTUk1U2I5X0d4SUVrOGtBZ0JWNXp3WlRHMmFCRkdYbk9LeDNNQ2lRUU1pcA",
     "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o",
     "https://www.thesun.co.uk/sport/41286980/simon-pearce-man-city-sham-lies",
-    "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo"
+    "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo",
+    "https://www.thesun.co.uk/sport/41289739/man-city-premier-league-charges-yaya-toure-mancini"
   ],
   "s_overflow": {},
   "schema_version": 4
