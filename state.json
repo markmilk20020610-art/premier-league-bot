@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 6,
+        "calls": 7,
         "errors": 0,
-        "requests": 6
+        "requests": 7
       }
     },
-    "calls": 6,
+    "calls": 7,
     "date": "2026-12-09",
     "errors": 0,
-    "input_tokens": 36874,
-    "output_tokens": 4100,
-    "requests": 6
+    "input_tokens": 42642,
+    "output_tokens": 4724,
+    "requests": 7
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2047,6 +2047,41 @@
       "telegram_message_id": 196,
       "title": "凯塞多争顶后重摔受伤离场，切尔西对利兹联比赛引担忧",
       "updated_at": "2026-11-21T15:31:55.273392+00:00"
+    },
+    "45908595cc09": {
+      "article_title": "Moment stunned Wayne Rooney finds out Man Utd’s horror results then asks ‘are we bottom?’ after I’m A Celeb win",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "bbcc01d40f92998e",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 366
+        }
+      ],
+      "created_at": "2026-12-08T21:01:00.180589+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "1421fe65c86ca46f",
+      "event_id": "45908595cc09",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-08T21:01:00.180589+00:00",
+          "origin": "created",
+          "title": "Moment stunned Wayne Rooney finds out Man Utd’s horror results then asks ‘are we bottom?’ after I’m A Celeb win",
+          "url": "https://www.thesun.co.uk/sport/41312688/wayne-rooney-man-utd-results-ginge-im-a-celeb"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41312688/wayne-rooney-man-utd-results-ginge-im-a-celeb",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 366,
+      "title": "鲁尼在《我是名人》节目中得知曼联战绩后震惊发问：我们垫底了吗？",
+      "updated_at": "2026-12-08T21:01:00.934498+00:00"
     },
     "45d2b49c6adf": {
       "article_title": "Ex-Man Utd star Darron Gibson breaks down in tears over secret addiction hell and moment wife feared he’d died",
@@ -6073,41 +6108,6 @@
       "title": "阿森纳门将拉亚肩部受伤将接受扫描检查",
       "updated_at": "2026-11-21T22:01:04.101917+00:00"
     },
-    "dd15f15416ac": {
-      "article_title": "Man Utd ‘finalising deal’ for Mauricio Pochettino after ironing out personal terms – David Ornstein - TEAMtalk",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "1923c4377cc2e698",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 114
-        }
-      ],
-      "created_at": "2026-11-11T09:01:00.075526+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "dd13596236ae82ae",
-      "event_id": "dd15f15416ac",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-11T09:01:00.075526+00:00",
-          "origin": "created",
-          "title": "Man Utd ‘finalising deal’ for Mauricio Pochettino after ironing out personal terms – David Ornstein - TEAMtalk",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPck1vdlJwWnFKTXZYUDgwM19JNVEwZk1hcTZybFdrSnZqZDdhdXhfc3Q0S2tUX2diZlktaW5rSTl3eF8yRDRxM3Y5YlVHaGNvc3pxV0xmcjNNSFhZck5PMDliUHF2M3BTYlVveFFYQjNCdTYwMlRtdFFiVVlvMGpNLUJSXzdLRmp4SVZkOWVPYWlRYXFya1Vmemk3cXI5aWgxUUtEWEJwWHppeGkzd2dlTHg3R1k"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPck1vdlJwWnFKTXZYUDgwM19JNVEwZk1hcTZybFdrSnZqZDdhdXhfc3Q0S2tUX2diZlktaW5rSTl3eF8yRDRxM3Y5YlVHaGNvc3pxV0xmcjNNSFhZck5PMDliUHF2M3BTYlVveFFYQjNCdTYwMlRtdFFiVVlvMGpNLUJSXzdLRmp4SVZkOWVPYWlRYXFya1Vmemk3cXI5aWgxUUtEWEJwWHppeGkzd2dlTHg3R1k",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 114,
-      "title": "奥恩斯坦称曼联正敲定波切蒂诺交易",
-      "updated_at": "2026-11-11T09:01:00.973354+00:00"
-    },
     "e0b9c77753f2": {
       "article_title": "Sterling given suspended jail sentence for dangerous driving",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-08",
-  "last_scan_at": "2026-12-08T20:41:41.194943+00:00",
+  "last_scan_at": "2026-12-08T21:00:53.352439+00:00",
   "last_summary_sent_at": "2026-12-07T22:01:28.023519+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,26 @@
     "updated_at": "2026-12-07T22:01:28.004767+00:00"
   },
   "news_pool": [
+    {
+      "desc": "WAYNE ROONEY was stunned after being told of Manchester United's results while on I'm A Celeb. The Red Devils legend, 41",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-08T21:00:53.354898+00:00",
+      "link": "https://www.thesun.co.uk/sport/41312688/wayne-rooney-man-utd-results-ginge-im-a-celeb/",
+      "published": "2026-12-08T20:55:17+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Moment stunned Wayne Rooney finds out Man Utd’s horror results then asks ‘are we bottom?’ after I’m A Celeb win"
+    },
+    {
+      "desc": "JUDE BELLINGHAM'S girlfriend, Ashlyn Castro, stunned fans as she appeared to go topless in a saucy post. American model ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-08T21:00:53.354960+00:00",
+      "link": "https://www.thesun.co.uk/sport/41311989/ashlyn-castro-topless-bedroom-picture-instagram-jude-bellingham/",
+      "published": "2026-12-08T20:50:27+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Jude Bellingham’s glamorous Wag Ashlyn Castro appears to go topless in sultry bedroom snap"
+    },
     {
       "desc": "Welcome to Daily Mail Sport's live coverage of Tuesday night's Champions League action as Manchester United host RB Leip",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
@@ -8520,30 +8540,9 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "The latest Man City bombshell has stripped the club of any remaining dignity, proved it was rotten at the top and will make very difficult r"
-    },
-    {
-      "desc": "Romano: De Bruyne wants January Napoli exit with PSV leading race 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T11:00:57.135058+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aeWRTNmhHNnZyN2pSb2NJVjhad1ZYY09nNGpQQXc0Z1BEekJnQUpjOGQ2blJvblhkaTZJMENTd18zRmVuRWkyTnZNU2RUZmc?oc=5",
-      "published": "2026-12-08T08:19:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano: De Bruyne wants January Napoli exit with PSV leading race - 懂球帝"
-    },
-    {
-      "desc": "Carrick reveals Rashford picked up an \"issue\" Manchester United Website",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T16:00:52.589828+00:00",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KbWdjVUlVczdrbExjWm1TLVBPZ0M2SW43UlF3ZVZZS0tmQzA2ZjdLYkpIOUd1RGxZUFVwblZmdGJZZTJvWXh1RVRuNWRiT2h6RXZqX1lZTzZsRFRGTnVlY2pmUUphSGhha1ZxX3dVRlMtR0hYaGZhTWI2YzFUeEU?oc=5",
-      "published": "2026-12-08T08:16:36+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Carrick reveals Rashford picked up an \"issue\" - Manchester United Website"
     }
   ],
   "processed_urls": [
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPck1vdlJwWnFKTXZYUDgwM19JNVEwZk1hcTZybFdrSnZqZDdhdXhfc3Q0S2tUX2diZlktaW5rSTl3eF8yRDRxM3Y5YlVHaGNvc3pxV0xmcjNNSFhZck5PMDliUHF2M3BTYlVveFFYQjNCdTYwMlRtdFFiVVlvMGpNLUJSXzdLRmp4SVZkOWVPYWlRYXFya1Vmemk3cXI5aWgxUUtEWEJwWHppeGkzd2dlTHg3R1k",
     "https://www.thesun.co.uk/sport/40992984/manchester-united-transfer-news-nathan-collins-calvin-bassey",
     "https://www.dailymail.com/sport/football/article-16283683/michael-carrick-manchester-united-sacking-monaco.html",
     "https://www.dailymail.com/sport/football/article-16284195/75million-man-Malo-Gusto-open-LEAVING-Chelsea-season-struggling-minutes-Xabi-Alonso.html",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41298871/fa-cup-third-round-draw-full-chelsea-man-utd",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdGhPRlhDN1VzcXlfWE41NnIwMWJ0U2gyLXEzUFpWV18yNHFWeWlvcFBjaldMUlpndE5STnpGSFN1MXdUU1VLM3JzRmtJaG1ubVhnSXNKTUJPd3RTTVNEa3NzdEl2eWdMOVNQZmFNOGsxeEItOW1vN2hLV0VlUEJuSTBQTTlVenZOel96NmdRaUROenQ2WnRGUzR5ZWIxeG8",
     "https://www.thesun.co.uk/sport/41301633/barcelona-erling-haaland-transfer-man-city-verdict-rodri",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3"
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3",
+    "https://www.thesun.co.uk/sport/41312688/wayne-rooney-man-utd-results-ginge-im-a-celeb"
   ],
   "s_overflow": {},
   "schema_version": 4
