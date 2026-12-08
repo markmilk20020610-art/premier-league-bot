@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 21,
+        "calls": 22,
         "errors": 0,
-        "requests": 21
+        "requests": 22
       }
     },
-    "calls": 21,
+    "calls": 22,
     "date": "2026-12-08",
     "errors": 0,
-    "input_tokens": 141403,
-    "output_tokens": 14044,
-    "requests": 21
+    "input_tokens": 147529,
+    "output_tokens": 14769,
+    "requests": 22
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1767,41 +1767,6 @@
       "telegram_message_id": 249,
       "title": "布鲁诺·费尔南德斯被换下后在曼联替补席激烈抱怨",
       "updated_at": "2026-11-26T02:00:57.678882+00:00"
-    },
-    "3dfc7e7a4251": {
-      "article_title": "Man Utd risk having to hire CARETAKER manager for Liverpool clash amid farcical delay to sacking doomed Michael Carrick",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "c332c282b7c9cc1d",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 112
-        }
-      ],
-      "created_at": "2026-11-10T22:01:06.972831+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "a832174a8ceaa3c6",
-      "event_id": "3dfc7e7a4251",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-10T22:01:06.972831+00:00",
-          "origin": "created",
-          "title": "Man Utd risk having to hire CARETAKER manager for Liverpool clash amid farcical delay to sacking doomed Michael Carrick",
-          "url": "https://www.thesun.co.uk/sport/40984328/man-utd-risk-caretaker-manager-liverpool-michael-carrick"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40984328/man-utd-risk-caretaker-manager-liverpool-michael-carrick",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 112,
-      "title": "曼联解雇卡里克拖延，恐被迫启用临时主帅迎战利物浦",
-      "updated_at": "2026-11-10T22:01:07.628879+00:00"
     },
     "3eb6c660e63d": {
       "article_title": "England, Northern Ireland, Scotland & Wales to host 2035 Women's World Cup",
@@ -6248,6 +6213,41 @@
       "title": "加里·内维尔力挺达洛特，点名曼联应先卖马兹拉维",
       "updated_at": "2026-11-17T17:34:06.331172+00:00"
     },
+    "e36b25f7b8fb": {
+      "article_title": "Declan Rice signs new long-term Arsenal contract - Arsenal.com",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "c2d8f8e9a65d4793",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 365
+        }
+      ],
+      "created_at": "2026-12-08T11:01:04.255556+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "02d1f83d83b8ebd0",
+      "event_id": "e36b25f7b8fb",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-08T11:01:04.255556+00:00",
+          "origin": "created",
+          "title": "Declan Rice signs new long-term Arsenal contract - Arsenal.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 365,
+      "title": "德克兰·赖斯与阿森纳签下新长约，成为队内顶薪之一",
+      "updated_at": "2026-12-08T11:01:04.966201+00:00"
+    },
     "e57ccde27d62": {
       "article_title": "Tony Mowbray steps down as Blackburn Rovers manager with immediate effect due to health reasons - two years after bowel cancer battle forced",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-08",
-  "last_scan_at": "2026-12-08T10:00:51.257046+00:00",
+  "last_scan_at": "2026-12-08T11:00:57.132089+00:00",
   "last_summary_sent_at": "2026-12-07T22:01:28.023519+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,146 @@
   },
   "news_pool": [
     {
+      "desc": "DECLAN RICE has signed a new contract to become one of Arsenal’s top earners. The England star had just over 18 months l",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-08T11:00:57.134519+00:00",
+      "link": "https://www.thesun.co.uk/sport/41303440/declan-rice-signs-new-arsenal-contract/",
+      "published": "2026-12-08T10:55:18+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Declan Rice signs new Arsenal deal that makes England star one of Gunners’ highest earners"
+    },
+    {
+      "desc": "Fabrizio Romano provides update on Rio Ngumoha’s future at Liverpool Yahoo Sports",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-08T11:00:57.134549+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUllvZHNJeW5BTTFJcVE1SGViS3RtNHJPem1kOXdMeHIzYTdHbUY1SDU1Tzc2ZWFtTzNqVU50b3JKX0NZdDZmck92YWFjaDhnbUV3Z0Q4VjVmRUxEdlpDN0hCV05XWDEzaFpISmRlSzRWd3lfWktWUk5EdmVNeWdMLXM5WUF2di1Fb3BjVmpoN3l2Sm1vbEE4?oc=5",
+      "published": "2026-12-08T10:50:00+00:00",
+      "publisher": "https://sports.yahoo.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano provides update on Rio Ngumoha’s future at Liverpool - Yahoo Sports"
+    },
+    {
+      "desc": "ARSENAL welcome Real Madrid to the Emirates on Wednesday night for a contest between European heavyweights that epitomis",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-08T11:00:57.134570+00:00",
+      "link": "https://www.thesun.co.uk/sport/41296735/arsenal-real-madrid-preview-predictions-bets-champions-league/",
+      "published": "2026-12-08T10:46:28+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Arsenal vs Real Madrid: Predictions, preview and free bets for blockbuster Champions League clash"
+    },
+    {
+      "desc": "Details of Declan Rice’s New Arsenal Contract After Official Announcement roundtable.io",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-08T11:00:57.134593+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUURWYnp2cW4zLXFnRlB2UzFlcVYtNXZCYW5QVWdnY0o5N1VMbnA1TU9SVVd6d08wMlNZNVdjZ2dKdDlIdGZoWjAzdVB0Z1Q5ajFuWVh0eExIOEk5VnVMTDFlMy1uUjBjeTlYdUUzV2s5Zmw4TmVvY09JeDR6cGZiSGdsZnJreV9seUNNWUlINVJySWhPeVNYT2t6ay1oZGdiWWFTZGRDRllzY0VLUDVTcGVoMkYtYkk3UGVEaUZEVk4wbXlTY2RNcVd4bGNVR1dSWnlUMjh6cw?oc=5",
+      "published": "2026-12-08T10:39:57+00:00",
+      "publisher": "https://roundtable.io",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Details of Declan Rice’s New Arsenal Contract After Official Announcement - roundtable.io"
+    },
+    {
+      "desc": "Bayern prepares winter move: first talks with agents Tu Futbolero",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-08T11:00:57.134610+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXlVZ2s0eXZIVGpKWkFubmtEQWphRGxMWXFORzhBdkhiUGtDdVhMbkd2cVd0LThmbU1idTVOcTdSa2hCVVh4ZVhHM0I4SVRMSEZRS2paOWFXOXBPdkRCbVpwN0I1YzY0amE5cFBXWTkyRDRQQW5mR3B0YW5ZbEFkc0N6V1AzLVhVTmdVSnVCLXF5Qkd0OUJwaDVR?oc=5",
+      "published": "2026-12-08T10:39:09+00:00",
+      "publisher": "https://www.tufutbolero.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Bayern prepares winter move: first talks with agents - Tu Futbolero"
+    },
+    {
+      "desc": "The best photos from Declan Rice's contract signing Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-08T11:00:57.134649+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVDc3ZGNYa2pyMnZNNWpTMnFPMHo5SlBSZEhuQzRRSVV0d1ZYZGJzcW9vb2dzWVpMUnlmV1hIR3BEZU0yeWdaX2wyQnlRdDNlWGt6aE8zUlFLMGItTnB6VVVpdzdZbmNOQlNHa0hQc3FTRnBva25pVTVVbWRHNjh6R1dhdzZNUHVFOG9wSjd0bjJfOHE5U3hz?oc=5",
+      "published": "2026-12-08T10:24:28+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "The best photos from Declan Rice's contract signing - Arsenal.com"
+    },
+    {
+      "desc": "WAYNE ROONEY is set to be back on Match of the Day this weekend. The Manchester United and England legend, 41, won the n",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-08T11:00:57.134667+00:00",
+      "link": "https://www.thesun.co.uk/sport/41303665/wayne-rooney-match-of-the-day-return/",
+      "published": "2026-12-08T10:19:18+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Wayne Rooney’s Match of the Day return confirmed just hours after England legend crowned I’m A Celeb winner"
+    },
+    {
+      "desc": "Declan Rice signs official new Arsenal contract as David Ornstein reveals key clause now.arsenal",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-08T11:00:57.134687+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX0Ntd1hZc3ZYY0hlYllZaVJONXo1c3B6QmljT0VUNi1VTWZXZXduSjI3Ymk3eldQVW9ibTlod01UdjNLQldmUEcwcGh0UFBycm43Mkc5eEQxQ3FuYkVKQ3g1blpsRjRVYzJsQjRoeXpIai1SQlZFWG5IZF9kdkNoU3RxVDZYOV9wZ1k5QmRVZGwxTE15MWxfZzl4MWRhT0w5ZWlDOXVwM3lBX2xya285NXhqZTUwbFZJdVk4N1ZxRy1sZw?oc=5",
+      "published": "2026-12-08T10:14:15+00:00",
+      "publisher": "https://www.nowarsenal.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Declan Rice signs official new Arsenal contract as David Ornstein reveals key clause - now.arsenal"
+    },
+    {
+      "desc": "WAYNE ROONEY'S manager Paul Stretford has spoken out on the ex-England captain's booze battle and said his client is liv",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-08T11:00:57.134707+00:00",
+      "link": "https://www.thesun.co.uk/sport/41302727/paul-stretford-wayne-rooney-booze-battle/",
+      "published": "2026-12-08T10:14:10+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Wayne Rooney’s manager Paul Stretford speaks out on I’m A Celeb winner and ex-England captain’s booze battle"
+    },
+    {
+      "desc": "Declan Rice signs new long-term Arsenal contract Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-08T11:00:57.134725+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3?oc=5",
+      "published": "2026-12-08T10:10:12+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Declan Rice signs new long-term Arsenal contract - Arsenal.com"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-08T11:00:57.134741+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13621154/champions-league-talking-points-man-citys-rodri-reunion-antonio-nusas-audition-and-aston-villas-brian-madjo-misses-out-vs-psg",
+      "published": "2026-12-08T10:08:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "CL talking points: Man City's Rodri reunion, Nusa's PL audition at Man Utd"
+    },
+    {
+      "desc": "Declan Rice becomes Arsenal’s highest-paid player on new five-year deal - The Athletic The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-08T11:00:57.134760+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWHVJM3BMdmxRYWdFRTZjSG9DYnhwNldlUEY1SndsODExTkViZl96X3BvbXdESHNhNUNRaXR1RVBBQjN0OEl1Q0Y2QmtPeFdVbFpmWTJPS1R6d201ZnRJZG1ScUpCVjkzaEJ2bGxaMUF1eE9zYXlyVWhaSkU4ekN0N05IMXVCSmNTU3FnQ0R1ZVozZw?oc=5",
+      "published": "2026-12-08T10:07:42+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Declan Rice becomes Arsenal’s highest-paid player on new five-year deal - The Athletic - The New York Times"
+    },
+    {
+      "desc": "Fabrizio Romano predicts Richarlison’s next club after Tottenham exit: it’s NOT Man Utd TEAMtalk",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-08T11:00:57.134778+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenZhdzlockI5SzNpS3dQY2xTajlSWVltb3c4d3gwZWJDX0lvRDJTN1BuaGdsbFRmWTNPZXVSMzhBZUpCNDl1YXAyMFRjNll5NHBYUk5pbEs2dFVFZUpIOTJkM3BkX081aERpamRWNERPSDZ6WUluNzhpeTB2amI0WHRDZjlzd21heGRGc3VQSVFPZGVleTZSejl6TTkyQVJqc0hmaGtuZ0JmSjBxY0hhazZ4Vm8?oc=5",
+      "published": "2026-12-08T10:04:23+00:00",
+      "publisher": "https://www.teamtalk.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano predicts Richarlison’s next club after Tottenham exit: it’s NOT Man Utd - TEAMtalk"
+    },
+    {
+      "desc": "Declan Rice has signed a new long-term contract at Arsenal.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-08T11:00:57.134793+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
+      "published": "2026-12-08T10:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Rice signs new Arsenal contract until 2031"
+    },
+    {
       "desc": "CHELSEA are reportedly set to sign rising American star Vinny Garcia when he turns 18. The 16-year-old watched the Blues",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-08T10:00:51.259216+00:00",
@@ -7060,6 +7200,16 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/CharlesWatts",
       "title": "Declan Rice Contract: New Arsenal Deal to 2031, Saka Wages - The False 9"
+    },
+    {
+      "desc": "\"The reality is, win games of football and see where that takes you.\"",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-08T11:00:57.134834+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13621452/rangers-kris-boyd-happy-with-points-over-performance-as-derek-mcinnes-side-extend-winning-in-scottish-premiership",
+      "published": "2026-12-08T09:44:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Points over performance for Boyd as Rangers return top"
     },
     {
       "desc": "Rayan Cherki Misses Manchester City Training with Virus Ahead of Barcelona Clash Yahoo Sports",
@@ -7162,6 +7312,16 @@
       "title": "Premier League table without VAR ‘errors’ revealed as Chelsea jump four places and Liverpool tumble down"
     },
     {
+      "desc": "Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-08T11:00:57.134965+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02Q2ZFLUpXR0ZUNFFYRzg1VGR3bmN1NlVKTUFrVDd1cEFvX3JLNnEwS0E5RmVFSUZzRkk5M1VpNFlwUjJMUmRUTjE0Ny1lRTV3UEw2VlNhOTU?oc=5",
+      "published": "2026-12-08T08:49:27+00:00",
+      "publisher": "https://login.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "- Manchester City FC"
+    },
+    {
       "desc": "Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "first_seen": "2026-12-08T09:00:55.280382+00:00",
@@ -7200,6 +7360,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Speed merchant Mbaye only getting started at Villa"
+    },
+    {
+      "desc": "Romano: De Bruyne wants January Napoli exit with PSV leading race 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-08T11:00:57.135058+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aeWRTNmhHNnZyN2pSb2NJVjhad1ZYY09nNGpQQXc0Z1BEekJnQUpjOGQ2blJvblhkaTZJMENTd18zRmVuRWkyTnZNU2RUZmc?oc=5",
+      "published": "2026-12-08T08:19:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano: De Bruyne wants January Napoli exit with PSV leading race - 懂球帝"
     },
     {
       "desc": "Arsenal midfielder Declan Rice signs a new contract which is understood to commit him to the club until the summer of 20",
@@ -7262,6 +7432,16 @@
       "title": "Why is there no news on the 'FA contract'? \"It's not going as well as expected, and the talks are dragging on. My heart has always been with"
     },
     {
+      "desc": "FA Extends James Beadle Ban After Bolton Red Card Demokratis.co.id",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-08T11:00:57.135169+00:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5MjFHbzc4ekdPcmYtSzhldXVnTkN6QWxiNlg1ZEJnR3pZYTl2TndNNDNoYWNTVkpmT2FpZ043bGl2bHZfYUJJZW9ORkhNSm4zR3Y5enNfR2xNTVNMeHF0dllZeWhPa2VGd3VLWjRqdmw?oc=5",
+      "published": "2026-12-08T07:46:58+00:00",
+      "publisher": "https://demokratis.co.id",
+      "source": "https://www.thefa.com/rss",
+      "title": "FA Extends James Beadle Ban After Bolton Red Card - Demokratis.co.id"
+    },
+    {
       "desc": "Lionel Messi says he will make a decision on his retirement on a \"year by year\" basis as he seeks to rediscover his love",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "first_seen": "2026-12-08T08:01:03.090896+00:00",
@@ -7270,6 +7450,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Messi considering future 'year by year'"
+    },
+    {
+      "desc": "Fabrizio Romano: Real Madrid still want Michael Olise but Bayern won't sell 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-08T11:00:57.135187+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5amsxZWVxLWxKMEt3aFhoV3B3aFJEMGZNT2JYcGg1YURpNjhNejAxRDdIVmZKRlplb1JaWEM1Yi00VkowS3JqeTdpSFgwRUk?oc=5",
+      "published": "2026-12-08T07:21:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano: Real Madrid still want Michael Olise but Bayern won't sell - 懂球帝"
     },
     {
       "desc": "ASTON VILLA welcome back-to-back champions PSG on Tuesday in a cracker of a Champions League tie. New customers who sign",
@@ -8350,200 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Enzo Maresca had no idea Man City had been found guilty as he breaks silence on Premier League’s 958-page verdict"
-    },
-    {
-      "desc": "Ex-Northampton boss Hogg 'laid honest foundations' BBC",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T18:00:50.552959+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tT1JFeTdFZ1UzY2NFVnVzWXlqQUhVNUZOeUctWmJwa1RXcThPN1dQajJXQ3pjb1pxUElzdkxMS1VjR1YtNlJfczRiRWY4N05qUHduYXZwLVJ6aXNWLWJFUjlfR09lWjNu?oc=5",
-      "published": "2026-12-07T16:00:04+00:00",
-      "publisher": "https://www.bbc.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Ex-Northampton boss Hogg 'laid honest foundations' - BBC"
-    },
-    {
-      "desc": "Ex-Northampton Town boss Chris Hogg 'laid honest foundations' BBC",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T23:21:16.006218+00:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04Z2VTNFlDb05ZcjJTT0JJRnBxYUFIQWtqcWlsaDJpUDdVbmJqY0RiMXNvazF5Mk5razdDZE4waFdPZW9qeWYtM0lRUWFyUzlGWHRNZE5yR24xOGRRM05fc0lFR0xoa09OZjhF?oc=5",
-      "published": "2026-12-07T16:00:04+00:00",
-      "publisher": "https://www.bbc.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Ex-Northampton Town boss Chris Hogg 'laid honest foundations' - BBC"
-    },
-    {
-      "desc": "How Arsenal Changed Football: More than a match Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T18:00:50.553005+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNazJXYUk4VEd1TXBFSkZqd3VfSUxsTGFiX05lWjVoS2pzdnlHaE41aW1ZT1Z1M2dfOEpMczA4d3NfNGxqTEViSWtzZnZmbEtHeEpQaGJuU3N2VVc4UjdSY0ZXZTgwR3ZoYmVSUm5fcWxWV2tYR0hiMkFDdHFmUE96LThKMHA5SnFQZmY0SXBEc0xfSXZwMVE?oc=5",
-      "published": "2026-12-07T15:50:21+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "How Arsenal Changed Football: More than a match - Arsenal.com"
-    },
-    {
-      "desc": "Haaland to Barcelona: Maresca Says Man City Striker Is Very Happy (7 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T16:01:04.747849+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzk2RmpvSHBpZUFkUTU2aF83Ni1uY0xMTzZTY0JBOUxxUUVVVkswRk9PSnQ0X0JMSWJKb1RnSjR1dmlnQU56bjdSRFZTUTNBZUxid24xS09MbXVEQVlmTDJIN3ZYS3JvanoxQkxKZ2lYSkR5UkVjQjRQNFA2YXl1S0s4d1pqNmcxUWNPX2wzWklyM0Q2NHFMTHRn?oc=5",
-      "published": "2026-12-07T15:46:04+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Haaland to Barcelona: Maresca Says Man City Striker Is Very Happy (7 December) - The False 9"
-    },
-    {
-      "desc": "MAURICIO POCHETTINO claims Manchester United’s pre-match preparation will be the same for their Champions League tie aga",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-07T16:01:04.747878+00:00",
-      "link": "https://www.thesun.co.uk/sport/41296363/man-utd-rb-leipzig-coventry-carrington-protest/",
-      "published": "2026-12-07T15:43:09+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Mauricio Pochettino insists Man Utd won’t change pre-match ritual despite fans vowing Coventry chaos is ‘just the start’"
-    },
-    {
-      "desc": "ENGLAND will host next summer’s Uefa Nations League finals if they beat Norway in the quarter-finals in March. Uefa’s ex",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-07T16:01:04.747901+00:00",
-      "link": "https://www.thesun.co.uk/sport/41296520/old-trafford-host-nations-league-final-england-norway/",
-      "published": "2026-12-07T15:39:29+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd’s Old Trafford to host Nations League final… but only if England beat Erling Haaland’s Norway"
-    },
-    {
-      "desc": "Saudi consortium explores Man Utd bid as Glazers value club at $10bn 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T20:00:58.261148+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kTnBQWGVKLW12VHBrcTl5OVl3N2FUT2pkNW1COEZoOEZwVXAzb1VhNFRqbEdJOENaSUdydDhsdmhBWWpJSzBIWHhnaktRSnc?oc=5",
-      "published": "2026-12-07T15:35:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Saudi consortium explores Man Utd bid as Glazers value club at $10bn - 懂球帝"
-    },
-    {
-      "desc": "FOOTBALL fans can enjoy the spine-tingling atmosphere of Champions League matches with unmissable ticket and hospitality",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-07T16:01:04.747921+00:00",
-      "link": "https://www.thesun.co.uk/sport/40258344/real-madrid-liverpool-man-city-champions-league-match-breaks/",
-      "published": "2026-12-07T15:32:41+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "UEFA Champions League tickets and official packages from just £100pp to see superstars live"
-    },
-    {
-      "desc": "FOOTBALL lovers can book unbeatable away-days to see some of the biggest matches on the planet over Christmas and into 2",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-07T16:01:04.747939+00:00",
-      "link": "https://www.thesun.co.uk/sport/40226584/travel-real-madrid-barcelona-bayern-munich-champions-league/",
-      "published": "2026-12-07T15:32:05+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "European football breaks to see Real Madrid, Barcelona, PSG and Bayern Munich games live with hotel add-ons"
-    },
-    {
-      "desc": "ARSENAL welcome European giants Real Madrid to the Emirates on Wednesday for a glamour Champions League tie. Sky Bet hav",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-07T16:01:04.747957+00:00",
-      "link": "https://www.thesun.co.uk/sport/41294473/arsenal-real-madrid-champions-league-sky-bet-boost/",
-      "published": "2026-12-07T15:22:53+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Arsenal vs Real Madrid: Get 50/1 for Gunners OR 60/1 Los Blancos to win Champions League tie with Sky Bet"
-    },
-    {
-      "desc": "Fabrizio Romano reveals what Arsenal must pay for Antonio Nusa in January now.arsenal",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T16:01:04.747981+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSXdnNExiczEwNnQtSG45VzVMYWN2ZkZQLU01a3pDR3F4Sjc0SnZoeVlHajFNMFlOaTRkdXFIQTZxSlhsMjhPXy01ZUdjS0RLVHdWTmdnUnRxVm5KWVJsZ2RoaXZ0LXFxTWtxVmNlcnZ1ekRBZUZTb0s4Nkd2OGRaZmtsUVJvMUxwTExFT0tGMG1TeUVPVFlCZGR4M2wtdnhpZmhvUUNCdFhxeXlaa0Z0OFVHb2hFdw?oc=5",
-      "published": "2026-12-07T15:22:40+00:00",
-      "publisher": "https://www.nowarsenal.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano reveals what Arsenal must pay for Antonio Nusa in January - now.arsenal"
-    },
-    {
-      "desc": "BARCELONA and Manchester City meet in a mouth-watering Champions League tie on Tuesday. Brand new customers with Paddy P",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-07T16:01:04.748000+00:00",
-      "link": "https://www.thesun.co.uk/sport/41294394/paddy-power-barcelona-man-city-goal-offer/",
-      "published": "2026-12-07T15:21:16+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Get 50/1 for a goal to be scored during Barcelona vs Man City Champions League tie | Paddy Power"
-    },
-    {
-      "desc": "MAURICIO POCHETTINO has again slammed the Premier League over Manchester United defender Leny Yoro’s injury. United’s ar",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-07T16:01:04.748020+00:00",
-      "link": "https://www.thesun.co.uk/sport/41296225/mauricio-pochettino-leny-yoro-injury-man-utd/",
-      "published": "2026-12-07T15:19:22+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Furious Mauricio Pochettino blasts Premier League over Leny Yoro injury and fumes Man Utd players ‘aren’t robots’"
-    },
-    {
-      "desc": "FPL GW15 Template Team: Haaland on 77%, Rogers and Bournemouth Face a 5 The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T18:00:50.553147+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rcE9ZdjdSdmtkZFNvYlNDU243eTR1ejNrZFhCcE95ZDZEaUkwWWZHdWZheWtDZk5QcTVYZ3pCdjA2R2FoSWlnR2syUHRyQndoeGl1Nm83YUpZNGhuY2lVdTc0ZExlMmZL?oc=5",
-      "published": "2026-12-07T15:16:40+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "FPL GW15 Template Team: Haaland on 77%, Rogers and Bournemouth Face a 5 - The False 9"
-    },
-    {
-      "desc": "VOTE: Who was the best player of Matchweek 14? Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T18:00:50.553165+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVGNkRW54YzlkaDBkeDVoUTZOaWxaYl9IRmdSbVVGOFBMRzFsT0N4a1pfeTZOVVB5bjlTMjREWmNYT051Q1BxbzhYdkZFN2ZnWXcyU0lLcEQ2Nm9MeVpKenRpUXJoS3RMRlpVaVFaaUxHdlVOZ00zdlUtS1B3ZTBRZ3Z3VXVMUXRkNkgxWGlxTHVpbmps?oc=5",
-      "published": "2026-12-07T15:14:35+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "VOTE: Who was the best player of Matchweek 14? - Premier League"
-    },
-    {
-      "desc": "PRIOR to Gameweek 1, claiming that Bruno Fernandes (£7m) would be Dream Team's leading midfielder come the Christmas rus",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-07T16:01:04.748038+00:00",
-      "link": "https://www.thesun.co.uk/sport/41295528/bruno-fernandes-top-midfielder-fantasy-football-manchester-united/",
-      "published": "2026-12-07T15:13:51+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Relegation-threatened Bruno Fernandes becomes Dream Team’s top midfielder this season"
-    },
-    {
-      "desc": "Gyokeres stunner wins November's Goal of the Month Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T18:00:50.553194+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZzVaM1VQNURaVV9nZlBTRkVrRjZ3UzdKQTVoZDBIUVJ4ZGY1T1E5VmlfTHFnaVI4MGNSM0d4bjdlanpydHJubjFteVNNMEtPd25uYWtodnRpc0phejhfWllkU2QtVkk1NjJsdjhzNjR3SkxHNV94bWN1UE5la1NiT3dBZl9RUzJhV3d0NXdMZTlQVzBSMXc?oc=5",
-      "published": "2026-12-07T15:09:47+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Gyokeres stunner wins November's Goal of the Month - Arsenal.com"
-    },
-    {
-      "desc": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pe",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-07T16:01:04.748063+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T15:07:05+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Maresca 'did not speak' about charges when joining Man City"
-    },
-    {
-      "desc": "Sunderland v Liverpool: Away ticket details Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-07T16:01:04.748085+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdDM4MWFxU1JMUVhSck9GTUtxbnFqVDNua0g5WVhzN2RVaGlUUmpUR0FSZWt3MFptdXptZjB2dTNwMDh6Nm0xSnl0blg0Q29tQXpzRUY4aHhDSTE3NjNGWC1FblRaU0tQWlUwRG04ZG0yRXp0TmlHTERoelFYcUd5bk5YLU1sOTNkUFJV?oc=5",
-      "published": "2026-12-07T15:07:00+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Sunderland v Liverpool: Away ticket details - Liverpool FC"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40984328/man-utd-risk-caretaker-manager-liverpool-michael-carrick",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPck1vdlJwWnFKTXZYUDgwM19JNVEwZk1hcTZybFdrSnZqZDdhdXhfc3Q0S2tUX2diZlktaW5rSTl3eF8yRDRxM3Y5YlVHaGNvc3pxV0xmcjNNSFhZck5PMDliUHF2M3BTYlVveFFYQjNCdTYwMlRtdFFiVVlvMGpNLUJSXzdLRmp4SVZkOWVPYWlRYXFya1Vmemk3cXI5aWgxUUtEWEJwWHppeGkzd2dlTHg3R1k",
     "https://www.thesun.co.uk/sport/40992984/manchester-united-transfer-news-nathan-collins-calvin-bassey",
     "https://www.dailymail.com/sport/football/article-16283683/michael-carrick-manchester-united-sacking-monaco.html",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41296520/old-trafford-host-nations-league-final-england-norway",
     "https://www.thesun.co.uk/sport/41298871/fa-cup-third-round-draw-full-chelsea-man-utd",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdGhPRlhDN1VzcXlfWE41NnIwMWJ0U2gyLXEzUFpWV18yNHFWeWlvcFBjaldMUlpndE5STnpGSFN1MXdUU1VLM3JzRmtJaG1ubVhnSXNKTUJPd3RTTVNEa3NzdEl2eWdMOVNQZmFNOGsxeEItOW1vN2hLV0VlUEJuSTBQTTlVenZOel96NmdRaUROenQ2WnRGUzR5ZWIxeG8",
-    "https://www.thesun.co.uk/sport/41301633/barcelona-erling-haaland-transfer-man-city-verdict-rodri"
+    "https://www.thesun.co.uk/sport/41301633/barcelona-erling-haaland-transfer-man-city-verdict-rodri",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3"
   ],
   "s_overflow": {},
   "schema_version": 4
