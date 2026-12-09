@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 10,
+        "calls": 11,
         "errors": 0,
-        "requests": 10
+        "requests": 11
       }
     },
-    "calls": 10,
+    "calls": 11,
     "date": "2026-12-09",
     "errors": 0,
-    "input_tokens": 64193,
-    "output_tokens": 7005,
-    "requests": 10
+    "input_tokens": 69850,
+    "output_tokens": 7794,
+    "requests": 11
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3028,6 +3028,41 @@
       "title": "帕尔默赛后与若昂·佩德罗冷脸交流，切尔西工作人员被激怒",
       "updated_at": "2026-11-22T00:01:14.418697+00:00"
     },
+    "6c95500ab912": {
+      "article_title": "Chelsea duo Cole Palmer and Morgan Rogers 'kicked out of £15,000-a-night Mayfair hotel by POLICE at 5am - after party with 12 women and four",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "b854be1b414f756c",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 368
+        }
+      ],
+      "created_at": "2026-12-09T01:00:55.774125+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "5261ee0b167a1c66",
+      "event_id": "6c95500ab912",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-09T01:00:55.774125+00:00",
+          "origin": "created",
+          "title": "Chelsea duo Cole Palmer and Morgan Rogers 'kicked out of £15,000-a-night Mayfair hotel by POLICE at 5am - after party with 12 women and four",
+          "url": "https://www.dailymail.com/sport/football/article-16355281/chelsea-cole-palmer-morgan-rogers-police.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16355281/chelsea-cole-palmer-morgan-rogers-police.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 368,
+      "title": "切尔西双星帕尔默与罗杰斯凌晨被警方逐出梅费尔酒店",
+      "updated_at": "2026-12-09T01:00:56.449995+00:00"
+    },
     "6d111cfe611a": {
       "article_title": "Everton 1 Liverpool 1: Jeremie Frimpong’s own goal costs Reds bragging rights in fiery Merseyside derby",
       "attempts": 1,
@@ -4182,41 +4217,6 @@
       "telegram_message_id": 236,
       "title": "贝林厄姆惊天凌空斩当选生涯最佳进球，皇马5-1逆转埃因霍温",
       "updated_at": "2026-11-25T02:00:51.663083+00:00"
-    },
-    "9b958f683084": {
-      "article_title": "Man Utd ‘add Nathan Collins and Calvin Bassey to shortlist’ ahead of January transfer window to fix defensive nightmare",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "704bf068700ec987",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 115
-        }
-      ],
-      "created_at": "2026-11-11T17:01:06.401863+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "8d9bf3f8e0c2f3df",
-      "event_id": "9b958f683084",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-11T17:01:06.401863+00:00",
-          "origin": "created",
-          "title": "Man Utd ‘add Nathan Collins and Calvin Bassey to shortlist’ ahead of January transfer window to fix defensive nightmare",
-          "url": "https://www.thesun.co.uk/sport/40992984/manchester-united-transfer-news-nathan-collins-calvin-bassey"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/40992984/manchester-united-transfer-news-nathan-collins-calvin-bassey",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 115,
-      "title": "曼联冬窗瞄准科林斯与巴锡补强防线",
-      "updated_at": "2026-11-11T17:01:07.096100+00:00"
     },
     "9bc874966624": {
       "article_title": "Fofana endures Chelsea disaster after shock interview as he’s hooked after fans tell him to ‘f*** off’ and penalty gaffe",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-09",
-  "last_scan_at": "2026-12-09T00:01:05.377601+00:00",
+  "last_scan_at": "2026-12-09T01:00:49.403079+00:00",
   "last_summary_sent_at": "2026-12-08T22:01:26.195922+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,46 @@
   },
   "news_pool": [
     {
+      "desc": "Maybe this is what Manchester United needed. A little mundanity amid the madness. A Champions League draw with RB Leipzi",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-09T01:00:49.404830+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16354177/man-united-rb-leipzig-champions-league.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-09T00:47:30+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Mauricio Pochettino admits Man United's new pre-match routine is 'not ideal' after players arrived FOUR HOURS before kick-off to avoid repea"
+    },
+    {
+      "desc": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that ga",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-09T01:00:49.404850+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T00:07:34+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further"
+    },
+    {
+      "desc": "The showdown with PSG has been the eye-catching match on Aston Villa's Champions League schedule, with the French side h",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-09T01:00:49.404870+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16354463/Prince-William-watches-Aston-Villa-PSG-Champions-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-09T00:03:02+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Prince William watches as Aston Villa are denied victory by late PSG equaliser in blockbuster Champions League tie after pouring beers from "
+    },
+    {
+      "desc": "PUNCHES were thrown in astonishing scenes as Galatasaray’s Champions League encounter with AEK Athens turned ugly. The T",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-09T01:00:49.404884+00:00",
+      "link": "https://www.thesun.co.uk/sport/41317409/aek-vs-galatasaray-champions-league-clash-fight/",
+      "published": "2026-12-09T00:01:10+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "AEK vs Galatasaray Champions League clash descends into wild brawl with limbs everywhere as stars punched & boss shoved"
+    },
+    {
       "desc": "MANCHESTER UNITED were held to a 1-1 draw against Red Bull Leipzig in the Champions League on Tuesday as their turbulent",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-09T00:01:05.381093+00:00",
@@ -7060,6 +7100,46 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "No protests, but no win - Man Utd continue with baby steps"
+    },
+    {
+      "desc": "Manchester United's urgent need for defensive reinforcements in the January transfer window was laid bare in the 1-1 Cha",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-09T01:00:49.404917+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13621591/man-utd-1-1-rb-leipzig-alarming-defensive-stats-highlight-mauricio-pochettinos-need-for-signings-in-january-transfer-window",
+      "published": "2026-12-08T23:51:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Alarming stats highlight Man Utd's need for defensive signings in January"
+    },
+    {
+      "desc": "The group were booted out of the hotel in Mayfair at 5am on Monday after getting rowdy when staff stopped them from chec",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-09T01:00:49.404935+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16355281/chelsea-cole-palmer-morgan-rogers-police.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-08T23:46:04+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Chelsea duo Cole Palmer and Morgan Rogers 'kicked out of £15,000-a-night Mayfair hotel by POLICE at 5am - after party with 12 women and four"
+    },
+    {
+      "desc": "NATHAN SALT AT OLD TRAFFORD: Man United rode their luck against RB Leipzig at Old Trafford to claim a second successive ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-09T01:00:49.404952+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16354187/Manchester-United-1-1-RB-Leipzig-PLAYER-RATINGS-defender-anxious-watch-low-confidence-player-Mauricio-Pochettino-starting.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-08T23:39:23+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Manchester United 1-1 RB Leipzig PLAYER RATINGS: Which defender is an 'anxious watch'? Which struggling star has lost his way? And who shoul"
+    },
+    {
+      "desc": "If City are to somehow prevail in an appeal, which they are insistent will be the case on a point of law that was effect",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-09T01:00:49.404969+00:00",
+      "link": "https://www.dailymail.com/sport/florian-wirtz/article-16354175/Raphinha-undoes-Man-City-good-work-games-sham-funding-designed-current-crop-no-match-Barcelona-JACK-GAUGHAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-08T23:34:05+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Raphinha undoes Man City's good work in a flash: These are the games their 'sham' funding were designed for - but current crop no match for "
     },
     {
       "desc": "Lacroix explains how his faith helps him through tough times Premier League",
@@ -7100,6 +7180,16 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Robertson equals Premier League record - Premier League"
+    },
+    {
+      "desc": "My Account | Tickets - Man City Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T01:00:49.405045+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
+      "published": "2026-12-08T23:15:24+00:00",
+      "publisher": "https://tickets.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "My Account | Tickets - Man City - Manchester City FC"
     },
     {
       "desc": "LIONEL Messi is a model footballer — as the first in the sport to be a Barbie Ken Doll. The Argentinian, 39, has become ",
@@ -7422,6 +7512,16 @@
       "title": "Maresca Reshapes Manchester City After Guardiola Era - Peradaban.id"
     },
     {
+      "desc": "Martinez swapped the Midlands for the capital city in a £7.5million move after six years with Villa, where he was a fan ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-09T01:00:49.405263+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16354725/emiliano-martinez-aston-villa-chelsea-birmingham-london.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-08T20:59:44+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Emiliano Martinez brands 'horrible' Birmingham a 'cemetery': Argentina No 1 'popped champagne' to celebrate Chelsea move and reveals he reje"
+    },
+    {
       "desc": "Maresca Reshapes Manchester City Ahead of Barcelona Clash cwibc.co.id",
       "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-09T00:01:05.381831+00:00",
@@ -7490,6 +7590,16 @@
       "publisher": "https://digg.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "ESPN announces ‘College GameDay’ return to Army-Navy - Digg"
+    },
+    {
+      "desc": "Kevin De Bruyne's father has accused Napoli of breaking promises amid reports the former Manchester City star is looking",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-09T01:00:49.405317+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16354765/Kevin-Bruyne-DAD-Napoli-Man-City-legend-father-broke-promises.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-08T20:05:59+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Now Kevin De Bruyne's DAD hits out at Napoli: Man City legend's father accuses club of broken promises with 'defensive football' after star'"
     },
     {
       "desc": "Track Order - Chelsea Store Official Chelsea Store",
@@ -8430,120 +8540,9 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "5pm GMT: Watch Liverpool in UCL training ahead of Porto clash - Liverpool FC"
-    },
-    {
-      "desc": "THE prospect of a late-career fling with Napoli was too tempting for Kevin De Bruyne to turn down. He could have joined ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-08T13:01:25.463449+00:00",
-      "link": "https://www.thesun.co.uk/sport/41304198/kevin-de-bruyne-wife-napoli-man-city-transfer-news/",
-      "published": "2026-12-08T12:00:46+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Inside Kevin De Bruyne’s Napoli nightmare, from glam Wag pushing for transfer exit to being told ‘f*** off’ by teammate"
-    },
-    {
-      "desc": "ARSENAL's 1-1 North London derby stalemate was the defending champions' fourth successive Premier League draw. It was th",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-08T12:00:52.784269+00:00",
-      "link": "https://www.thesun.co.uk/sport/41304010/arsenal-premier-league-stats-goals-scored-man-utd-record/",
-      "published": "2026-12-08T12:00:08+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Arsenal on course to become most boring champions EVER as goal-shy Gunners fight with Man Utd for unwanted record"
-    },
-    {
-      "desc": "Exeter City boss Matt Taylor vows to drag Man City out of their comfort zone in FA Cup rematch Yahoo",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T14:00:51.518914+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUnRNMDE2RXZFR0pmdmlscGJEREhUbUlHVDNYUVpPTkZKVkxPSkNhRmxnSEJtNEFCWWIxU1Z0dktyT2xXUi0yNU9fSlYxUXNST2NsY0l1b2xLek5fbTRBXy1xU0ltOXVpWVpBZWRaOVBQenVqSnNkVmxrZVhoZ3oyUm5B?oc=5",
-      "published": "2026-12-08T11:48:27+00:00",
-      "publisher": "https://ca.sports.yahoo.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Exeter City boss Matt Taylor vows to drag Man City out of their comfort zone in FA Cup rematch - Yahoo"
-    },
-    {
-      "desc": "Matthijs de Ligt: Turning The Page Manchester United Website",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T15:00:57.147320+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUGh2N1QtNWtLcDA5MURHMFdYNnpYd3BZLTMyVUZFM1BRUTBINmN5WDA2eW1SN3hDVk5ySTltNWNnZmtTanVLZnVYM1U5cFFsMVNwRldPN2VmNVZreDFsTmxaUlBmVnUzRV8taVN2b0tJSHN5U3pVNGRPLUZBVHJLa25qTEZpclQ5aVhJcGlnUHVqZw?oc=5",
-      "published": "2026-12-08T11:33:33+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Matthijs de Ligt: Turning The Page - Manchester United Website"
-    },
-    {
-      "desc": "Watch the Gunners train LIVE ahead of Real Madrid! Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T12:00:52.784295+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTkpLRjdOODR1eFlPRUdKeTRxZDdac2k5NFpiNUhGMXdaOGQ5dWFBSklNVTQ2eVYzSl82QWE5UE1XZGE3UkxZcTVoUXR3eEJzaXcwQW5QVWpQZ1hQd1l6Z1lVSU1KN0ExR2p2dzdQQmFxOUJpVXRDZFpFVTJZdzFjMzNzWmtzRW9QSnR6cUtnQ2lXa3RteWc?oc=5",
-      "published": "2026-12-08T11:30:39+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Watch the Gunners train LIVE ahead of Real Madrid! - Arsenal.com"
-    },
-    {
-      "desc": "Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T15:00:57.147361+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
-      "published": "2026-12-08T11:30:35+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "- Arsenal Direct"
-    },
-    {
-      "desc": "Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T14:00:51.518958+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkxMT1laNkoyNnMzQmVNM3NOMmNiSGdrUm4zYU5JZTk0ekN5d1k4bDlIWGU3aGRRQ2xkY2JDaUpqVzh2VkpvRkVOOUd3NjdETXBYREpnNVRBR29OckF5ZVpDNmwySVI5aVYyVjhXdlNHWWlxczhVYmFpZVRQVnozenFMck1sdGJhdEM2LXd0cnBkZTJXR1NuMQ?oc=5",
-      "published": "2026-12-08T11:26:11+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "KING OF THE JUNGLE Wayne Rooney was immediately humbled as he saw the football scores during his time in the Australian ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-08T12:00:52.784316+00:00",
-      "link": "https://www.thesun.co.uk/sport/41303982/wayne-rooney-sees-man-utd-scores-jungle/",
-      "published": "2026-12-08T11:23:24+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "‘I’ve just seen the scores’ – Wayne Rooney finally finds out how bad Man Utd have been at I’m A Celeb party"
-    },
-    {
-      "desc": "Manchester United Website",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T14:00:51.518987+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FdFB2MFRTczRGb2NVelpLa3p0OVlaNjVTd3hCblBvUjBUVWlnaG1IdEQ4bDB5dTc4Z1ViUzd5UzFHaGFaZGhYdUlNbWR1UU9vSE5pcWs0cktnczhrYnlZX2pMSnZCNjg?oc=5",
-      "published": "2026-12-08T11:22:27+00:00",
-      "publisher": "https://tickets.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "- Manchester United Website"
-    },
-    {
-      "desc": "De Bruyne wants January Napoli exit as Romano puts chances at 80% 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T14:00:51.519004+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtcE8ySDdJLTFGcFN6dEh4VkV0aU9SNkpMVlJhc0x4ZHhBTFV3Y2dELUloZUVwRUh3NzVvWkh1SnM1cVFIam5nbnFWYXpjMXM?oc=5",
-      "published": "2026-12-08T11:19:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "De Bruyne wants January Napoli exit as Romano puts chances at 80% - 懂球帝"
-    },
-    {
-      "desc": "Elliot Anderson sent off for Lamine Yamal challenge, B/R Football reports Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T14:00:51.519020+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBTLVgwV29jZ24wbHp5eElaZHFSSmdpa25xVXEwanl5MlNvd3c3Q0wzS3hYRjZQeTQ0QndBdG1wUy0zcThjOGJj?oc=5",
-      "published": "2026-12-08T11:16:14+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Elliot Anderson sent off for Lamine Yamal challenge, B/R Football reports - Digg"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/40992984/manchester-united-transfer-news-nathan-collins-calvin-bassey",
     "https://www.dailymail.com/sport/football/article-16283683/michael-carrick-manchester-united-sacking-monaco.html",
     "https://www.dailymail.com/sport/football/article-16284195/75million-man-Malo-Gusto-open-LEAVING-Chelsea-season-struggling-minutes-Xabi-Alonso.html",
     "https://www.thesun.co.uk/sport/40996557/man-utd-pochettino-fury-liverpool",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdGhPRlhDN1VzcXlfWE41NnIwMWJ0U2gyLXEzUFpWV18yNHFWeWlvcFBjaldMUlpndE5STnpGSFN1MXdUU1VLM3JzRmtJaG1ubVhnSXNKTUJPd3RTTVNEa3NzdEl2eWdMOVNQZmFNOGsxeEItOW1vN2hLV0VlUEJuSTBQTTlVenZOel96NmdRaUROenQ2WnRGUzR5ZWIxeG8",
     "https://www.thesun.co.uk/sport/41301633/barcelona-erling-haaland-transfer-man-city-verdict-rodri",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3",
-    "https://www.thesun.co.uk/sport/41312688/wayne-rooney-man-utd-results-ginge-im-a-celeb"
+    "https://www.thesun.co.uk/sport/41312688/wayne-rooney-man-utd-results-ginge-im-a-celeb",
+    "https://www.dailymail.com/sport/football/article-16355281/chelsea-cole-palmer-morgan-rogers-police.html"
   ],
   "s_overflow": {},
   "schema_version": 4
