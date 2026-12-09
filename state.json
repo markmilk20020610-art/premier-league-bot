@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 17,
+        "calls": 18,
         "errors": 0,
-        "requests": 17
+        "requests": 18
       }
     },
-    "calls": 17,
+    "calls": 18,
     "date": "2026-12-09",
     "errors": 0,
-    "input_tokens": 104587,
-    "output_tokens": 11479,
-    "requests": 17
+    "input_tokens": 110270,
+    "output_tokens": 12094,
+    "requests": 18
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2258,6 +2258,41 @@
       "title": "英超单轮出现六次裁判误判，追平历史纪录",
       "updated_at": "2026-11-18T13:01:15.375823+00:00"
     },
+    "4d1629f2aa10": {
+      "article_title": "Man City chiefs Khaldoon Al Mubarak and Ferran Soriano seen for first time after damning report as they attend Nou Camp",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "c28680baea3a38cb",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 369
+        }
+      ],
+      "created_at": "2026-12-09T07:01:07.036096+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "bc7f8b9732ea1f4b",
+      "event_id": "4d1629f2aa10",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-09T07:01:07.036096+00:00",
+          "origin": "created",
+          "title": "Man City chiefs Khaldoon Al Mubarak and Ferran Soriano seen for first time after damning report as they attend Nou Camp",
+          "url": "https://www.thesun.co.uk/sport/41317223/man-city-chiefs-khaldoon-al-mubarak-ferran-soriano-barcelona"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://www.thesun.co.uk/sport/41317223/man-city-chiefs-khaldoon-al-mubarak-ferran-soriano-barcelona",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 369,
+      "title": "曼城高管哈勒杜恩与索里亚诺现身诺坎普，958页报告风波后首次公开露面",
+      "updated_at": "2026-12-09T07:01:08.120580+00:00"
+    },
     "4eadf4ce7089": {
       "article_title": "Ref chief Webb backs process around Yoro sending off despite successful appeal",
       "attempts": 1,
@@ -3132,41 +3167,6 @@
       "telegram_message_id": 127,
       "title": "FIFA美国法院败诉，须交出世界杯出售计划全部文件",
       "updated_at": "2026-11-12T19:00:57.445771+00:00"
-    },
-    "6ff3254bbc8b": {
-      "article_title": "USA CANCEL press conference: Stars gagged from talking about Mauricio Pochettino as ex-Spurs boss closes in on Man United job - with Old Tra",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "acc6cc51018d3a7d",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 116
-        }
-      ],
-      "created_at": "2026-11-11T18:00:59.737126+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "3b5364f227b8e131",
-      "event_id": "6ff3254bbc8b",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-11T18:00:59.737126+00:00",
-          "origin": "created",
-          "title": "USA CANCEL press conference: Stars gagged from talking about Mauricio Pochettino as ex-Spurs boss closes in on Man United job - with Old Tra",
-          "url": "https://www.dailymail.com/sport/football/article-16283683/michael-carrick-manchester-united-sacking-monaco.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16283683/michael-carrick-manchester-united-sacking-monaco.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 116,
-      "title": "美国队取消发布会，波切蒂诺接近曼联帅位",
-      "updated_at": "2026-11-11T18:01:00.429631+00:00"
     },
     "70e83b0a5e24": {
       "article_title": "'Unfinished business' - Tuchel committed to England",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-09",
-  "last_scan_at": "2026-12-09T06:00:48.929968+00:00",
+  "last_scan_at": "2026-12-09T07:00:59.376915+00:00",
   "last_summary_sent_at": "2026-12-08T22:01:26.195922+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,26 @@
     "updated_at": "2026-12-08T22:01:26.173837+00:00"
   },
   "news_pool": [
+    {
+      "desc": "MAURICIO POCHETTINO has been talking up Antonio Nusa - and admitted he discussed signing him for Chelsea when he was in ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-09T07:00:59.378939+00:00",
+      "link": "https://www.thesun.co.uk/sport/41317924/mauricio-pochettino-man-utd-chelsea-antonio-nusa-rb-leipzig/",
+      "published": "2026-12-09T07:00:36+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Mauricio Pochettino drops major hint over first Man Utd transfer and star he tried to sign for Chelsea"
+    },
+    {
+      "desc": "67 Jun'ai Byfield Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T07:00:59.378959+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR3lpcEg4VndyVVd0dUhQUEkycWNTaU1objhwYXdWaVhXNkpOeG1jaDVXZDJBVHZIZGZ0XzZWemwxYkVlcXVIRzRnc3NuQ2NzR19jb1Z2QjhmNF9XbkJsdmZGdVg4dkNuYmhzbWJSU09EQS1fdGJZVHBidVZ2N2xkSlVXb2FKaXZkdnBGSU5RQ2RiaHVBYUY1RWJsYmJpMFp0ZUNIZ0VwT1U?oc=5",
+      "published": "2026-12-09T06:37:00+00:00",
+      "publisher": "https://shop.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "67 Jun'ai Byfield - Tottenham Hotspur"
+    },
     {
       "desc": "Arsenal News Today: Rice Deal, Zubimendi Out and Real Madrid Test (9 December) thefalse9.com",
       "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7270,6 +7290,16 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Robertson equals Premier League record - Premier League"
+    },
+    {
+      "desc": "Hackney On Everton Role & Partnership With Blues Teammate Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T07:00:59.379303+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGtYN3pzTFg4a2tYd3R5WjYyS2lOVU5HdkhTQkE5emtTMHQ0VFl6RTV4eHhRSGpOSk1WNDdWUE5wSW85U1lMb2lOd3hhTG5ubFZhZXoyb1Y0SGhBZW1vWE1xUWhBNzZ0VG5DbzI0akpxNjk2eEg0WjhHYnFnbkZjazQtRFJrSDVLa3dXRHZqZWZPNm9Jck12Vm9xMHNMSk5YcXJZ?oc=5",
+      "published": "2026-12-08T23:26:13+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Hackney On Everton Role & Partnership With Blues Teammate - Premier League"
     },
     {
       "desc": "My Account | Tickets - Man City Manchester City FC",
@@ -8510,40 +8540,9 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Man Utd fan group rules out protest before Leipzig game"
-    },
-    {
-      "desc": "Braintree Town: Lee Harding resigns after players report going unpaid BBC",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T20:01:03.922830+00:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41dmtYcEtkQUdNVTd0XzU1Z2lZenlWVm80RHg2UldmNFNHWU9QTVdtLUNMUjdMUDFDS3dsUlh1OHVaQ3ZscVhCNVR1dnpyekxGVnJKVmFGeVE2aDFRUjNldHpyLWg0ZXBDWlBr?oc=5",
-      "published": "2026-12-08T13:06:40+00:00",
-      "publisher": "http://news.bbc.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Braintree Town: Lee Harding resigns after players report going unpaid - BBC"
-    },
-    {
-      "desc": "Ticketing Account - Tickets - Liverpool FC Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T17:00:59.796768+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FR2xESk1GeVdyRWxnbTJDcFZxcUowREJXQzJkN1JRSVdleDJwd3M3LWNTVFFTd3YtNUxVeXRzR2R5TERISFJrT0d6UWFxcE1URjdyeTVkVQ?oc=5",
-      "published": "2026-12-08T13:04:00+00:00",
-      "publisher": "https://ticketing.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Ticketing Account - Tickets - Liverpool FC - Liverpool FC"
-    },
-    {
-      "desc": "China among 8 East Asian countries backing Infantino for re-election as Fifa boss South China Morning Post",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T15:00:57.147076+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbFdjZkNmNFRIT2hLMlJzT1cza0xfYmZXX2kyMUNXMThMbm9qQVVoalNZSWJyZ1hnV2l3WVVZTl84ZWJCOUZncFdObWtKUlRJamkwbjVvOTUyc0V3cHd5c3VFZHVFWkZZT1JXWDVZczExSUtmSzlhTUVOaU5yb21ocV9LUmhud0hNN3prSlVUR2JDX3MxOExBNGNNb1dzMmVqQlZuS1lWZEhHeU1laXFQWXMxSjI5Q3l2cElYUEoyc01YNlBpZHF0RVB30gHKAUFVX3lxTE1sV2NmQ2Y0VEhPaEsyUnNPVzNrTF9iZldfaTIxQ1cxOExub2pBVWhqU1lJYnJnWGdXaXdZVVlOXzhlYkI5RmdwV05ta0pSVElqaTBuNW85NTJzRXdwd3lzdUVkdUVaRllPUldYNVlzMTFJS2ZLOWFNRU5pTnJvbWhxX0tSaG53SE03emtKVVRHYkNfczE4TEE0Y01vV3MyZWpCVm5LWVZkSEd5TWVpcVBZczFKMjlDeXZwSVhQSjJzTVg2UGlkcXRFUHc?oc=5",
-      "published": "2026-12-08T13:00:16+00:00",
-      "publisher": "https://amp.scmp.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "China among 8 East Asian countries backing Infantino for re-election as Fifa boss - South China Morning Post"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16283683/michael-carrick-manchester-united-sacking-monaco.html",
     "https://www.dailymail.com/sport/football/article-16284195/75million-man-Malo-Gusto-open-LEAVING-Chelsea-season-struggling-minutes-Xabi-Alonso.html",
     "https://www.thesun.co.uk/sport/40996557/man-utd-pochettino-fury-liverpool",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxObE5jMHdSandtS0lIVXQ5bjFpVm5pbXdudEp3WkFnT0lSWXdrSHBsWVExSVhHblZUa001OTh5bzRUZnZBV21TRDN3RDBmSWt1MFNDMDZwQXh1RXNSMGpDSkVNMHYycXJaZUZjbnVYQTU1UEpvMjVBXzVvcndLM1g2VnJCWktUTzN2U2dXQkNBTlJJVnpJV3c",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41301633/barcelona-erling-haaland-transfer-man-city-verdict-rodri",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3",
     "https://www.thesun.co.uk/sport/41312688/wayne-rooney-man-utd-results-ginge-im-a-celeb",
-    "https://www.dailymail.com/sport/football/article-16355281/chelsea-cole-palmer-morgan-rogers-police.html"
+    "https://www.dailymail.com/sport/football/article-16355281/chelsea-cole-palmer-morgan-rogers-police.html",
+    "https://www.thesun.co.uk/sport/41317223/man-city-chiefs-khaldoon-al-mubarak-ferran-soriano-barcelona"
   ],
   "s_overflow": {},
   "schema_version": 4
