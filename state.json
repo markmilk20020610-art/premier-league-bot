@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 22,
+        "calls": 23,
         "errors": 0,
-        "requests": 22
+        "requests": 23
       }
     },
-    "calls": 22,
+    "calls": 23,
     "date": "2026-12-09",
     "errors": 0,
-    "input_tokens": 130151,
-    "output_tokens": 14320,
-    "requests": 22
+    "input_tokens": 135850,
+    "output_tokens": 14986,
+    "requests": 23
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1873,6 +1873,41 @@
       "title": "利物浦4-0大胜十人曼联，恩古莫哈闪耀",
       "updated_at": "2026-11-23T03:01:08.480439+00:00"
     },
+    "40faab0a046b": {
+      "article_title": "Inside West Ham mess with half-empty stadium, huge pressure on Scott Parker and fans blaming BALL BOYS",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "83b98f8239220121",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 373
+        }
+      ],
+      "created_at": "2026-12-09T12:01:09.489979+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "cab13cda70abe271",
+      "event_id": "40faab0a046b",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-09T12:01:09.489979+00:00",
+          "origin": "created",
+          "title": "Inside West Ham mess with half-empty stadium, huge pressure on Scott Parker and fans blaming BALL BOYS",
+          "url": "https://www.thesun.co.uk/sport/41319681/west-ham-scott-parker-fans-london-stadium-championship-promotion"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41319681/west-ham-scott-parker-fans-london-stadium-championship-promotion",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 373,
+      "title": "西汉姆联内部混乱：半空球场、斯科特·帕克承压、球迷怪罪球童",
+      "updated_at": "2026-12-09T12:01:10.048816+00:00"
+    },
     "4183ab2c68ae": {
       "article_title": "Manchester City contact Pro Ref seeking clarity over five incidents vs. Arsenal - The New York Times",
       "attempts": 1,
@@ -3202,41 +3237,6 @@
       "telegram_message_id": 127,
       "title": "FIFA美国法院败诉，须交出世界杯出售计划全部文件",
       "updated_at": "2026-11-12T19:00:57.445771+00:00"
-    },
-    "70e83b0a5e24": {
-      "article_title": "'Unfinished business' - Tuchel committed to England",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "19eee16729422e06",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 121
-        }
-      ],
-      "created_at": "2026-11-12T09:01:17.317417+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "14d8d41c35d4ac8a",
-      "event_id": "70e83b0a5e24",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-12T09:01:17.317417+00:00",
-          "origin": "created",
-          "title": "'Unfinished business' - Tuchel committed to England",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqg7l9x9jnzko"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cqg7l9x9jnzko",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 121,
-      "title": "图赫尔表态无意离开英格兰帅位，承诺执教至2028欧洲杯",
-      "updated_at": "2026-11-12T09:01:17.941346+00:00"
     },
     "742665df8c59": {
       "article_title": "Pochettino to Man Utd 'done' as Ornstein reveals huge contract detail and when 'announcement' is due - Football365",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-09",
-  "last_scan_at": "2026-12-09T11:00:52.499232+00:00",
+  "last_scan_at": "2026-12-09T12:00:57.025295+00:00",
   "last_summary_sent_at": "2026-12-08T22:01:26.195922+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,46 @@
     "updated_at": "2026-12-08T22:01:26.173837+00:00"
   },
   "news_pool": [
+    {
+      "desc": "SO IS this another false dawn from Mason Mount or the start of a salvage operation that extends his Manchester United ca",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-09T12:00:57.030385+00:00",
+      "link": "https://www.thesun.co.uk/sport/41319834/man-utd-mason-mount-mauricio-pochettino-comments/",
+      "published": "2026-12-09T11:47:13+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Mason Mount given fresh hope at Man Utd after what Pochettino said about him but he can’t afford another false dawn"
+    },
+    {
+      "desc": "WEST HAM got a new manager bounce under Scott Parker, unfortunately it's going in the wrong direction. Boasting a squad ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-09T12:00:57.030434+00:00",
+      "link": "https://www.thesun.co.uk/sport/41319681/west-ham-scott-parker-fans-london-stadium-championship-promotion/",
+      "published": "2026-12-09T11:37:12+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Inside West Ham mess with half-empty stadium, huge pressure on Scott Parker and fans blaming BALL BOYS"
+    },
+    {
+      "desc": "BOTH Thierno Barry (£3.6m) and Kiernan Dewsbury-Hall (£4.2m) are among the most popular recruits for Gameweek 14. In fac",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-09T12:00:57.030498+00:00",
+      "link": "https://www.thesun.co.uk/sport/41319075/thierno-barry-kiernan-dewsbury-hall-spotlight/",
+      "published": "2026-12-09T11:06:34+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Rare double header brings Thierno Barry and Kiernan Dewsbury-Hall into spotlight for Gameweek 14"
+    },
+    {
+      "desc": "THE Tories have demanded Manchester chiefs go over Andy Burnham’s head and publish a dossier on his dealings with Man Ci",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-09T12:00:57.030539+00:00",
+      "link": "https://www.thesun.co.uk/sport/41319742/tories-demand-manchester-chiefs-publish-burnham-city-dossier/",
+      "published": "2026-12-09T11:01:18+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Go over Andy Burnham’s head and publish dossier on his dealings with Man City, Tories tell Manchester chiefs"
+    },
     {
       "desc": "MANCHESTER CITY’s sense of grievance with Pro Ref will have intensified after it was confirmed they were on the wrong en",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7160,6 +7200,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Classy Pochettino immediately consoles Ayden Heaven after Man Utd star’s horror miss against RB Leipzig"
+    },
+    {
+      "desc": "Romano: Juventus want a left-back but have not contacted Lyon or Tagliafico's agents 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T12:00:57.031001+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tSmNTQzBOUTVlQXJ6LVRJWkh4UVFMTnhkc3hrRE9SNjVoeklvR3dLN1FId0VMYnJES2lRUVFnWXNEUWNKc3ZTR21YR0tzSjQ?oc=5",
+      "published": "2026-12-09T08:34:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano: Juventus want a left-back but have not contacted Lyon or Tagliafico's agents - 懂球帝"
     },
     {
       "desc": "Preview: Arsenal v Real Madrid Arsenal.com",
@@ -7300,6 +7350,16 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Man City Champions League Table: 10th After Barcelona - The False 9"
+    },
+    {
+      "desc": "Champions League: Liverpool v FC Porto team news Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T12:00:57.031387+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN1NjcDk1Uk9mQXcxVTdQcURYRzZ4bWo5cEIwd05PdjYzNmJhM1JNTGRnbnE4MXp3NEc4MGdaUlphRWVHSHdfdGJBNmpzcE8zR3ZEYXlhZktFb3dNUnVlbGlJVGFIY3ZZYlRlX29pSFh4Z1QwMGdZMDFnXzg4SUZNdjVhVFFMUFk?oc=5",
+      "published": "2026-12-09T04:46:39+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Champions League: Liverpool v FC Porto team news - Liverpool FC"
     },
     {
       "desc": "Elliot Anderson sent off for Lamine Yamal challenge, B/R Football reports Digg",
@@ -8480,70 +8540,9 @@
       "publisher": "https://www.arsenal.com",
       "source": "https://rsshub.app/twitter/user/Arsenal",
       "title": "the best decision LEAH WILLIAMSON EVER made - Arsenal.com"
-    },
-    {
-      "desc": "EMILIANO MARTINEZ turned down a bumper new contract from Aston Villa to join Chelsea this summer instead. The Argentine ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-08T16:00:52.589029+00:00",
-      "link": "https://www.thesun.co.uk/sport/41308171/emi-martinez-pay-rise-chelsea-aston-villa-transfer/",
-      "published": "2026-12-08T15:13:04+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Emi Martinez reveals he turned down massive pay rise to join Chelsea and admits ‘I was already tired of the same thing’"
-    },
-    {
-      "desc": "The Brazil goalkeeper, who has recently been omitted from the national team by Carlo Ancelotti, is now 34 and his contra",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-08T17:00:59.796265+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16354193/liverpool-alisson-contract-porto-jota.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-08T15:10:05+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Liverpool's marathon man! Goalkeeper Alisson, 34, sets sights on playing into his 40s as he targets new Anfield deal ahead of Porto clash - "
-    },
-    {
-      "desc": "Pochettino's programme notes for RB Leipzig Manchester United Website",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T18:00:58.471319+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRll4b0I2cWIxMFVIbVA3eHJ2MFVheF9FcFRHbThlM1lYTkZaSUc3SS0xM1phemFpLU9lRXVGc0twN1gzRUI5TmxZcjBEWHhZeldONEVQYVpNM1VfdmZwZDVTU1U4SEE2YVdRWkhnczhwUl9sWjdYRjBvbHpxZGNwcVNtZGI3VzNraEFLZEhNSTlWTjRzU1pHMzdPdHNjU2dFeDJiY1Zn?oc=5",
-      "published": "2026-12-08T15:10:00+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Pochettino's programme notes for RB Leipzig - Manchester United Website"
-    },
-    {
-      "desc": "FORMER Bundesliga winner Marcel Schafer has revealed he has undergone a hair transplant after keeping his new look hidde",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-08T16:00:52.589057+00:00",
-      "link": "https://www.thesun.co.uk/sport/41307730/bundesliga-winner-manager-marcel-schafer-hair-transplant-wayne-rooney/",
-      "published": "2026-12-08T15:07:31+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Title winner-turned-manager, 42, admits he’s undergone shock hair transplant after dropping major hint during games"
-    },
-    {
-      "desc": "Romeo Lavia thankful for Xabi Alonso’s tough love | News | Official Site Chelsea official site",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T17:00:59.796306+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLU81OE9Ta0sxQmVEVk5rMjFqR2xSN1JyUEpWRl8xSzA2OGUzYUhEcUlLczhBOHBlMnB2cDZQOGMzUXVWTTB3Mi0yT0FlUE1qU1l1S3RrSHlLUTJHNmo5MW5vZmwxZDJuRTl3UEJnR1BsN2VaNEJObnhWWmJxWVRyNUZxNkxNNDdvWHhJZmUxZlhuZDk2?oc=5",
-      "published": "2026-12-08T15:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Romeo Lavia thankful for Xabi Alonso’s tough love | News | Official Site - Chelsea official site"
-    },
-    {
-      "desc": "Every word from Arteta's pre-Real Madrid presser Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-08T17:00:59.796327+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaUdNZzRxTWlGbnN0aDFSVzNEelZDWl9iNFYzNmc2cmhiRFlicjZySEl4d2Y2YV94bnVGM2QyZGdpeGVGcE9WdjVGaENRTTJsYnEtc2x3Nmt6SFJSNHNtQkp2My1oUzBhYW1JUUItRF9NT3FHLUVLd0l3RmhHcHR1aTBVRjczQU1YaGdkWXM2aTI0dWc?oc=5",
-      "published": "2026-12-08T14:51:41+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Every word from Arteta's pre-Real Madrid presser - Arsenal.com"
     }
   ],
   "processed_urls": [
-    "https://www.bbc.co.uk/sport/football/articles/cqg7l9x9jnzko",
     "https://www.bbc.co.uk/sport/football/articles/cm0rl4kwn8vqo",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTllnd2tEM2ZJMFNmX2VvVHFuYTlHWlh6eXJoSGJtSWxidWRnS3Y3c1k3bjNZVVF4TzNUU3BjMFBlVEJIT01HVEZxa0dCRm1IMl9qRnp0UnVhSVJubGhyM0ludU9Cam4xaUNRTGxDVVVUME4yRWtqVjRnRHdYa21PQ0loTUhMSWw1UnFLNjZuaEtCTmN1ekRBcklXbWVkSmxjZFhWVHhiWVVTdXo1N2l2LWFTeFhpMlE",
     "https://www.skysports.com/football/news/12040/13602738/michael-carrick-sacked-by-man-utd-how-his-old-trafford-reign-unravelled-in-worst-start-to-a-season-in-40-years",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41317223/man-city-chiefs-khaldoon-al-mubarak-ferran-soriano-barcelona",
     "https://www.thesun.co.uk/sport/41318288/mauricio-pochettino-ayden-heaven-man-utd-rb-leipzig",
     "https://www.thesun.co.uk/sport/41318329/emi-martinez-birmingham-aston-villa-chelsea-london",
-    "https://www.skysports.com/football/news/12040/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel"
+    "https://www.skysports.com/football/news/12040/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel",
+    "https://www.thesun.co.uk/sport/41319681/west-ham-scott-parker-fans-london-stadium-championship-promotion"
   ],
   "s_overflow": {},
   "schema_version": 4
