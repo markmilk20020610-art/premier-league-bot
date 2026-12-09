@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 8,
+        "calls": 9,
         "errors": 0,
-        "requests": 8
+        "requests": 9
       }
     },
-    "calls": 8,
+    "calls": 9,
     "date": "2026-12-10",
     "errors": 0,
-    "input_tokens": 58036,
-    "output_tokens": 5119,
-    "requests": 8
+    "input_tokens": 63716,
+    "output_tokens": 5772,
+    "requests": 9
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3203,6 +3203,41 @@
       "title": "FIFA美国法院败诉，须交出世界杯出售计划全部文件",
       "updated_at": "2026-11-12T19:00:57.445771+00:00"
     },
+    "7309edb83e03": {
+      "article_title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "c67505de87c85f99",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 376
+        }
+      ],
+      "created_at": "2026-12-09T23:01:04.828183+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "a0d2a753ed9ff4a3",
+      "event_id": "7309edb83e03",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-09T23:01:04.828183+00:00",
+          "origin": "created",
+          "title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 376,
+      "title": "阿森纳主场2-4负皇马，欧冠不败金身告破",
+      "updated_at": "2026-12-09T23:01:05.512771+00:00"
+    },
     "742665df8c59": {
       "article_title": "Pochettino to Man Utd 'done' as Ornstein reveals huge contract detail and when 'announcement' is due - Football365",
       "attempts": 1,
@@ -4987,41 +5022,6 @@
       "telegram_message_id": 283,
       "title": "阿森纳vs曼城争议：多库投诉拉头发，廷贝尔逃过红牌",
       "updated_at": "2026-11-29T17:00:56.841380+00:00"
-    },
-    "bf397b956f34": {
-      "article_title": "Chelsea Football Club marks 10 years since historic sexual abuse disclosures in football | News | Official Site - Chelsea Football Club",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "7151efd2217a753a",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 123
-        }
-      ],
-      "created_at": "2026-11-12T13:00:58.560790+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "b52628e30c231c6c",
-      "event_id": "bf397b956f34",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-12T13:00:58.560790+00:00",
-          "origin": "created",
-          "title": "Chelsea Football Club marks 10 years since historic sexual abuse disclosures in football | News | Official Site - Chelsea Football Club",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTllnd2tEM2ZJMFNmX2VvVHFuYTlHWlh6eXJoSGJtSWxidWRnS3Y3c1k3bjNZVVF4TzNUU3BjMFBlVEJIT01HVEZxa0dCRm1IMl9qRnp0UnVhSVJubGhyM0ludU9Cam4xaUNRTGxDVVVUME4yRWtqVjRnRHdYa21PQ0loTUhMSWw1UnFLNjZuaEtCTmN1ekRBcklXbWVkSmxjZFhWVHhiWVVTdXo1N2l2LWFTeFhpMlE"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTllnd2tEM2ZJMFNmX2VvVHFuYTlHWlh6eXJoSGJtSWxidWRnS3Y3c1k3bjNZVVF4TzNUU3BjMFBlVEJIT01HVEZxa0dCRm1IMl9qRnp0UnVhSVJubGhyM0ludU9Cam4xaUNRTGxDVVVUME4yRWtqVjRnRHdYa21PQ0loTUhMSWw1UnFLNjZuaEtCTmN1ekRBcklXbWVkSmxjZFhWVHhiWVVTdXo1N2l2LWFTeFhpMlE",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 123,
-      "title": "切尔西足球俱乐部纪念足球界历史性性侵披露十周年",
-      "updated_at": "2026-11-12T13:00:59.337675+00:00"
     },
     "bf3d19ffdf72": {
       "article_title": "Every word from Mikel Arteta's pre-Newcastle presser - Arsenal.com",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-10",
-  "last_scan_at": "2026-12-09T22:00:54.261287+00:00",
+  "last_scan_at": "2026-12-09T23:01:00.215829+00:00",
   "last_summary_sent_at": "2026-12-09T22:01:26.158925+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,96 @@
   },
   "news_pool": [
     {
+      "desc": "Joe Gomez: A disappointing and frustrating result - we have to bounce back quickly Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T23:01:00.219445+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUENBbG53S0JpU0FsdEFNWjFyOVdnNHNOTkFISTVUZ21wRHZNWldhLUR5NDZoQTZjb0JrbmFSakFPWnhtMnppTWtycXNhSFFfYmFWTGJxRHBlcTFESHpVNmRqRnBFRkQyUlRJWEh3WE1CVUs3enJDVDlmNUwxdy1ncEcxMUNTT3NCLWxreHNNZHhycEZxMVZHb0VjT3VjU1NOb01nMUhMZXBDSnFqUmt1Yy1n?oc=5",
+      "published": "2026-12-09T22:50:46+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Joe Gomez: A disappointing and frustrating result - we have to bounce back quickly - Liverpool FC"
+    },
+    {
+      "desc": "CHELSEA have launched a bizarre dining experience which will allow fans to eat a three-course meal in the team's dressin",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-09T23:01:00.219479+00:00",
+      "link": "https://www.thesun.co.uk/sport/41332438/chelsea-dining-experience-dressing-room/",
+      "published": "2026-12-09T22:50:10+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Chelsea launch bizarre dining experience with fans able to eat three-course meal in Stamford Bridge DRESSING ROOM"
+    },
+    {
+      "desc": "ERLING HAALAND has been labelled a \"real Arsenal hater\" after his Snapchat post during their 4-2 defeat to Real Madrid. ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-09T23:01:00.219509+00:00",
+      "link": "https://www.thesun.co.uk/sport/41332417/erling-haaland-arsenal-fan-hater-mbappe-goal/",
+      "published": "2026-12-09T22:46:30+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Fans joke Erling Haaland is ‘a real Arsenal hater’ after spotting what he posted on Snapchat during Real Madrid match"
+    },
+    {
+      "desc": "Arsenal Winless Run Hits Six: Real Madrid Loss Drops Them to Ninth (9 December) The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T23:01:00.219540+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeVhxQU9jbE5ZRFpsV2ltbVVQRTF6d1NMVmFGeTJhQnVsZm5OTGUyUWo4dkVJOF9SNE5yOTVjV3lsYWN3MldvYzNETXl2MHFBV0pDdEZoVlpyXzg2NzkwRTk3MzdTRU1XYVlpb1c0dU9BR3FTUjBST3A2RC1pOU9CTldxdjV2VkJBU0tlZGZqaHk?oc=5",
+      "published": "2026-12-09T22:45:51+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Arsenal Winless Run Hits Six: Real Madrid Loss Drops Them to Ninth (9 December) - The False 9"
+    },
+    {
+      "desc": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to ",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-09T23:01:00.219572+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T22:40:46+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip"
+    },
+    {
+      "desc": "ARSENAL were beaten 4-2 at home to Real Madrid on Wednesday night in a blow to their hopes of automatic Champions League",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-09T23:01:00.219598+00:00",
+      "link": "https://www.thesun.co.uk/sport/41332247/arsenal-real-madrid-ezri-konsa-mikel-arteta-transfer/",
+      "published": "2026-12-09T22:31:38+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Three points from Arsenal’s loss to Real Madrid, from clear transfer message to Arteta’s selection mistake"
+    },
+    {
+      "desc": "Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-09T23:01:00.219628+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T22:26:09+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Liverpool stunned as Porto fight back to win at Anfield"
+    },
+    {
+      "desc": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run ",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-09T23:01:00.219665+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T22:17:22+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Real Madrid beat Arsenal in six-goal Champions League thriller"
+    },
+    {
+      "desc": "Arsenal Player Ratings vs Real Madrid: 2-4, Rice Best in a Four-Goal Hammering The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T23:01:00.219693+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3hfelFwMU5QY1J3d1d5akV1RThPVEx5S1FFS0locVdjekRVOURwQkEwZno4VUJtZ0FUOFZnMjh0RW5hX2Q0OTVPb0luVDNCb3VrZWJIemE1ODhHaGw3N3Y5bWo4UWk1YU1xc3hLa2piSlloWlJOTzVLcnFHd2RWbUttWVV6TkQwdm53?oc=5",
+      "published": "2026-12-09T22:01:48+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Arsenal Player Ratings vs Real Madrid: 2-4, Rice Best in a Four-Goal Hammering - The False 9"
+    },
+    {
       "desc": "ANDY Burnham is struggling to shake accusations of dodgy dealings with Manchester City as a Downing Street “cover-up” ro",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-09T22:00:54.264813+00:00",
@@ -7052,6 +7142,46 @@
       "title": "Andy Burnham branded ‘massively fishy’ after Downing Street sits on Man City dossier for 35 days amid ‘cover-up’ row"
     },
     {
+      "desc": "Liverpool suffered a late collapse as they were beaten 2-1 by Porto at Anfield despite leading the game with little over",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-09T23:01:00.219717+00:00",
+      "link": "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700",
+      "published": "2026-12-09T22:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Liverpool stunned at Anfield as Porto complete late comeback win"
+    },
+    {
+      "desc": "Arsenal were given a Champions League reality check by Real Madrid as Jose Mourinho's side produced a rampant first-half",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-09T23:01:00.219739+00:00",
+      "link": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696",
+      "published": "2026-12-09T22:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Arsenal handed Champions League lesson by rampant Real Madrid"
+    },
+    {
+      "desc": "Raphinha scores late winner for Barcelona as they edge past Manchester City 2-1 at the Camp Nou, to make it five wins fr",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-09T23:01:00.219818+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T21:59:38+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Barcelona strike late to beat Manchester City"
+    },
+    {
+      "desc": "Aston Villa fall just short of a memorable win as Paris St-Germain score an 88th minute equaliser to snatch a 1-1 draw a",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-09T23:01:00.219862+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cw8dvl5pjn92o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T21:59:35+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Villa fall short of impressive win as PSG snatch late draw"
+    },
+    {
       "desc": "BORJA SAINZ ruined what could so easily have been a perfect night for Florian Wirtz and Bradley Barcola. The Porto sub p",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-09T22:00:54.264879+00:00",
@@ -7060,6 +7190,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Liverpool 1 Porto 2: Wasteful Reds throw away Wirtz-inspired lead as they concede two late goals but remain in top eight"
+    },
+    {
+      "desc": "Real Madrid Resist Chelsea Move for Trent Alexander Arnold Demokratis.co.id",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T23:01:00.219913+00:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HSHltbkFqRktQXzVpa3NBSjJDREdqaDRaZHplWXlFVVJFYlN5b2JfUDQ3Y2lnSGp4bnJRTGtKY1VhSVlNV3VQZ0lRbVkxZENHM08tazlJTURKX3h5V2ZUVmJndUJ5ZjVncEtqcFh3cw?oc=5",
+      "published": "2026-12-09T21:57:00+00:00",
+      "publisher": "https://demokratis.co.id",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Real Madrid Resist Chelsea Move for Trent Alexander Arnold - Demokratis.co.id"
     },
     {
       "desc": "MIKEL ARTETA celebrates seven years as Arsenal manager next week and more recently, his spell has been about the good ti",
@@ -7112,6 +7252,16 @@
       "title": "Ian Henderson: Rochdale name club legend as interim boss - BBC"
     },
     {
+      "desc": "Dale name club legend Henderson as interim boss BBC",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T23:01:00.219999+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1ZlhNQlFiS0kyS1RfUzU4NzR5TU9jMW1DUkdFaUV5YU5oY0Qyc3l5S1ZkZGVYSGxjSG9MT0d5a1FiVjJacWlWODc4eWlRdVViOVowaGdLYzQ4WnFvX3BVbjhqNkFNb0hw?oc=5",
+      "published": "2026-12-09T21:25:55+00:00",
+      "publisher": "https://www.bbc.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Dale name club legend Henderson as interim boss - BBC"
+    },
+    {
       "desc": "ARSENAL fans might be able to claim the assist for Viktor Gyokeres' header against Real Madrid after booing the Gunners ",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-09T22:00:54.265034+00:00",
@@ -7142,6 +7292,16 @@
       "title": "Cole Palmer given ‘hairdryer treatment’ by WAG Olivia after 5am hotel antics as pals reveal what really sparked her fury"
     },
     {
+      "desc": "Ballon d’Or DAZN",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T23:01:00.220063+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORnBMaFZmNUtHR2s4YXZjcHFlek4zcnJQZGdVTGZXU296RGs5QTdKNFFMRVZrUWxqdmpZaXRJbUtlekVLZVk5SFFqMnllYUVtNVFLaFp0ZG5iYlBMMmpYa1hSdlllSWFOeWdabFlUSUEtUVk1ZUprTW9lbVVrTjh1VnlB?oc=5",
+      "published": "2026-12-09T20:58:59+00:00",
+      "publisher": "https://www.dazn.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Ballon d’Or - DAZN"
+    },
+    {
       "desc": "EZRI KONSA has been torn apart by fans after getting the runaround by Kylian Mbappe during Arsenal's clash with Real Mad",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-09T21:00:51.149083+00:00",
@@ -7150,6 +7310,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Ezri Konsa ‘gets sent back to Charlton’ as Arsenal star is ‘cooked’ by Kylian Mbappe in Real Madrid clash"
+    },
+    {
+      "desc": "DAZN Transfer by Fabrizio Romano Canlı İzle | DAZN TR DAZN",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T23:01:00.220136+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1mVTc2a1gtYzJrdHp3RndVYkY1STZPb2xXR3RRMGxCd1VpWDg4TzgxMFhpWkcxbTRvS0J3TzFGMUJRVHdzLVE?oc=5",
+      "published": "2026-12-09T20:14:10+00:00",
+      "publisher": "https://www.dazn.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "DAZN Transfer by Fabrizio Romano Canlı İzle | DAZN TR - DAZN"
     },
     {
       "desc": "REAL MADRID scored so quickly against Arsenal that pundit Steven Gerrard missed the goal. The LaLiga giants surged into ",
@@ -7182,6 +7352,16 @@
       "title": "Vote now: Liverpool's Player of the Match against Porto - Liverpool FC"
     },
     {
+      "desc": "Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T23:01:00.220177+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02Q2ZFLUpXR0ZUNFFYRzg1VGR3bmN1NlVKTUFrVDd1cEFvX3JLNnEwS0E5RmVFSUZzRkk5M1VpNFlwUjJMUmRUTjE0Ny1lRTV3UEw2VlNhOTU?oc=5",
+      "published": "2026-12-09T19:55:43+00:00",
+      "publisher": "https://login.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "- Manchester City FC"
+    },
+    {
       "desc": "Welcome to Daily Mail Sport's Live Coverage of Wednesday night's Champions League action as Arsenal play host to 15-time",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-09T20:00:53.343283+00:00",
@@ -7200,6 +7380,16 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Southampton vs Burnley LIVE!"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-09T23:01:00.220198+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13621895/southampton-vs-burnley-live-championship-match-updates-score-stream-and-free-highlights",
+      "published": "2026-12-09T19:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Southampton 1-1 Burnley highlights"
     },
     {
       "desc": "Team news: Gyokeres one of four changes to face Madrid Arsenal.com",
@@ -7260,6 +7450,16 @@
       "publisher": "https://m.dongqiudi.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Romano: Chelsea willing to sell Malo Gusto in January for right offer - 懂球帝"
+    },
+    {
+      "desc": "Romano: No active Liverpool talks for Trent Alexander-Arnold in January 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T23:01:00.220364+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DaE5fRml5QUVlc1BuUlJzOWNxVUFWTjg2SGpocUdRYWdUV3JfbXJOUnVnMXI3TGl5X3RfWVF5aTd3bzhUN0lyTUtjdlNEaVU?oc=5",
+      "published": "2026-12-09T18:18:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano: No active Liverpool talks for Trent Alexander-Arnold in January - 懂球帝"
     },
     {
       "desc": "Romano: Man City open to Aït-Nouri exit as Milan monitor left-back 懂球帝",
@@ -7400,6 +7600,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Philippe Clement, 52, announces pancreatic cancer battle with Norwich manager to undergo chemotherapy and surgery"
+    },
+    {
+      "desc": "Kitch insists O’s are ready for tough Terriers test Yellow Advertiser",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T23:01:00.220561+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb01EaGhOOEh1NjNlWlVDSkZPNUdCdXhuQ2N1b1ZxQjVJWU50Zi1NQi14YTYyTVQ0UmhoZ3pJcmZRejlUNDh0TjFMQUdrNE54Y19pUUdqWlUzV3Q4M2c2WEMtc0xTZFBsX3JPbnVmYWRPNXNmdldaYkdRM1JCNng4YU8tai0?oc=5",
+      "published": "2026-12-09T17:05:52+00:00",
+      "publisher": "https://www.yellowad.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Kitch insists O’s are ready for tough Terriers test - Yellow Advertiser"
     },
     {
       "desc": "One in five female players at recent international tournaments received no payment while fewer than half had medical scr",
@@ -7552,6 +7762,16 @@
       "title": "Transfer rumors, news: Man United, Liverpool eye Spurs left back Destiny Udogie - ESPN"
     },
     {
+      "desc": "7 stadiums we want to host a Champions League final that never have before Planet Football",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T23:01:00.220847+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMmpPVjdzU1phOEpZdDV6SGxGRWx1MFlNWUVjZWpwRFJ0ZldiRDl5ZXdYOFVuM0U4YVJZWlE3VlNQcGtnZURRQXY0Q1lFZnpNUTJNUXp4UzJKRDQ3bmdLdHRoSU5aWVRMbEMxeElUMkZVRGZQd2Z2YXVpVkNia1N6UTVBLTRzYkFkbzVhVkt6TQ?oc=5",
+      "published": "2026-12-09T16:00:00+00:00",
+      "publisher": "https://www.planetfootball.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "7 stadiums we want to host a Champions League final that never have before - Planet Football"
+    },
+    {
       "desc": "Shop now | Save up to 70% with LFC Retail's Winter Sale Liverpool FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-09T21:00:51.149631+00:00",
@@ -7582,6 +7802,16 @@
       "title": "Braintree Town: Second director quits after wage complaints - BBC"
     },
     {
+      "desc": "Training gallery: One eye on the Etihad Chelsea official site",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T23:01:00.220925+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZXpwbEZRdDFCZ0FBLVFYVFRvU0dVMS1pbmRELXNwX1p2YU9SMG5ORnNsWnp6aVRMWF96SXFFbXRHSFA0dVJmdkNPOWJ3RFBkR1Zna2VLd05DTTNIbE5LQ21TMTBUVTM2dE1mQ2JTd2l2dGN4M01RY0FKUWptLXJLZkxRTWRXT1E?oc=5",
+      "published": "2026-12-09T15:45:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Training gallery: One eye on the Etihad - Chelsea official site"
+    },
+    {
       "desc": "Elite clubs tracking Manchester City situation ahead of January transfer window - David Ornstein Tribuna.com",
       "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-09T17:00:59.187917+00:00",
@@ -7590,6 +7820,16 @@
       "publisher": "https://tribuna.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "Elite clubs tracking Manchester City situation ahead of January transfer window - David Ornstein - Tribuna.com"
+    },
+    {
+      "desc": "‘Pretty thick skin’: Man United fan protests unlikely to shift Glazers on club ownership - Ornstein Tribuna.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T23:01:00.220981+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc09fQVFyS29IU1h4dU1mODgxZTkyckR4dzdiZkRkT2RzdndUWTRNbFhaV2VldFA5ZFp3TlVUZkstV2dQSW1nMTdUN0NBOGRpakZONVdBRndabjVLRFJEcVVVVEdDYnlGQklfRUZ4SmRvQUFsclBNZnZXTlVtVTV1b2xSR2lHYk5laTVySWtOcHFpU0tYOU9JR1E5M0E0bExhZWJyM2FULUlyazJzb3ctR281aHVnVkhhVWJhTmdoQ1hySGZaQTgxc9IBzgFBVV95cUxNOGozT21EaWxqeGQ0RjNDVVA0M2cxdkg4bHdBQlg4YTN0TGFxcWJFdTRoeFNHUlBqNlMzeHo0ZEVqVUdVNTFiNFZ4UGI5dm1sV25MZEV0N2xybkpUa2pFUG1hd0lUblBCU3Zvb2VmcTh0eWhzaEltc19YQUJEamFmUnlOVHloM2RjdlR3ZEZVNEoxLTNzZXVhZC1zUGdPUVh5R0NCT1Z6VGQ1dHNMckNxUVNtNURDOXlYTHRuNXZxd0pfVnpXeU9hTGd2Znh6Zw?oc=5",
+      "published": "2026-12-09T15:38:48+00:00",
+      "publisher": "https://tribuna.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "‘Pretty thick skin’: Man United fan protests unlikely to shift Glazers on club ownership - Ornstein - Tribuna.com"
     },
     {
       "desc": "Derek McInnes believes the bar for penalty awards has been set significantly lower this season as he questions the \"outr",
@@ -7660,6 +7900,16 @@
       "publisher": "https://www.arsenal.com",
       "source": "https://www.arsenal.com/rss/news",
       "title": "U19s report: Arsenal 2-2 Real Madrid - Arsenal.com"
+    },
+    {
+      "desc": "Official Spurs Website Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-09T23:01:00.221096+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMHI4VG5rVUE0QUlvMmZwSjNyZmd4c0tEMjRSWVFMcGJkbDBGN1NYTFpUbkl4aTdab29FUzE3cXdNZktqMkd0YTk1TXl0dzZhYVNLWGs0djBNOHozOWtzZkRpNDExVUN5Qjk1SjdhWG1jUjdIdnJQYnVDaG1qZElkaDlB?oc=5",
+      "published": "2026-12-09T15:04:12+00:00",
+      "publisher": "https://www.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Official Spurs Website - Tottenham Hotspur"
     },
     {
       "desc": "Christian Eriksen to retire after playing for years with a defibrillator implant The Independent",
@@ -8290,260 +8540,9 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Bayern Munich in turmoil after 'utter humiliation': Captain Joshua Kimmich calls for 'honest' showdown talks after shock defeat by Slavia Pr"
-    },
-    {
-      "desc": "Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T14:00:55.494513+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ySUZybDBnVUp5OUt5MFpyX1IwRUZvS3pTalNKOEFVbEhhRnJlUEF4RHE1NWNFLXR0Y2tGelRfclFSS2hCYkRVdGZUWk9ZZnVPU21UUWxxQmJlS3RMVEE?oc=5",
-      "published": "2026-12-09T10:23:01+00:00",
-      "publisher": "https://ticketing.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "- Liverpool FC"
-    },
-    {
-      "desc": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the K",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-09T11:00:52.501103+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T10:22:54+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel"
-    },
-    {
-      "desc": "Premier League Match Round 12 Key Match Incidents Panel Outcomes Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T11:00:52.501118+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORUdqNWtkQzRzRGY4aWVkYTlSWDk3WGNIdUVwOGxveS1ycExQNGw2RlkyQlJWQVZGRFFUeGctM052X19KcDBGQUJIOHRDNTNkQUJfZjJDOGN6alA4NzBMUnlnTWkxazhTYUxhR0x0N2xtRXF2eldQNjl1MWtnR0hYWGZzMHpCV3RHeTRESHhlRUhkRWp6M09meW9mNV9qTXoydC1JNlpSNzlYd1VwRkdj?oc=5",
-      "published": "2026-12-09T10:08:48+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Premier League Match Round 12 Key Match Incidents Panel Outcomes - Premier League"
-    },
-    {
-      "desc": "Delightful Declan: The best of Rice at Arsenal so far Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T18:01:00.062153+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRzlRRTFpcjNGWk0ySy1tRi1BbkNxaDN2LXpVZnN4d1M0dlRYX0ZCQkd0Rld5RlFWdlFINDh0emRSWVBWUUlrVWZKZ2xWc3I3aHZGR296R1EzR0lqdlhjcUZaRFBpM1Faa1RQcG5FQnZ4RkJIYjNJZ043WEg0MVZjbUpVMkxnYWw4ZmxuZEJfbzA0SUFwZWhVVEZR?oc=5",
-      "published": "2026-12-09T10:04:10+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Delightful Declan: The best of Rice at Arsenal so far - Arsenal.com"
-    },
-    {
-      "desc": "City v Chelsea: Kick-off time and TV information Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T11:00:52.501132+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUdTSWhMUjVKaml3YmF4ZDdBeDFhbTFNRHJMWTFjT3JvSFBXbTJLVGdzWTlfMTZpYWN5M29YT0htRXRGLU5hMmdDMlpZODZ3ZTd3MWZmY0FTcVc4MHJzc0hIM2ZBZXZuYmhBZ0JmY29iaWx0WjJkTDZ1ejE5dGk2Nm1HWHljN0ls?oc=5",
-      "published": "2026-12-09T10:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "City v Chelsea: Kick-off time and TV information - Manchester City FC"
-    },
-    {
-      "desc": "adidas unveils adiPure: a leather boot for Arsenal fans Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T15:00:55.249854+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ0xzNi1XQVhiM0dRM0VsNEkxdlB1YVBnMW1GT0Vqc19FZUNwR3Y5N1lDMlN0Z0Q0NWEyem0zbk9rWU5XRE9PRXlvaUN5WXpaNzFCMkxjNzBKWlFoQmxZUkJHOGM0bHlsNXFrd18yVHlLelJMdGkyQld0eW16WG5uOHdNVFdCRE9vSExLTW9YU2hRZ2RDLTJueVBJT2M?oc=5",
-      "published": "2026-12-09T09:52:51+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "adidas unveils adiPure: a leather boot for Arsenal fans - Arsenal.com"
-    },
-    {
-      "desc": "Chelsea vs Liverpool: All you need to know Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T15:00:55.249869+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDU2S1FTS2lURC02Y2lZMzhMQVR2Y2FNbE9RMy1oZnJzSkNWNkVDWUxlR250UUlsX25jRTdPcTg5RG0xUFRLaWFJVm00cjUxRWF5eGc2dUNmWk5TWjYyYnUzRUZ2UnM4a1YzSXVyRW1UT2ZBeU9COGZuSlFpMjQtSjNvZjR1T0drbHFwVlYyX18?oc=5",
-      "published": "2026-12-09T09:50:02+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Chelsea vs Liverpool: All you need to know - Premier League"
-    },
-    {
-      "desc": "EUROPEAN giants Real Madrid are in North London tonight for a blockbuster Champions League tie at Arsenal. To mark tonig",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T10:00:53.786687+00:00",
-      "link": "https://www.thesun.co.uk/sport/41319086/arsenal-real-madrid-kylian-mbappe-bets-betfred/",
-      "published": "2026-12-09T09:49:05+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Arsenal vs Real Madrid: Get Evens for Kylian Mbappe 2+ shots on target | Betfred"
-    },
-    {
-      "desc": "LIVERPOOL host Porto at Anfield on Wednesday in MD6 of the Champions League. Brand-new Paddy Power customers who registe",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T10:00:53.786703+00:00",
-      "link": "https://www.thesun.co.uk/sport/41303370/liverpool-porto-bet-builder-tip/",
-      "published": "2026-12-09T09:47:20+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Liverpool vs Porto: Our 16/1 bet builder tip, plus get £50 in free bets | Paddy Power"
-    },
-    {
-      "desc": "LIVERPOOL are looking to take another step towards wrapping up a top-eight finish when hosting Porto in the Champions Le",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T10:00:53.786716+00:00",
-      "link": "https://www.thesun.co.uk/sport/41302957/liverpool-porto-predictions-free-bets/",
-      "published": "2026-12-09T09:47:11+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Liverpool vs Porto | Champions League predictions, preview and free bets"
-    },
-    {
-      "desc": "Maresca Man City: Two Wins in 11, One Clean Sheet, Chelsea Next (9 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T17:00:59.188523+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEdJZFBGTURIMW5tUEFNaVZSbkQ1VnI5Q1pMWTNvbjlHUGx2eHdpdkdsWUVpc3JiQ2R2OVA2b1NMWUpuNlVnU1FjTHdnX2poMXpMX2ZyZWxSR2ctOEMyS1BGQmUxakZBQVlKbXRPU1pKTVlRZ2pnbXZFZ1ZZUmZhUWxwWjZUdjJLSXZDV2dB?oc=5",
-      "published": "2026-12-09T09:46:55+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Maresca Man City: Two Wins in 11, One Clean Sheet, Chelsea Next (9 December) - The False 9"
-    },
-    {
-      "desc": "ARSENAL welcome Real Madrid to the Emirates on Wednesday night for a contest between European heavyweights that epitomis",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T10:00:53.786729+00:00",
-      "link": "https://www.thesun.co.uk/sport/41296735/arsenal-real-madrid-preview-predictions-bets-champions-league/",
-      "published": "2026-12-09T09:46:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Arsenal vs Real Madrid: Predictions, preview and free bets for blockbuster Champions League clash"
-    },
-    {
-      "desc": "Liverpool / FC Porto - Champions League - Anfield, Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T14:00:55.494570+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNGh4bWU1a3dSUmJnZG85aHBsblJ3Y0U1VFBkbEFEZm9mT1ZyWmNwWmF4dVZCbkNHeW53bG5rQTI5NGRnSjI3aW56Vzh4dkt3TnhnVTNLRThFWmNCY1R1VTRWbEQ1WFpCbzAyR1RQUk5kU3Njei1DYXZOS3IxcWp5Vm1rMmNUQTFsU1hlRlhobGR5cVFaNC1BSUg5S3oxQQ?oc=5",
-      "published": "2026-12-09T09:44:12+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Liverpool / FC Porto - Champions League - Anfield, Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "Man City may be joint top scorers in the Premier League, but a lack of cutting edge has proved a problem, having won jus",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-09T11:00:52.501196+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13621820/man-city-attacking-stats-have-dropped-off-and-cost-them-in-recent-premier-league-and-champions-league-run",
-      "published": "2026-12-09T09:33:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Man City's attacking drop-off proving costly"
-    },
-    {
-      "desc": "The glare on the Man City has intensified since Sunday when the Premier League published the independent commission's fu",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-09T15:00:55.249893+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16354747/Man-City-vs-Premier-League-Q-Whats-timeline-appeal-does-mean-stars-lose-Abu-Dhabi-owners-pull-Andy-Burnham.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-09T09:28:16+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Man City vs Premier League Q&A: What's the timeline for the appeal, what does it mean for their stars if they lose, will the Abu Dhabi owner"
-    },
-    {
-      "desc": "EMI MARTINEZ may have burned his bridges with Aston Villa fans after calling Birmingham \"horrible\". The goalkeeper spent",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T10:00:53.786757+00:00",
-      "link": "https://www.thesun.co.uk/sport/41318329/emi-martinez-birmingham-aston-villa-chelsea-london/",
-      "published": "2026-12-09T09:17:49+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Emi Martinez brands ‘horrible’ Birmingham a ‘CEMETERY’ and popped Champagne after quitting Aston Villa for Chelsea"
-    },
-    {
-      "desc": "MAURICIO POCHETTINO made sure to console Ayden Heaven after the Manchester United whizkid blew his chance to become a he",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T09:00:51.855793+00:00",
-      "link": "https://www.thesun.co.uk/sport/41318288/mauricio-pochettino-ayden-heaven-man-utd-rb-leipzig/",
-      "published": "2026-12-09T08:57:56+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Classy Pochettino immediately consoles Ayden Heaven after Man Utd star’s horror miss against RB Leipzig"
-    },
-    {
-      "desc": "Romano: Juventus want a left-back but have not contacted Lyon or Tagliafico's agents 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T12:00:57.031001+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tSmNTQzBOUTVlQXJ6LVRJWkh4UVFMTnhkc3hrRE9SNjVoeklvR3dLN1FId0VMYnJES2lRUVFnWXNEUWNKc3ZTR21YR0tzSjQ?oc=5",
-      "published": "2026-12-09T08:34:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano: Juventus want a left-back but have not contacted Lyon or Tagliafico's agents - 懂球帝"
-    },
-    {
-      "desc": "Preview: Arsenal v Real Madrid Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T11:00:52.501259+00:00",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pVHNudkJBZEMzRG90N25wdHhJaEVrbWIwbXNLYlZJLXdTQ0ltOW5LZTRwVnJDMXJYZWVsUmU4LU05RkJMTUNuck45dFR3aVg3Z2Yxa0lGYWgzQS0zTERWTjlCSFpfZHhtTGxGN0xuSXFUaVpwM1FTajRhMA?oc=5",
-      "published": "2026-12-09T08:28:29+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Preview: Arsenal v Real Madrid - Arsenal.com"
-    },
-    {
-      "desc": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-09T09:00:51.855830+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T08:26:17+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "How Bellingham is building a brand beyond the game"
-    },
-    {
-      "desc": "Which teams are actually playing well and who is in relegation trouble? BBC Sport examines xG in the Premier League to f",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-09T09:00:51.855847+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T08:24:05+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "What xG tells us about how well Premier League teams are playing"
-    },
-    {
-      "desc": "It's December 2020 and Jose Mourinho has just won the north London derby. The then-Tottenham boss has historically made ",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-09T09:00:51.855887+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13621267/arsenal-vs-real-madrid-mikel-arteta-meets-jose-mourinho-with-similar-coaching-philosophies-clashing-in-the-champions-league",
-      "published": "2026-12-09T08:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Arteta meets Mourinho having won in England the 'Jose way'"
-    },
-    {
-      "desc": "NOT to put down the Jersey Mike's Trophy, but it was a surprise to see Usain Bolt swap sunny Jamaica for Edgeley Park in",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T08:00:51.944198+00:00",
-      "link": "https://www.thesun.co.uk/sport/41317976/usain-bolt-stockport-port-vale-jersey-mikes-trophy/",
-      "published": "2026-12-09T07:57:09+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Fans baffled as Usain Bolt bizarrely spotted in stands of EFL clash… but there’s a heartwarming reason behind it"
-    },
-    {
-      "desc": "JAMIE CARRAGHER had the CBS Sports studio howling after a funny dig at Kate Scott's outfit. Pundit Carragher and host Sc",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T08:00:51.944228+00:00",
-      "link": "https://www.thesun.co.uk/sport/41317973/kate-scott-wardrobe-malfunction-cbs-sports-jamie-carragher/",
-      "published": "2026-12-09T07:48:53+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Kate Scott suffers wardrobe malfunction live on CBS Sports as Jamie Carragher brutally trolls her with Hulk Hogan gag"
-    },
-    {
-      "desc": "MAURICIO POCHETTINO admitted Manchester United changed their arrival plans for Old Trafford on security advice to avoid ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T08:00:51.944253+00:00",
-      "link": "https://www.thesun.co.uk/sport/41317288/man-utd-pochettino-change-rb-leipzig/",
-      "published": "2026-12-09T07:47:09+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Pochettino opens up on major change to Man Utd schedule after protests as he admits ‘it’s not the best conditions’"
     }
   ],
   "processed_urls": [
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTllnd2tEM2ZJMFNmX2VvVHFuYTlHWlh6eXJoSGJtSWxidWRnS3Y3c1k3bjNZVVF4TzNUU3BjMFBlVEJIT01HVEZxa0dCRm1IMl9qRnp0UnVhSVJubGhyM0ludU9Cam4xaUNRTGxDVVVUME4yRWtqVjRnRHdYa21PQ0loTUhMSWw1UnFLNjZuaEtCTmN1ekRBcklXbWVkSmxjZFhWVHhiWVVTdXo1N2l2LWFTeFhpMlE",
     "https://www.skysports.com/football/news/12040/13602738/michael-carrick-sacked-by-man-utd-how-his-old-trafford-reign-unravelled-in-worst-start-to-a-season-in-40-years",
     "https://www.thesun.co.uk/sport/41003637/mauricio-pochettino-man-utd-old-trafford-camp-nou",
     "https://www.thesun.co.uk/sport/41005536/when-mauricio-pochettino-man-utd-manager",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41318329/emi-martinez-birmingham-aston-villa-chelsea-london",
     "https://www.skysports.com/football/news/12040/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel",
     "https://www.thesun.co.uk/sport/41319681/west-ham-scott-parker-fans-london-stadium-championship-promotion",
-    "https://www.dailymail.com/sport/football/article-16356711/Christian-Eriksen-RETIRES-football-aged-34-six-months-former-Man-United-Tottenham-star-collapsed-pitch-second-time.html"
+    "https://www.dailymail.com/sport/football/article-16356711/Christian-Eriksen-RETIRES-football-aged-34-six-months-former-Man-United-Tottenham-star-collapsed-pitch-second-time.html",
+    "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo"
   ],
   "s_overflow": {},
   "schema_version": 4
