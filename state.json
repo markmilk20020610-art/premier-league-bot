@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 13,
+        "calls": 14,
         "errors": 0,
-        "requests": 13
+        "requests": 14
       }
     },
-    "calls": 13,
+    "calls": 14,
     "date": "2026-12-10",
     "errors": 0,
-    "input_tokens": 87957,
-    "output_tokens": 8492,
-    "requests": 13
+    "input_tokens": 94418,
+    "output_tokens": 9110,
+    "requests": 14
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1802,41 +1802,6 @@
       "telegram_message_id": 219,
       "title": "英国四地联合获得2035年女足世界杯主办权",
       "updated_at": "2026-11-23T16:00:59.449896+00:00"
-    },
-    "4086062173e1": {
-      "article_title": "When will Mauricio Pochettino take charge of Man Utd?",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "404313a50e70883a",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 126
-        }
-      ],
-      "created_at": "2026-11-12T16:50:10.694999+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "4c856eed219e7551",
-      "event_id": "4086062173e1",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-12T16:50:10.694999+00:00",
-          "origin": "created",
-          "title": "When will Mauricio Pochettino take charge of Man Utd?",
-          "url": "https://www.thesun.co.uk/sport/41005536/when-mauricio-pochettino-man-utd-manager"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41005536/when-mauricio-pochettino-man-utd-manager",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 126,
-      "title": "波切蒂诺将接替卡里克执教曼联？",
-      "updated_at": "2026-11-12T16:50:11.257444+00:00"
     },
     "409c04be5bac": {
       "article_title": "Ngumoha stars as Liverpool thrash 10-man Man Utd",
@@ -4217,6 +4182,41 @@
       "telegram_message_id": 236,
       "title": "贝林厄姆惊天凌空斩当选生涯最佳进球，皇马5-1逆转埃因霍温",
       "updated_at": "2026-11-25T02:00:51.663083+00:00"
+    },
+    "98b4e85eac2a": {
+      "article_title": "Mourinho says 'we exploited Arsenal's DNA' as Jude praises Jose masterclass",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "0ac3cd072649ddbe",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 379
+        }
+      ],
+      "created_at": "2026-12-10T04:00:53.753100+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "ddb0b79d4e0fe5fd",
+      "event_id": "98b4e85eac2a",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-10T04:00:53.753100+00:00",
+          "origin": "created",
+          "title": "Mourinho says 'we exploited Arsenal's DNA' as Jude praises Jose masterclass",
+          "url": "https://www.skysports.com/football/news/12040/13622142/arsenal-2-4-real-madrid-jose-mourinho-says-his-team-exploited-arsenals-dna-as-jude-bellingham-praises-manager-masterclass"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.skysports.com/football/news/12040/13622142/arsenal-2-4-real-madrid-jose-mourinho-says-his-team-exploited-arsenals-dna-as-jude-bellingham-praises-manager-masterclass",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 379,
+      "title": "穆里尼奥称皇马利用阿森纳DNA，贝林厄姆赞主帅大师级",
+      "updated_at": "2026-12-10T04:00:54.930816+00:00"
     },
     "9bad31793049": {
       "article_title": "Arsenal 2 Real Madrid 4: Mbappe and Bellingham’s first-half blitz condemns Arteta to worst run as Gunners manager",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-10",
-  "last_scan_at": "2026-12-10T03:01:00.401029+00:00",
+  "last_scan_at": "2026-12-10T04:00:48.884542+00:00",
   "last_summary_sent_at": "2026-12-09T22:01:26.158925+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,26 @@
     "updated_at": "2026-12-09T22:01:26.137129+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Mourinho questions VAR over Bellingham red: ‘There are cats lurking in the shadows’ Digg",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T04:00:48.887145+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TU1hNbWRxZDRjSHhETWt6d1lWLXhPRE9ZMF9sS1NYaVJTZTNkME9uR1VoNV81b0JlN0J0Rm9Kam1QM3BTRnVJ?oc=5",
+      "published": "2026-12-10T02:16:19+00:00",
+      "publisher": "https://digg.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Mourinho questions VAR over Bellingham red: ‘There are cats lurking in the shadows’ - Digg"
+    },
+    {
+      "desc": "Chelsea WSL Nike Home Stadium Long Sleeve Shirt 2026-27 - Kids with Sarwie 42 printing Official Chelsea Store",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T04:00:48.887192+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNZmJ3a2YwZzVyd20wT0N6NTVfUThLaTBOV1NkUEc5bzN0eUxaXzlOQllWY1NocG83eFdDS1BfQWp0RTlHbWliNURYczZObmxoZGJBaC1DTnBnemNQUkw4bEZ2djl4c2V0VHdiVmhJU1hoRjZ3Sklidk1GLTdPc0UxT1FPSF9QMXlfeGNWenl4RWdOZlViR2lhcXd4WjVSdXdVUm1ScFBRV1JTSEctaHBtMkRLdnh6WTV6YUlIcTV1bDQ2Mm16dnl3bDFlYnJIR2VleE5Wb3Q4aWlnYVd1M0FWZktlSWY5WW9ySldqZUdHX3RRT1lPTHpsRmhMZUVySE9oclVySm1MOXp5cXpqRWJIMlVQcWZ3dUdNUHJDS19SNGVWd1pjY1E?oc=5",
+      "published": "2026-12-10T01:26:43+00:00",
+      "publisher": "https://store.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Chelsea WSL Nike Home Stadium Long Sleeve Shirt 2026-27 - Kids with Sarwie 42 printing - Official Chelsea Store"
+    },
     {
       "desc": "Cristiano Ronaldo reportedly responds to Erik ten Hag's criticism of his post-Real Madrid career Digg",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7342,6 +7362,16 @@
       "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip"
     },
     {
+      "desc": "CLUB STATEMENT: CONNOR BROWN APPEAL UPHELD Gainsborough Trinity Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T04:00:48.887667+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWZ0c2ZCMkZVYlVvSUM2aXFNajdaRG9ySFp6SnJoRXRNY2MySVZEa2lpLVBaeVNKS2JjS0pxUF9NSldIc1p0bUhfbzZtQUo1OGxsamhBVGxrNDgzWGd4a2tqVUZNNkN4dFpiN0N4dThJVXhuMXFwWW9UcTFybnZ4YnhmX1RRdGVuUGNRZEdwbDJCQThNdkZPbElQOU04dw?oc=5",
+      "published": "2026-12-09T22:39:43+00:00",
+      "publisher": "https://www.gainsboroughtrinity.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "CLUB STATEMENT: CONNOR BROWN APPEAL UPHELD - Gainsborough Trinity Football Club"
+    },
+    {
       "desc": "ARSENAL were beaten 4-2 at home to Real Madrid on Wednesday night in a blow to their hopes of automatic Champions League",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-09T23:01:00.219598+00:00",
@@ -7552,6 +7582,16 @@
       "title": "FPL GW15 Captain Picks: Haaland or Barnes Before the Saturday 13:30 Deadline - The False 9"
     },
     {
+      "desc": "Last Fan Standing - Rules & FAQs Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T04:00:48.887899+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTVhUGREd3B2bzJ3Z2JZWUdPeUNTYjFvUTcyMExTZ3VjZ1prS1FSOUdMMEJlSW9jRHlVdFZ6RHVPSnFCRERzd2E2RHFHb2hZRFBMUHJGWVVtY1g0UE0teHlwUTZuTlNzaTRESkwwbkhNa3V5UWtCbmpJeV90OE92bmRxbU5KYTNzQUtXaVZ5WGZIQQ?oc=5",
+      "published": "2026-12-09T21:13:07+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Last Fan Standing - Rules & FAQs - Premier League"
+    },
+    {
       "desc": "ARSENAL fans might be able to claim the assist for Viktor Gyokeres' header against Real Madrid after booing the Gunners ",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-09T22:00:54.265034+00:00",
@@ -7610,6 +7650,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Ezri Konsa ‘gets sent back to Charlton’ as Arsenal star is ‘cooked’ by Kylian Mbappe in Real Madrid clash"
+    },
+    {
+      "desc": "Liverpool Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T04:00:48.887945+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkxMT1laNkoyNnMzQmVNM3NOMmNiSGdrUm4zYU5JZTk0ekN5d1k4bDlIWGU3aGRRQ2xkY2JDaUpqVzh2VkpvRkVOOUd3NjdETXBYREpnNVRBR29OckF5ZVpDNmwySVI5aVYyVjhXdlNHWWlxczhVYmFpZVRQVnozenFMck1sdGJhdEM2LXd0cnBkZTJXR1NuMQ?oc=5",
+      "published": "2026-12-09T20:39:43+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Liverpool - Liverpool FC"
     },
     {
       "desc": "Creator TV DAZN",
@@ -8490,60 +8540,9 @@
       "publisher": "https://m.dongqiudi.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Romano denies Lewandowski January loan return to Bayern Munich - 懂球帝"
-    },
-    {
-      "desc": "Former Aston Villa goalkeeper Emi Martinez describes Birmingham as a \"cemetery\" as he compares the city to London.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-09T14:00:55.494186+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T13:17:52+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'"
-    },
-    {
-      "desc": "Youth League live: Watch us take on Real Madrid Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T16:00:54.954905+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUTdVbW9JWTUwRmNqaHFnNW1QNGtjOGlPajhWakZGcF9ZTEhDRzc3V2FLSm14SlNYejhpZ2EwOEtFbnY2LVNBYzkwZUgzUnBTaFhYYmtPZm9LRzFtZW1TSmwzaVlSSF9hS3ZUYV93T0IybFR5WHhYd1VlWFdRU002VXhVS01nRHNpY1hhVU93UTVUdw?oc=5",
-      "published": "2026-12-09T13:17:45+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Youth League live: Watch us take on Real Madrid - Arsenal.com"
-    },
-    {
-      "desc": "GARY NEVILLE might have a future in fortune-telling if he ever gets bored of football punditry. The Manchester United le",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T14:00:55.494204+00:00",
-      "link": "https://www.thesun.co.uk/sport/41322396/gary-neville-palmer-rogers-chelsea-liverpool-hotel-alonso/",
-      "published": "2026-12-09T13:13:21+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Did Gary Neville predict Palmer and Rogers’ wild night out before Chelsea stars were kicked out of hotel with 12 women?"
-    },
-    {
-      "desc": "Spennymoor sack boss Peter Hartley after disastrous spell in charge The Northern Echo",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T18:01:00.061770+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMkRqZFNPRllFUjBmQzI1dDlhVy0weHZuNjdTRHRFQnpDSDEwRmk2S2VsdWpYRG9MWG9tbGNvQmZLeXFPMEh2WV9OUXctNWllVWpjSEhpY1d6NE52MVh3RTAzRDRRaWpnOUNMUVg2Rlc4Yzd2ZVBJZHFEQ0RJWU11a28tMDhRX245aW9UektKQlUtak84UW1Fbzl6cmk2ZlU?oc=5",
-      "published": "2026-12-09T13:01:28+00:00",
-      "publisher": "https://www.thenorthernecho.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Spennymoor sack boss Peter Hartley after disastrous spell in charge - The Northern Echo"
-    },
-    {
-      "desc": "Romano: Kim Min-Jae not a January target for Italian clubs as Bayern weigh renewal 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T15:00:55.249439+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RVDR6N21vYlFqX0VjdkFYX0VGQmtQamFHM3hSMFdQdFJOQnd3UWgtMDRHR0NYR0xRYjc3ajdoWDZ0V3ZDNGUwWFc0cTNoVFE?oc=5",
-      "published": "2026-12-09T12:50:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano: Kim Min-Jae not a January target for Italian clubs as Bayern weigh renewal - 懂球帝"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41005536/when-mauricio-pochettino-man-utd-manager",
     "https://www.thesun.co.uk/sport/41007690/fifa-lose-court-battle-world-cup-gianni-infantino",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWWM3dDFyQjM0YnhlNld6d1Vfd05wclh3SHJEOUlHOW9EOE5oWll3NmlMTG5MMUtnb1Z4ZDNZSkVnRU9HcHNDZ0hqMjl5MkFmM083ejRJWkJpMldwMGVpWHFJMl9Bck9MbnVwckZBNXNZRHdHdndlR1lUQnA5cWtIeU1Jb2Zhd2ZmVFdGVzd3V2JsejhrU1RhSmcwZVZhczU3RGhsQlhWYzZnQQ",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQnZvdHNNQ1JNeU0yZFBtRVYwTGVZZ0EzTW9Iek5oVWVDMHZYS3g0WGtDWUc2TktHa0I3Wm91Zk5kWUpkUDFkemNFX05yelBKcmhPS2RPeEJMT1F4dVVmUkwzVXYzaW9sYkpHWFYwSmxzcXBaa28yWnJlc1gzajBVZXAweXBtU0FmLWpmc1JIU3Z1MGVzUXI4cXp3STAyN3NDaFZUa2pYLVJoNmhlZjIzTzVXdFRXcW5YaXFYak5iNnpkaGo0QzIxcA",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16356711/Christian-Eriksen-RETIRES-football-aged-34-six-months-former-Man-United-Tottenham-star-collapsed-pitch-second-time.html",
     "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo",
     "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700",
-    "https://www.thesun.co.uk/sport/41330884/arsenal-real-madrid-champions-league"
+    "https://www.thesun.co.uk/sport/41330884/arsenal-real-madrid-champions-league",
+    "https://www.skysports.com/football/news/12040/13622142/arsenal-2-4-real-madrid-jose-mourinho-says-his-team-exploited-arsenals-dna-as-jude-bellingham-praises-manager-masterclass"
   ],
   "s_overflow": {},
   "schema_version": 4
