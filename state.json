@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 24,
+        "calls": 25,
         "errors": 0,
-        "requests": 24
+        "requests": 25
       }
     },
-    "calls": 24,
+    "calls": 25,
     "date": "2026-12-10",
     "errors": 0,
-    "input_tokens": 151046,
-    "output_tokens": 15308,
-    "requests": 24
+    "input_tokens": 157250,
+    "output_tokens": 15868,
+    "requests": 25
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-10",
-  "last_scan_at": "2026-12-10T13:01:15.136951+00:00",
+  "last_scan_at": "2026-12-10T14:01:03.640572+00:00",
   "last_summary_sent_at": "2026-12-09T22:01:26.158925+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,56 @@
   },
   "news_pool": [
     {
+      "desc": "Tactics: How Real Madrid beat Arsenal in Champions League.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-10T14:01:03.642987+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T13:47:11+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press"
+    },
+    {
+      "desc": "ROY KEANE blasted I'm a Celebrity in the wake of Wayne Rooney becoming King of the Jungle... but did admit to watching t",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-10T14:01:03.643013+00:00",
+      "link": "https://www.thesun.co.uk/sport/41338395/roy-keane-im-a-celeb-wayne-rooney/",
+      "published": "2026-12-10T13:42:04+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘That’s not normal’ – Roy Keane launches into epic rant after Wayne Rooney’s I’m a Celeb win leaving studio in hysterics"
+    },
+    {
+      "desc": "Haaland to Barcelona: El Nacional Says Only Barça in 2027, No Bid Reported The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T14:01:03.643034+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMEdvQmtPbi1ydFp1d2VfZVNSaEFhbzVWVkFSNHdUU0cyRF9xemxPMHhuRTU4QncyeFA2Z0dmSkU0OFJKVEdhNzJOd1JyM0ZOZjg1Uy1USFNKaG41NElHZ2I0NDRBUXpfQ2JmVWJJal9NaUhvYWdRLWJDa29KS05ETzdGTUszS2VN?oc=5",
+      "published": "2026-12-10T13:22:45+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Haaland to Barcelona: El Nacional Says Only Barça in 2027, No Bid Reported - The False 9"
+    },
+    {
+      "desc": "Long Distance Latic: Better, but not good enough to get the better of Grimsby in Cup Oldham Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T14:01:03.643053+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcEtKcFlmdFBSeUZISlN5RzNmaGFxTEJlemwxejhROVJpdWhRbXF2WTczelVKaFo5a0lLVDk2Q0lMdjROaEFvUUw4bDBXNXBMYy1xYll2SlhYVmdjSllmdm82NUlwcnZfUHhDeWNYeFlvRjU4aFF1NW1fMkZfaS1RcmxHMEw3RVN0WDNwMWF6eHNfbnM?oc=5",
+      "published": "2026-12-10T13:20:00+00:00",
+      "publisher": "https://www.theoldhamtimes.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Long Distance Latic: Better, but not good enough to get the better of Grimsby in Cup - Oldham Times"
+    },
+    {
+      "desc": "David Ornstein pours cold water on Liverpool’s January pursuit of Lamine Camara Lente Desportiva",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T14:01:03.643072+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHZ4RXItWGZ3aDNXVjd6bnN3SmtYWGJlcE5nZ0thdHd3SzFjWWZhcWI1NXQ3QjE2SjdCX2lzSFNSRXJZVmZSQjVrZm01RC1iODNMelBOQ0tXSkVTQ0tNZXlLVmEyRFBkQjBrcktCQUE2YW51Z1JtcDJLYkNodjQ3eEtVeTVJekFVMnhpeG1JVTgzZDdLT3I2S04wVzhKcTJvT2k0RnVoMi14Ync?oc=5",
+      "published": "2026-12-10T13:15:00+00:00",
+      "publisher": "https://lentedesportiva.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "David Ornstein pours cold water on Liverpool’s January pursuit of Lamine Camara - Lente Desportiva"
+    },
+    {
       "desc": "DISGRACED footballer Santi Mina has been jailed for sexually assaulting a woman inside a caravan at a holiday resort. Th",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-10T13:01:15.138958+00:00",
@@ -7052,6 +7102,56 @@
       "title": "Ex-LaLiga footballer Santi Mina starts four-year jail sentence after sexually abusing woman in caravan at holiday resort"
     },
     {
+      "desc": "Manchester United do not expect to appoint Jason Wilcox's replacement as director of football until after the transfer w",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-10T14:01:03.643107+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T13:00:11+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Man Utd unlikely to get Wilcox replacement before transfer window shuts"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-10T14:01:03.643122+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13427059/england-football-news-live-updates-schedule-and-analysis-of-thomas-tuchels-three-lions",
+      "published": "2026-12-10T13:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "England latest: Lankshear on Tuchel's radar for call-up"
+    },
+    {
+      "desc": "Two giants of Spanish football meet in the Copa del Rey round of 32 on Tuesday. But while one sits eight points clear at",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-10T14:01:03.643138+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13621563/real-zaragoza-ibai-gomez-reviving-spains-sleeping-giant-20-managers-and-two-relegations-later-as-barcelona-await",
+      "published": "2026-12-10T13:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Two relegations and 20 managers later, is Spain's sleeping giant waking up?"
+    },
+    {
+      "desc": "MANCHESTER UNITED director of recruitment Christopher Vivell sees “the potential of talents before others”, according to",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-10T14:01:03.643155+00:00",
+      "link": "https://www.thesun.co.uk/sport/41320975/christopher-vivell-man-utd-transfer-saviour/",
+      "published": "2026-12-10T13:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘He sees talents before others’ – how Christopher Vivell can become Man Utd’s transfer saviour"
+    },
+    {
+      "desc": "NATHAN SALT: Matthijs De Ligt has laid bare the extent of the physical suffering during his 11-month layoff from footbal",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-10T14:01:03.643180+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16357177/Mathijs-Ligt-Man-United-injury-Premier-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-10T12:53:57+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Matthijs de Ligt lays bare the pain of almost a year out at Man United... but insists he is unfazed by criticism after Gary Neville's 'six p"
+    },
+    {
       "desc": "Mount will keep getting stuck in Manchester United Website",
       "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-10T13:01:15.139013+00:00",
@@ -7060,6 +7160,16 @@
       "publisher": "https://www.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Mount will keep getting stuck in - Manchester United Website"
+    },
+    {
+      "desc": "Spurs vs Charlton | WSL | How to watch, team news, kit colours, key information Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T14:01:03.643210+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObG9hcF9HZWRQWW5DN3dGN1ctMzZWSFk0R0lGQWdDOGZab2hmVHlVUTZmLUNjNGh3OUxyVXlJRlVpUkphMC1lWTZSNW83SVZfZDJKcW9vamJ4b0IwdkZYNU5rc1liOW1VQUluNlR1U0FRbmM0bTE2WS1qNW9lS2JHck5DaEVGX2xxRWNKRFNoU3I4aUVnMjRjTzF3UkdqdXdaT2hKcGpGTzNjWlBuUTZUaGowc0J2MGExUE9qdWd1UWlLRmhWQmpYUUp3?oc=5",
+      "published": "2026-12-10T12:18:03+00:00",
+      "publisher": "https://www.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Spurs vs Charlton | WSL | How to watch, team news, kit colours, key information - Tottenham Hotspur"
     },
     {
       "desc": "ENJOY top-class European nights under the lights at iconic stadia like the San Siro and Celtic Park. Champions Travel ha",
@@ -7090,6 +7200,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Gyokeres insists Arsenal are not stressing about faltering form despite worst ever run under Mikel Arteta"
+    },
+    {
+      "desc": "Martin Ho named November’s WSL Manager of the Month Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T14:01:03.643283+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaU5pZ1FjMUMyLUpwS1NfVVE3OHFSYXBFSl9COENkNG5CaGd5QUVpOGExRUQ5eGt4WkQ4YXdWMGdOLVNWRlVMekhCaktlWDY1OHc3dm4xZ2E2NHBPSktXWlE4YWlqTmJ6cWNxeDVGWG55SlcxNGJORjlPXzlILWgwYzltNmJrNHVYdnZKYnI1dXVETEg3X1Z5UWNKTnVpLVdfOGZCaGVSRUZDU19B?oc=5",
+      "published": "2026-12-10T12:00:00+00:00",
+      "publisher": "https://www.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Martin Ho named November’s WSL Manager of the Month - Tottenham Hotspur"
     },
     {
       "desc": "Soccer News, Soccer Rumors - RealGM RealGM",
@@ -7270,6 +7390,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "EFL manager, 44, SACKED after six months with team lurking close to Championship relegation zone"
+    },
+    {
+      "desc": "Unai Emery signs new long-term contract Aston Villa",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T14:01:03.643501+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZElXdi1EQy1ETzlUb1FFaW1mWWtUTU52ZWZpT3c2anB2OTdCNDQ1WUtKTF9Ya29aTFZPOTlqdTU4ZWdVNjVSSk15RGFqeTB0ZlpSYWNPZEFOT0VlVzR6WUxicnA2SEtJRGpNMjdMdG1rTjdpZjhaWGhlSkF3NGJuUEs3bnF3UDFtRkUtNnNhSnhENmFw?oc=5",
+      "published": "2026-12-10T10:36:56+00:00",
+      "publisher": "https://www.avfc.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Unai Emery signs new long-term contract - Aston Villa"
     },
     {
       "desc": "Bristol City sack manager Michael Skubala after a run of just one win in 12 games.",
@@ -7460,6 +7590,16 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/CharlesWatts",
       "title": "Transfer News Today: Arsenal Drop Vinicius, Man Utd Weigh Deals (10 December) - thefalse9.com"
+    },
+    {
+      "desc": "the best decision LEAH WILLIAMSON EVER made Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T14:01:03.643683+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGxNcDhWeEE1akZ4Zl9yakJfM3lYYjB3czlxZHVrVzRmMEJmZ3l1ZF9mLUpFR2JsSHhfeFFoUkQ3b1lSVnlJMU9HZHNhMHh4dHBCRl9wTl9qVDJlUEFKeGVwYTRPM0lxMUNMdnBySVB4b2JuaVJiVF91TnA5R0N5Y0VjUWJ5ZWNQdHY1eEFsQThDcWNa?oc=5",
+      "published": "2026-12-10T07:09:42+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "the best decision LEAH WILLIAMSON EVER made - Arsenal.com"
     },
     {
       "desc": "FOLLOWING their derby heroics on Sunday, Sunderland head to the San Siro and a glamour Europa League tie with European g",
@@ -8400,146 +8540,6 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/CharlesWatts",
       "title": "How Arsenal can reshape their midfield without Declan Rice - The False 9"
-    },
-    {
-      "desc": "Como posso assistir a City x Chelsea pela TV ao redor do mundo? Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-10T00:01:12.116090+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWC1uTU5iWWVLZ0lteTV4ZnM1ZWthQ3VDN3pYZ2NUN0dVcTcyN1I4TGFwUER1VF82REFycER3U0RPTXR0Z0pFQWo3WEZMZ1MtZi1fcE5Sa2lpS01ldklDR1htRlhNVGRoX2psdlpaU3JJcHdORlBrQmZvaU9rc1cxMTR4eU8?oc=5",
-      "published": "2026-12-09T17:50:41+00:00",
-      "publisher": "https://pt.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Como posso assistir a City x Chelsea pela TV ao redor do mundo? - Manchester City FC"
-    },
-    {
-      "desc": "January 2027 Transfer Deals: Man United, Arsenal, City The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T21:00:51.149332+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdjNuMGFjSURQYm9QcE5sb2xKX1NETms2bjZrY0Jra2U1a3I0X0o0VFBjOEFlaC1INUc5cTIxajZoXzAtTzdnN3VUNllWdTNsR2RIQzVvNGxsUWhKTmtxamcxQWJOUXZXU0ZNMmVJS1AyNGF2RVdnR3RaclVZVmNzTEh5RWdRbjVJM1Zv?oc=5",
-      "published": "2026-12-09T17:50:13+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "January 2027 Transfer Deals: Man United, Arsenal, City - The False 9"
-    },
-    {
-      "desc": "Real Madrid Won't Let Trent Alexander-Arnold Leave in January, Says Fabrizio Romano 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T21:00:51.149349+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6SmoxYm1nSmJxbHpfQVBJeUNSdk9ta3RaaVZjeEtIdmRRWlNBazRzTEdCNWRJdjVQUHQtbnIzcUp5SlQ0WllYTlFQejhEUzQ?oc=5",
-      "published": "2026-12-09T17:49:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Real Madrid Won't Let Trent Alexander-Arnold Leave in January, Says Fabrizio Romano - 懂球帝"
-    },
-    {
-      "desc": "Report: United 1 RB Leipzig 1 Manchester United Website",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T22:00:54.265515+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeVBOSlhOOU41Tlg3LWVxZWh1Z3BOTUI2ZFJGblZ0N1lEdHlZTEtxUFV4dkRtUkxVU1RkZGhfQlpBaGtvOXlGS1lSbERiWWJyaWVaLThIekdYOEFZU1VUakhhckhfVTAzNEpwbVh3YTZnSjJaeDlHaVNwekN0SnowMnhB?oc=5",
-      "published": "2026-12-09T17:46:56+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Report: United 1 RB Leipzig 1 - Manchester United Website"
-    },
-    {
-      "desc": "Diogo Jota's parents visit 'Forever 20' memorial at Anfield Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T18:54:05.842353+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWmV5WnVxX0FraEV6YnEyZ1NVNlo4RVROaHN0YTUxeXJUelJTRlRoa3Y2SElKNjJNS2stak0taVFpZDZJcGVJSUhFTHVPbFMxdmU5RWZUa0lqMEIzSElJS0xiYm5xZHdWZk5VQnpxN2Z5M0k5TjhXSHJOa0JaTy1ZNlN0OFY2WVRMazd0NmFkTW5OUQ?oc=5",
-      "published": "2026-12-09T17:43:55+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Diogo Jota's parents visit 'Forever 20' memorial at Anfield - Liverpool FC"
-    },
-    {
-      "desc": "Ornstein: Top clubs closely monitoring Man City in case stars enter transfer market 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-10T01:00:51.647472+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DVUFyUGxQQUc2eWxvYXlrMGJMLVZXSkhYUzVBdmtTVkVWZHNIakVwYVdyZVBqOWFJc2lualdXTVFJaUw0bWRrT1o3XzlFd2VHTkVLdHVhSQ?oc=5",
-      "published": "2026-12-09T17:43:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Ornstein: Top clubs closely monitoring Man City in case stars enter transfer market - 懂球帝"
-    },
-    {
-      "desc": "Christian Eriksen Retires at 34 After Second On-Pitch Collapse Tapmad",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T21:00:51.149377+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzB3RUlZSlRvRFg1VEQ5MlF5QjkzQ2c1QnRRVkhFb29oU24wYzNBdlhKTzJPNTE4dDNnd0owUXp1RTN6X1BXa0tjeUFXY1pZT2w4Mk5xMnJidUwwN01wRmFkWDdFa2tXR0Nzc1k3WHFiMHFHQ21lNmFLa0ZpUWRfUi1LcjVtdEROY0ZwOEgzdy1uV3JRNXFoVkplWTBWdTRQ?oc=5",
-      "published": "2026-12-09T17:38:44+00:00",
-      "publisher": "https://www.tapmad.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Christian Eriksen Retires at 34 After Second On-Pitch Collapse - Tapmad"
-    },
-    {
-      "desc": "Norwich City head coach Philippe Clement announces he has been diagnosed with pancreatic cancer and he will have an \"ext",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-09T18:01:00.061106+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T17:37:23+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Norwich City boss Clement diagnosed with cancer"
-    },
-    {
-      "desc": "Man City guilty verdict: top clubs watch for January exodus, Ornstein says 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T20:00:53.343531+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82cEVrNFRLQUVMQ3R4MnJQUk9hdERfdFN6cGQwSWVvYWlXZFMtcDJRTVRpc3FEaDVpOWc5R0ZjSUpsRDN6OUtHY05HaHlUODQ?oc=5",
-      "published": "2026-12-09T17:34:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Man City guilty verdict: top clubs watch for January exodus, Ornstein says - 懂球帝"
-    },
-    {
-      "desc": "Manchester United Website",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T22:00:54.265582+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTXRrOFVWaUJ0cFQ0NU9zQVZWX1Z2bmJOQWFKeVZ6T0FNR2ZpODZUM0hCZ2xzRHN4YXpIWnY4VUpYX3VoTWhJVVo5R1BGaTRHN0dScWZvYjkyZUx1a0h4dlJVaEd1T0dPeFk1OEIwRlpyYTl2S0dDZm9NUTBhcGF4U0d6dWpqb2lHd2M3bTNFMmpyazJzOXNYVWp2MnE0anpyNktucVJjOEd4Ti1FdjE5Mm5kVlZPSVVUVmVSdnBRM3V2RmlF?oc=5",
-      "published": "2026-12-09T17:33:39+00:00",
-      "publisher": "https://tickets.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "- Manchester United Website"
-    },
-    {
-      "desc": "Brighton women unveil updated plans for their bespoke stadium, which is proposed to open for the 2030-31 season.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-09T18:01:00.061131+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T17:10:14+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "'Built for her' - Brighton unveil updated women's stadium plans"
-    },
-    {
-      "desc": "Norwich City head coach Philippe Clement has been diagnosed with pancreatic cancer.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-09T18:01:00.061150+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13622008/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
-      "published": "2026-12-09T17:10:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Norwich head coach Clement diagnosed with pancreatic cancer"
-    },
-    {
-      "desc": "NORWICH boss Philippe Clement has announced shock news that he has been diagnosed with pancreatic cancer. The Belgian co",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T18:01:00.061168+00:00",
-      "link": "https://www.thesun.co.uk/sport/41326703/philippe-clement-pancreatic-cancer-diagnosis-norwich/",
-      "published": "2026-12-09T17:08:10+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Philippe Clement, 52, announces pancreatic cancer battle with Norwich manager to undergo chemotherapy and surgery"
-    },
-    {
-      "desc": "Kitch insists O’s are ready for tough Terriers test Yellow Advertiser",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T23:01:00.220561+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb01EaGhOOEh1NjNlWlVDSkZPNUdCdXhuQ2N1b1ZxQjVJWU50Zi1NQi14YTYyTVQ0UmhoZ3pJcmZRejlUNDh0TjFMQUdrNE54Y19pUUdqWlUzV3Q4M2c2WEMtc0xTZFBsX3JPbnVmYWRPNXNmdldaYkdRM1JCNng4YU8tai0?oc=5",
-      "published": "2026-12-09T17:05:52+00:00",
-      "publisher": "https://www.yellowad.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Kitch insists O’s are ready for tough Terriers test - Yellow Advertiser"
     }
   ],
   "processed_urls": [
