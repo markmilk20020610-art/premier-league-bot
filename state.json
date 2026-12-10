@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 9,
+        "calls": 10,
         "errors": 0,
-        "requests": 9
+        "requests": 10
       }
     },
-    "calls": 9,
+    "calls": 10,
     "date": "2026-12-10",
     "errors": 0,
-    "input_tokens": 63716,
-    "output_tokens": 5772,
-    "requests": 9
+    "input_tokens": 69329,
+    "output_tokens": 6468,
+    "requests": 10
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -682,6 +682,41 @@
       "telegram_message_id": 272,
       "title": "基米希拽头发染红落泪，拜仁闷平汉堡",
       "updated_at": "2026-11-28T21:01:11.212295+00:00"
+    },
+    "148416384a32": {
+      "article_title": "Liverpool stunned at Anfield as Porto complete late comeback win",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "97fc68bbb87254cc",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 377
+        }
+      ],
+      "created_at": "2026-12-10T00:01:19.211707+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "92287eb572ae02a3",
+      "event_id": "148416384a32",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-10T00:01:19.211707+00:00",
+          "origin": "created",
+          "title": "Liverpool stunned at Anfield as Porto complete late comeback win",
+          "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 377,
+      "title": "利物浦主场1-2遭波尔图逆转，欧冠晋级形势告急",
+      "updated_at": "2026-12-10T00:01:19.956375+00:00"
     },
     "1539a27d7ed8": {
       "article_title": "Emery explains brutal Garnacho snub after naming bizarre Villa bench including TWO keepers vs Galatasaray",
@@ -2747,41 +2782,6 @@
       "telegram_message_id": 181,
       "title": "波切蒂诺自曝因1999欧冠决赛爱上曼联",
       "updated_at": "2026-11-20T01:00:59.955602+00:00"
-    },
-    "63a8870656ae": {
-      "article_title": "How Carrick's reign unravelled",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "8375bf3b8a97801e",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 124
-        }
-      ],
-      "created_at": "2026-11-12T14:00:55.200306+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "17a777cfeecfa6ff",
-      "event_id": "63a8870656ae",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-12T14:00:55.200306+00:00",
-          "origin": "created",
-          "title": "How Carrick's reign unravelled",
-          "url": "https://www.skysports.com/football/news/12040/13602738/michael-carrick-sacked-by-man-utd-how-his-old-trafford-reign-unravelled-in-worst-start-to-a-season-in-40-years"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.skysports.com/football/news/12040/13602738/michael-carrick-sacked-by-man-utd-how-his-old-trafford-reign-unravelled-in-worst-start-to-a-season-in-40-years",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 124,
-      "title": "天空体育：迈克尔·卡里克被曼联解雇",
-      "updated_at": "2026-11-12T14:00:55.784959+00:00"
     },
     "65c0a0cb8a8d": {
       "article_title": "Gary Neville tears into Man United's Matthijs de Ligt for 'unforgivable' defending that led to Leny Yoro's red card - and claims duo played",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-10",
-  "last_scan_at": "2026-12-09T23:01:00.215829+00:00",
+  "last_scan_at": "2026-12-10T00:01:12.113387+00:00",
   "last_summary_sent_at": "2026-12-09T22:01:26.158925+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,116 @@
     "updated_at": "2026-12-09T22:01:26.137129+00:00"
   },
   "news_pool": [
+    {
+      "desc": "LEWIS STEELE AT ANFIELD: There is a temptation to label it a Grand Theft Porto but that would be unfair and indicate a s",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-10T00:01:12.115499+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16356781/Liverpools-ordinary-worrying-defeat-Porto-leaves-work-avoid-Champions-League-play-round-Florian-Wirtzs-team-needs-step-writes-LEWIS-STEELE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-09T23:44:58+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Liverpool and Andoni Iraola still have plenty to prove as dismal run of form continues with worrying defeat by Porto - and it can't just be "
+    },
+    {
+      "desc": "OLIVER HOLT AT THE EMIRATES: This was a night, most of all, to feel the old-school thrill of seeing Real Madrid come to ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-10T00:01:12.115557+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16356779/Arsenal-2-4-Real-Madrid-Champions-League-2026-27-Result.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-09T23:28:12+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Arsenal's rude awakening: Gunners look a world away from Real Madrid as Jose Mourinho's band of superstars teach Mikel Arteta's side a lesso"
+    },
+    {
+      "desc": "Arsenal suffered their first defeat in the league phase of the Champions League in over two years as Real Madrid struck ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-10T00:01:12.115580+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16356789/Arsenal-2-4-Real-Madrid-PLAYER-RATINGS-Kylian-Mbappe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-09T23:27:42+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Arsenal 2-4 Real Madrid PLAYER RATINGS: Which Gunners star was badly outdone? Who had a tough night? And who starred alongside Kylian Mbappe"
+    },
+    {
+      "desc": "Match report: Liverpool beaten by Porto in Champions League clash at Anfield Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T00:01:12.115599+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNGh4bWU1a3dSUmJnZG85aHBsblJ3Y0U1VFBkbEFEZm9mT1ZyWmNwWmF4dVZCbkNHeW53bG5rQTI5NGRnSjI3aW56Vzh4dkt3TnhnVTNLRThFWmNCY1R1VTRWbEQ1WFpCbzAyR1RQUk5kU3Njei1DYXZOS3IxcWp5Vm1rMmNUQTFsU1hlRlhobGR5cVFaNC1BSUg5S3oxQQ?oc=5",
+      "published": "2026-12-09T23:26:47+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Match report: Liverpool beaten by Porto in Champions League clash at Anfield - Liverpool FC"
+    },
+    {
+      "desc": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why th",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-10T00:01:12.115617+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T23:24:53+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'"
+    },
+    {
+      "desc": "ROCHDALE have named club legend Ian Henderson as their new interim manager. Dale have been without a permanent boss sinc",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-10T00:01:12.115632+00:00",
+      "link": "https://www.thesun.co.uk/sport/41332594/efl-rochdale-new-manager-ian-henderson-league-two/",
+      "published": "2026-12-09T23:22:14+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "EFL side name club legend, 41, as interim player manager after sacking old boss last month"
+    },
+    {
+      "desc": "The top stories and transfer rumours from Thursday's newspapers...",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-10T00:01:12.115646+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13622130/man-utd-not-expecting-director-of-football-to-be-in-place-for-january-transfer-window-paper-talk",
+      "published": "2026-12-09T23:22:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Papers: Man Utd not expecting director of football to be in place for January"
+    },
+    {
+      "desc": "Gyokeres left rueing Real's stoppage-time strike Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T00:01:12.115661+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSUxRd2ZYUmU0YVR5N05PVnBnMW92U2xweFNvZ0xNSUUwbExPSGJoTFhQUDB5VTRiaXJfcEFMa2I1cEtrSm5tXzRibVlKRTNKdTVPRXB0SWpma1hWT09OTUxBMzJ2U3huLU5SdnFFRndlVS0wS3g5QmpjbGlrY0dobUFwdjNtcEtJQjc3WnhSLUZDb00?oc=5",
+      "published": "2026-12-09T23:17:58+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Gyokeres left rueing Real's stoppage-time strike - Arsenal.com"
+    },
+    {
+      "desc": "THERE is a very real danger that the Premier League has ZERO teams qualifying for the Champions League knockouts automat",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-10T00:01:12.115678+00:00",
+      "link": "https://www.thesun.co.uk/sport/41332732/premier-league-champions-league-qualification-fears-arsenal-villa-utd/",
+      "published": "2026-12-09T23:17:06+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Premier League’s five Champions League clubs ALL face missing out on automatic progression after horror European form"
+    },
+    {
+      "desc": "Jose Mourinho revealed his Real Madrid team \"exploited Arsenal's DNA\" after the Spanish giants hammered the Gunners 4-2 ",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-10T00:01:12.115693+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13622142/arsenal-2-4-real-madrid-jose-mourinho-says-his-team-exploited-arsenals-dna-as-jude-bellingham-praises-manager-masterclass",
+      "published": "2026-12-09T23:02:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Mourinho says 'we exploited Arsenal's DNA' as Jude praises Jose masterclass"
+    },
+    {
+      "desc": "Liverpool's FA Youth Cup fourth round opponents confirmed Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T00:01:12.115709+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUHNROEcteTdzSkdKQkNKSWtRdm9xa3pPNUpKZFFpeHcya2JET1h2UE5PS1NLd1JUVmdxVmNwLUpPalBKb3ZheTVPTi1ublpCN2xDR1RwRDNFVXJ5akpXbjBYX0UzUEFGY0pnNEdkYUR3NWRzb2I4clBYTmlaQ1FaMkxrQjJmdDZpYVRrSkNIUnYxQQ?oc=5",
+      "published": "2026-12-09T23:00:43+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Liverpool's FA Youth Cup fourth round opponents confirmed - Liverpool FC"
+    },
     {
       "desc": "Joe Gomez: A disappointing and frustrating result - we have to bounce back quickly Liverpool FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7110,6 +7220,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Liverpool stunned as Porto fight back to win at Anfield"
+    },
+    {
+      "desc": "There was no sign of Chelsea star Cole Palmer on Olivia Holder's Instagram after a night out saw him and teammate Morgan",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-10T00:01:12.115815+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16357949/England-hotel-12-women-public-Christian-Cole-Palmer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-09T22:24:54+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "The England star, a five-star hotel, 12 women... and a public fallout (then private 'words') with his devout Christian lover"
     },
     {
       "desc": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run ",
@@ -7392,6 +7512,16 @@
       "title": "Southampton 1-1 Burnley highlights"
     },
     {
+      "desc": "Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T00:01:12.116002+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ySUZybDBnVUp5OUt5MFpyX1IwRUZvS3pTalNKOEFVbEhhRnJlUEF4RHE1NWNFLXR0Y2tGelRfclFSS2hCYkRVdGZUWk9ZZnVPU21UUWxxQmJlS3RMVEE?oc=5",
+      "published": "2026-12-09T19:28:02+00:00",
+      "publisher": "https://ticketing.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "- Liverpool FC"
+    },
+    {
       "desc": "Team news: Gyokeres one of four changes to face Madrid Arsenal.com",
       "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-09T22:00:54.265271+00:00",
@@ -7462,6 +7592,16 @@
       "title": "Romano: No active Liverpool talks for Trent Alexander-Arnold in January - 懂球帝"
     },
     {
+      "desc": "Clement was absent from the Carrow Road touchline during Saturday's 1-1 draw with Wrexham due to 'illness'. The Canaries",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-10T00:01:12.116062+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16357607/Norwich-Philippe-Clement-pancreatic-cancer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-09T18:02:29+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Norwich boss Philippe Clement, 52, diagnosed with pancreatic cancer: Belgian to have chemo and surgery as he reveals diagnosis in emotional "
+    },
+    {
       "desc": "Romano: Man City open to Aït-Nouri exit as Milan monitor left-back 懂球帝",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-09T21:00:51.149285+00:00",
@@ -7490,6 +7630,16 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/CharlesWatts",
       "title": "How Arsenal can reshape their midfield without Declan Rice - The False 9"
+    },
+    {
+      "desc": "Como posso assistir a City x Chelsea pela TV ao redor do mundo? Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T00:01:12.116090+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWC1uTU5iWWVLZ0lteTV4ZnM1ZWthQ3VDN3pYZ2NUN0dVcTcyN1I4TGFwUER1VF82REFycER3U0RPTXR0Z0pFQWo3WEZMZ1MtZi1fcE5Sa2lpS01ldklDR1htRlhNVGRoX2psdlpaU3JJcHdORlBrQmZvaU9rc1cxMTR4eU8?oc=5",
+      "published": "2026-12-09T17:50:41+00:00",
+      "publisher": "https://pt.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Como posso assistir a City x Chelsea pela TV ao redor do mundo? - Manchester City FC"
     },
     {
       "desc": "January 2027 Transfer Deals: Man United, Arsenal, City The False 9",
@@ -8390,160 +8540,9 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "The fears around Cole Palmer and Morgan Rogers' partying from 48 hours BEFORE they were 'kicked out of Mayfair hotel at 5am with 12 women': "
-    },
-    {
-      "desc": "WEST HAM got a new manager bounce under Scott Parker, unfortunately it's going in the wrong direction. Boasting a squad ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T12:00:57.030434+00:00",
-      "link": "https://www.thesun.co.uk/sport/41319681/west-ham-scott-parker-fans-london-stadium-championship-promotion/",
-      "published": "2026-12-09T11:37:12+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Inside West Ham mess with half-empty stadium, huge pressure on Scott Parker and fans blaming BALL BOYS"
-    },
-    {
-      "desc": "Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T13:00:52.043644+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkxMT1laNkoyNnMzQmVNM3NOMmNiSGdrUm4zYU5JZTk0ekN5d1k4bDlIWGU3aGRRQ2xkY2JDaUpqVzh2VkpvRkVOOUd3NjdETXBYREpnNVRBR29OckF5ZVpDNmwySVI5aVYyVjhXdlNHWWlxczhVYmFpZVRQVnozenFMck1sdGJhdEM2LXd0cnBkZTJXR1NuMQ?oc=5",
-      "published": "2026-12-09T11:32:16+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "Wycombe Wanderers condemn 'misogynistic abuse' of match official BBC",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T13:00:52.043669+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTU9kcDhhVkJBeWY4WEtxdkJuUnE1SlpvVkRKMjBjTmpGY2g5RUszcXAyeTEwSFY0S01sN2ZVZ09QS0wxX1dWTkQ5VVVPTXFybjM5UjRFWDh2QkZTcTlPcnNZak92RmpGa0Y3WG05UDFoNDNrQ2Y1NzhoTXJMdkJwTWRIQ3lxM2tESDd0Snh0Y2p0MXZoSV9Uc3FhVmlYdmM3NmROYnJ5eWhUNU54aW1FM1lsREpKTnJPaXE3VXlFTXVKZXNlX2JBSXQxay1tRUkxMktzd1MzSHFVcjhfaGhXZzJtNkRrdDhxUDBReGVWa211Zw?oc=5",
-      "published": "2026-12-09T11:22:34+00:00",
-      "publisher": "https://www.bbc.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Wycombe Wanderers condemn 'misogynistic abuse' of match official - BBC"
-    },
-    {
-      "desc": "Cristiano Ronaldo's 21-year-old Saudi team-mate knew instantly what he'd done, putting his head in his hands in dismay. ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-09T15:00:55.249689+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16356073/Cristiano-Ronaldo-goal-stealing-apologises-Al-Nassr.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-09T11:19:11+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Cristiano Ronaldo's team-mate, 21, APOLOGISES to exasperated superstar after 'stealing' goal from him in Saudi Arabia"
-    },
-    {
-      "desc": "Arsenal told to sign Nusa over Vinicius as Romano claims January transfer to happen on one condition Football365",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T14:00:55.494423+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNemE2VGJUUkhEdDkwRnlqNzREV3dka3QtT3Q4bzgxeHh5TmQ3eWRkVlVsZ2ZOTnFMb3VMUHVMUnI5TnMweUFUSnc3V04zWmxYNkhRMnZUWUdfV3R0eER4YjZqWS1YMjItLThyX2J5cDRzcjJLaEZZRWhUbndPX1RKLVY0T2lpQWZRUFJuS0ctMklDN2x4cFdXV253Qml6ckdEb2lDbGMwS0hTVXVXRW1sVVlxY18zY0U?oc=5",
-      "published": "2026-12-09T11:14:28+00:00",
-      "publisher": "https://www.football365.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Arsenal told to sign Nusa over Vinicius as Romano claims January transfer to happen on one condition - Football365"
-    },
-    {
-      "desc": "Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T18:01:00.062030+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYS0teHgyWVEzS1FzMVFCZUpuNDBINUdIUDRnMnluZklZU0E5QkNSWXR4ejlxd19nS0dNR3NmTVZSREVjUUEtcVJoRnlMTmRMbjY5a3Q3UmhXbnR5MlZUWDc3eEFGejE2anhnZVlDQkZMMUl5bVJIWTlNcmZndTVDNk8xN0V3RUFody1JWE1tN2dJM1ZTX2gwYW9QdW1Edw?oc=5",
-      "published": "2026-12-09T11:13:59+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "BOTH Thierno Barry (£3.6m) and Kiernan Dewsbury-Hall (£4.2m) are among the most popular recruits for Gameweek 14. In fac",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T12:00:57.030498+00:00",
-      "link": "https://www.thesun.co.uk/sport/41319075/thierno-barry-kiernan-dewsbury-hall-spotlight/",
-      "published": "2026-12-09T11:06:34+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Rare double header brings Thierno Barry and Kiernan Dewsbury-Hall into spotlight for Gameweek 14"
-    },
-    {
-      "desc": "THE Tories have demanded Manchester chiefs go over Andy Burnham’s head and publish a dossier on his dealings with Man Ci",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T12:00:57.030539+00:00",
-      "link": "https://www.thesun.co.uk/sport/41319742/tories-demand-manchester-chiefs-publish-burnham-city-dossier/",
-      "published": "2026-12-09T11:01:18+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Go over Andy Burnham’s head and publish dossier on his dealings with Man City, Tories tell Manchester chiefs"
-    },
-    {
-      "desc": "Lifting the Lid with Pep Chavarria | News | Official Site Chelsea official site",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T13:00:52.043716+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcG9BV3RHNnZUbjRaYkZQZ3FGX0pLV2hNeFRacC1uX3dLbkVGOHczc0l4X204ZGVTWXQzOTNwaDlpa1dmMmlHT0lyTWFSVW5CY2ZUM0VhQjRtdUpLdXRMajRkYllzaVI1NVBzVGppamlrcnBsTElLVHZtS3FZLUJZdXBR?oc=5",
-      "published": "2026-12-09T11:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Lifting the Lid with Pep Chavarria | News | Official Site - Chelsea official site"
-    },
-    {
-      "desc": "MANCHESTER CITY’s sense of grievance with Pro Ref will have intensified after it was confirmed they were on the wrong en",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T11:00:52.501054+00:00",
-      "link": "https://www.thesun.co.uk/sport/41320001/man-city-arsenal-viktor-gyokeres-handball-pro-ref/",
-      "published": "2026-12-09T10:56:20+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man City should have had penalty for Gyokeres handball AND Timber goal should have been ruled out, reveal Pro Ref"
-    },
-    {
-      "desc": "Arsenal Man City VAR: Timber Goal Should Not Have Stood The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T15:00:55.249750+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSi1lYjVMTm1fRW1iVEdsTHhRQU84cHNNM3BKeklDME5xcm5Ka3pudWpWRzFSb1F3bnB1MlUwdUVZc0poVXd1LXdDYzJZREwxbDBqZTdrYUtkNFZldWNtX3EzZDV5UExRZEdJRU9WRGJpTzVJd1FYVW9kVHFVNy1nbEhDM2ExTjZzcE41ZUZWZVAyUQ?oc=5",
-      "published": "2026-12-09T10:45:15+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "Arsenal Man City VAR: Timber Goal Should Not Have Stood - The False 9"
-    },
-    {
-      "desc": "Premier League Match Round 11 Key Match Incidents Panel Outcomes Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T18:01:00.062075+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2WmlGQnF2bDExV1d6Y09zc3ZVZHI1WXdhME11a0Zsd0pHSmFEZXBBcGFCRzhEeHVwbkN4QzdLUVN2d29odmZTLWNENUF5T1pGVGsxMWlaOTE?oc=5",
-      "published": "2026-12-09T10:43:12+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Premier League Match Round 11 Key Match Incidents Panel Outcomes - Premier League"
-    },
-    {
-      "desc": "Manchester City should have been awarded an injury-time penalty against Arsenal for Viktor Gyokeres' handball, a panel h",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-09T11:00:52.501086+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel",
-      "published": "2026-12-09T10:30:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Man City wrongly denied penalty after Gyokeres handball, rules panel"
-    },
-    {
-      "desc": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-09T14:00:55.494499+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T10:24:41+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "England, Spain and Kaka - what to expect from Women's World Cup draw"
-    },
-    {
-      "desc": "Bayern Munich captain Joshua Kimmich has called for showdown talks after the German champions fell to a shock 5-3 defeat",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-09T15:00:55.249799+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16356109/bayern-munich-joshua-kimmich-showdown-talks.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-09T10:24:14+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Bayern Munich in turmoil after 'utter humiliation': Captain Joshua Kimmich calls for 'honest' showdown talks after shock defeat by Slavia Pr"
     }
   ],
   "processed_urls": [
-    "https://www.skysports.com/football/news/12040/13602738/michael-carrick-sacked-by-man-utd-how-his-old-trafford-reign-unravelled-in-worst-start-to-a-season-in-40-years",
     "https://www.thesun.co.uk/sport/41003637/mauricio-pochettino-man-utd-old-trafford-camp-nou",
     "https://www.thesun.co.uk/sport/41005536/when-mauricio-pochettino-man-utd-manager",
     "https://www.thesun.co.uk/sport/41007690/fifa-lose-court-battle-world-cup-gianni-infantino",
@@ -8742,7 +8741,8 @@
     "https://www.skysports.com/football/news/12040/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel",
     "https://www.thesun.co.uk/sport/41319681/west-ham-scott-parker-fans-london-stadium-championship-promotion",
     "https://www.dailymail.com/sport/football/article-16356711/Christian-Eriksen-RETIRES-football-aged-34-six-months-former-Man-United-Tottenham-star-collapsed-pitch-second-time.html",
-    "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo"
+    "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo",
+    "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700"
   ],
   "s_overflow": {},
   "schema_version": 4
