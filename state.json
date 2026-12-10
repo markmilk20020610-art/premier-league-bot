@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 10,
+        "calls": 11,
         "errors": 0,
-        "requests": 10
+        "requests": 11
       }
     },
-    "calls": 10,
+    "calls": 11,
     "date": "2026-12-10",
     "errors": 0,
-    "input_tokens": 69329,
-    "output_tokens": 6468,
-    "requests": 10
+    "input_tokens": 75420,
+    "output_tokens": 7194,
+    "requests": 11
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -4218,6 +4218,41 @@
       "title": "贝林厄姆惊天凌空斩当选生涯最佳进球，皇马5-1逆转埃因霍温",
       "updated_at": "2026-11-25T02:00:51.663083+00:00"
     },
+    "9bad31793049": {
+      "article_title": "Arsenal 2 Real Madrid 4: Mbappe and Bellingham’s first-half blitz condemns Arteta to worst run as Gunners manager",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "59c7f395d62607ce",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 378
+        }
+      ],
+      "created_at": "2026-12-10T01:00:58.176631+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "1c964d744c876324",
+      "event_id": "9bad31793049",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-10T01:00:58.176631+00:00",
+          "origin": "created",
+          "title": "Arsenal 2 Real Madrid 4: Mbappe and Bellingham’s first-half blitz condemns Arteta to worst run as Gunners manager",
+          "url": "https://www.thesun.co.uk/sport/41330884/arsenal-real-madrid-champions-league"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://www.thesun.co.uk/sport/41330884/arsenal-real-madrid-champions-league",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 378,
+      "title": "阿森纳主场2-4负皇马，创63年耻辱纪录",
+      "updated_at": "2026-12-10T01:00:58.928672+00:00"
+    },
     "9bc874966624": {
       "article_title": "Fofana endures Chelsea disaster after shock interview as he’s hooked after fans tell him to ‘f*** off’ and penalty gaffe",
       "attempts": 1,
@@ -5372,41 +5407,6 @@
       "telegram_message_id": 297,
       "title": "英超本赛季裁判20大误判盘点：曼城遭争议手球未判点",
       "updated_at": "2026-12-01T00:01:06.810901+00:00"
-    },
-    "c9a63c2229de": {
-      "article_title": "Mauricio Pochettino’s reaction to Man Utd’s 1999 Treble win re-emerges as he closes in on Old Trafford hotseat",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "0dc9ca42eef02de1",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 125
-        }
-      ],
-      "created_at": "2026-11-12T15:01:09.608790+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "71289d141ef22e38",
-      "event_id": "c9a63c2229de",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-12T15:01:09.608790+00:00",
-          "origin": "created",
-          "title": "Mauricio Pochettino’s reaction to Man Utd’s 1999 Treble win re-emerges as he closes in on Old Trafford hotseat",
-          "url": "https://www.thesun.co.uk/sport/41003637/mauricio-pochettino-man-utd-old-trafford-camp-nou"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41003637/mauricio-pochettino-man-utd-old-trafford-camp-nou",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 125,
-      "title": "波切蒂诺接近曼联帅位，旧日言论被翻出",
-      "updated_at": "2026-11-12T15:01:10.441868+00:00"
     },
     "c9d527ac8dac": {
       "article_title": "Man Utd’s Old Trafford to host Nations League final… but only if England beat Erling Haaland’s Norway",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-10",
-  "last_scan_at": "2026-12-10T00:01:12.113387+00:00",
+  "last_scan_at": "2026-12-10T01:00:51.642469+00:00",
   "last_summary_sent_at": "2026-12-09T22:01:26.158925+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,66 @@
   },
   "news_pool": [
     {
+      "desc": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games i",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-10T01:00:51.646018+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T00:19:27+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Arsenal equal unwanted 63-year record as winless run goes on"
+    },
+    {
+      "desc": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League tur",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-10T01:00:51.646056+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T00:18:14+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "How Liverpool's comeback kings were dethroned"
+    },
+    {
+      "desc": "A point apiece against PSG Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T01:00:51.646084+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DYTNxUXlQRVJyZGNlU2FOQnRUZEFmblgzN2JLN1VYYVJrcnRSQVR0MHhIZU03bnY2N3dyZktlaGtkZFQ4cVNOeXdCMmgzVXlVaUl4azZKc216czZoVFlvN0VuYjZIR3NENG9NM0JiRW1kMm5ibmlueFVjRkg?oc=5",
+      "published": "2026-12-10T00:15:09+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "A point apiece against PSG - Premier League"
+    },
+    {
+      "desc": "Built for Her live updates Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T01:00:51.646109+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JYzVpTVVNaTFpNEd4STg4QUNGZnRaOVNwUUNBLV9PV2RBaUlEWS1URUphRGd1dzVZdFhNVEV1LTJYbUFEV3ZBMUZzYlpSRXRwN3otQW10RUM3U1c3clNoc0hMdlZJQnpiMTZWQmF4VHo1ZndJTkJKaDFpZXI?oc=5",
+      "published": "2026-12-10T00:13:11+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Built for Her live updates - Premier League"
+    },
+    {
+      "desc": "Frank: We need to find the perfect balance Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T01:00:51.646134+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXZSRnZVeWVkNjBlVDJEWEkyRWt1bmloTmU3X1F5UF9tZFBES25BeHpRMjlNSWFBZFEycENBRGo3Z2pRWjlUTHRvcUVoSk9qT19iaU9DOVZnQWMzTnpUTzBFcG9lLXNuZlZ4bHp2VUpjT0NqOW1JckU4UzhGQmpnYmRVRUR0bUhmamVtY2dpU2M?oc=5",
+      "published": "2026-12-10T00:13:10+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Frank: We need to find the perfect balance - Premier League"
+    },
+    {
+      "desc": "Chelsea Women's Constant Contact November Goal of the Month revealed! Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T01:00:51.646160+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ2pkaDZ6cUdveThJa0tBQ3h0WlhqYWN3djlMcTE2OVYwR0pEcjhnalM4S0gwSk5FQXEyeFhjT1l2M2M2WkRFNllOdE55eGVGVVZDdlJsTl9RRFVFaExjZVd3TGtKcndlX2xJekFwc05xYklYSlNiN3U2bWxycGVsOWlja2F5VzVlZkJwSTBBanY5WGVhdjNiX2hvT09FdnpVYWJLZ3VMMXdCRmY5cFp3ZTRUSQ?oc=5",
+      "published": "2026-12-10T00:12:58+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Chelsea Women's Constant Contact November Goal of the Month revealed! - Premier League"
+    },
+    {
       "desc": "LEWIS STEELE AT ANFIELD: There is a temptation to label it a Grand Theft Porto but that would be unfair and indicate a s",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-10T00:01:12.115499+00:00",
@@ -7050,6 +7110,26 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Liverpool and Andoni Iraola still have plenty to prove as dismal run of form continues with worrying defeat by Porto - and it can't just be "
+    },
+    {
+      "desc": "Taking on the Champions League holders under the VP lights Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T01:00:51.646231+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXZucVJFYjNwaTBmTWZlTlQtamw1WlpNUDN5X2ZoR0xXODI1ZlVvMzdGU1o1Nld2S3lwa2ZJWEZQbktCdDRycEtrOG50eU9lRGhpRTFoYlAwUkxjbWxJN3Y2djhoUXBlUUF4RnFDWnJZbUtLMkZ3ZmVidlFEbDFKYjhBVkQ5eFlqX25rNjhnVl9FYXNrWmFkSHBFWUtvQ1lPY1JQek4xZw?oc=5",
+      "published": "2026-12-09T23:34:59+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Taking on the Champions League holders under the VP lights - Premier League"
+    },
+    {
+      "desc": "Every word from Arteta's post-Real Madrid press conference Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T01:00:51.646256+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVHRlOVgxQXdZTE1NVTh4d1V1NHRKZVJQZ2o0dlJRdUEtRmxWUXp1QWFvdU5jdDI2enhxVU9nSGhFaTAzaGcwcEtfd0RuNFpjd2h0Z1JTMlpoZXdUWExEU25NejRxS1EwUVhQMVA1UDRoZUhTa2E2NGZ0ZGJyNlBwby1VZEFDdlI4WmM0Tk1QRUJMMkFKWU9xa2JlZFhTUk4z?oc=5",
+      "published": "2026-12-09T23:32:13+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Every word from Arteta's post-Real Madrid press conference - Arsenal.com"
     },
     {
       "desc": "OLIVER HOLT AT THE EMIRATES: This was a night, most of all, to feel the old-school thrill of seeing Real Madrid come to ",
@@ -7072,6 +7152,16 @@
       "title": "Arsenal 2-4 Real Madrid PLAYER RATINGS: Which Gunners star was badly outdone? Who had a tough night? And who starred alongside Kylian Mbappe"
     },
     {
+      "desc": "Starting XI to face Paris Saint-Germain Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T01:00:51.646409+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVkZ3RUl2X0ZMcUpUQ3hBU0JBMWk4Tko2WkowQW9PTEpFc0Fma2p0RXhGVWp2eVVWMEVCVG9PYk5BeEttRVNGcUtjZ0lhYVgwYzlNSThoT0gtcGJ6SXBYeHBaeGEyeVYxRXZPR24wc1ZmNHJTbi1uT2VpN0F1VjB2NUVUSWw1eFR3LVRRaGdR?oc=5",
+      "published": "2026-12-09T23:26:59+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Starting XI to face Paris Saint-Germain - Premier League"
+    },
+    {
       "desc": "Match report: Liverpool beaten by Porto in Champions League clash at Anfield Liverpool FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-10T00:01:12.115599+00:00",
@@ -7090,6 +7180,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'"
+    },
+    {
+      "desc": "Arteta: \"We had the belief that we could do it\" Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T01:00:51.646478+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc1ZWQzBuMGJ6RlBUa0h4QmlHV0RrV19QZnNIczZTdnFjQjZqUjJwZkk0NXd0eXdXM1UzX1JfQjVLNldqZzBTWGlUS0o4WUtGZXc0Vmh5SDhxNFMyMXhfanBzSGItMC1QWWNVUTNoUkYwNU4xcDJQbDk1b2ozME82VWQ5OENwOHVad1ZJRTVTQQ?oc=5",
+      "published": "2026-12-09T23:23:58+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Arteta: \"We had the belief that we could do it\" - Arsenal.com"
     },
     {
       "desc": "ROCHDALE have named club legend Ian Henderson as their new interim manager. Dale have been without a permanent boss sinc",
@@ -7240,6 +7340,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Real Madrid beat Arsenal in six-goal Champions League thriller"
+    },
+    {
+      "desc": "Report: Arsenal 2-4 Real Madrid Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T01:00:51.646830+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDR01Wb2w5cXd2aF9pS3dBUTZMdWE0RDJ2S0k4NnRjY1I1cjVrQ2JxcnRlRGZpSW41WUxvdFJuUV94LURoZDR0SXlvZXdndWc0YWJEYU5wdm02OTMyOHNIdGhDYzF2OFhlQ3NhNmRBTDhvcEdvSHQyNFlwRlM?oc=5",
+      "published": "2026-12-09T22:05:32+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Report: Arsenal 2-4 Real Madrid - Arsenal.com"
     },
     {
       "desc": "Arsenal Player Ratings vs Real Madrid: 2-4, Rice Best in a Four-Goal Hammering The False 9",
@@ -7422,6 +7532,16 @@
       "title": "Ballon d’Or - DAZN"
     },
     {
+      "desc": "Ballon d’Or DAZN",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T01:00:51.647074+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVUdLcmVDZ0dLc1VrQ0lqRUk1Y1BnY1RRQWJtNjBpLUJNOWtYQzRXZldyQTRDZUZ0NlBUZU4xdTNDN3owSFl6aWFhVldrVkFMTFVkTnBrTEVaRm5CU1ZCSW9kUFBTa25UTUxsdk9MeFBSVWhOX3J4T2VOalRnZDNRRlFR?oc=5",
+      "published": "2026-12-09T20:50:09+00:00",
+      "publisher": "https://www.dazn.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Ballon d’Or - DAZN"
+    },
+    {
       "desc": "EZRI KONSA has been torn apart by fans after getting the runaround by Kylian Mbappe during Arsenal's clash with Real Mad",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-09T21:00:51.149083+00:00",
@@ -7430,6 +7550,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Ezri Konsa ‘gets sent back to Charlton’ as Arsenal star is ‘cooked’ by Kylian Mbappe in Real Madrid clash"
+    },
+    {
+      "desc": "Creator TV DAZN",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T01:00:51.647097+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYXA5ZndLVnppZjNGREZZSkk1LWhDQUhaNVZlbk1MRWtjLXJyZGRBUnYxNGxpTGRNSm1EWDRUUUYzSFFlMFBuTG0tai1qUnNUcHVYX05oeWhWVmlQbDYzejBYRXFwUXFhU1J1b2VpS2pRLXhCd0t4NS1uRDJ3SDlYZG5RYw?oc=5",
+      "published": "2026-12-09T20:36:34+00:00",
+      "publisher": "https://www.dazn.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Creator TV - DAZN"
     },
     {
       "desc": "DAZN Transfer by Fabrizio Romano Canlı İzle | DAZN TR DAZN",
@@ -7680,6 +7810,16 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "Diogo Jota's parents visit 'Forever 20' memorial at Anfield - Liverpool FC"
+    },
+    {
+      "desc": "Ornstein: Top clubs closely monitoring Man City in case stars enter transfer market 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T01:00:51.647472+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DVUFyUGxQQUc2eWxvYXlrMGJMLVZXSkhYUzVBdmtTVkVWZHNIakVwYVdyZVBqOWFJc2lualdXTVFJaUw0bWRrT1o3XzlFd2VHTkVLdHVhSQ?oc=5",
+      "published": "2026-12-09T17:43:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Ornstein: Top clubs closely monitoring Man City in case stars enter transfer market - 懂球帝"
     },
     {
       "desc": "Christian Eriksen Retires at 34 After Second On-Pitch Collapse Tapmad",
@@ -8400,150 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Arsenal have NEVER lost to Real Madrid but face bogey manager Jose Mourinho as impressive record vs Gunners is laid bare"
-    },
-    {
-      "desc": "OLIVER HOLT: The Special One returned to London on Tuesday evening. There are many who revere Jose Mourinho. Others dism",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-09T15:00:55.249518+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16354575/jose-mourinho-england-real-madrid-arsenal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-09T12:21:12+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Jose Mourinho is the cartoon villain immune to failure: Worshipped and dismissed as a busted flush in equal measure, football's Pied Piper r"
-    },
-    {
-      "desc": "Wycombe Wanderers condemn 'misogynistic abuse' of match official | News - Greatest Hits Radio (Bucks, Beds & Herts) Rayo",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T13:00:52.043534+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWVBkeFJlTHNFcWdtcTg5SFVTdVNqWUNkSk14WE9WVGMxLWhEUlA1dE1TSkY4dHdWNnhGZnQ5c1FmM0psSkpSZVg4cGVwTWlOczZBTk5FV2VYNGtYVlRpYWJHczRpcUs4VkpzeWlINXpoYzR4ZlRGbnBUaVlzOEdFRFRKWkM3NnRKdDJzdGlkZDZhOUU0d25QQ2ZkMk9iRlNsNnBYa2NuUklJNWk5?oc=5",
-      "published": "2026-12-09T12:20:01+00:00",
-      "publisher": "https://www.hellorayo.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Wycombe Wanderers condemn 'misogynistic abuse' of match official | News - Greatest Hits Radio (Bucks, Beds & Herts) - Rayo"
-    },
-    {
-      "desc": "Go Inside Training before Real Madrid clash Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T16:00:54.955127+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORTgxcUlEUHdRN0FNZFFuUm90S1FOaWFUV3NIRlhLeXFTX3VIcjA3dmMwQ2oxNE5heFlEWW9Pd2xRUV9fRzQ4bDFQLUtqNGJlVENXLVlRenZYal9ZVFRTdUVKbnk4NU5Ndy1XZVhLMEpyZWd1anVveXVpYVIzcDF6aVl5aVdoQTViaE1vOFNn?oc=5",
-      "published": "2026-12-09T12:19:27+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Go Inside Training before Real Madrid clash - Arsenal.com"
-    },
-    {
-      "desc": "Man Utd takeover: Ornstein reveals Glazers could sell club after one huge event - 'always a possibility' TEAMtalk",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T13:00:52.043551+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWxLUWJ6cjFRSnRqc0lYWVZueWdtX01zcVYyc3pMd3N6NWNDcXZzS05rX2xFXzByT1RwbnQ5RTg4d2dVRUVSQWFldTUySmlmbmY1M0hseUxMSWl3b1B0MktESWJUYnhESklJZDIyN0g1MWxqVWNXd1VUTS1xVEpES2hmUGJrR0FSLXN4eFNMbklGZkY3dU13ZXd1NGNtaDRPM01SVExWTGx2SEZ5QkE?oc=5",
-      "published": "2026-12-09T12:18:56+00:00",
-      "publisher": "https://www.teamtalk.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Man Utd takeover: Ornstein reveals Glazers could sell club after one huge event - 'always a possibility' - TEAMtalk"
-    },
-    {
-      "desc": "The numbers that show how Premier League is harder for all clubs Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T17:00:59.188332+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVJzTWdwdzlfTmJubjhEQXpVdmVJOWNKUF9rdEIwSS1PbG5fdnpnXzMzeTNBREpVc3pJUjZfRW1JdjlTNEV3TTQyVDJaWnN2NnJQX0l5NmRldndudTU5ZG11Xy1qNHFfVXRhRW13NnBpN3dSMEJ2MTdwVy1xM0hiODI0TFhXVm1LeEdlV0ZRaFdQbGRnUGN0ZFNFV2lMOFloT21Kb2wxenVHX2p6UTl3?oc=5",
-      "published": "2026-12-09T12:17:10+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "The numbers that show how Premier League is harder for all clubs - Premier League"
-    },
-    {
-      "desc": "MANCHESTER UNITED were told Harry Kane was too old and Declan Rice was too expensive when Erik ten Hag tried to bring th",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T13:00:52.043566+00:00",
-      "link": "https://www.thesun.co.uk/sport/41321109/manchester-united-steve-mcclaren-erik-ten-hag-mauricio-pochettino/",
-      "published": "2026-12-09T12:11:16+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Glazers said Harry Kane was too old and Declan Rice was too expensive when we tried to sign them, says ex-Man Utd coach"
-    },
-    {
-      "desc": "Alisson open to new Liverpool contract as two talks held, says Fabrizio Romano 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T17:00:59.188354+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hODNCX3RYVUNiaWowNE1FRm0wNXEwR3JoUTh6NHpDc1ZhZTVkVV9NR1B4OWJpb1dsY0VlN1VleWtLNWkycFdzeTdleVl4T0E?oc=5",
-      "published": "2026-12-09T12:06:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Alisson open to new Liverpool contract as two talks held, says Fabrizio Romano - 懂球帝"
-    },
-    {
-      "desc": "David Ornstein provides update on Glazers selling Manchester United centredevils",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T13:00:52.043580+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGJfc21PZWdKak5YVUtIRk51a0JkRkIxTDdUM3F2YUpPcFI1WnRKSzVrWXV6UllRb0hmcW1SaVZkSWVUVHI1Nlp1enc2bmo2N0l5TTRFQzZOMjQtUmdwN2VZVE8tZV84dkhuNnZ1dGx1YW9iY3hodmh5cFpoQmNJLWVacS00QUhuZm5EVHpwRTZXTHBsWElNMmpOZUlyNGttSnc?oc=5",
-      "published": "2026-12-09T12:04:14+00:00",
-      "publisher": "https://centredevils.co.uk",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "David Ornstein provides update on Glazers selling Manchester United - centredevils"
-    },
-    {
-      "desc": "MATTHIJS DE LIGT claimed new boss Mauricio Pochettino is no “magician” and cannot work “miracles” at Manchester United. ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T13:00:52.043595+00:00",
-      "link": "https://www.thesun.co.uk/sport/41317826/matthijs-de-ligt-pochettino-man-utd-injury-update/",
-      "published": "2026-12-09T12:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "De Ligt admits Pochettino is ‘not a magician’ as Man Utd star reveals he’s only at 70% after injury lay-off"
-    },
-    {
-      "desc": "Watch City's U18 Premier League North clash with Forest live on CITY+ Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T13:00:52.043610+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS05NTHRMalo5S3E3b0xVLTdEdGZnVTRYb1ZWTjJ2U1BqNWYtbk1lMFprN195TDNLS2lOaTVGUnJkUXB0bHgzYXFUaG9jRUlGa0ZINkQtam9IaDZ6SVNwTS1RdGJhX25ITHl0X3BmOXdJUVgtc3JaZnVqMWxuVDRIQ2xXWU9tNXdZMHNPcVpNWjMxaExvbjhBR2lHLWRqWkRaU2RDMFoyT0ZyZUhNMXFweXFvZjY?oc=5",
-      "published": "2026-12-09T12:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Watch City's U18 Premier League North clash with Forest live on CITY+ - Manchester City FC"
-    },
-    {
-      "desc": "“Big change” to Liverpool star’s transfer situation, according to Fabrizio Romano LiveScore",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T16:00:54.955231+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRWpjYjNLRExwODdtRnc0VVVBLUt3NWozWmZtRE1pY09BcXF4QTBXb1MydkNIbExuM19sRGExYzhpWWdjSnlHbmtjQVJUTElQcjdkeHRHVHl1ZU1RNTEyZzZwWktHZUloenpEa1V2SFQwdm44WV9WVm01M0FUaTBFRXBrN3RGMm1WSXdqYThXQjJnNEV0WTBySW9yX1BSbVE2UmRYS2pET2dEOFJ2LW5VX2ZTNDZ2eko1RERvU2FlOGg1YTBiTnNnb0pzenUxbEdRanhoOGQ2N3hVUG1ReEQzR2xUM2Q?oc=5",
-      "published": "2026-12-09T11:58:43+00:00",
-      "publisher": "https://www.livescore.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "“Big change” to Liverpool star’s transfer situation, according to Fabrizio Romano - LiveScore"
-    },
-    {
-      "desc": "SO IS this another false dawn from Mason Mount or the start of a salvage operation that extends his Manchester United ca",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-09T12:00:57.030385+00:00",
-      "link": "https://www.thesun.co.uk/sport/41319834/man-utd-mason-mount-mauricio-pochettino-comments/",
-      "published": "2026-12-09T11:47:13+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Mason Mount given fresh hope at Man Utd after what Pochettino said about him but he can’t afford another false dawn"
-    },
-    {
-      "desc": "Odegaard reflects on being a teen star at Real Madrid Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T15:00:55.249613+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVlRRTjR0bTQzNXd1NnBuQTVST2o2UU55Wk05ZHNrRVdVYno0QnVSNVJvdUFzVTh4d2VCWFg4M2JHTmY4MHpNVjQ1N29LNS0zWmNvWWJIMWRiQnhfZmtLY0RqTVlocEU2YktUamliWHRHTFNUVlVNNzYyRXhsN1JMdDQ4czdGYXVfRVkzQWhkdFhGMmxXZW1UMjF1NA?oc=5",
-      "published": "2026-12-09T11:45:19+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Odegaard reflects on being a teen star at Real Madrid - Arsenal.com"
-    },
-    {
-      "desc": "Gary Neville showed remarkable prescience prior to Cole Palmer and Morgan Rogers' Mayfair incident - questioning whether",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-09T15:00:55.249639+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16356283/Gary-Neville-Cole-Palmer-Morgan-Rogers-Mayfair.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-09T11:37:41+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "The fears around Cole Palmer and Morgan Rogers' partying from 48 hours BEFORE they were 'kicked out of Mayfair hotel at 5am with 12 women': "
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41003637/mauricio-pochettino-man-utd-old-trafford-camp-nou",
     "https://www.thesun.co.uk/sport/41005536/when-mauricio-pochettino-man-utd-manager",
     "https://www.thesun.co.uk/sport/41007690/fifa-lose-court-battle-world-cup-gianni-infantino",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWWM3dDFyQjM0YnhlNld6d1Vfd05wclh3SHJEOUlHOW9EOE5oWll3NmlMTG5MMUtnb1Z4ZDNZSkVnRU9HcHNDZ0hqMjl5MkFmM083ejRJWkJpMldwMGVpWHFJMl9Bck9MbnVwckZBNXNZRHdHdndlR1lUQnA5cWtIeU1Jb2Zhd2ZmVFdGVzd3V2JsejhrU1RhSmcwZVZhczU3RGhsQlhWYzZnQQ",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41319681/west-ham-scott-parker-fans-london-stadium-championship-promotion",
     "https://www.dailymail.com/sport/football/article-16356711/Christian-Eriksen-RETIRES-football-aged-34-six-months-former-Man-United-Tottenham-star-collapsed-pitch-second-time.html",
     "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo",
-    "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700"
+    "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700",
+    "https://www.thesun.co.uk/sport/41330884/arsenal-real-madrid-champions-league"
   ],
   "s_overflow": {},
   "schema_version": 4
