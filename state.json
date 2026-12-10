@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 15,
+        "calls": 16,
         "errors": 0,
-        "requests": 15
+        "requests": 16
       }
     },
-    "calls": 15,
+    "calls": 16,
     "date": "2026-12-10",
     "errors": 0,
-    "input_tokens": 100111,
-    "output_tokens": 9713,
-    "requests": 15
+    "input_tokens": 106564,
+    "output_tokens": 10240,
+    "requests": 16
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -997,6 +997,41 @@
       "telegram_message_id": 132,
       "title": "德泽尔比当选英超月度最佳主帅，杰克逊首获月度最佳球员",
       "updated_at": "2026-11-13T14:01:00.016675+00:00"
+    },
+    "1fefeecf0c10": {
+      "article_title": "Arsenal equal unwanted 63-year record as winless run goes on",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "5be77c069bb80622",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 380
+        }
+      ],
+      "created_at": "2026-12-10T06:00:58.538393+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "9ee796032fed5602",
+      "event_id": "1fefeecf0c10",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-10T06:00:58.538393+00:00",
+          "origin": "created",
+          "title": "Arsenal equal unwanted 63-year record as winless run goes on",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 380,
+      "title": "阿森纳主场半场丢4球创63年耻辱纪录，各赛事6场不胜",
+      "updated_at": "2026-12-10T06:00:59.128014+00:00"
     },
     "20b14037b60a": {
       "article_title": "Pochettino to become head coach - Manchester United",
@@ -3132,41 +3167,6 @@
       "telegram_message_id": 279,
       "title": "默西塞德德比：弗林蓬乌龙送礼，利物浦1-1埃弗顿",
       "updated_at": "2026-11-29T14:01:03.133637+00:00"
-    },
-    "6e05ef100179": {
-      "article_title": "Fifa lose US court battle and forced to hand over ALL documents on World Cup sell-off plan in major blow to Infantino",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "4331cf04010933a9",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 127
-        }
-      ],
-      "created_at": "2026-11-12T19:00:56.891417+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "c1703a61d460e798",
-      "event_id": "6e05ef100179",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-12T19:00:56.891417+00:00",
-          "origin": "created",
-          "title": "Fifa lose US court battle and forced to hand over ALL documents on World Cup sell-off plan in major blow to Infantino",
-          "url": "https://www.thesun.co.uk/sport/41007690/fifa-lose-court-battle-world-cup-gianni-infantino"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41007690/fifa-lose-court-battle-world-cup-gianni-infantino",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 127,
-      "title": "FIFA美国法院败诉，须交出世界杯出售计划全部文件",
-      "updated_at": "2026-11-12T19:00:57.445771+00:00"
     },
     "7309edb83e03": {
       "article_title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-10",
-  "last_scan_at": "2026-12-10T05:01:04.456756+00:00",
+  "last_scan_at": "2026-12-10T06:00:53.268016+00:00",
   "last_summary_sent_at": "2026-12-09T22:01:26.158925+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,26 @@
     "updated_at": "2026-12-09T22:01:26.137129+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Arsenal News Today: Madrid 4-2 Win, Winless Run and Saka Out (10 December) The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T06:00:53.271441+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxdUYwYndKNDA4TXhCbjI1MlN5ZGh5THE0bjNuVmFsOHducUpmUmpDbnloT2VGMnZUSThNSUExb0lTRHJPeGF0NlFFY0JHeExyVXNCYnY3bGVQZGhVeWJHVGZZN28zS3pzdWJzZUpoZXZ6VWphbkJtU2RR?oc=5",
+      "published": "2026-12-10T05:50:10+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Arsenal News Today: Madrid 4-2 Win, Winless Run and Saka Out (10 December) - The False 9"
+    },
+    {
+      "desc": "Arsenal Vinicius Jr: Pursuit Over, Left Winger Search Next The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-10T06:00:53.271476+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVEl0OTJqcUI2bHhOajFvTGtCUzFGeWF1dWVuS0tPQ1pRdmdiQ2p5ZFdybXdJbkNHZURHUWkxZzM2bHNORmtZNHBSM3g1RlhlN0l4SF8tMVBXa2l5T05wanJtTXhwVzh2d05BN0tmMUExUGVLWk9HdzNGZTRoZnkxdjVsdVVnMmdpWTlIRW1lSGVROV9QZktmOVh4a2dCRzA?oc=5",
+      "published": "2026-12-10T05:48:38+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Arsenal Vinicius Jr: Pursuit Over, Left Winger Search Next - The False 9"
+    },
     {
       "desc": "Mourinho questions VAR over Bellingham red: ‘There are cats lurking in the shadows’ Digg",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -8520,30 +8540,9 @@
       "publisher": "https://m.dongqiudi.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "Ornstein: Glazers unlikely to sell Manchester United soon despite Saudi interest - 懂球帝"
-    },
-    {
-      "desc": "NATHAN SALT AT OLD TRAFFORD: Andrey Santos was frustrated; livid, even, as one source put it recently. This is the same ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-09T15:00:55.249347+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16354189/Mauricio-Pochettino-sent-Andre-Santos-loan-Chelsea-four-days-proved-boss-pick-Uniteds-starting-XI-writes-NATHAN-SALT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-09T13:27:12+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Mauricio Pochettino sent Andrey Santos out on loan when he was at Chelsea but in the last four days he has proved the boss MUST pick him in "
-    },
-    {
-      "desc": "Christian Eriksen announces retirement Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-09T14:00:55.494165+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGhCWm9DbHFoZktycGU0ZlA4c0xGbG13Q01USjRYNWhZN2djUjZ2QUg5eWxTWGdmSFJJQ3VzYVBySmtqMHR3MmxrTHR5d1ptbWFjb2h6dEstZVgza2hBOXB1b2hHQnFVWWQyLXBxUW54alRvdTAybzZZTTc2cDNPdjRhb2VOM05HVnJYaA?oc=5",
-      "published": "2026-12-09T13:22:55+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Christian Eriksen announces retirement - Tottenham Hotspur"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41007690/fifa-lose-court-battle-world-cup-gianni-infantino",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWWM3dDFyQjM0YnhlNld6d1Vfd05wclh3SHJEOUlHOW9EOE5oWll3NmlMTG5MMUtnb1Z4ZDNZSkVnRU9HcHNDZ0hqMjl5MkFmM083ejRJWkJpMldwMGVpWHFJMl9Bck9MbnVwckZBNXNZRHdHdndlR1lUQnA5cWtIeU1Jb2Zhd2ZmVFdGVzd3V2JsejhrU1RhSmcwZVZhczU3RGhsQlhWYzZnQQ",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQnZvdHNNQ1JNeU0yZFBtRVYwTGVZZ0EzTW9Iek5oVWVDMHZYS3g0WGtDWUc2TktHa0I3Wm91Zk5kWUpkUDFkemNFX05yelBKcmhPS2RPeEJMT1F4dVVmUkwzVXYzaW9sYkpHWFYwSmxzcXBaa28yWnJlc1gzajBVZXAweXBtU0FmLWpmc1JIU3Z1MGVzUXI4cXp3STAyN3NDaFZUa2pYLVJoNmhlZjIzTzVXdFRXcW5YaXFYak5iNnpkaGo0QzIxcA",
     "https://www.dailymail.com/sport/football/article-16288805/Bruno-Fernandes-REJECTS-second-new-deal-Man-United-Michael-Carrick-sacked.html",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo",
     "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700",
     "https://www.thesun.co.uk/sport/41330884/arsenal-real-madrid-champions-league",
-    "https://www.skysports.com/football/news/12040/13622142/arsenal-2-4-real-madrid-jose-mourinho-says-his-team-exploited-arsenals-dna-as-jude-bellingham-praises-manager-masterclass"
+    "https://www.skysports.com/football/news/12040/13622142/arsenal-2-4-real-madrid-jose-mourinho-says-his-team-exploited-arsenals-dna-as-jude-bellingham-praises-manager-masterclass",
+    "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o"
   ],
   "s_overflow": {},
   "schema_version": 4
