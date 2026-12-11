@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 21,
+        "calls": 22,
         "errors": 0,
-        "requests": 21
+        "requests": 22
       }
     },
-    "calls": 21,
+    "calls": 22,
     "date": "2026-12-11",
     "errors": 0,
-    "input_tokens": 125966,
-    "output_tokens": 13877,
-    "requests": 21
+    "input_tokens": 132338,
+    "output_tokens": 14508,
+    "requests": 22
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-11",
-  "last_scan_at": "2026-12-11T11:01:03.338689+00:00",
+  "last_scan_at": "2026-12-11T12:01:00.327384+00:00",
   "last_summary_sent_at": "2026-12-10T22:01:32.093136+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,56 @@
   },
   "news_pool": [
     {
+      "desc": "Man City v Chelsea - 12 Dec 2026 Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T12:01:00.329343+00:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCUHZ6TklmV0tEU0VsYkNhd2dWN21wZDc0SE40YXR2N1ByRkYwN0NpLUFYSXBQcXdHX2F0VG96RnNmNndOT3QyX2RtZVp0U2xtWDdaTHdOZVd2VFN0R1BJS0NuSG5tM1djenBiVmhSYzR5UTJrd3c?oc=5",
+      "published": "2026-12-11T11:15:41+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Man City v Chelsea - 12 Dec 2026 - Manchester City FC"
+    },
+    {
+      "desc": "Wirtz wins his first EA SPORTS Player of the Month award Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T12:01:00.329361+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0Y2aC1jdVRfc2FCN0dwVUZDWXdaRGdWVGczTU5ZTjdSYWFkWkxFd0hFYUczb2hmMFFfX0lBUUg5WGdGY0NVVS0zTzcxSC1OOXZpSTlwa0RObmhVZ2RScHFYRDN4UVhJUkdzeEFscm1yQV95bERPZU05eHd2LWo1djZrOFYwRzAzLVhuTVJTcGlobzB4TkhsZE5uS3UzWUlFNzVPZQ?oc=5",
+      "published": "2026-12-11T11:10:40+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Wirtz wins his first EA SPORTS Player of the Month award - Premier League"
+    },
+    {
+      "desc": "Pools predicted XI vs Ashton United as trio could get FA Trophy recalls Hartlepool Mail",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T12:01:00.329377+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYVI3VkRKTFdjbjRVamp1bXdxd0hEUkg5UG9YYWNmbGF1YXIwUWhpNkVmR0VHdVIzREQ2RDJfUXE3MGxNUTBPa2dpT09ONzBVWldPa1VUWGVwWmJyUkhsX2dNY3Vla3BLd0RoWTg5YVZVbW9FMVVVb2JwU0FRWGR3azh5Z1pWSmlJdnk0MmJMY0M2cDVaQ2hiVnYxREVXUm9CelVhUUFEMUJIdlBaQVRtaGNqSGMyZi03VHQ4M3BQWWtVMjVNb0JV?oc=5",
+      "published": "2026-12-11T11:07:00+00:00",
+      "publisher": "https://www.hartlepoolmail.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Pools predicted XI vs Ashton United as trio could get FA Trophy recalls - Hartlepool Mail"
+    },
+    {
+      "desc": "Darlington FC v Harrogate Town: Sulphurites determined to progress in FA Trophy Harrogate Advertiser",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T12:01:00.329392+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaVpMOGxFU3FLYWlNZE9FMlFGd0U3LU90VDhLMlo4RFY2enFXYmxMS0Z4SXhyRmlJTEh5NHBMQkJiUDVhRWNGeGQydld3OU9HYmhFMndRd2xtN3RLVXRiREIySUIwQXJTaHNrX3ZBVjRuU1pINE5UWTJiX3FHLVZEODVtdHJya3dQWS0wUDZEZGVIT2VvNEphTS04cDU2QjhzMmg0VWxGV3pCWEhnX0RKZDRiTGs0N3JMTVpfdkJwT0ZNdjctYV9OeExlM1l2elFBNUplQ1B3?oc=5",
+      "published": "2026-12-11T11:02:00+00:00",
+      "publisher": "https://www.harrogateadvertiser.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Darlington FC v Harrogate Town: Sulphurites determined to progress in FA Trophy - Harrogate Advertiser"
+    },
+    {
+      "desc": "City to face Legia Warsaw in UEFA Youth League Round of 32 Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T12:01:00.329407+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYkhtZUE0ZENaSWRibkdUUUJubUpmTkFtTy02MW1seEdtUnZ1bU96LXB5d19pOVpiRURSa21STkphbUhGVmdZVVluWHAxMzB3amFWZmxid0ZTcjBVY0dVU2x4T3pabU9VNkJ5dFJZa29nZmtxTUJ3eV9KVlk5N2RhYTVFbS01TFVCVWQ3UlB3cnJnMUNvLUJZYThTZnFFVHZpNUtYWGJ1T0g?oc=5",
+      "published": "2026-12-11T11:00:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "City to face Legia Warsaw in UEFA Youth League Round of 32 - Manchester City FC"
+    },
+    {
       "desc": "HASHTAG UNITED are doing it differently. The Essex-based outfit only established its women's team six years ago, but the",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-11T11:01:03.341731+00:00",
@@ -7060,6 +7110,36 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Maresca ‘Can’t Speak’ on Chelsea Exit Before Man City Face Them (11 December) - The False 9"
+    },
+    {
+      "desc": "\"These are things that must not happen again, especially at our place, at Anfield. It's something we should never be see",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-11T12:01:00.329444+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13622648/jeremy-jacquet-interview-liverpool-defender-reveals-why-hes-settled-into-life-at-anfield-so-well-including-the-help-from-virgil-van-dijk",
+      "published": "2026-12-11T10:38:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "'The title is still up for grabs' - Jacquet on Liverpool life and Van Dijk help"
+    },
+    {
+      "desc": "Maresca: Chelsea have momentum after recent results Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T12:01:00.329458+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnlCZGZyeTZXb0c0STZrVjRqSDVVVVdTLVBSYzJDRXRadDlNdDNLZ2xHNnJFNGNYM01tUzNieG1jLWV0SlZuMU5fcGM4MENSOGtsXzdZcDFJQzMzUG5wV1BFdUdFOVJQSFRwS0s0RkJxWnFyejhnT3BHcDNzcmtISzFvSWFJTDY3eVRnVUp3?oc=5",
+      "published": "2026-12-11T10:15:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Maresca: Chelsea have momentum after recent results - Manchester City FC"
+    },
+    {
+      "desc": "Match Preview: Aldershot v Moors (FA Trophy) Solihull Moors FC",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T12:01:00.329470+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb3BOOUwyLVB6bnlJd1RUYmxGOGRZN2w5OEljTnNtQ1pHUWlaV3IxNTI2MVg3LWhfVEhFRVhuUlVseDA5TTFaNlpEUUJZWGZhOGxjVllWQXhTcEZURWlHYUFUM1ZzTXlQN2YwWUNyaHhYblUyaFNJeE1vWTVsV3FKYQ?oc=5",
+      "published": "2026-12-11T10:11:26+00:00",
+      "publisher": "https://www.solihullmoorsfc.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Match Preview: Aldershot v Moors (FA Trophy) - Solihull Moors FC"
     },
     {
       "desc": "",
@@ -7102,6 +7182,16 @@
       "title": "Spalding United seek club history in the FA Trophy, Peterborough Sports in need of a boost, Fen derby at Wisbech Town - Peterborough Telegra"
     },
     {
+      "desc": "Chizaram Ezenwata wins Premier League 2 Player of the Month | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T12:01:00.329533+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQalJuSjNDUUxkdnlYbEtPbFVuUDhkeWFla3hDbGxQQnBVNDY4TFNENE1fQUR5dEdJVU16MmxfNzZCalFlajJhS0xZMmpJRm1Wc3VaSFpwTG0xcWRrRkdfNHdjVDhseHp5dG9OTUNyckZYM0pPdkhia3Z6aVZQb3NTOGhMZThyM2pvbmdxaEhCRlRDYTk3QU1QYlRfY3NkRGY4WVpZ?oc=5",
+      "published": "2026-12-11T10:00:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Chizaram Ezenwata wins Premier League 2 Player of the Month | News | Official Site - Chelsea Football Club"
+    },
+    {
       "desc": "What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails.",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "first_seen": "2026-12-11T10:01:04.181490+00:00",
@@ -7140,6 +7230,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Bet £20 on football and claim a huge £60 in free bets with Sky Bet"
+    },
+    {
+      "desc": "Chelsea official site",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T12:01:00.329590+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51WjdBR3JKalVacWNDNDJlNUpSLWMtdkdKQkhRNGRtblQxRG50TXc3U2I3VllUbVRBd3NxNGRJSEhoVHNlRFdGbmFQdEdQakJTX0FVNTJ5Vkg?oc=5",
+      "published": "2026-12-11T09:32:35+00:00",
+      "publisher": "https://theshed.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "- Chelsea official site"
     },
     {
       "desc": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on",
@@ -8440,106 +8540,6 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "See AC Milan, Celtic and Crystal Palace in Europa League with ticket and hospitality deals from less than £40"
-    },
-    {
-      "desc": "Chelsea's Saturday showdown with City will carry an extra competitive edge - between those who committed their futures t",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-10T16:01:01.597329+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16357691/chelsea-enzo-fernandez-manchester-city-transfer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-10T12:07:42+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Chelsea Confidential: Revealed - Enzo Fernandez agreed new Blues deal before U-turn to join Man City, Xabi Alonso in hunt for £85m winger an"
-    },
-    {
-      "desc": "FOOTBALL fans can enjoy the spine-tingling atmosphere of Champions League matches with unmissable ticket and hospitality",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-10T13:01:15.139060+00:00",
-      "link": "https://www.thesun.co.uk/sport/40258344/real-madrid-liverpool-man-city-champions-league-match-breaks/",
-      "published": "2026-12-10T12:07:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "UEFA Champions League tickets and official VIP packages from just £100pp to see superstars live"
-    },
-    {
-      "desc": "Former Manchester United striker Radamel Falcao has opened up on the 'strange' decision of Louis van Gaal to drop him de",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-10T16:01:01.597383+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16359223/man-united-radamel-falcao-louis-van-gaal-dropped.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-10T12:05:56+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Former Man United striker Radamel Falcao opens up on Louis van Gaal's 'very strange' decision to drop striker - and why he joined club at wr"
-    },
-    {
-      "desc": "The international governing body of football has delayed announcing a winner of the controversial prize this year until ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-10T16:01:01.597454+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16359395/FIFA-quietly-drops-peace-prize-Trump.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-10T12:02:53+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "FIFA 'quietly drops its peace prize' after Trump was named its first recipient last year"
-    },
-    {
-      "desc": "VIKTOR GYOKERES insists Arsenal are not stressing about their faltering form, despite going SIX GAMES without a win. Wed",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-10T13:01:15.139077+00:00",
-      "link": "https://www.thesun.co.uk/sport/41335976/viktor-gyokeres-arsenal-form-real-madrid-not-stressing/",
-      "published": "2026-12-10T12:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Gyokeres insists Arsenal are not stressing about faltering form despite worst ever run under Mikel Arteta"
-    },
-    {
-      "desc": "Martin Ho named November’s WSL Manager of the Month Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-10T14:01:03.643283+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaU5pZ1FjMUMyLUpwS1NfVVE3OHFSYXBFSl9COENkNG5CaGd5QUVpOGExRUQ5eGt4WkQ4YXdWMGdOLVNWRlVMekhCaktlWDY1OHc3dm4xZ2E2NHBPSktXWlE4YWlqTmJ6cWNxeDVGWG55SlcxNGJORjlPXzlILWgwYzltNmJrNHVYdnZKYnI1dXVETEg3X1Z5UWNKTnVpLVdfOGZCaGVSRUZDU19B?oc=5",
-      "published": "2026-12-10T12:00:00+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Martin Ho named November’s WSL Manager of the Month - Tottenham Hotspur"
-    },
-    {
-      "desc": "Soccer News, Soccer Rumors - RealGM RealGM",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-10T12:01:02.008639+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBqVmw5VHpXdTBzN0h1NXNXRU03clM3T2R1UzhMTnZ0aEgyNEJZQ2VoQ21PcVl0cnRTZFkwQWlOeF92bHZPVkE?oc=5",
-      "published": "2026-12-10T11:59:42+00:00",
-      "publisher": "https://soccer.realgm.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Soccer News, Soccer Rumors - RealGM - RealGM"
-    },
-    {
-      "desc": "Premier League referee appointments: Matchweek 15 officials Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-10T12:01:02.008667+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOXp6d05tSzQzakZubkpGVVFPY05IY0JpYnhxc3lTN2p6N2Q1SE1VQzV4aWhKM1AzLVQzdUZmbWI5ZEJETWI1SFdoejFyejV6T3RERml2d1BBWjdyak1qc3pjdVpJUk1xZmlOei0ybmFha0RPb1RIZ0RXSW1xeGFPNjVnRzNDTTBHcVhORVJjWWhDcy1jTEVZS0JadGFzX0dNczVIQnNucw?oc=5",
-      "published": "2026-12-10T11:50:04+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Premier League referee appointments: Matchweek 15 officials - Premier League"
-    },
-    {
-      "desc": "PIERS MORGAN has blasted Cole Palmer after the Chelsea star was kicked out of a swanky hotel with 12 women. Morgan, 61, ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-10T12:01:02.008690+00:00",
-      "link": "https://www.thesun.co.uk/sport/41336076/piers-morgan-spoiled-brat-cole-palmer-chelsea-hotel/",
-      "published": "2026-12-10T11:48:55+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Piers Morgan takes withering shot at ‘spoiled brat’ Cole Palmer after Chelsea star was kicked out of hotel with 12 women"
-    },
-    {
-      "desc": "Manchester City v Chelsea | Match | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-10T13:01:15.139142+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ0NZMGE2WWY0QUhtSzhFTzZqbV9IRXlQbFA2QTc3R3pNaEVobkpmZl9QWFQ5bUdURUJ4WDlsUWtSRmZqeEplQ0gya2ZCeDNGUzFJaVMxWXFaVERLdTZJZVdJU3hPV2tOSVEwZGltXzR5UkpCaEIyaURVSW1rbHpTbURFazl4VUNRNE52ME0xYURvNXlodDUwOTJnVQ?oc=5",
-      "published": "2026-12-10T11:35:17+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Manchester City v Chelsea | Match | Official Site - Chelsea Football Club"
     }
   ],
   "processed_urls": [
