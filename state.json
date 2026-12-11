@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 17,
+        "calls": 18,
         "errors": 0,
-        "requests": 17
+        "requests": 18
       }
     },
-    "calls": 17,
+    "calls": 18,
     "date": "2026-12-11",
     "errors": 0,
-    "input_tokens": 104185,
-    "output_tokens": 11384,
-    "requests": 17
+    "input_tokens": 109269,
+    "output_tokens": 12038,
+    "requests": 18
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -227,6 +227,41 @@
       "telegram_message_id": 230,
       "title": "热刺新星威廉姆斯-巴内特将续约，拒绝切尔西曼联",
       "updated_at": "2026-11-24T16:01:03.868112+00:00"
+    },
+    "09ea8636834a": {
+      "article_title": "Le Bris provides Sadiki and Reinildo injury update - Premier League",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "83bf34eaba66b1e1",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 385
+        }
+      ],
+      "created_at": "2026-12-11T08:01:27.916703+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "f5158d72d8d65763",
+      "event_id": "09ea8636834a",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-11T08:01:27.916703+00:00",
+          "origin": "created",
+          "title": "Le Bris provides Sadiki and Reinildo injury update - Premier League",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQTZQNzVYaWlmaHJHU0Y5LUpPdFFqSFIzNTBsUXZIelpnVXQ2TnFEaFM2Wkw4Z0xVWm1iU2p0QVpFVm5Ua09PSXU4c2lhSl9BajFpa2M2YnVTSkJjUjdGczZ3OEhoQkdTOGltdl9md2xHVVltaVJLdF93VUlNZlJiUkxEb0ZhalZkaTAxR0JFYUZHLTMxVnBEdXBsdm4"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQTZQNzVYaWlmaHJHU0Y5LUpPdFFqSFIzNTBsUXZIelpnVXQ2TnFEaFM2Wkw4Z0xVWm1iU2p0QVpFVm5Ua09PSXU4c2lhSl9BajFpa2M2YnVTSkJjUjdGczZ3OEhoQkdTOGltdl9md2xHVVltaVJLdF93VUlNZlJiUkxEb0ZhalZkaTAxR0JFYUZHLTMxVnBEdXBsdm4",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 385,
+      "title": "勒布里斯确认萨迪基与雷尼尔多伤情",
+      "updated_at": "2026-12-11T08:01:28.712600+00:00"
     },
     "0aaddb1c3a4d": {
       "article_title": "Furious Man City release statement over ‘a number of decisions made by the officials’ during controversial Arsenal draw",
@@ -997,41 +1032,6 @@
       "telegram_message_id": 329,
       "title": "曼联球迷聚集卡灵顿训练基地试图阻拦球队大巴",
       "updated_at": "2026-12-05T12:58:14.567455+00:00"
-    },
-    "1e9cb077a48e": {
-      "article_title": "De Zerbi wins Barclays Manager of the Month award - Premier League",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "6534925b36b885ba",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 132
-        }
-      ],
-      "created_at": "2026-11-13T14:00:58.199669+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "a699128ec14b49b1",
-      "event_id": "1e9cb077a48e",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-13T14:00:58.199669+00:00",
-          "origin": "created",
-          "title": "De Zerbi wins Barclays Manager of the Month award - Premier League",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjJOVFprbnVVQy1nZnhlRW9DNlROSzRSd0kyZm5ULTBadS1XQkxuNEFpUkg0N05yT2Eyd2VwSWN5enJHTHRWU2tNNE1LUmJzOUw1Y0YwY3V2czNYWjlQdkdac0c3ZDJ5LWt6cDFoUTNKZFo3QXBLbFR5Y2VOcFZ5dkRLNURuNk5lVlpLeDJmZ2JFVVZPZ25YYlo4SQ"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjJOVFprbnVVQy1nZnhlRW9DNlROSzRSd0kyZm5ULTBadS1XQkxuNEFpUkg0N05yT2Eyd2VwSWN5enJHTHRWU2tNNE1LUmJzOUw1Y0YwY3V2czNYWjlQdkdac0c3ZDJ5LWt6cDFoUTNKZFo3QXBLbFR5Y2VOcFZ5dkRLNURuNk5lVlpLeDJmZ2JFVVZPZ25YYlo4SQ",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 132,
-      "title": "德泽尔比当选英超月度最佳主帅，杰克逊首获月度最佳球员",
-      "updated_at": "2026-11-13T14:01:00.016675+00:00"
     },
     "1fefeecf0c10": {
       "article_title": "Arsenal equal unwanted 63-year record as winless run goes on",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-11",
-  "last_scan_at": "2026-12-11T07:01:01.596467+00:00",
+  "last_scan_at": "2026-12-11T08:01:00.061670+00:00",
   "last_summary_sent_at": "2026-12-10T22:01:32.093136+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,46 @@
     "updated_at": "2026-12-10T22:01:32.076164+00:00"
   },
   "news_pool": [
+    {
+      "desc": "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he join",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-11T08:01:00.064182+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T07:45:43+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Have Newcastle made a mistake letting Woltemade go?"
+    },
+    {
+      "desc": "Bring in Bruno Fernandes? Stick with the Arsenal defence? The dilemmas facing Fantasy Premier League managers for gamewe",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-11T08:01:00.064209+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T07:44:16+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Too late to sign Fernandes? FPL gameweek 15 dilemmas"
+    },
+    {
+      "desc": "Man City vs Chelsea Lineups and Team News: Kovacic Doubt, Emegha Has to Start The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T08:01:00.064230+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNFlVM3UwQlliUkpFSDctU0dsUFBPUVBVV20tQXhzbkRZNTd1ZHpnN2FsR0VLMmx3YkQ5M3hSTmtfelpkcFlpTDhoOUFHRFNaTnpHTVFCbGE0bFZ5Um5TeW1MNXpzUzdwNUNUVDVlOWxuTG1URWxZbUNwTUE5SWdhWE0wdERRLXVCZnhmX1czYjhjcXA4MjU4dzk2V0Rlanp2?oc=5",
+      "published": "2026-12-11T07:41:46+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Man City vs Chelsea Lineups and Team News: Kovacic Doubt, Emegha Has to Start - The False 9"
+    },
+    {
+      "desc": "Register for our Webinar Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T08:01:00.064247+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUlpEVVBCNWZ4THFkZ3hvVHhWSkRoQk1Oa0o3bzZ6SEplOVhNRldMcFR1WDZTd2RKMHFSbV9MSjRyRGZGYk9yNkR0cTMzSHN6ODB2ZUoteTNzemlGbGp6NnJYLVhUN0lNTlYyTXlOQ211U2ZjZnVOdkpZbTF2U0Npc1UwY3RzcmJRUTFmenhCQjJoMzhGTlFlUmJB?oc=5",
+      "published": "2026-12-11T07:29:53+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Register for our Webinar - Manchester City FC"
+    },
     {
       "desc": "Stream U21s against Newcastle on Sunday afternoon Arsenal.com",
       "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7072,6 +7112,16 @@
       "title": "Who am I? Plus today's other quizzes"
     },
     {
+      "desc": "Fabrizio Romano clarifies Joao Felix’s Barcelona return links: 'He is a huge fan of Barcelona' Tribuna.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T08:01:00.064298+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWE1lcmlkUEQ4VTI0MmxIWURZaDE5cGZnQmtqcFR5N3pKM04ydWh1YjlMS0lXOEdlMDc0b09leUdUM2lrclFaOGJhSFFVODVJTk5iMThBaXdLb3d2UGl2ZXkxUEVCWlZ4QmFZSktJN1ppOGx6U2ZKN0tQd2Ixelg0NW9lZTRkRzV4aUR1VmJ2V3BpeDBGRzFNYzhkajRaU1FUVTBuYkUxcFZReVBFZTVlUFh6YlFpNmFmeXg1MUZsNEt4cm8tSXhhVNIBzgFBVV95cUxOOElaUHdDVnRJLS1FR3JhZWF5STNYN2FEcHZydmFoRnNOdDdjeXlMS1ZvU3BnYzg0N0V0WWY0aDFSQ1BaRk1OVXhEcVdpSHlwSkl2bk8wdVVUaVVNYTE4cWQwTVZZc2dqTGVuVEVMRkw5SENnUFNfMHp3NlBCbzJpeXp6MjBUZEpaby1aTkZUZ1RaaTc5VjRXcElzbXIzNUdWM3BEM1NDbzBfMnlEN2J3M3NsdF9KSVlmNmlVTU9UNDlzZk9JZzRXSV9Nam4zUQ?oc=5",
+      "published": "2026-12-11T06:47:00+00:00",
+      "publisher": "https://tribuna.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano clarifies Joao Felix’s Barcelona return links: 'He is a huge fan of Barcelona' - Tribuna.com"
+    },
+    {
       "desc": "Andoni Iraola's pre-Leeds press conference Liverpool FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-11T06:00:52.235543+00:00",
@@ -7082,6 +7132,16 @@
       "title": "Andoni Iraola's pre-Leeds press conference - Liverpool FC"
     },
     {
+      "desc": "Mourinho questions VAR over Bellingham red: ‘There are cats lurking in the shadows’ Digg",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T08:01:00.064330+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TU1hNbWRxZDRjSHhETWt6d1lWLXhPRE9ZMF9sS1NYaVJTZTNkME9uR1VoNV81b0JlN0J0Rm9Kam1QM3BTRnVJ?oc=5",
+      "published": "2026-12-11T05:29:54+00:00",
+      "publisher": "https://digg.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Mourinho questions VAR over Bellingham red: ‘There are cats lurking in the shadows’ - Digg"
+    },
+    {
       "desc": "FA explains Blues knockback over Beadle's handball red | Birmingham Mail - newspaper Magzter",
       "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-11T07:01:01.598620+00:00",
@@ -7090,6 +7150,16 @@
       "publisher": "https://www.magzter.com",
       "source": "https://www.thefa.com/rss",
       "title": "FA explains Blues knockback over Beadle's handball red | Birmingham Mail - newspaper - Magzter"
+    },
+    {
+      "desc": "Non-league preview: Hednesford and Halesowen renew rivalries in FA Trophy Express and Star",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T08:01:00.064376+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU01ESUp5QWg5LU83UVA2dFNod2dWVUlBU2xTSDNCTXVFeDBmeVdJRjRjZThXXzdZbzF0UjhCeFgzdTVpU2xUS3FyazlfN2ZTVTZCaG4wMWYwRUtFMHpodmxnNmdyMzNoc2huZU4zOVFCb3lPZGM3Tm15OUlIWjlQTUhRamlvRGJ6U1V2ay1QUUJFQWRtQUNpMFlBRTNLaHlDQzZzV2ZKVFZHN3I3bE55VDc5S0FyQURLNmhCUFpSamxKSzF3?oc=5",
+      "published": "2026-12-11T03:31:00+00:00",
+      "publisher": "https://www.expressandstar.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Non-league preview: Hednesford and Halesowen renew rivalries in FA Trophy - Express and Star"
     },
     {
       "desc": "Gallery: Spoils shared with Monaco Premier League",
@@ -8470,80 +8540,9 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Morrison on two decades at West Brom: 'It just shows you how quickly time flies'"
-    },
-    {
-      "desc": "City launch FAST channel ‘Man City 24/7’ Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-10T12:01:02.008950+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVnEwUnFrOTRmNWVZaUdBZ0tTWVJrZ2tXSFNFZUxLWk1HWVFWVVBkNkNDdFo0Q3d2TjNrVlAyZVJCX0Q1dGNlajZLYnZvY29zMFlPTUJFMmZacmR1MUkwVU52d2tjRXdraEtTbzk2X3FGbU5fbTB4ZWwtNFRmWjhwdXVXeVBCRjZ6MV9MTw?oc=5",
-      "published": "2026-12-10T10:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "City launch FAST channel ‘Man City 24/7’ - Manchester City FC"
-    },
-    {
-      "desc": "Official Spurs Website Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-10T12:01:02.008978+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjdsVjVFS3l5RGN3UUQ2b212QzMxb3BIZ3Raa2RUbGVoaUhWQlVQTTZvTUpOeGlxcmhvZkU3RkRzVE9NZzhuM1llVGJDbTE4Qms5QzhYR1FKb3lYYWZKams1MnZka2tQS1B6eVZsemZHOW1yMVBSVjNSaTYxcncwOHN3?oc=5",
-      "published": "2026-12-10T09:53:56+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Official Spurs Website - Tottenham Hotspur"
-    },
-    {
-      "desc": "OLIVER HOLT: It was the first time Arsenal had conceded four goals in the first half of a home game since October 1963 w",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-10T16:01:01.597736+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16358397/Jose-Mourinho-dig-Arsene-Wenger-Real-Madrid-Arsenal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-10T09:47:21+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Real Madrid's mockery of Arsenal: Jose Mourinho slyly digs at old foe Arsene Wenger - while Bernardo Silva gestures to fans about his Man Ci"
-    },
-    {
-      "desc": "Man City Appeal: Ruling Named Wrong Aabar Signatory Before Hearing (10 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-10T10:00:50.604430+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY09lNjBmUWN2SEY2cFN6a0NhdGRDODRWWkZCUlNNa0N4VzFMTDBJaEJ5VFczX2w1LWk5WlVITG9BXzVER1plZm5nZVFuc0IwWWRwRFJ1aklrR0lpaFJUaHJLdWVnT3FuRjlqT0wzb2tVRVhwRFZ5NjBuZTZqX1lKcm5DZkVVQ0MtLUdYR2NDTERXbnpMWEM0?oc=5",
-      "published": "2026-12-10T09:44:54+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Man City Appeal: Ruling Named Wrong Aabar Signatory Before Hearing (10 December) - The False 9"
-    },
-    {
-      "desc": "Liverpool / Leeds United - Premier League - Anfield, Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-10T11:00:56.019736+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdEdveGtMWmR5S1ZubHNNeTZ2WFRDRGJULTNoZWVFdWpTLWpYY0RWYjA3R0QzUEhCRnJNM0R1TGJRMXQyMDhGbkZERkVyZ1VjaHJhQzJDT3lrLWJIZnQtU1o1cHpxY2tlZS0xUVZZUWVPcmN5R2dGQkh3WmRtSkdQSUZWQ1ZoeUwwOEhnS1QwYlFWRUF2dy1FeFoxMTdaOTBsODVDbA?oc=5",
-      "published": "2026-12-10T09:29:11+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Liverpool / Leeds United - Premier League - Anfield, Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "Another assists record for Bruno to chase down Manchester United Website",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-10T17:01:11.724932+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRTVPS2RtbVRoTWZJbWRnUmd1dGQyalRPbDBnbDFmRWtWazBMeDZUM3d5UVM4ZEVvbWxoQ2RzQTRhdkxyUnlVVThISktMQzkxME5CWEpva1hTc0ZjZmJfNjhxRHhwV2YyY3lfQTY2TTEwUUthSXM3QXlTVXlON2x4U0NiQWNBa2NjZWcxUDQzZ1o?oc=5",
-      "published": "2026-12-10T09:19:42+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Another assists record for Bruno to chase down - Manchester United Website"
-    },
-    {
-      "desc": "JOSE MOURINHO proved he is still Arsenal’s kryptonite, before aiming a cheeky dig at old foe Arsene Wenger. The Special ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-10T10:00:50.604469+00:00",
-      "link": "https://www.thesun.co.uk/sport/41333859/jose-mourinho-arsene-wenger-real-madrid-champions-league/",
-      "published": "2026-12-10T09:18:47+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "‘I should not say it’ – Mourinho takes cheeky dig at old foe Wenger as Bernardo Silva taunts fans with title gesture"
     }
   ],
   "processed_urls": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjJOVFprbnVVQy1nZnhlRW9DNlROSzRSd0kyZm5ULTBadS1XQkxuNEFpUkg0N05yT2Eyd2VwSWN5enJHTHRWU2tNNE1LUmJzOUw1Y0YwY3V2czNYWjlQdkdac0c3ZDJ5LWt6cDFoUTNKZFo3QXBLbFR5Y2VOcFZ5dkRLNURuNk5lVlpLeDJmZ2JFVVZPZ25YYlo4SQ",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSFFvWHZpZXdDSThUZ2JCNzlwc1ZSbGJaaTZPUkM4N2poaFhWSF92Y1VMMC1tQ29OOWtlRHd5Qk55WGJrRjlObkI4ZkNUSERGM1VRNHhoRGdDMWVoYW9GaG5ycDUydHpTd1dlYkZjSHFublpSSnIxQ0JZYW9sYjduNi1jd0RkU0Z3SnZXLWpB",
     "https://www.skysports.com/watch/video/13611928/mauricio-pochettino-left-in-tears-on-leaving-us-job-most-difficult-decision",
     "https://www.bbc.co.uk/sport/football/articles/cm98xy2j8k1ko",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o",
     "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko",
     "https://www.thesun.co.uk/sport/41310218/man-utd-transfer-nathan-collins-exclusive-gary-pallister-earmark",
-    "https://www.thesun.co.uk/sport/41342784/roberto-de-zerbi-destiny-udogie-tottenham-instagram"
+    "https://www.thesun.co.uk/sport/41342784/roberto-de-zerbi-destiny-udogie-tottenham-instagram",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQTZQNzVYaWlmaHJHU0Y5LUpPdFFqSFIzNTBsUXZIelpnVXQ2TnFEaFM2Wkw4Z0xVWm1iU2p0QVpFVm5Ua09PSXU4c2lhSl9BajFpa2M2YnVTSkJjUjdGczZ3OEhoQkdTOGltdl9md2xHVVltaVJLdF93VUlNZlJiUkxEb0ZhalZkaTAxR0JFYUZHLTMxVnBEdXBsdm4"
   ],
   "s_overflow": {},
   "schema_version": 4
