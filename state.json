@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 4,
+        "calls": 5,
         "errors": 0,
-        "requests": 4
+        "requests": 5
       }
     },
-    "calls": 4,
+    "calls": 5,
     "date": "2026-12-12",
     "errors": 0,
-    "input_tokens": 26223,
-    "output_tokens": 2300,
-    "requests": 4
+    "input_tokens": 32513,
+    "output_tokens": 2907,
+    "requests": 5
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -367,6 +367,41 @@
       "telegram_message_id": 288,
       "title": "曼城就绝杀点球被漏判向裁判机构发函讨要说法",
       "updated_at": "2026-11-30T01:00:58.582874+00:00"
+    },
+    "0dff073ff9a4": {
+      "article_title": "Manchester City accountants under investigation and facing potential career-ending bans in latest damning blow to club as they fight financi",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "3b3ed008f273a09d",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 388
+        }
+      ],
+      "created_at": "2026-12-11T19:01:07.474919+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "e9c8294c1991b8fb",
+      "event_id": "0dff073ff9a4",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-11T19:01:07.474919+00:00",
+          "origin": "created",
+          "title": "Manchester City accountants under investigation and facing potential career-ending bans in latest damning blow to club as they fight financi",
+          "url": "https://www.dailymail.com/sport/football/article-16362971/man-city-accountants-investigation.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16362971/man-city-accountants-investigation.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 388,
+      "title": "曼城四名会计师遭英国会计监管机构调查",
+      "updated_at": "2026-12-11T19:01:08.231099+00:00"
     },
     "0eb27805ca18": {
       "article_title": "Barcelona step up Erling Haaland transfer pursuit after Man City guilty verdict as ex-team-mate launches charm offensive",
@@ -6948,41 +6983,6 @@
       "title": "曼城就战平阿森纳五次关键判罚向裁判机构讨要说法",
       "updated_at": "2026-11-30T20:00:58.259091+00:00"
     },
-    "fcfbd39949b4": {
-      "article_title": "Goalkeeper involved in fatal collision gets 12-game ban",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "2c2d5fabd886eb74",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 136
-        }
-      ],
-      "created_at": "2026-11-13T23:01:01.589199+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "5a223ae7f00eefac",
-      "event_id": "fcfbd39949b4",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-13T23:01:01.589199+00:00",
-          "origin": "created",
-          "title": "Goalkeeper involved in fatal collision gets 12-game ban",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm98xy2j8k1ko"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cm98xy2j8k1ko",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 136,
-      "title": "门将赫苏斯·奥沃诺因致命碰撞被西班牙足协禁赛12场",
-      "updated_at": "2026-11-13T23:01:02.341961+00:00"
-    },
     "fd54ef992cf2": {
       "article_title": "Peter Storey dead at 81: Arsenal legend and Double winner dies as emotional tributes paid",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-11",
-  "last_scan_at": "2026-12-11T18:00:49.175554+00:00",
+  "last_scan_at": "2026-12-11T19:01:03.303630+00:00",
   "last_summary_sent_at": "2026-12-10T22:01:32.093136+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,126 @@
   },
   "news_pool": [
     {
+      "desc": "'100 per cent': final decision made on Real Madrid star's future Goal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T19:01:03.306027+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZVRhQUVYNjdhM3JRZ0RLNUdpUWFLelZtUzN3alpLaUd6bG81cjg3emZtZWhHdXBNMzhOMzhwUVdNUXlsQTkxZk1BcjVsRGVxWGFGaWpieXZtNXB2OUFReG5UV3l6MU82dldpQTVXcUVBVUpueXYxcm9GMDhVc3ZacXRVQm9kalk0dHRHR0VSWi1IaF9EV3VhdUZhV1hOMkQ5VTlWTEt5cU1xV2pUNWI0?oc=5",
+      "published": "2026-12-11T18:57:06+00:00",
+      "publisher": "https://www.goal.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "'100 per cent': final decision made on Real Madrid star's future - Goal.com"
+    },
+    {
+      "desc": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-11T19:01:03.306055+00:00",
+      "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T18:46:11+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Burnham releases list of 54 events showing dealings with Manchester City"
+    },
+    {
+      "desc": "The streaming giant, which already has the rights to the women's tournament next year, is said to have steamrolled its c",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-11T19:01:03.306102+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16363163/netflix-fifa-world-cup-streaming-us.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-11T18:41:12+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Netflix 'seals eye-watering deal to broadcast the World Cup' in huge blow to traditional big-name rivals"
+    },
+    {
+      "desc": "Truro City confirm transfer embargo has been lifted by National League Rayo",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T19:01:03.306120+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMEgzRXAzQWxOb1B4ZXBfdWpnM21MMklxa05hQncxT0F3SFU3aFdZc1hWRUdlT011LV9TV19WOVhDWTFsRTNyOUZVY1hLVFFmQlNVQmxSME1zRjJlak9HNl8zbE5WNjRsR2c2ck9ULTQ1ajV1aEYtVFhhcTRPRzVKWHl3R2dYRV94ckdNS2pHTFM2cGlDQ2Y3OWY3Tm1BdHp3SVNxbGZpVHdlY2R2T2ZlT3NaSXkyTVFmbTZNaFg1TTFreWNk?oc=5",
+      "published": "2026-12-11T18:40:57+00:00",
+      "publisher": "https://www.hellorayo.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Truro City confirm transfer embargo has been lifted by National League - Rayo"
+    },
+    {
+      "desc": "England face a reunion with Denmark and Colombia after being drawn against the familiar foes in their 2027 Women's World",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-11T19:01:03.306145+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16360051/england-lionesses-womens-world-cup-2027-brazil-draw.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-11T18:34:36+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Women's World Cup draw: England to face Denmark, Colombia and Morocco as Lionesses discover Brazil 2027 opponents with Emma Hayes' USA poten"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-11T19:01:03.306161+00:00",
+      "link": "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/live/560739",
+      "published": "2026-12-11T18:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Whiteman in from the start for Wrexham at Bolton LIVE!"
+    },
+    {
+      "desc": "It was in the summer of 2025 that Alexander Isak was Europe's hottest property, and Dominic Calvert-Lewin was wondering ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-11T19:01:03.306186+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16362755/alexander-isak-dominic-calvert-lewin-leeds-liverpool.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-11T18:21:48+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Alexander Isak's cold-blooded belief has gone and you have to wonder if his best years are behind him - as Dominic Calvert-Lewin goes from '"
+    },
+    {
+      "desc": "Chelsea manager Xabi Alonso has had words with his star men Cole Palmer and Morgan Rogers after they were caught on CCTV",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-11T19:01:03.306212+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16362697/xabi-alonso-cole-palmer-morgan-rogers-mayfair.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-11T18:17:14+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Chelsea boss Xabi Alonso calls in Cole Palmer and Morgan Rogers for talks after they were kicked out of luxury Mayfair hotel at 5am with 12 "
+    },
+    {
+      "desc": "MANCHESTER CITY’S accountants are to be investigated after the club was found guilty of widescale financial rule breache",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-11T19:01:03.306230+00:00",
+      "link": "https://www.thesun.co.uk/sport/41353956/man-city-accountants-investigated-financial-breaches/",
+      "published": "2026-12-11T18:11:43+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man City’s accountants investigated after club found guilty of serious financial breaches"
+    },
+    {
+      "desc": "Team news: Melissa Clarke-Reed makes two changes Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T19:01:03.306247+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOajRCTVVJVm1DQlUzbWJpakM3bEdvVUtLcU13anpSVDZxRzczTFNCczhRbThDeVJQWXlQX05aUUJGS2x1dXdodnZVaEVVZGt1cmJQTzdWZlBkcl81aUJlM1JRM1hwRzVVNTc2LVdzb1FvY1Q2SzVPd19WTElZWFNLXzV6MlRjZlFRNmxnNHg2VDQyWHM?oc=5",
+      "published": "2026-12-11T18:09:51+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Team news: Melissa Clarke-Reed makes two changes - Arsenal.com"
+    },
+    {
+      "desc": "Hugo Lloris announces retirement Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T19:01:03.306263+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnJ5UER6WmRoaUlXdldLdHl1WHlmcVNFbnB3c1BGSmdlelFYRUU1SHc1N0FkQXkzellzSzJtQUdJamJITS10Z2dxOEtmWVowMm1tSEl2Z3NmNU02OUVLaVJLX3FkZ0txdGVMOVBKVFk1RlhMUkdkckh6bTR6UjMwVEptZ3c?oc=5",
+      "published": "2026-12-11T18:08:00+00:00",
+      "publisher": "https://www.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Hugo Lloris announces retirement - Tottenham Hotspur"
+    },
+    {
+      "desc": "England have been drawn in Group B with Denmark, Colombia and Morocco for the 2027 Women's World Cup in Brazil.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-11T19:01:03.306278+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13622718/womens-world-cup-2027-draw-england-to-face-denmark-colombia-and-morocco-as-republic-of-ireland-face-usa-sweden-and-philippines",
+      "published": "2026-12-11T18:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "England learn Women's World Cup opponents as Rep of Ireland grouped with USA"
+    },
+    {
       "desc": "IF MANCHESTER UNITED did a cursory background check on Richarlison they would give him a swerve. Richarlison is practica",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-11T18:00:49.177419+00:00",
@@ -7060,6 +7180,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "England drawn with Colombia for 2027 Women's World Cup"
+    },
+    {
+      "desc": "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-11T19:01:03.306325+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T17:42:04+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Clubs reminded kicking spare balls will be punished"
     },
     {
       "desc": "Man City Points Deduction: Everton Tariff Puts the Floor at 42 (11 December) The False 9",
@@ -7112,6 +7242,16 @@
       "title": "National League lift Truro City's transfer embargo - BBC"
     },
     {
+      "desc": "No surprises that the guy who pulled the funny face in that World Cup semi-final has enjoyed his finest afternoons as a ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-11T19:01:03.306423+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16360669/Enzo-Fernandez-Rayan-Cherki-Man-City-Chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-11T16:36:47+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "How 'coach's son' Enzo Fernandez has muscled Rayan Cherki out of the Man City team, why Chelsea are still bitter about his exit and how Arge"
+    },
+    {
       "desc": "Who is the best FPL captain for Gameweek 15? Premier League",
       "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-11T18:00:49.177530+00:00",
@@ -7122,6 +7262,16 @@
       "title": "Who is the best FPL captain for Gameweek 15? - Premier League"
     },
     {
+      "desc": "Donald Trump has been accused of ordering FIFA president Gianni Infantino to sack an official over his links to former U",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-11T19:01:03.306448+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16362771/Donald-Trump-ordered-Gianni-Infantino-sack-FIFA-official-2026-World-Cup-committee.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-11T16:32:07+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Donald Trump 'ordered Gianni Infantino to sack top FIFA official' who was part of 2026 World Cup committee and received £320,000 pay-off"
+    },
+    {
       "desc": "Liverpool FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-11T18:00:49.177542+00:00",
@@ -7130,6 +7280,16 @@
       "publisher": "https://ticketing.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "- Liverpool FC"
+    },
+    {
+      "desc": "Romano: Agents of Lazio star Taylor met Milan over move – the background LiveScore",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T19:01:03.306493+00:00",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVmhwZzNla2xSWlBZN3laMUh3ODFrbElna1BPV0pBN1ZXM0dzeG4xczh5VGFtY0pGSFZEQ1piOU1VV0I1d1pFT0hFdmZrbVVfZ0YtREFUMjlJSzFLemJxYVVka2pPTHIyZC1KUF9TblpVUFJTVkxPYlhwX0I2cDVQR1pyRkpuYUxKQ2VRa3FsdGM1dEUyTHllc3FrYm9ZZWRJdTZ3YXp5NHRtV2lTR0J5akZ0R0hkUzdvNnpQSlRjTUdOYkc1RHRvTEtYeTl6UQ?oc=5",
+      "published": "2026-12-11T16:18:43+00:00",
+      "publisher": "https://www.livescore.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano: Agents of Lazio star Taylor met Milan over move – the background - LiveScore"
     },
     {
       "desc": "HUFC release Wild, Deeming & Smith suspension statement - length of bans revealed Hartlepool Mail",
@@ -7362,6 +7522,16 @@
       "title": "Carlisle United lose midfielder as Stockport County recall Callum Camps - Yahoo"
     },
     {
+      "desc": "Mauricio Pochettino says he is in a 'race' to make Manchester United's struggling stars believe in his methods, and reve",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-11T19:01:03.306823+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16362787/Mauricio-Pochettino-warns-Man-United-star-buy-team-dinner.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-11T15:09:21+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Mauricio Pochettino warns Man United star he will have to buy the team dinner after missing meeting - while Frank Lampard reveals Coventry a"
+    },
+    {
       "desc": "Training Trousers & Shorts | Sale | Offers Arsenal Direct",
       "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-11T16:01:04.097771+00:00",
@@ -7420,6 +7590,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "FA Cup third round TV games confirmed with Arsenal’s trip to Bradford on Friday before Chelsea vs Man Utd showdown"
+    },
+    {
+      "desc": "Pedro Marques to leave football development role Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-11T19:01:03.306900+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ0diZC1ZdVZkbHdHRkZzOFB0NkxGZmRoUXhyZ0JRdUNqaDJxTG4wbmFLaFMwNXRuaGtkQ0taS3ZFZ2oxbFNDOWhNREY3RFBYamhndGt0bFVjODB5a3k1YkpZOGxCSkpJT1FJOWU3VWptWDVnTUg4VURqS1NiVHpEVlpMWDBJWUFi?oc=5",
+      "published": "2026-12-11T15:00:28+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Pedro Marques to leave football development role - Liverpool FC"
     },
     {
       "desc": "McCabe: Playing at Stamford Bridge makes a massive difference | News | Official Site Chelsea Football Club",
@@ -7830,6 +8010,16 @@
       "publisher": "https://m.dongqiudi.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Adrian Bernabé far from Parma renewal, Fabrizio Romano says several clubs circling - 懂球帝"
+    },
+    {
+      "desc": "The pair were captured exiting the Mayfair venue early Monday morning, moments before officers were called to a row at a",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-11T19:01:03.307155+00:00",
+      "link": "https://www.dailymail.com/news/article-16359627/Cole-Palmer-Morgan-Rogers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-11T12:01:27+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "The moment Chelsea stars Cole Palmer and Morgan Rogers leave club with 12 women before police kick them out of luxury Mayfair hotel at 5am"
     },
     {
       "desc": "At Manchester United, where chaos has become routine, Mauricio Pochettino is embracing the pressure.",
@@ -8350,200 +8540,9 @@
       "publisher": "https://login.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "- Manchester City FC"
-    },
-    {
-      "desc": "Premier League ticket news: Crystal Palace away - loyalty point update for members | News | Official Site Chelsea Footba",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T11:01:03.342138+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXMwR0Zyd2FPREJkRktwdHJWcTBDb1Y2dUtUWnBBRjBTYUx2M05QRHl6bmNYOExpZDVPbnR1cUhMa1hRbnFGTndmRzJDWTNNMHV1ZzRXXzlvWm9jcDR2Z0liYzFhSkFuaUhVUDVzZ08tdnh0Tl9uWlA2d25ycGZzVi15X1VHY2ZmX3I0MjdZU1BmMzNNVTN5ZnIweEtoQkx3azktWHBRcWR0SV9kUkE?oc=5",
-      "published": "2026-12-11T08:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Premier League ticket news: Crystal Palace away - loyalty point update for members | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he join",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-11T08:01:00.064182+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T07:45:43+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Have Newcastle made a mistake letting Woltemade go?"
-    },
-    {
-      "desc": "Bring in Bruno Fernandes? Stick with the Arsenal defence? The dilemmas facing Fantasy Premier League managers for gamewe",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-11T08:01:00.064209+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T07:44:16+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Too late to sign Fernandes? FPL gameweek 15 dilemmas"
-    },
-    {
-      "desc": "Man City vs Chelsea Lineups and Team News: Kovacic Doubt, Emegha Has to Start The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T08:01:00.064230+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNFlVM3UwQlliUkpFSDctU0dsUFBPUVBVV20tQXhzbkRZNTd1ZHpnN2FsR0VLMmx3YkQ5M3hSTmtfelpkcFlpTDhoOUFHRFNaTnpHTVFCbGE0bFZ5Um5TeW1MNXpzUzdwNUNUVDVlOWxuTG1URWxZbUNwTUE5SWdhWE0wdERRLXVCZnhmX1czYjhjcXA4MjU4dzk2V0Rlanp2?oc=5",
-      "published": "2026-12-11T07:41:46+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Man City vs Chelsea Lineups and Team News: Kovacic Doubt, Emegha Has to Start - The False 9"
-    },
-    {
-      "desc": "La Liga duo keeping close eye on Liverpool star’s transfer situation LiveScore",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T10:01:04.181752+00:00",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMjU2TG4wd0VqSmdKdTE2YTQ4SXdwUGx5cXV0UGNQeEYzTjRsbGdqbklhY3BUMnR3NkVJdEItR0VqUFpaYUc1dnhtUUt5Mm05ekd4LUo2Vml2UEVVSFZleEVIVV8ycWJlbTZRNEJ0ZHdCM3lPR216ZndqV2NZZlF1R0padk44YkhkdFoyUjdJV19ZemIwc0hhM2F4cjhQbWY2VktmUDc3cnNueF9UQlo2cVdnLS05eVlhNHV6TlNNbVVqT0xHaDdYUnJObk4?oc=5",
-      "published": "2026-12-11T07:38:47+00:00",
-      "publisher": "https://www.livescore.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "La Liga duo keeping close eye on Liverpool star’s transfer situation - LiveScore"
-    },
-    {
-      "desc": "Register for our Webinar Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T08:01:00.064247+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUlpEVVBCNWZ4THFkZ3hvVHhWSkRoQk1Oa0o3bzZ6SEplOVhNRldMcFR1WDZTd2RKMHFSbV9MSjRyRGZGYk9yNkR0cTMzSHN6ODB2ZUoteTNzemlGbGp6NnJYLVhUN0lNTlYyTXlOQ211U2ZjZnVOdkpZbTF2U0Npc1UwY3RzcmJRUTFmenhCQjJoMzhGTlFlUmJB?oc=5",
-      "published": "2026-12-11T07:29:53+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Register for our Webinar - Manchester City FC"
-    },
-    {
-      "desc": "Manchester City v Chelsea | Match | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T13:00:53.408706+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ0NZMGE2WWY0QUhtSzhFTzZqbV9IRXlQbFA2QTc3R3pNaEVobkpmZl9QWFQ5bUdURUJ4WDlsUWtSRmZqeEplQ0gya2ZCeDNGUzFJaVMxWXFaVERLdTZJZVdJU3hPV2tOSVEwZGltXzR5UkpCaEIyaURVSW1rbHpTbURFazl4VUNRNE52ME0xYURvNXlodDUwOTJnVQ?oc=5",
-      "published": "2026-12-11T07:28:07+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Manchester City v Chelsea | Match | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Romano: Bernabé Still Far From Parma Renewal as Clubs Circle 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T09:00:53.873706+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1djJjbEF4M25HOUtrRW5WWjZJTTZFYllNUzR1NE92VHdpUVFHN1lKczdrMkF6WmxIMzBRWkpBUm1xMzVSUmtHT2FLQ1d6MUE?oc=5",
-      "published": "2026-12-11T07:04:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano: Bernabé Still Far From Parma Renewal as Clubs Circle - 懂球帝"
-    },
-    {
-      "desc": "Stream U21s against Newcastle on Sunday afternoon Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T07:01:01.598542+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNmZRMld1YlZ4UkRmZWRoY1Y0RGFrbzJLOUl1VFJQZTNIal9tODY4M0FWSXNjQjBkbHh2amtiT1k4QzRFVkt2ZWk3NTFwMm5EZlR4VU0zVmZMYWhVaEhBREwzN041OXRzLWwtdF9ESFpTM0ZRd3FlX0JMSG9ZVDNWOC10Tm15bXI3NktSZklyNFNGeUlEdnc?oc=5",
-      "published": "2026-12-11T07:00:12+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Stream U21s against Newcastle on Sunday afternoon - Arsenal.com"
-    },
-    {
-      "desc": "Lucy Bronze and Alexia Putellas are two of the best players from this generation and have been firm friends for many yea",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-11T07:01:01.598568+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T06:57:16+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "'Today might be the last day' - the bond between Bronze & Putellas"
-    },
-    {
-      "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-11T07:01:01.598588+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmlye7dex5n9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T06:48:14+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Who am I? Plus today's other quizzes"
-    },
-    {
-      "desc": "Fabrizio Romano clarifies Joao Felix’s Barcelona return links: 'He is a huge fan of Barcelona' Tribuna.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T08:01:00.064298+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWE1lcmlkUEQ4VTI0MmxIWURZaDE5cGZnQmtqcFR5N3pKM04ydWh1YjlMS0lXOEdlMDc0b09leUdUM2lrclFaOGJhSFFVODVJTk5iMThBaXdLb3d2UGl2ZXkxUEVCWlZ4QmFZSktJN1ppOGx6U2ZKN0tQd2Ixelg0NW9lZTRkRzV4aUR1VmJ2V3BpeDBGRzFNYzhkajRaU1FUVTBuYkUxcFZReVBFZTVlUFh6YlFpNmFmeXg1MUZsNEt4cm8tSXhhVNIBzgFBVV95cUxOOElaUHdDVnRJLS1FR3JhZWF5STNYN2FEcHZydmFoRnNOdDdjeXlMS1ZvU3BnYzg0N0V0WWY0aDFSQ1BaRk1OVXhEcVdpSHlwSkl2bk8wdVVUaVVNYTE4cWQwTVZZc2dqTGVuVEVMRkw5SENnUFNfMHp3NlBCbzJpeXp6MjBUZEpaby1aTkZUZ1RaaTc5VjRXcElzbXIzNUdWM3BEM1NDbzBfMnlEN2J3M3NsdF9KSVlmNmlVTU9UNDlzZk9JZzRXSV9Nam4zUQ?oc=5",
-      "published": "2026-12-11T06:47:00+00:00",
-      "publisher": "https://tribuna.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano clarifies Joao Felix’s Barcelona return links: 'He is a huge fan of Barcelona' - Tribuna.com"
-    },
-    {
-      "desc": "Ticketing Account - Tickets - Liverpool FC Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T10:01:04.181817+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FR2xESk1GeVdyRWxnbTJDcFZxcUowREJXQzJkN1JRSVdleDJwd3M3LWNTVFFTd3YtNUxVeXRzR2R5TERISFJrT0d6UWFxcE1URjdyeTVkVQ?oc=5",
-      "published": "2026-12-11T06:31:36+00:00",
-      "publisher": "https://ticketing.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Ticketing Account - Tickets - Liverpool FC - Liverpool FC"
-    },
-    {
-      "desc": "All Red Advent Calendar 2026 Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T10:01:04.181831+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT2tCb2hhdEQ1cEJaMjFXaFdHdDhDUHJYVGNDLXpuYlhkQWY4aVp3aTd5WWdURnhaRjVYRVFzUjg4VjdSdld4cks2QnNTVnczLU0zbXd1b3BfM3Y4Skl0WnlLR1pUWlNuY3l3b3NOc0NRcmVNcnlpUXljWWt2RjIxb3pjbUlfOTh1VHdCRjdFbUNyNy1YYWc?oc=5",
-      "published": "2026-12-11T06:00:03+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "All Red Advent Calendar 2026 - Liverpool FC"
-    },
-    {
-      "desc": "Andoni Iraola's pre-Leeds press conference Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T06:00:52.235543+00:00",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FWkpCX1U4WUZRdVZSdDlKZE5wNE9Na3pldF9FMVdIVDU4aE1VdmFKdG9fWXNPS0hNaXdqRkpfZnJMZWJYbGJuTDZXQUZ1Y2FxbFhQX3VRUk82dlc1SWktMlhNQ2dybHNOc2wzNEdXMWNLcTBIek84RDROVXR0dms?oc=5",
-      "published": "2026-12-11T05:55:07+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Andoni Iraola's pre-Leeds press conference - Liverpool FC"
-    },
-    {
-      "desc": "Uniting through football in our partner high schools Manchester United Website",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T09:00:53.873792+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZTRWTDR0RmRUZnNEUXNLU3VfTlNnbTZjUnFKdHZRU0l3eHdmRF9STndrRTN6OXppZDNweVJxbkh2TGRwUlR4YzhPaDRLcWg5OTJzMnBkdWdhU0d3WXR5X1NmYjFLazJMQmQyQ3JvX0FzZzJJWXVsZVpSYU9DcU9YekFaQ3VMZ2d5M1k3N08tTEF1WXJ6MDFiT2pB?oc=5",
-      "published": "2026-12-11T05:52:22+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Uniting through football in our partner high schools - Manchester United Website"
-    },
-    {
-      "desc": "Mourinho questions VAR over Bellingham red: ‘There are cats lurking in the shadows’ Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T08:01:00.064330+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TU1hNbWRxZDRjSHhETWt6d1lWLXhPRE9ZMF9sS1NYaVJTZTNkME9uR1VoNV81b0JlN0J0Rm9Kam1QM3BTRnVJ?oc=5",
-      "published": "2026-12-11T05:29:54+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Mourinho questions VAR over Bellingham red: ‘There are cats lurking in the shadows’ - Digg"
-    },
-    {
-      "desc": "FA explains Blues knockback over Beadle's handball red | Birmingham Mail - newspaper Magzter",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T07:01:01.598620+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVW1JOWZFV05fSTRGcFQzVVdQdjdVYy0yTVRpV1NLQjlSMW5PeUhJMkJKYnJZb0Z1eE83Yl8zdlBGUG54OF9IbUt1NG5GbHJsbnlTaHdwMmxmQXdmd1lBaDZaT0hfd3BGZlhfYzBrNmFROERXWjBsTjl4NVVScXZSWGVaRWRrTnI1NjBGVXNOQWNLejdTa21zZUpfWVRrbjVEeHpDMWVjNXN5MnZlQ0E1bQ?oc=5",
-      "published": "2026-12-11T04:55:59+00:00",
-      "publisher": "https://www.magzter.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "FA explains Blues knockback over Beadle's handball red | Birmingham Mail - newspaper - Magzter"
-    },
-    {
-      "desc": "Non-league preview: Hednesford and Halesowen renew rivalries in FA Trophy Express and Star",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T08:01:00.064376+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU01ESUp5QWg5LU83UVA2dFNod2dWVUlBU2xTSDNCTXVFeDBmeVdJRjRjZThXXzdZbzF0UjhCeFgzdTVpU2xUS3FyazlfN2ZTVTZCaG4wMWYwRUtFMHpodmxnNmdyMzNoc2huZU4zOVFCb3lPZGM3Tm15OUlIWjlQTUhRamlvRGJ6U1V2ay1QUUJFQWRtQUNpMFlBRTNLaHlDQzZzV2ZKVFZHN3I3bE55VDc5S0FyQURLNmhCUFpSamxKSzF3?oc=5",
-      "published": "2026-12-11T03:31:00+00:00",
-      "publisher": "https://www.expressandstar.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Non-league preview: Hednesford and Halesowen renew rivalries in FA Trophy - Express and Star"
     }
   ],
   "processed_urls": [
-    "https://www.bbc.co.uk/sport/football/articles/cm98xy2j8k1ko",
     "https://www.bbc.co.uk/sport/football/articles/c85y13pv69xwo",
     "https://www.thesun.co.uk/sport/41021367/kevin-de-bruyne-wife-napoli-quit-transfer",
     "https://www.bbc.co.uk/sport/football/articles/cq39glw42xkjo",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41342784/roberto-de-zerbi-destiny-udogie-tottenham-instagram",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQTZQNzVYaWlmaHJHU0Y5LUpPdFFqSFIzNTBsUXZIelpnVXQ2TnFEaFM2Wkw4Z0xVWm1iU2p0QVpFVm5Ua09PSXU4c2lhSl9BajFpa2M2YnVTSkJjUjdGczZ3OEhoQkdTOGltdl9md2xHVVltaVJLdF93VUlNZlJiUkxEb0ZhalZkaTAxR0JFYUZHLTMxVnBEdXBsdm4",
     "https://www.thesun.co.uk/sport/41349653/mauricio-pochettino-son-man-utd-premier-league-struggles",
-    "https://www.thesun.co.uk/sport/41352887/man-utd-avoid-richarlison-target-transfers-strikers-danny-welbeck"
+    "https://www.thesun.co.uk/sport/41352887/man-utd-avoid-richarlison-target-transfers-strikers-danny-welbeck",
+    "https://www.dailymail.com/sport/football/article-16362971/man-city-accountants-investigation.html"
   ],
   "s_overflow": {},
   "schema_version": 4
