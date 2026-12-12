@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 23,
+        "calls": 24,
         "errors": 0,
-        "requests": 23
+        "requests": 24
       }
     },
-    "calls": 23,
+    "calls": 24,
     "date": "2026-12-12",
     "errors": 0,
-    "input_tokens": 142129,
-    "output_tokens": 15510,
-    "requests": 23
+    "input_tokens": 148749,
+    "output_tokens": 16035,
+    "requests": 24
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2363,6 +2363,41 @@
       "title": "英超单轮出现六次裁判误判，追平历史纪录",
       "updated_at": "2026-11-18T13:01:15.375823+00:00"
     },
+    "48aef7dbd7f1": {
+      "article_title": "‘I’m part of the club too, no? – Pochettino demands to be involved in Man Utd hiring sporting director after Wilcox axe",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "c93cab6e82a0c770",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 396
+        }
+      ],
+      "created_at": "2026-12-12T13:00:56.311265+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "b81240da3f995e6d",
+      "event_id": "48aef7dbd7f1",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-12T13:00:56.311265+00:00",
+          "origin": "created",
+          "title": "‘I’m part of the club too, no? – Pochettino demands to be involved in Man Utd hiring sporting director after Wilcox axe",
+          "url": "https://www.thesun.co.uk/sport/41359604/manchester-united-mauricio-pochettino-sporting-dirdctor-jason-wilcox-ratcliffe"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41359604/manchester-united-mauricio-pochettino-sporting-dirdctor-jason-wilcox-ratcliffe",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 396,
+      "title": "波切蒂诺要求参与曼联体育总监任命",
+      "updated_at": "2026-12-12T13:00:56.964927+00:00"
+    },
     "4d1629f2aa10": {
       "article_title": "Man City chiefs Khaldoon Al Mubarak and Ferran Soriano seen for first time after damning report as they attend Nou Camp",
       "attempts": 1,
@@ -3272,41 +3307,6 @@
       "telegram_message_id": 376,
       "title": "阿森纳主场2-4负皇马，欧冠不败金身告破",
       "updated_at": "2026-12-09T23:01:05.512771+00:00"
-    },
-    "76bbdd4682d9": {
-      "article_title": "‘No longer necessary’ – England fans boo Spain gesture before Nations League showdown as ITV viewers left divided",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "026078228469fa4f",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 144
-        }
-      ],
-      "created_at": "2026-11-15T20:19:36.777686+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "f475a145550e2b22",
-      "event_id": "76bbdd4682d9",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-15T20:19:36.777686+00:00",
-          "origin": "created",
-          "title": "‘No longer necessary’ – England fans boo Spain gesture before Nations League showdown as ITV viewers left divided",
-          "url": "https://www.thesun.co.uk/sport/41032033/spain-england-nations-league-world-cup-trophy"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41032033/spain-england-nations-league-world-cup-trophy",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 144,
-      "title": "英格兰球迷赛前嘘西班牙世界杯奖杯展示，ITV观众意见分裂",
-      "updated_at": "2026-11-15T20:19:37.268743+00:00"
     },
     "76d8f9d5ff55": {
       "article_title": "England fans mock ‘pathetic’ Cucurella after bizarre attempt to get Harry Kane penalty overturned against Spain",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-12",
-  "last_scan_at": "2026-12-12T12:00:48.817193+00:00",
+  "last_scan_at": "2026-12-12T13:00:47.702968+00:00",
   "last_summary_sent_at": "2026-12-11T22:01:24.324628+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,86 @@
     "updated_at": "2026-12-11T22:01:24.302553+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Spurs Nike Kids Reflective THFFC Long Sleeve Drill Top 2026/27 I Spurs Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T13:00:47.704896+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSFQwM2lpeDU2UXhFRV9rZzR4VUhGMnBrVVdZdWtaYjViR0tWUHc5a2JiaEJOVm5wZ0ZJbFA1TlBPakJKUkpQLW1JYVVRMjZ6M0ZwMEhwYzRINnQ0N1dPekw1NUctLTlmR0JDZ05SN1dZNGhoblVnMm0wRTRYVlNQVVItQUFXODF4V1RvWXJIUzNOODNaYV81V1MxcmNNUjV5a1JnRXc3dXJnUGlFSWtUOXgxU2p4bHItZ3g4?oc=5",
+      "published": "2026-12-12T12:34:40+00:00",
+      "publisher": "https://shop.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Spurs Nike Kids Reflective THFFC Long Sleeve Drill Top 2026/27 I Spurs - Tottenham Hotspur"
+    },
+    {
+      "desc": "Luca Williams-Barnett Men's Elite Premier League Tottenham Hotspur Third Shirt 2026/27 I Spurs Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T13:00:47.704915+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRDJJWFdwbjR5YWJfbUZZaGllVzdWRmVXbkJsT0owS1dJRnVIQWV5akFYUnlCYjQ0cEJXWmY1cHE5bFJKYk9DRGFUc1NoMThTMXhUR3YzekEzMXk4MU1YaWpIUjJBOXBzb2Q4SC1nZUVFVTQ4MlY0LUpSSHFCbUYyX0Y5Y21MUXd1MDZqT1ZkWG9VeFlUbUx6QjdJTHp2Qmk5cjBGSm5MVERiak9qZkxtYlJNUXlFaTJaczBvZVJhYWNHa2ZJUWdyclUxb1R6T0F1LUg3M0ZjcXJRRG5ibG8w?oc=5",
+      "published": "2026-12-12T12:34:40+00:00",
+      "publisher": "https://shop.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Luca Williams-Barnett Men's Elite Premier League Tottenham Hotspur Third Shirt 2026/27 I Spurs - Tottenham Hotspur"
+    },
+    {
+      "desc": "CHELSEA lovers can enjoy unbeatable VIP experience at Stamford Bridge at an unmissable price with these top deals. Perfe",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-12T13:00:47.704932+00:00",
+      "link": "https://www.thesun.co.uk/sport/39471356/chelsea-ticket-deal-price-hotel-premier-league-stamford-bridge/",
+      "published": "2026-12-12T12:10:13+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Chelsea tickets and VIP hospitality for Premier League matches at Stamford Bridge from just £155pp"
+    },
+    {
+      "desc": "ARSENAL fans can snap up tickets to watch the Premier League champions take on their challengers from the best seats in ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-12T13:00:47.704946+00:00",
+      "link": "https://www.thesun.co.uk/sport/39227637/arsenal-premier-league-champions-ticket-hotel-deal/",
+      "published": "2026-12-12T12:09:12+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Arsenal tickets and hospitality deals to Premier League and Champions League matches at The Emirates Stadium"
+    },
+    {
+      "desc": "MAURICIO POCHETTINO expects to be consulted on Manchester United’s choice of a new director of football. United co-owner",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-12T13:00:47.704961+00:00",
+      "link": "https://www.thesun.co.uk/sport/41359604/manchester-united-mauricio-pochettino-sporting-dirdctor-jason-wilcox-ratcliffe/",
+      "published": "2026-12-12T12:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘I’m part of the club too, no? – Pochettino demands to be involved in Man Utd hiring sporting director after Wilcox axe"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-12T13:00:47.704973+00:00",
+      "link": "https://www.skysports.com/football/stoke-city-vs-west-bromwich-albion/live/560747",
+      "published": "2026-12-12T12:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Stoke take the lead against West Brom LIVE!"
+    },
+    {
+      "desc": "Real Madrid out-of-favour defender will not leave the club in January – Romano Yahoo Sports",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T13:00:47.704988+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaS12MUVQQ2F0QndncU0zVkFrZ2JYemViUXlJVEF6QV8yM2huTHA4Z2VNN1VWY0xvOVVKY1ZwOE5HaE54QXVlcDJTSGl1RE4tSWtjNmdtQmlhQ09IbVhEcWkybDZndWNHbmpJR1J1MHdhVDdXczM0RDVzN1FZZ3R6UFRGVDU4THI1Mk81enNrQmk?oc=5",
+      "published": "2026-12-12T11:51:00+00:00",
+      "publisher": "https://sports.yahoo.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Real Madrid out-of-favour defender will not leave the club in January – Romano - Yahoo Sports"
+    },
+    {
+      "desc": "Confirmed Chelsea line up vs London City Lionesses | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T13:00:47.705002+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFFyRW13MXVxMU0tcURZZG5RTlJjMWhfOGdIRjE4V3R6UXNERk5Xa29aMkQ2QmcwY0FpTmJTUzZUQndZMENhMGJBVjFXV00xdDhFd1plalN5V0w2U1ptMWhGSTYxckR2MHVqU2xUMFYzWHMxRU1LeS1wMWJOd0ktWHZCLTM1UTVuUTM3SGZOVGN3aWtlNFdyYjRGeG5tR19y?oc=5",
+      "published": "2026-12-12T11:45:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Confirmed Chelsea line up vs London City Lionesses | News | Official Site - Chelsea Football Club"
+    },
     {
       "desc": "Birkenhead football club update after fight at match sees children in tears Liverpool Echo",
       "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7142,6 +7222,16 @@
       "title": "City v Chelsea: Premier League action returns to the Etihad - Manchester City FC"
     },
     {
+      "desc": "And it happened as expected! Goodbye Lukaku Haberler.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T13:00:47.705140+00:00",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PemF2X3R6VW56VW5QMUNxbnktNlN1UExDWTc5LUJNVEhWdDQ4UldfU3pMTUQtSEdHM3pJRnlmamh6U3B4dnBnd01hLURkdi1lYjh6VmFRTnBDbjgxemJ0WFlvM3lSVnRXX3RLbW1SamE0b2tPRDB1bkowV0FMcGM?oc=5",
+      "published": "2026-12-12T09:21:49+00:00",
+      "publisher": "https://en.haberler.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "And it happened as expected! Goodbye Lukaku - Haberler.com"
+    },
+    {
       "desc": "ENZO MARESCA'S Manchester City welcomes his old side Chelsea to the Etihad for a peach of a Saturday night kick-off. To ",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-12T10:00:55.695206+00:00",
@@ -7240,6 +7330,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Maresca faces Chelsea reunion after bitter separation"
+    },
+    {
+      "desc": "Liverpool / Leeds United - Premier League - Anfield, Liverpool Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T13:00:47.705256+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdEdveGtMWmR5S1ZubHNNeTZ2WFRDRGJULTNoZWVFdWpTLWpYY0RWYjA3R0QzUEhCRnJNM0R1TGJRMXQyMDhGbkZERkVyZ1VjaHJhQzJDT3lrLWJIZnQtU1o1cHpxY2tlZS0xUVZZUWVPcmN5R2dGQkh3WmRtSkdQSUZWQ1ZoeUwwOEhnS1QwYlFWRUF2dy1FeFoxMTdaOTBsODVDbA?oc=5",
+      "published": "2026-12-12T07:45:38+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Liverpool / Leeds United - Premier League - Anfield, Liverpool - Liverpool FC"
     },
     {
       "desc": "Fleetwood Town U21 vs Sheffield United U21 Match Preview & Report | 2026/2027 | Professional Development League Premier ",
@@ -8440,110 +8540,9 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Mauricio Pochettino warns Man United star he will have to buy the team dinner after missing meeting - while Frank Lampard reveals Coventry a"
-    },
-    {
-      "desc": "Training Trousers & Shorts | Sale | Offers Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T16:01:04.097771+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObkxBa3VtdkUySWh6aWxRbEh1bUdMTDZvT0lrMEljTE5mNUdfdmRiQ01ZeGFiTHlnNG90VGFzTWZMc2UtQTM5UTV3dHFld3M3YWNENjBCMldwU05Yc2R6eDA1OUplM3pNUlV2R0U4S29NM19EUEh4WDY5eWVQYm5UMjRMT0NDbEFHNkNraUoweFQwV3c4Q3g3UDZaOTlJZGJp?oc=5",
-      "published": "2026-12-11T15:07:06+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Training Trousers & Shorts | Sale | Offers - Arsenal Direct"
-    },
-    {
-      "desc": "Tops | Sale | Offers Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T16:01:04.097784+00:00",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95NGhhblBxYVBqV1BYNmE4VkVoQThHVTZhajEybk9hYVQ1bnhxZTJfNzZjQk9TSWpKZ2VGbmJOZjBVcEVOWTRCN2x6M3pEQkZ1NVhKb2V0aDNBSzJSUDZfLU1FdU44WTQ1YWdOcGMyem4tUDN6?oc=5",
-      "published": "2026-12-11T15:05:29+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Tops | Sale | Offers - Arsenal Direct"
-    },
-    {
-      "desc": "MAURICCIO POCHETTINO dubbed Bruno Fernandes “priceless” as he revealed that he had an hour-long meeting with the Manches",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-11T16:01:04.097799+00:00",
-      "link": "https://www.thesun.co.uk/sport/41351241/mauricio-pochettino-bruno-fernandes-meeting-man-utd/",
-      "published": "2026-12-11T15:04:43+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Mauricio Pochettino reveals hour-long chat with Bruno Fernandes as Man Utd star is late for team meeting"
-    },
-    {
-      "desc": "'Serious interest' in Plymouth Argyle takeover - Hallett BBC",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T16:01:04.097814+00:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wTkNzNzBVLXNDMEF3TTVtY2ZjTElmSEQxVUFpZ09LOUF0VGw2cGZrV1M3TGE2Qm1CUHNnTVhvXzJJR0dFQlhtaGh6QVQ2ZUp5N1hjNUxHWFI5SDZ2RHhJbEFuZ2NpREV4V1hR?oc=5",
-      "published": "2026-12-11T15:03:42+00:00",
-      "publisher": "http://news.bbc.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "'Serious interest' in Plymouth Argyle takeover - Hallett - BBC"
-    },
-    {
-      "desc": "Arteta gives injury update on Saka and Zubimendi Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T17:00:54.168406+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVRWYlVKTlNTN0xGbmRrSXVCeVhzWXdURXNEa3o4RzM4MVlOOHFPMU1QNWF0YVFHMDB1UUJFb2QyZ1BqZ0VvU2l1dG5HOFE1bnZpcTJkcGJqdDVxb3AzbFVScDZGQUNCa0ZoVmVJcERsakNObHUxM1lSc1J0aHpBWkFzRFVYLVBTZ25aMVdGeFhiTWRL?oc=5",
-      "published": "2026-12-11T15:01:04+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Arteta gives injury update on Saka and Zubimendi - Arsenal.com"
-    },
-    {
-      "desc": "TNT Sports have confirmed their televised games for the FA Cup third round, with Chelsea vs Manchester United the stando",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-11T16:01:04.097830+00:00",
-      "link": "https://www.thesun.co.uk/sport/41351561/fa-cup-tv-games-arsenal-bradford-chelsea-man-utd/",
-      "published": "2026-12-11T15:01:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "FA Cup third round TV games confirmed with Arsenal’s trip to Bradford on Friday before Chelsea vs Man Utd showdown"
-    },
-    {
-      "desc": "Pedro Marques to leave football development role Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T19:01:03.306900+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ0diZC1ZdVZkbHdHRkZzOFB0NkxGZmRoUXhyZ0JRdUNqaDJxTG4wbmFLaFMwNXRuaGtkQ0taS3ZFZ2oxbFNDOWhNREY3RFBYamhndGt0bFVjODB5a3k1YkpZOGxCSkpJT1FJOWU3VWptWDVnTUg4VURqS1NiVHpEVlpMWDBJWUFi?oc=5",
-      "published": "2026-12-11T15:00:28+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Pedro Marques to leave football development role - Liverpool FC"
-    },
-    {
-      "desc": "McCabe: Playing at Stamford Bridge makes a massive difference | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T16:01:04.097847+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORlVVYTQ0T2FEN1dWeHJoVU1GYktDSUhNcEhpd3UzdEplWjZNbFplV2dJSUVlMlJCcmNxSGJYQTBGTTE0Rkh1eXNCUG1TdEpsWURIQUNMSUFzS3l4UUs2UzBVdnA1MUFTN2NhbXhJSE1KemZTT0N6ZmJjSFB5UzFZQmZVdnRnblF5enZQQmpSUGlMVXMwTFdZTjFCTTZIckNWb2lhbg?oc=5",
-      "published": "2026-12-11T15:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "McCabe: Playing at Stamford Bridge makes a massive difference | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Hibernian have the opportunity to \"write history\" in Sunday's Scottish League Cup final meeting with Rangers at Hampden,",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-11T16:01:04.097867+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T14:58:46+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Hibs can 'write history' in final, says Reedijk"
-    },
-    {
-      "desc": "Arsenal Women surprise dedicated travelling supporters Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T15:01:11.659728+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNekE4NWdQUkdyckl6VkVIMTluRFBxVW9od2VNZUJ4bDRQZVFFUkJQMWljQ2VUenlnazRtakg4VmpYVnBEazNQV3R2ZG9nX3RWTXJnekluUjJ6a3I4QU45QlZsUVYxbGtKZlBVVFdzTmhJcDJRSGNTcm9ycEs5YzlHNVZ2QVplalJLbUNZc2pTejR5dFdIZ293cFBVS2Q?oc=5",
-      "published": "2026-12-11T14:57:04+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Arsenal Women surprise dedicated travelling supporters - Arsenal.com"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41032033/spain-england-nations-league-world-cup-trophy",
     "https://www.thesun.co.uk/sport/41032336/england-fans-mock-marc-cucurella-harry-kane-penalty",
     "https://www.skysports.com/football/spain-vs-england/report/554117",
     "https://www.thesun.co.uk/sport/41032781/arsenal-martin-zubimendi-injury-spain-england-nations-league",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE01NG8waWNmb1RGQTBCN3pWNlVhVWNJYzRLUVphVkJuWHNOTWotUjhTZS1hMlJVeGQtbjFpYXdQMWtFZ21IeVhGNTExQXp2Q1RfeUJfS3ZvcG1qbjJRZ0l0QzBXYXBXTGtoOUtCZmxwUzhzeExa",
     "https://www.dailymail.com/sport/football/article-16362531/Chelsea-Man-City.html",
     "https://www.dailymail.com/sport/football/article-16363395/arsenal-arteta-european-regression.html",
-    "https://www.thesun.co.uk/sport/41359413/enzo-fernandez-chelsea-man-city-transfer"
+    "https://www.thesun.co.uk/sport/41359413/enzo-fernandez-chelsea-man-city-transfer",
+    "https://www.thesun.co.uk/sport/41359604/manchester-united-mauricio-pochettino-sporting-dirdctor-jason-wilcox-ratcliffe"
   ],
   "s_overflow": {},
   "schema_version": 4
