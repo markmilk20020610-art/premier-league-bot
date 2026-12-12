@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 13,
+        "calls": 14,
         "errors": 0,
-        "requests": 13
+        "requests": 14
       }
     },
-    "calls": 13,
+    "calls": 14,
     "date": "2026-12-12",
     "errors": 0,
-    "input_tokens": 87457,
-    "output_tokens": 8898,
-    "requests": 13
+    "input_tokens": 93308,
+    "output_tokens": 9561,
+    "requests": 14
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -5968,41 +5968,6 @@
       "title": "曼联足球总监杰森·威尔科克斯离任",
       "updated_at": "2026-12-01T13:01:13.666553+00:00"
     },
-    "db0cdb826947": {
-      "article_title": "Kevin De Bruyne’s wife reveals star will QUIT Napoli ‘the sooner the better’ after rows with boss, team-mates and fans",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "0a7f4412647e62ef",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 138
-        }
-      ],
-      "created_at": "2026-11-14T00:01:03.015642+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "fc120b3561e49c3d",
-      "event_id": "db0cdb826947",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-14T00:01:03.015642+00:00",
-          "origin": "created",
-          "title": "Kevin De Bruyne’s wife reveals star will QUIT Napoli ‘the sooner the better’ after rows with boss, team-mates and fans",
-          "url": "https://www.thesun.co.uk/sport/41021367/kevin-de-bruyne-wife-napoli-quit-transfer"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41021367/kevin-de-bruyne-wife-napoli-quit-transfer",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 138,
-      "title": "德布劳内妻子放话：越快越好，他将离开那不勒斯回比利时",
-      "updated_at": "2026-11-14T00:01:03.553324+00:00"
-    },
     "dbba25c87e44": {
       "article_title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
       "attempts": 1,
@@ -6738,6 +6703,41 @@
       "title": "布里斯托流浪者解雇史蒂夫·埃文斯，阿什利·科尔被曝洽谈接任",
       "updated_at": "2026-11-29T13:01:07.297362+00:00"
     },
+    "f1778aae2886": {
+      "article_title": "Enzo Maresca insists he can NOT shed light on acrimonious Chelsea exit as Man City boss reveals explosive fallout with Stamford Bridge bosse",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "dbd2a00e1cfde4a9",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 391
+        }
+      ],
+      "created_at": "2026-12-12T04:01:01.563486+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "6e4976a955d57b00",
+      "event_id": "f1778aae2886",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-12T04:01:01.563486+00:00",
+          "origin": "created",
+          "title": "Enzo Maresca insists he can NOT shed light on acrimonious Chelsea exit as Man City boss reveals explosive fallout with Stamford Bridge bosse",
+          "url": "https://www.dailymail.com/sport/football/article-16362219/enzo-maresca-chelsea-exit-manchester-city.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16362219/enzo-maresca-chelsea-exit-manchester-city.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 391,
+      "title": "恩佐·马雷斯卡谈切尔西分手：像一场不愉快的离婚",
+      "updated_at": "2026-12-12T04:01:02.335031+00:00"
+    },
     "f211223603f4": {
       "article_title": "No amount of history or trophies will save Man Utd if they carry on like this – they’re sleepwalking towards relegation",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-12",
-  "last_scan_at": "2026-12-12T03:01:06.716318+00:00",
+  "last_scan_at": "2026-12-12T04:00:53.887172+00:00",
   "last_summary_sent_at": "2026-12-11T22:01:24.324628+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -8543,7 +8543,6 @@
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41021367/kevin-de-bruyne-wife-napoli-quit-transfer",
     "https://www.bbc.co.uk/sport/football/articles/cq39glw42xkjo",
     "https://www.thesun.co.uk/sport/41014133/man-utd-mauricio-pochettino-liverpool-southampton",
     "https://www.thesun.co.uk/sport/41022651/pochettino-manchester-united-fitness-changes",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41349653/mauricio-pochettino-son-man-utd-premier-league-struggles",
     "https://www.thesun.co.uk/sport/41352887/man-utd-avoid-richarlison-target-transfers-strikers-danny-welbeck",
     "https://www.dailymail.com/sport/football/article-16362971/man-city-accountants-investigation.html",
-    "https://www.thesun.co.uk/sport/41354422/xabi-alonso-cole-palmer-morgan-rogers-chelsea-hotel"
+    "https://www.thesun.co.uk/sport/41354422/xabi-alonso-cole-palmer-morgan-rogers-chelsea-hotel",
+    "https://www.dailymail.com/sport/football/article-16362219/enzo-maresca-chelsea-exit-manchester-city.html"
   ],
   "s_overflow": {},
   "schema_version": 4
