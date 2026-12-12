@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 1,
+        "calls": 2,
         "errors": 0,
-        "requests": 1
+        "requests": 2
       }
     },
-    "calls": 1,
+    "calls": 2,
     "date": "2026-12-13",
     "errors": 0,
-    "input_tokens": 6207,
-    "output_tokens": 632,
-    "requests": 1
+    "input_tokens": 12335,
+    "output_tokens": 1194,
+    "requests": 2
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3308,41 +3308,6 @@
       "title": "阿森纳主场2-4负皇马，欧冠不败金身告破",
       "updated_at": "2026-12-09T23:01:05.512771+00:00"
     },
-    "76d8f9d5ff55": {
-      "article_title": "England fans mock ‘pathetic’ Cucurella after bizarre attempt to get Harry Kane penalty overturned against Spain",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "8690906075648eea",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 145
-        }
-      ],
-      "created_at": "2026-11-15T21:00:50.957813+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "7e274a1b77700e51",
-      "event_id": "76d8f9d5ff55",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-15T21:00:50.957813+00:00",
-          "origin": "created",
-          "title": "England fans mock ‘pathetic’ Cucurella after bizarre attempt to get Harry Kane penalty overturned against Spain",
-          "url": "https://www.thesun.co.uk/sport/41032336/england-fans-mock-marc-cucurella-harry-kane-penalty"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41032336/england-fans-mock-marc-cucurella-harry-kane-penalty",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 145,
-      "title": "英格兰球迷嘲讽库库雷利亚，凯恩点球助三狮领先西班牙",
-      "updated_at": "2026-11-15T21:00:51.591146+00:00"
-    },
     "7743985231f2": {
       "article_title": "Man City's top execs could be kicked out of football: Independent Football Regulator open investigation following bombshell 958-page publica",
       "attempts": 1,
@@ -4987,6 +4952,41 @@
       "telegram_message_id": 155,
       "title": "一名男子因对姆巴佩种族歧视辱骂被定罪",
       "updated_at": "2026-11-17T13:01:05.563162+00:00"
+    },
+    "b64d99cb8081": {
+      "article_title": "Liverpool 0 Leeds 0: Reds rue missed chances against high-flying Whites",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "bf4f3d1a95a0d51b",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 400
+        }
+      ],
+      "created_at": "2026-12-12T17:00:52.119755+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "9f1b3f761c3477d9",
+      "event_id": "b64d99cb8081",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-12T17:00:52.119755+00:00",
+          "origin": "created",
+          "title": "Liverpool 0 Leeds 0: Reds rue missed chances against high-flying Whites",
+          "url": "https://www.thesun.co.uk/sport/41368080/liverpool-leeds-draw-premier-league-calvert-lewin"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41368080/liverpool-leeds-draw-premier-league-calvert-lewin",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 400,
+      "title": "利物浦主场0-0闷平利兹联，遭遇三连不胜",
+      "updated_at": "2026-12-12T17:00:52.912463+00:00"
     },
     "b7b11d23f83c": {
       "article_title": "Tottenham ‘turned down chance to sign James Trafford in cut-price transfer’ despite ‘loving’ England goalkeeper",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-12",
-  "last_scan_at": "2026-12-12T16:00:49.607791+00:00",
+  "last_scan_at": "2026-12-12T17:00:48.007086+00:00",
   "last_summary_sent_at": "2026-12-11T22:01:24.324628+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,106 @@
     "updated_at": "2026-12-11T22:01:24.302553+00:00"
   },
   "news_pool": [
+    {
+      "desc": "LIVERPOOL went three games without a win after fluffing their lines in a 0-0 draw at home to Leeds. It was Liverpool's f",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-12T17:00:48.008969+00:00",
+      "link": "https://www.thesun.co.uk/sport/41368080/liverpool-leeds-draw-premier-league-calvert-lewin/",
+      "published": "2026-12-12T16:53:59+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Liverpool 0 Leeds 0: Reds rue missed chances against high-flying Whites"
+    },
+    {
+      "desc": "Pools rally to secure FA Trophy progress with Ashton United win Hartlepool Mail",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T17:00:48.008989+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYkxYa0swLVVBSjJIdlVKam9LMjZ3d0lScFZ5QTVERnBoVXpwMEtzSVpNTG5CeVJRNC1LS25mSmFxcFJYRUN3S0pkcVJJb1hUQTF0TS1XTUdUSkJWRHI2cG80b2FZY3NpYlRldTZMQW53ZnFyekt6X20xcGxpWWgwc1dqT0dMYWZ3T2FQVkgzTDVvM3VxT3ZBQ0tfNnd5bWRmUjV2VG1BdWUtdkY0SmQyRnJ3eENjNUxNdHZ6aS1GdE9KWmk0VS1J?oc=5",
+      "published": "2026-12-12T16:52:00+00:00",
+      "publisher": "https://www.hartlepoolmail.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Pools rally to secure FA Trophy progress with Ashton United win - Hartlepool Mail"
+    },
+    {
+      "desc": "THE VERDICT of the Newcastle fans was brutal. But unfair only to Sunderland. “You’re going down with the Mackems,” the v",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-12T17:00:48.009005+00:00",
+      "link": "https://www.thesun.co.uk/sport/41369791/matias-fernandez-pardo-brace-newcastle-ipswich-dara-oshea/",
+      "published": "2026-12-12T16:51:55+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Ipswich 0 Newcastle 3: Fernandez-Pardo bags brace as Toon blitz Tractor Boys in first ten minutes"
+    },
+    {
+      "desc": "Man City vs Chelsea Confirmed Lineups: Doku Starts, Foden and Cherki Benched The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T17:00:48.009020+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdG1nWTlVWWVQeEZWWXdkZ2V3SU55eUdSQ2FqeC1ja2pGR2EyVmhseVJCblNtS0U2MExDQ203d0JzSDZuM2U5LWhLc2NaSE9xa2IweDJnLS1Td1JQcFJRLUJIdXg4Q0ZxNjVpZWJXRERyNko1a3EzU1FWeG9xSWdZT3RJeTROQjUyTXRMNQ?oc=5",
+      "published": "2026-12-12T16:38:43+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Man City vs Chelsea Confirmed Lineups: Doku Starts, Foden and Cherki Benched - The False 9"
+    },
+    {
+      "desc": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights ",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-12T17:00:48.009036+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T16:36:17+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Chelsea ensure London remains royal blue"
+    },
+    {
+      "desc": "Fabrizio Romano explains what Benjamin Sesko is thinking amid links with European giants Yahoo Sports",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T17:00:48.009051+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ2dWekVnUUw3Qy1XZlk1UTNCU2NxTnNZVWZ2LW9XQXQxd2pqU1BsMnlMQ1o3TUhVWldHaWl1SlhpWDJsSmdVZXVWTnQ4a3RRTzNMQ19tRERCbnlkcGZRaXpfTkpJVTBwUnJBTEdnWlBxVUg5QVNqTUpiN1RvMHc4Q0FjMTZYUWdETHVPZXpCdTJnVncwNHl5VlRmRQ?oc=5",
+      "published": "2026-12-12T16:30:00+00:00",
+      "publisher": "https://sports.yahoo.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano explains what Benjamin Sesko is thinking amid links with European giants - Yahoo Sports"
+    },
+    {
+      "desc": "Predicted line-ups for Premier League teams in Matchweek 15 Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T17:00:48.009064+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFRRd0pTUmtRUzlyOFVyYlQzeEhkdm9HSllvNDViYXAtZzZhNzIyVzJPRjlrNlMtcmtSR04tWHdRR1NmZVotSUVLZHZPeWVWdUVzNjBGa3dsZzV4SmhtbHRjYlZIN2JONnRJMUxXNmk5Z1YzZVluSVpMZFZIejZsSjhxUzE3MGdkMXQyUFBLWWRjWDN4alJ3dDFDQ21YY2NqRG94cndzVXA?oc=5",
+      "published": "2026-12-12T16:25:49+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Predicted line-ups for Premier League teams in Matchweek 15 - Premier League"
+    },
+    {
+      "desc": "DAVID BECKHAM has been tipped to buy Manchester United by his former team-mate Dwight Yorke. Yorke, 55, has backed the 5",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-12T17:00:48.009078+00:00",
+      "link": "https://www.thesun.co.uk/sport/41365303/david-beckham-tipped-man-utd-dwight-yorke-takeover/",
+      "published": "2026-12-12T16:20:14+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘One of his goals’ – David Beckham tipped to buy Man Utd by former team-mate as two ex-Red Devils join takeover call"
+    },
+    {
+      "desc": "CHELSEA reportedly placed an extra staff member on the bench last season to remind ex-boss Enzo Maresca to sub off playe",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-12T17:00:48.009091+00:00",
+      "link": "https://www.thesun.co.uk/sport/41362883/chelsea-extra-staff-bench-enzo-maresca-substitutes-man-city/",
+      "published": "2026-12-12T16:03:27+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Chelsea ‘put extra staff member on bench to give Enzo Maresca substitution reminders’ during injury row"
+    },
+    {
+      "desc": "Lucy Bronze says Chelsea must maintain high standards as a 5-1 win against London City Lionesses puts them five points c",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-12T17:00:48.009111+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T15:45:29+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "'Every team wants to beat us' - Bronze praises Chelsea spirit"
+    },
     {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
@@ -7230,6 +7330,16 @@
       "publisher": "https://www.footballtransfers.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "Lamine Camara to Liverpool transfer timeline confirmed - FootballTransfers.com"
+    },
+    {
+      "desc": "Manchester United Website",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T17:00:48.009292+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTXRrOFVWaUJ0cFQ0NU9zQVZWX1Z2bmJOQWFKeVZ6T0FNR2ZpODZUM0hCZ2xzRHN4YXpIWnY4VUpYX3VoTWhJVVo5R1BGaTRHN0dScWZvYjkyZUx1a0h4dlJVaEd1T0dPeFk1OEIwRlpyYTl2S0dDZm9NUTBhcGF4U0d6dWpqb2lHd2M3bTNFMmpyazJzOXNYVWp2MnE0anpyNktucVJjOEd4Ti1FdjE5Mm5kVlZPSVVUVmVSdnBRM3V2RmlF?oc=5",
+      "published": "2026-12-12T13:48:29+00:00",
+      "publisher": "https://tickets.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "- Manchester United Website"
     },
     {
       "desc": "",
@@ -7470,6 +7580,16 @@
       "publisher": "https://www.liverpoolecho.co.uk",
       "source": "https://www.thefa.com/rss",
       "title": "Birkenhead football club update after fight at match sees children in tears - Liverpool Echo"
+    },
+    {
+      "desc": "How much did Man United pay for Bruno Fernandes? Premier League News Now",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T17:00:48.009462+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLTBybFlZZmpQbFRfb2c3SEJwRGs3cWVuYzA0RGNuV1hTRzlZUzVCVmlMOTZ5d2dFMGd1VVQ5dkVpNFpzelo0MkxXU2Jxem5Zd1BhUUpLN2d5RTZQSWlEamZ1dV8ycHkxemtLU0lQZ0V1ZnBwNVoxYTJjaUhpblJBNXdHRTBZVF9IUnc?oc=5",
+      "published": "2026-12-12T11:17:30+00:00",
+      "publisher": "https://premierleaguenewsnow.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "How much did Man United pay for Bruno Fernandes? - Premier League News Now"
     },
     {
       "desc": "ENZO FERNANDEZ stuck the knife into Chelsea AGAIN as he admitted he did not \"hesitate\" before making the transfer to Man",
@@ -8420,130 +8540,9 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Netflix 'seals eye-watering deal to broadcast the World Cup' in huge blow to traditional big-name rivals"
-    },
-    {
-      "desc": "Truro City confirm transfer embargo has been lifted by National League Rayo",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T19:01:03.306120+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMEgzRXAzQWxOb1B4ZXBfdWpnM21MMklxa05hQncxT0F3SFU3aFdZc1hWRUdlT011LV9TV19WOVhDWTFsRTNyOUZVY1hLVFFmQlNVQmxSME1zRjJlak9HNl8zbE5WNjRsR2c2ck9ULTQ1ajV1aEYtVFhhcTRPRzVKWHl3R2dYRV94ckdNS2pHTFM2cGlDQ2Y3OWY3Tm1BdHp3SVNxbGZpVHdlY2R2T2ZlT3NaSXkyTVFmbTZNaFg1TTFreWNk?oc=5",
-      "published": "2026-12-11T18:40:57+00:00",
-      "publisher": "https://www.hellorayo.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Truro City confirm transfer embargo has been lifted by National League - Rayo"
-    },
-    {
-      "desc": "England face a reunion with Denmark and Colombia after being drawn against the familiar foes in their 2027 Women's World",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-11T19:01:03.306145+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16360051/england-lionesses-womens-world-cup-2027-brazil-draw.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-11T18:34:36+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Women's World Cup draw: England to face Denmark, Colombia and Morocco as Lionesses discover Brazil 2027 opponents with Emma Hayes' USA poten"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-11T19:01:03.306161+00:00",
-      "link": "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/live/560739",
-      "published": "2026-12-11T18:30:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Whiteman in from the start for Wrexham at Bolton LIVE!"
-    },
-    {
-      "desc": "It was in the summer of 2025 that Alexander Isak was Europe's hottest property, and Dominic Calvert-Lewin was wondering ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-11T19:01:03.306186+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16362755/alexander-isak-dominic-calvert-lewin-leeds-liverpool.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-11T18:21:48+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Alexander Isak's cold-blooded belief has gone and you have to wonder if his best years are behind him - as Dominic Calvert-Lewin goes from '"
-    },
-    {
-      "desc": "Chelsea manager Xabi Alonso has had words with his star men Cole Palmer and Morgan Rogers after they were caught on CCTV",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-11T19:01:03.306212+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16362697/xabi-alonso-cole-palmer-morgan-rogers-mayfair.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-11T18:17:14+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Chelsea boss Xabi Alonso calls in Cole Palmer and Morgan Rogers for talks after they were kicked out of luxury Mayfair hotel at 5am with 12 "
-    },
-    {
-      "desc": "MANCHESTER CITY’S accountants are to be investigated after the club was found guilty of widescale financial rule breache",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-11T19:01:03.306230+00:00",
-      "link": "https://www.thesun.co.uk/sport/41353956/man-city-accountants-investigated-financial-breaches/",
-      "published": "2026-12-11T18:11:43+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man City’s accountants investigated after club found guilty of serious financial breaches"
-    },
-    {
-      "desc": "Team news: Melissa Clarke-Reed makes two changes Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T19:01:03.306247+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOajRCTVVJVm1DQlUzbWJpakM3bEdvVUtLcU13anpSVDZxRzczTFNCczhRbThDeVJQWXlQX05aUUJGS2x1dXdodnZVaEVVZGt1cmJQTzdWZlBkcl81aUJlM1JRM1hwRzVVNTc2LVdzb1FvY1Q2SzVPd19WTElZWFNLXzV6MlRjZlFRNmxnNHg2VDQyWHM?oc=5",
-      "published": "2026-12-11T18:09:51+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Team news: Melissa Clarke-Reed makes two changes - Arsenal.com"
-    },
-    {
-      "desc": "Hugo Lloris announces retirement Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T19:01:03.306263+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnJ5UER6WmRoaUlXdldLdHl1WHlmcVNFbnB3c1BGSmdlelFYRUU1SHc1N0FkQXkzellzSzJtQUdJamJITS10Z2dxOEtmWVowMm1tSEl2Z3NmNU02OUVLaVJLX3FkZ0txdGVMOVBKVFk1RlhMUkdkckh6bTR6UjMwVEptZ3c?oc=5",
-      "published": "2026-12-11T18:08:00+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Hugo Lloris announces retirement - Tottenham Hotspur"
-    },
-    {
-      "desc": "England have been drawn in Group B with Denmark, Colombia and Morocco for the 2027 Women's World Cup in Brazil.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-11T19:01:03.306278+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13622718/womens-world-cup-2027-draw-england-to-face-denmark-colombia-and-morocco-as-republic-of-ireland-face-usa-sweden-and-philippines",
-      "published": "2026-12-11T18:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "England learn Women's World Cup opponents as Rep of Ireland grouped with USA"
-    },
-    {
-      "desc": "IF MANCHESTER UNITED did a cursory background check on Richarlison they would give him a swerve. Richarlison is practica",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-11T18:00:49.177419+00:00",
-      "link": "https://www.thesun.co.uk/sport/41352887/man-utd-avoid-richarlison-target-transfers-strikers-danny-welbeck/",
-      "published": "2026-12-11T17:53:32+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd should not touch Richarlison with a barge pole – here are five strikers they could target instead"
-    },
-    {
-      "desc": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-11T18:00:49.177441+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T17:44:45+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "England drawn with Colombia for 2027 Women's World Cup"
-    },
-    {
-      "desc": "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-11T19:01:03.306325+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T17:42:04+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Clubs reminded kicking spare balls will be punished"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41032336/england-fans-mock-marc-cucurella-harry-kane-penalty",
     "https://www.skysports.com/football/spain-vs-england/report/554117",
     "https://www.thesun.co.uk/sport/41032781/arsenal-martin-zubimendi-injury-spain-england-nations-league",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVi1vT0FndzBibUhVY19jbW5rbVpDSXZzaEV5ZW5RdU1zNzZzVFNqZk5wT0UxcW5kcmhTamt0RXFUbE1xeFhiSjZDd3JKUGxJNklicGtsUXp1em9IdlhoX2VCTEJRVkV2ZmVHMHY4Q0RiREpWc3pRNmVDUmxFNlpqUGQwVzJiNzZNcndNRkwyUEtHcTBxYmRONA",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16362531/Chelsea-Man-City.html",
     "https://www.dailymail.com/sport/football/article-16363395/arsenal-arteta-european-regression.html",
     "https://www.thesun.co.uk/sport/41359413/enzo-fernandez-chelsea-man-city-transfer",
-    "https://www.thesun.co.uk/sport/41359604/manchester-united-mauricio-pochettino-sporting-dirdctor-jason-wilcox-ratcliffe"
+    "https://www.thesun.co.uk/sport/41359604/manchester-united-mauricio-pochettino-sporting-dirdctor-jason-wilcox-ratcliffe",
+    "https://www.thesun.co.uk/sport/41368080/liverpool-leeds-draw-premier-league-calvert-lewin"
   ],
   "s_overflow": {},
   "schema_version": 4
