@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 5,
+        "calls": 6,
         "errors": 0,
-        "requests": 5
+        "requests": 6
       }
     },
-    "calls": 5,
+    "calls": 6,
     "date": "2026-12-13",
     "errors": 0,
-    "input_tokens": 29460,
-    "output_tokens": 3258,
-    "requests": 5
+    "input_tokens": 35278,
+    "output_tokens": 3918,
+    "requests": 6
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3483,41 +3483,6 @@
       "title": "南安普顿2-0米德尔斯堡：Spygate恩怨再燃，赛后爆发激烈冲突",
       "updated_at": "2026-11-28T01:00:59.100594+00:00"
     },
-    "7c9323d8a9d2": {
-      "article_title": "Declan Rice agrees new five-year Arsenal contract: Star to join Bukayo Saka as Gunners' highest-paid player at over £350,000-per-week - days",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "5dfdeea4af3e0729",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 151
-        }
-      ],
-      "created_at": "2026-11-17T03:01:10.392717+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "e9aeeeda5ac6bf66",
-      "event_id": "7c9323d8a9d2",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-17T03:01:10.392717+00:00",
-          "origin": "created",
-          "title": "Declan Rice agrees new five-year Arsenal contract: Star to join Bukayo Saka as Gunners' highest-paid player at over £350,000-per-week - days",
-          "url": "https://www.dailymail.com/sport/football/article-16297859/Declan-Rice-agrees-new-five-year-Arsenal-contract-Star-join-Bukayo-Saka-Gunners-highest-paid-player-350-000-week-days-midfielder-declared-extremely-lucky-play-Gunners.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16297859/Declan-Rice-agrees-new-five-year-Arsenal-contract-Star-join-Bukayo-Saka-Gunners-highest-paid-player-350-000-week-days-midfielder-declared-extremely-lucky-play-Gunners.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 151,
-      "title": "赖斯同意与阿森纳续约五年，周薪超35万镑跻身顶薪",
-      "updated_at": "2026-11-17T03:01:11.546592+00:00"
-    },
     "7d1923ae5ee1": {
       "article_title": "Moment Bayern legend Manuel Neuer injures himself in freak accident cutting a CAKE",
       "attempts": 1,
@@ -4077,6 +4042,41 @@
       "telegram_message_id": 363,
       "title": "曼城高管被指在958页财务违规报告中作伪证",
       "updated_at": "2026-12-08T02:01:01.888694+00:00"
+    },
+    "90abc31210da": {
+      "article_title": "Man City and Chelsea share dramatic draw as VAR takes centre stage again",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "45613dcf1cc7bc02",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 404
+        }
+      ],
+      "created_at": "2026-12-12T21:00:51.579977+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "b3dc7c38fcfd976e",
+      "event_id": "90abc31210da",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-12T21:00:51.579977+00:00",
+          "origin": "created",
+          "title": "Man City and Chelsea share dramatic draw as VAR takes centre stage again",
+          "url": "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 404,
+      "title": "曼城3-3切尔西：VAR两度抢戏，帕尔默反戈旧主",
+      "updated_at": "2026-12-12T21:00:52.150581+00:00"
     },
     "92d9c243555f": {
       "article_title": "Tottenham 2 Ipswich 0: Luca Williams-Barnett steals show as he becomes Spurs’ third-youngest ever Prem scorer",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-12",
-  "last_scan_at": "2026-12-12T20:00:49.006488+00:00",
+  "last_scan_at": "2026-12-12T21:00:47.489688+00:00",
   "last_summary_sent_at": "2026-12-11T22:01:24.324628+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,96 @@
     "updated_at": "2026-12-11T22:01:24.302553+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Daily Mail Sport's Jack Gaughan and Kieran Gill rate the players after Man City and Chelsea played out an entertaining 3",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-12T21:00:47.493082+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16363553/Man-City-3-3-Chelsea-PLAYER-RATINGS-Cole-Palmer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-12T20:34:59+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Man City 3-3 Chelsea PLAYER RATINGS: Who showed 'intelligence beyond his tender years'? Which star conjured up memories of John Terry? And d"
+    },
+    {
+      "desc": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Dela",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-12T21:00:47.493120+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T20:33:13+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Verbruggen on Man Utd radar - Sunday's gossip"
+    },
+    {
+      "desc": "Cole Palmer & Morgan Rogers Mock ‘Arrest’ Amid Manchester City-Chelsea Controversy Heavy.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T21:00:47.493153+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGw1Z3Y1QlhnY1JjQ3lRMlZRdkYxbW9ZUUpXdUJXLVVLNVVXam9JZzRnTW5GcDZjSnRXUXVCNHplb1FfRHNMc1A3eEJqbXZTYlpuTzluQ0JSblZ2RFljazAxRVpILXVObmpFT1paeGdkNXQ2TkdQRjVHYWlDOWVCY1B6bXk0RlFhbWhsdGF6b1ktMWQ1ek5LYzllNU5zQ0lyUGo4UDk5dnJDb0hYcmFBT2J1SXl0c3JVM3ZEaTdxVWs?oc=5",
+      "published": "2026-12-12T20:28:47+00:00",
+      "publisher": "https://heavy.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Cole Palmer & Morgan Rogers Mock ‘Arrest’ Amid Manchester City-Chelsea Controversy - Heavy.com"
+    },
+    {
+      "desc": "Pools urged to embrace the ‘winning habit’ after FA Trophy victory Hartlepool Mail",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T21:00:47.493182+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcWtxNVFOckR5TzFjNUxqSndKd2Y4WWY1NzdjRWJIZ2w2cmdBdkFLM0YwWVRJZkxaZ1RiTGoxOGhuTkhSMmNQcGNKczMxUVNDN3BVX1BveUstQTViNWJ0ak4xTEo1TGJuLTVlZ3c3UlQzQUFJLWI5U1dDRFJRSWpBSUF0NURqUEJ0SkZXS3JsVkJKV1JPenlnMTNobFIxUjBXQk1ZUmdLV0FOR0dwNXhoQzVQdV9lUQ?oc=5",
+      "published": "2026-12-12T20:26:00+00:00",
+      "publisher": "https://www.hartlepoolmail.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Pools urged to embrace the ‘winning habit’ after FA Trophy victory - Hartlepool Mail"
+    },
+    {
+      "desc": "Western Michigan agrees to five-year deal with Brian Kelly, Pete Thamel reports Digg",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T21:00:47.493258+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5vTDF6T3pEQ1lHMnhGM0dyM3hNTDZ3Q3VncjhQMEJjSmF4WVBrS2dCa1psTkE1M2xhdFhZdzl3QnhEMk9ZYXNr?oc=5",
+      "published": "2026-12-12T20:01:27+00:00",
+      "publisher": "https://digg.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Western Michigan agrees to five-year deal with Brian Kelly, Pete Thamel reports - Digg"
+    },
+    {
+      "desc": "Manchester City and Chelsea shared a remarkable 3-3 draw at the Etihad as Enzo Maresca was denied victory over the side ",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-12T21:00:47.493281+00:00",
+      "link": "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592",
+      "published": "2026-12-12T20:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Man City and Chelsea share dramatic draw as VAR takes centre stage again"
+    },
+    {
+      "desc": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 a",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-12T21:00:47.493312+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T19:59:32+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Ipswich drop into relegation zone as Newcastle ease to victory"
+    },
+    {
+      "desc": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-12T21:00:47.493341+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T19:59:28+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Brentford move into top four after comfortable win against Fulham"
+    },
+    {
+      "desc": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier Leag",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-12T21:00:47.493368+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T19:59:25+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Liverpool frustrated by Leeds in goalless draw at Anfield"
+    },
     {
       "desc": "Man City 3 Chelsea 3: A perfect set piece, a stunning shimmy and double VAR drama in chaotic finale The New York Times",
       "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7092,6 +7182,16 @@
       "title": "Falkirk fail to win again in Aberdeen stalemate"
     },
     {
+      "desc": "Match report: Manchester City 3-3 Chelsea | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T21:00:47.493507+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONnNRd2NuWHVGOFhRYlZDVC1tSUtuYkVWbEh5QzZnTmVCbFg5Mlc1QWJxaml4QklQb1ZWdGxPZ2p2TnpZUGY0NWxOV0xtams3TW5QYjdFNVYyeEN6ZGNDanZ1cEpRLV9WczNYM3V1ZlgzZnpaaFRtQkJvTmNtbmk1WDZPenVPeEFGZ1E?oc=5",
+      "published": "2026-12-12T19:46:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Match report: Manchester City 3-3 Chelsea | News | Official Site - Chelsea Football Club"
+    },
+    {
       "desc": "Dundee United's poor home league form continued as they were comfortably beaten 2-0 by struggling St Mirren at Tannadice",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-12T20:00:49.009600+00:00",
@@ -7110,6 +7210,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Chelsea player ratings: Morgan Rogers delivers perfect response to controversy as Welbeck suffers total humiliation"
+    },
+    {
+      "desc": "Manchester City vs Chelsea manager reaction LIVE: Enzo Maresca, Xabi Alonso on controversial 3-3 thriller NewsBreak: Loc",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T21:00:47.493609+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbEJ3YWNwV0twWmlZUVpNaGdFUDYzM2lZeHAtWF9KaUpzTjFqNEQ1U3UyU2o2Uzhfd0NkSWV5UVV0MmEwVHZqOXoyRGNmNno4LWdDUWpkS29hWXA1QkhCeGxpa3Q1dnpMUWxXRmY5dGM3Rk9XaVpuTlpjQ1FKZ0FtdVhpX1A1NXhVc3Zsdy1QVkJyNXVIVzl4dkF4Y3RBQXFpaGlJdVpXQVd4elBIenAwQlduT0dhN240Y2VERTFEOFYyMk15OU0zWFVmRkRLOHMzS2FLUlljaS1INUFQLTQtWndR?oc=5",
+      "published": "2026-12-12T19:35:05+00:00",
+      "publisher": "https://www.newsbreak.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Manchester City vs Chelsea manager reaction LIVE: Enzo Maresca, Xabi Alonso on controversial 3-3 thriller - NewsBreak: Local News & Alerts"
     },
     {
       "desc": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
@@ -7172,6 +7282,16 @@
       "title": "Chelsea fans in hysterics as Morgan Rogers and Cole Palmer perform cheeky ‘handcuff’ celebration at Man City"
     },
     {
+      "desc": "Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the Lea",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-12T21:00:47.493761+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T19:16:03+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "What does league meeting tell us about Hibs v Rangers final?"
+    },
+    {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-12T20:00:49.009814+00:00",
@@ -7210,6 +7330,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Danny Welbeck subbed off just 39 minutes after coming on for Chelsea as Xabi Alonso makes brutal decision"
+    },
+    {
+      "desc": "AFC Telford United win in FA Trophy on long trip north Shropshire Star",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T21:00:47.493858+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcUpKV216SHdueDBQc1ZocnNRaFhSQ3VYWGdXRFU1NzZsZ0w0YWh3Mk1wZkpCUFpuUGRRdVF4cmtWX05fUWl3RkhMUzQ4UEVuYU1xalZaUzhYd3VmSjdMWEVCV09NUEdOQlJXZ3dQUkIxU0VVUzdfOGlJWVdjTVBxQzh4a1dxRm5KaG5FQVltOGNEdGlMRHJGbG1DVHJyTmhZNDFYOGlrcDF0RE1OVWlqNjdtZzM1NXNPcUM4ZDdYS2pDTXctZUE?oc=5",
+      "published": "2026-12-12T19:05:00+00:00",
+      "publisher": "https://www.shropshirestar.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "AFC Telford United win in FA Trophy on long trip north - Shropshire Star"
     },
     {
       "desc": "Carlisle United defeat Southport to advance in FA Trophy Cumbria Crack",
@@ -7512,6 +7642,16 @@
       "title": "Ipswich 0 Newcastle 3: Fernandez-Pardo bags brace as Toon blitz Tractor Boys in first ten minutes"
     },
     {
+      "desc": "Alonso explains why Emegha starts and Lacroix doesn’t | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T21:00:47.494333+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdW9nSEVVaVc4LTd1OEY3NjFMY0dGc20zUlBXZlFGQm5DdzZMLVRYNTR5aHBMbDhIMU9GMDRlemlhSlhqQm51LU5GbFRVQTdUQWJvWGtGRHRTWG9hUzQ3ckxZZDRfZXl4TVI4NV80Vk5NbUtEaEJaWVg0N0V3RS1uTFFmMzFBb3ZOWjZkNV9UUVRDZw?oc=5",
+      "published": "2026-12-12T16:45:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Alonso explains why Emegha starts and Lacroix doesn’t | News | Official Site - Chelsea Football Club"
+    },
+    {
       "desc": "Man City vs Chelsea Confirmed Lineups: Doku Starts, Foden and Cherki Benched The False 9",
       "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-12T17:00:48.009020+00:00",
@@ -7780,6 +7920,16 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "Team news: Confirmed Liverpool line-up v Leeds United - Liverpool FC"
+    },
+    {
+      "desc": "Buy, keep or sell? What to do with these 12 players in FPL Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T21:00:47.494632+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUEFaTFM0N1JNaDBJN19VazRmdnVCMVdPam9TTXcxYVFiMUxxb3oxdmNfSW5mVkZyeGM3SEZfVHlGeW5uQ1JrLWloR2h4OFlpRFNwZkZYYjZicUYtbzR0OGJ1cnVrN3JEalNiWTROM09jQUFQUHRMeENZbHA0N0ZnU1hDelM2RVlRWl9faFBPRl9iTHM3ckxETjFCOGhWOGJ4VjNhZQ?oc=5",
+      "published": "2026-12-12T14:00:34+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Buy, keep or sell? What to do with these 12 players in FPL - Premier League"
     },
     {
       "desc": "New date and kick-off time for Arsenal trip Manchester City FC",
@@ -8390,160 +8540,9 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Who am I? Plus today's other quizzes"
-    },
-    {
-      "desc": "FOOTBALL lovers can book unbeatable breaks to see some of the biggest matches on the planet this Christmas and into 2027",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-12T07:00:46.990993+00:00",
-      "link": "https://www.thesun.co.uk/sport/40226584/travel-real-madrid-barcelona-bayern-munich-champions-league/",
-      "published": "2026-12-12T07:00:25+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Enjoy top football trips in UK and across Europe over Christmas and into 2027 including Real Madrid and PSG live"
-    },
-    {
-      "desc": "LIVERPOOL go into the Premier League weekend in third place and welcome fifth placed Leeds United, who could leapfrog th",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-12T08:00:49.116329+00:00",
-      "link": "https://www.thesun.co.uk/sport/41309728/liverpool-leeds-predictions-bets/",
-      "published": "2026-12-12T07:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Liverpool vs Leeds | Premier League predictions, preview and free bets"
-    },
-    {
-      "desc": "MANCHESTER CITY and Chelsea meet in Saturday's late kick-off, in a crunch fixture for both sides. SunSport’s betting exp",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-12T08:00:49.116351+00:00",
-      "link": "https://www.thesun.co.uk/sport/41318776/man-city-chelsea-predictions/",
-      "published": "2026-12-12T07:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man City vs Chelsea | Premier League predictions, preview and free bets"
-    },
-    {
-      "desc": "Manchester City vs Chelsea: All you need to know | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T10:00:55.695508+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORVQtWEgzZktnZVgwN3NfTXdIbGJ2bW5kWGdMbDQ3N2pUWjBacXY0MWpSTWpKbUNNSWhDTXFiS2JOaHFpb19LMmJnVWNTb2JYOE5QSE4zZ01DZllfSlVnS0VnRTlwTTlwZnRqWEcweWgxbktvSzh1X3NoVUhZU2o2Z0xtMk1PUFpjTlZvMlhuV1JPVE0?oc=5",
-      "published": "2026-12-12T07:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Manchester City vs Chelsea: All you need to know | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T08:00:49.116375+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
-      "published": "2026-12-12T06:57:25+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "- Arsenal Direct"
-    },
-    {
-      "desc": "Watch Huni vs. TKV: Full Event Highlights Live Stream Online | DAZN MU DAZN",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T07:00:46.991020+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMG14c1JtSzVUYmtIMFhucDFPY3ZyTkZoeXptT1FBb1pLazYwQ0RtZEN1OTJsRDBDY2NENFdnN0VHXzZYOEVnNVozQWppem5lV1RoWVBPQjVzR1JYRDUyTzFfalQtMWV1bC1MWDg2M0UyTzE5MHBCWE93T0Rpb3pNNk8tVXVzNHZzT3pERUZxWHlXZzRlZ3c?oc=5",
-      "published": "2026-12-12T06:44:23+00:00",
-      "publisher": "https://www.dazn.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Watch Huni vs. TKV: Full Event Highlights Live Stream Online | DAZN MU - DAZN"
-    },
-    {
-      "desc": "Arsenal vs Bournemouth Lineups and Team News: Saliba In, Zubimendi Available The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T07:00:46.991042+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdGR0amFKRzZvLU1VRjlVS1JXbjRKUXF2cGhRSE04SzZqekMzeWxma3Nya0diS01jenRicWRuWW8yX3JPUHlIVFNla05MUUVDRVB0SEtKeTFTYnNHWUtpcXFiSGFTSEZIUnNZNE1MMkRPTEtOOGI1c25XaktScEJFYjV6bjdTNkpFOWRZQklZTFhyVlcybnIxaFp5WDEySkxSS3BwczRlbw?oc=5",
-      "published": "2026-12-12T06:41:05+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "Arsenal vs Bournemouth Lineups and Team News: Saliba In, Zubimendi Available - The False 9"
-    },
-    {
-      "desc": "Lamine Camara: Liverpool still in talks with his camp, says Romano Dave.Sport",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T08:00:49.116441+00:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iVWlFeEpnS3BMc1pVU29vR2ZsLVBfM2lQLTdncDVRVkZKMWlTR0gtU00zbjk1cDJxVF9lNE5hbUFDVlAzN2xmSUlkTlpLN1NGMEwwak8xRkxzRlU1NDVWZmthSXI2WDdOY0hMMzRVOA?oc=5",
-      "published": "2026-12-12T06:23:00+00:00",
-      "publisher": "https://dave.sport",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Lamine Camara: Liverpool still in talks with his camp, says Romano - Dave.Sport"
-    },
-    {
-      "desc": "FPL GW15 Deadline Day: Haaland Captain, Van Dijk at 50% and Barnes Swing thefalse9.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T07:00:46.991061+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JbmRMZmFLYmlVN09TOFBCSTNkMDZSaWtZanBRMWcwRXBoVER2NHJPUUwwem9OMFdPbXVMVjFLSGR5U0pmQWJjUG1uTTcxcVB3OHBaWW1JYndtWTNrOWd4TjkxcnpOVE0?oc=5",
-      "published": "2026-12-12T06:13:07+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "FPL GW15 Deadline Day: Haaland Captain, Van Dijk at 50% and Barnes Swing - thefalse9.com"
-    },
-    {
-      "desc": "What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morri",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-12T07:00:46.991084+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T06:11:05+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "How quiet man Morrison put the boing back in the Baggies"
-    },
-    {
-      "desc": "Arsenal News Today: Saka Nears Training, Zubimendi Fit and Nusa Interest (12 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T07:00:46.991102+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRTjNxQkJEd2xGVFZOWmJ1RVVVRE4xM0Z4bnE3aWdRdkxTaHpVWGhjZFFpYUFZbklUckQ0SWdmVEFRRlZDXzFjX0ZucXhURkpjb0NmdjBCYVJGaUFDR19kT3RWemltUTJna3VvbjU1R0ZBZDZERzBPYmRn?oc=5",
-      "published": "2026-12-12T05:51:28+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "Arsenal News Today: Saka Nears Training, Zubimendi Fit and Nusa Interest (12 December) - The False 9"
-    },
-    {
-      "desc": "Man City v Chelsea - 12 Dec 2026 Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T07:00:46.991119+00:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCUHZ6TklmV0tEU0VsYkNhd2dWN21wZDc0SE40YXR2N1ByRkYwN0NpLUFYSXBQcXdHX2F0VG96RnNmNndOT3QyX2RtZVp0U2xtWDdaTHdOZVd2VFN0R1BJS0NuSG5tM1djenBiVmhSYzR5UTJrd3c?oc=5",
-      "published": "2026-12-12T05:22:52+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Man City v Chelsea - 12 Dec 2026 - Manchester City FC"
-    },
-    {
-      "desc": "Oxford City host Eastbourne Borough in FA Trophy third-round clash Oxford Mail",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T07:00:46.991137+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLTh3VmtRLXpHZXdtM3o4MXRETVVZbUZhdUFKQ0xjTGkyQ25QUXNDNUk4Z3RGODExTGFXLVcxaUpyUFgtNlFLV25XX3JtVUhtdFVMUmNNeTViRXpKeGtpS0hUMFlwR214dlF5VVRYdkZPR2NFcktETXFzOXloTVZoUEdSYUNnVHc4aXFDY0p3aHdadDhBdTNQSllMYno?oc=5",
-      "published": "2026-12-12T05:00:00+00:00",
-      "publisher": "https://www.oxfordmail.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Oxford City host Eastbourne Borough in FA Trophy third-round clash - Oxford Mail"
-    },
-    {
-      "desc": "In the past we saw a team with few shortcomings but now it appears unsettled, unbalanced, and few of Arteta's solutions ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-12T06:01:14.144147+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16363395/arsenal-arteta-european-regression.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-12T03:33:01+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "RIATH AL-SAMARRAI: Arsenal are no longer a match for the best teams in Europe - they've regressed since last season and Mikel Arteta's 'wild"
-    },
-    {
-      "desc": "Buy Manchester United Law Signed 1963 Home Shirt Red Manchester United Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T07:00:46.991220+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWWtIT3R3UklpZzRVWE1yRU9fc1ZBelVpRkYzSnE5VktqYUMtaW90TVAyNFIwVDlFT2Y4MXJvc2ZmNWx0RERxNktVVkc2TkpjR1c0Vl92MUdTcFN0c0FTZERwTmFGaTY4d2tCRlZUMTRBOTZENEk5dUhHNkdqeXRoRGY3RDZVSms?oc=5",
-      "published": "2026-12-12T02:41:30+00:00",
-      "publisher": "https://store.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Buy Manchester United Law Signed 1963 Home Shirt Red - Manchester United Store"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16297859/Declan-Rice-agrees-new-five-year-Arsenal-contract-Star-join-Bukayo-Saka-Gunners-highest-paid-player-350-000-week-days-midfielder-declared-extremely-lucky-play-Gunners.html",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUpnMzZXbHdYMW1PSXJOMXprZWFRR2o1dlhYcmFCcjVreEtvYVVGcE5YaWhrZU51RkdrXzdMeXBfYnBySThCQTVWalRFQmE4RTI2cXNId2E4NnN6NWJOSGctOGpkbGhSaEdESkJodXYzakpRT3JoWl9JTFpMR0ExN2NDbFhkbTdPc0ZBdnNvWmZXTHBkRC14YmZoNzM",
     "https://www.dailymail.com/sport/football/article-16298047/Max-Dowman-England-goalscorer-Arsenal.html",
     "https://www.thesun.co.uk/sport/41044601/tottenham-snubbed-james-trafford-transfer-england",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41368080/liverpool-leeds-draw-premier-league-calvert-lewin",
     "https://www.thesun.co.uk/sport/41362883/chelsea-extra-staff-bench-enzo-maresca-substitutes-man-city",
     "https://www.thesun.co.uk/sport/41373073/chelsea-man-city-emmanuel-emegha-injury-xabi-alonso",
-    "https://www.thesun.co.uk/sport/41373352/city-chelsea-colwill-var-thriller"
+    "https://www.thesun.co.uk/sport/41373352/city-chelsea-colwill-var-thriller",
+    "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592"
   ],
   "s_overflow": {},
   "schema_version": 4
