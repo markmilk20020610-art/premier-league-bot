@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 20,
+        "calls": 21,
         "errors": 0,
-        "requests": 20
+        "requests": 21
       }
     },
-    "calls": 20,
+    "calls": 21,
     "date": "2026-12-12",
     "errors": 0,
-    "input_tokens": 124317,
-    "output_tokens": 13486,
-    "requests": 20
+    "input_tokens": 130227,
+    "output_tokens": 14182,
+    "requests": 21
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3098,41 +3098,6 @@
       "title": "赖斯与阿森纳达成口头续约协议",
       "updated_at": "2026-11-17T06:01:02.438829+00:00"
     },
-    "6c6773c31487": {
-      "article_title": "Why Man Utd could face rocky start under Pochettino – but there is a GOOD omen for Liverpool clash",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "c569ee522c0edebb",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 140
-        }
-      ],
-      "created_at": "2026-11-14T11:01:00.698257+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "24aa1ba247c48341",
-      "event_id": "6c6773c31487",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-14T11:01:00.698257+00:00",
-          "origin": "created",
-          "title": "Why Man Utd could face rocky start under Pochettino – but there is a GOOD omen for Liverpool clash",
-          "url": "https://www.thesun.co.uk/sport/41014133/man-utd-mauricio-pochettino-liverpool-southampton"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41014133/man-utd-mauricio-pochettino-liverpool-southampton",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 140,
-      "title": "太阳报：波切蒂诺若执教曼联恐开局艰难，但对利物浦有吉兆",
-      "updated_at": "2026-11-14T11:01:01.306355+00:00"
-    },
     "6c757262de97": {
       "article_title": "Frustrated Cole Palmer shares frosty exchange with Joao Pedro after upsetting Chelsea staff member before walking off down the tunnel after",
       "attempts": 1,
@@ -4742,6 +4707,41 @@
       "telegram_message_id": 313,
       "title": "波切蒂诺执教曼联开局创1921年以来最差，帅位危机全面爆发",
       "updated_at": "2026-12-03T00:01:05.843211+00:00"
+    },
+    "aef63bbe6dfa": {
+      "article_title": "Chelsea are on thin ice if they mock Man City for cheating - it's a disgrace the Blues 'got away' with paying bungs to agents. City's deceit",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "82e71ddd6d41a426",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 393
+        }
+      ],
+      "created_at": "2026-12-12T10:01:00.861277+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "40263819580c5900",
+      "event_id": "aef63bbe6dfa",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-12T10:01:00.861277+00:00",
+          "origin": "created",
+          "title": "Chelsea are on thin ice if they mock Man City for cheating - it's a disgrace the Blues 'got away' with paying bungs to agents. City's deceit",
+          "url": "https://www.dailymail.com/sport/football/article-16362531/Chelsea-Man-City.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16362531/Chelsea-Man-City.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 393,
+      "title": "曼城财务违规争议再起：切尔西被指'花钱买通'经纪人",
+      "updated_at": "2026-12-12T10:01:01.478236+00:00"
     },
     "afa2d1721b14": {
       "article_title": "Chelsea 2 Crystal Palace 1: Estevao scores dramatic winner as two goals in two minutes ease pressure on Xabi Alonso",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-12",
-  "last_scan_at": "2026-12-12T09:00:51.451529+00:00",
+  "last_scan_at": "2026-12-12T10:00:55.692831+00:00",
   "last_summary_sent_at": "2026-12-11T22:01:24.324628+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,26 @@
     "updated_at": "2026-12-11T22:01:24.302553+00:00"
   },
   "news_pool": [
+    {
+      "desc": "ENZO MARESCA'S Manchester City welcomes his old side Chelsea to the Etihad for a peach of a Saturday night kick-off. To ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-12T10:00:55.695206+00:00",
+      "link": "https://www.thesun.co.uk/sport/41352131/erling-haaland-evens-goal-assist-betfred/",
+      "published": "2026-12-12T09:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man City vs Chelsea: Get Evens for Erling Haaland to score or assist | Betfred"
+    },
+    {
+      "desc": "FIFA Women’s World Cup 2027 draw – who will our players face next summer Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T10:00:55.695237+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbjE2LVRJdEwtbUJrQjJuME9wbkZJd2VpYkdtaDFrSDc1amJUd0lMZzBVbGFTOFZVbnlhbjRYSzJOQ2RVSmZFa2dmQXpySUozaFJIUkM5UVRXYmVLMzdMSzdzeC1xa3U4Qnp5bEdEVWVQaW1VdUNHck80TVJScmxraklpOVluTU5kOENtT1RKZ0ZQYVdmYkxaNkpBcWlnOUtieHJaUWxlTGtreDJCdEs5LUZSVXhDVXBBaGJYSExIc25uUjM5YUE?oc=5",
+      "published": "2026-12-12T09:00:00+00:00",
+      "publisher": "https://www.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "FIFA Women’s World Cup 2027 draw – who will our players face next summer - Tottenham Hotspur"
+    },
     {
       "desc": "Chelsea U18 v Southampton U18 | Match | Official Site Chelsea Football Club",
       "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7160,6 +7180,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Man City vs Chelsea | Premier League predictions, preview and free bets"
+    },
+    {
+      "desc": "Manchester City vs Chelsea: All you need to know | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T10:00:55.695508+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORVQtWEgzZktnZVgwN3NfTXdIbGJ2bW5kWGdMbDQ3N2pUWjBacXY0MWpSTWpKbUNNSWhDTXFiS2JOaHFpb19LMmJnVWNTb2JYOE5QSE4zZ01DZllfSlVnS0VnRTlwTTlwZnRqWEcweWgxbktvSzh1X3NoVUhZU2o2Z0xtMk1PUFpjTlZvMlhuV1JPVE0?oc=5",
+      "published": "2026-12-12T07:00:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Manchester City vs Chelsea: All you need to know | News | Official Site - Chelsea Football Club"
     },
     {
       "desc": "Arsenal Direct",
@@ -8510,40 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Get 50/1 odds for a goal to be scored in Man City vs Chelsea clash in Premier League | Sky Bet"
-    },
-    {
-      "desc": "Team news for United's Palace clash Manchester United Website",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T21:00:54.893382+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYVdnbHVPS2NJWDU5UmlnRDhjRENhbEM2LWV4MFMwNnB0WXlBaEVyS2ZqY0xxTWQ5QU5DTzNiTjc2Sy1Ua2dqbTI0TW9xckpLTnJHSFpQMU1YNEN0QlRZbVVCMWxXaDZLM2ZBdEEzRUdRY0R2cFFmSVJVQXJVZ1U4RjctNWJwbFE?oc=5",
-      "published": "2026-12-11T14:21:54+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Team news for United's Palace clash - Manchester United Website"
-    },
-    {
-      "desc": "Track Order - Chelsea Store Chelsea FC Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T17:00:54.168535+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tZVAtOG1XSExLdm1Hc1hKNjBVbkdJLTVRSmJ1LVhMcG53MURxZTlXb0xXUGdQSVFyMXcyZ040QnJXd2YtbXRoTHY3SWNXYW1r?oc=5",
-      "published": "2026-12-11T14:16:23+00:00",
-      "publisher": "https://store.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Track Order - Chelsea Store - Chelsea FC Store"
-    },
-    {
-      "desc": "Saka Injury Update: Arteta Says Training in a Week to 10 Days (11 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T15:01:11.659856+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObHpTZjh5RXdiR0xoaExFMTljWlJWY3cta054YVQ1US1yeTVtUUpFZWd1bFJoUG5IcU5udTdTX0cyTVZiaDBRNjhYdTlES2szdzVfT0xWNU94bFMwX0FlczVuZjdJdFN3dDNZTEtZZG0tampiU1BKVkxfN21EZC11OW1FM29kZTRZZzZqNDVpbXJza1ZsTldWSk1B?oc=5",
-      "published": "2026-12-11T14:05:50+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "Saka Injury Update: Arteta Says Training in a Week to 10 Days (11 December) - The False 9"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41014133/man-utd-mauricio-pochettino-liverpool-southampton",
     "https://www.thesun.co.uk/sport/41022651/pochettino-manchester-united-fitness-changes",
     "https://www.bbc.co.uk/sport/football/articles/c539gn33z1l3o",
     "https://www.thesun.co.uk/sport/41032033/spain-england-nations-league-world-cup-trophy",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16362971/man-city-accountants-investigation.html",
     "https://www.thesun.co.uk/sport/41354422/xabi-alonso-cole-palmer-morgan-rogers-chelsea-hotel",
     "https://www.dailymail.com/sport/football/article-16362219/enzo-maresca-chelsea-exit-manchester-city.html",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE01NG8waWNmb1RGQTBCN3pWNlVhVWNJYzRLUVphVkJuWHNOTWotUjhTZS1hMlJVeGQtbjFpYXdQMWtFZ21IeVhGNTExQXp2Q1RfeUJfS3ZvcG1qbjJRZ0l0QzBXYXBXTGtoOUtCZmxwUzhzeExa"
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE01NG8waWNmb1RGQTBCN3pWNlVhVWNJYzRLUVphVkJuWHNOTWotUjhTZS1hMlJVeGQtbjFpYXdQMWtFZ21IeVhGNTExQXp2Q1RfeUJfS3ZvcG1qbjJRZ0l0QzBXYXBXTGtoOUtCZmxwUzhzeExa",
+    "https://www.dailymail.com/sport/football/article-16362531/Chelsea-Man-City.html"
   ],
   "s_overflow": {},
   "schema_version": 4
