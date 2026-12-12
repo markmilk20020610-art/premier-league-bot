@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 2,
+        "calls": 3,
         "errors": 0,
-        "requests": 2
+        "requests": 3
       }
     },
-    "calls": 2,
+    "calls": 3,
     "date": "2026-12-13",
     "errors": 0,
-    "input_tokens": 12335,
-    "output_tokens": 1194,
-    "requests": 2
+    "input_tokens": 18146,
+    "output_tokens": 1891,
+    "requests": 3
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1943,6 +1943,41 @@
       "title": "利物浦4-0大胜十人曼联，恩古莫哈闪耀",
       "updated_at": "2026-11-23T03:01:08.480439+00:00"
     },
+    "40ab31eee96e": {
+      "article_title": "Chelsea ‘put extra staff member on bench to give Enzo Maresca substitution reminders’ during injury row",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "f55465cd30dffe0d",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 401
+        }
+      ],
+      "created_at": "2026-12-12T18:00:54.829038+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "ee321ee6050805dc",
+      "event_id": "40ab31eee96e",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-12T18:00:54.829038+00:00",
+          "origin": "created",
+          "title": "Chelsea ‘put extra staff member on bench to give Enzo Maresca substitution reminders’ during injury row",
+          "url": "https://www.thesun.co.uk/sport/41362883/chelsea-extra-staff-bench-enzo-maresca-substitutes-man-city"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41362883/chelsea-extra-staff-bench-enzo-maresca-substitutes-man-city",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 401,
+      "title": "切尔西被曝曾加派替补席人员提醒前主帅换人",
+      "updated_at": "2026-12-12T18:00:55.575808+00:00"
+    },
     "40faab0a046b": {
       "article_title": "Inside West Ham mess with half-empty stadium, huge pressure on Scott Parker and fans blaming BALL BOYS",
       "attempts": 1,
@@ -3622,41 +3657,6 @@
       "telegram_message_id": 221,
       "title": "阿尔特塔确认拉亚肩伤无大碍 无需手术",
       "updated_at": "2026-11-23T18:01:05.283288+00:00"
-    },
-    "8045827fbd3f": {
-      "article_title": "Ten-man England hold on to claim famous win over Spain",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "87d1197ffece9901",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 146
-        }
-      ],
-      "created_at": "2026-11-15T22:00:59.627987+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "eea70037246967ea",
-      "event_id": "8045827fbd3f",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-15T22:00:59.627987+00:00",
-          "origin": "created",
-          "title": "Ten-man England hold on to claim famous win over Spain",
-          "url": "https://www.skysports.com/football/spain-vs-england/report/554117"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.skysports.com/football/spain-vs-england/report/554117",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 146,
-      "title": "十人英格兰3-2客胜西班牙，终结对手43场不败",
-      "updated_at": "2026-11-15T22:01:00.378922+00:00"
     },
     "815a261a8a2c": {
       "article_title": "Arsenal star Max Dowman, 16, ‘lined up for shock loan transfer as London rivals make enquiry’",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-12",
-  "last_scan_at": "2026-12-12T17:00:48.007086+00:00",
+  "last_scan_at": "2026-12-12T18:00:50.399340+00:00",
   "last_summary_sent_at": "2026-12-11T22:01:24.324628+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,156 @@
     "updated_at": "2026-12-11T22:01:24.302553+00:00"
   },
   "news_pool": [
+    {
+      "desc": "CIARAN FOREMAN AT CRAVEN COTTAGE: At the sixth time of asking, Brentford dismantled Alvaro Arbeloa's side in their own b",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-12T18:00:50.402682+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16363537/Brentford-break-curse-Champions-League-places-dismantling-Alvaro-Arbeloas-feeble-Fulham-writes-CIARAN-FOREMAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-12T17:50:20+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Brentford break their west London curse and move into FOURTH after dismantling Alvaro Arbeloa's feeble Fulham, writes CIARAN FOREMAN"
+    },
+    {
+      "desc": "Truro City beat Walton and Hersham 5-4 on penalties in FA Trophy BBC",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T18:00:50.402738+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdEdJTXUySURTcnR1VnhuNHh2ejVsNmI1Q3hiYkJRUXZFMW5SQnhSbjZlSDR0TmNfak5hTFBWVVE0bU9ENGFGTjBSWktTM1k4eWFNWjh0b3pSQlg2UVNialdMSjlUcmVHSG4wc1NIVG1Uak9oaS1fOU1BeHR4NWNvcGJwN3ZtU0xTd2F0M2lWdFBmV1N5alFzaFJMQlJXQUszUC1VbWtOUzNhc202Qms5b2NJbnFvTkViSk9MWWJZRTc5VEZKdGRuUVcyT3VKaG1Yb3A3RXd0ZUV4ZERINEZjTmdsN2RIWHo1bGluSnlQak1TZw?oc=5",
+      "published": "2026-12-12T17:32:08+00:00",
+      "publisher": "https://www.bbc.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Truro City beat Walton and Hersham 5-4 on penalties in FA Trophy - BBC"
+    },
+    {
+      "desc": "NATHAN SALT AT ANFIELD: Andoni Iraola knows that excuses are futile in these parts. Jurgen Klopp didn't need to be here ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-12T18:00:50.402778+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16363541/Indecisive-ineffective-Liverpool-ill-equipped-title-fight-Andoni-Iraola-draw-Leeds-NATHAN-SALT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-12T17:26:39+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Indecisive and ineffective Liverpool show why they are ill-equipped to take up the title fight as Andoni Iraola's side play out goalless dra"
+    },
+    {
+      "desc": "There were boos from sections of the Anfield crowd as Liverpool drew 0-0 with Leeds and extended their winless streak in",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-12T18:00:50.402803+00:00",
+      "link": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591",
+      "published": "2026-12-12T17:25:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Boos heard at Anfield as Liverpool held to goalless draw by Leeds"
+    },
+    {
+      "desc": "England face a reunion with Denmark and Colombia after being drawn against the familiar foes in their 2027 Women's World",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-12T18:00:50.402841+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16360051/england-lionesses-womens-world-cup-2027-brazil-draw.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-12T17:23:27+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Women's World Cup draw: England to face Denmark, Colombia and Morocco as Lionesses discover Brazil 2027 opponents with Emma Hayes' USA poten"
+    },
+    {
+      "desc": "KEITH ANDREWS put Brentford on the front foot and they put the boot into their West London rivals. The Bees left it late",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-12T18:00:50.402868+00:00",
+      "link": "https://www.thesun.co.uk/sport/41367268/fulham-brentford-west-london-derby-pressure-alvaro-arbeloa/",
+      "published": "2026-12-12T17:16:52+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Fulham 0 Brentford 2: Cottagers bullied by Bees in West London derby as pressure builds on Alvaro Arbeloa"
+    },
+    {
+      "desc": "West Ham finally found a way through Bristol City's stubborn defence to claim a 2-0 victory at the London Stadium.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-12T18:00:50.402910+00:00",
+      "link": "https://www.skysports.com/football/west-ham-united-vs-bristol-city/report/560748",
+      "published": "2026-12-12T17:15:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Mukasa and Pablo see West Ham past Bristol City"
+    },
+    {
+      "desc": "Highlights from the Premier League match between Fulham and Brentford.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-12T18:00:50.402935+00:00",
+      "link": "https://www.skysports.com/watch/video/13623090/fulham-0-2-brentford-premier-league-highlights",
+      "published": "2026-12-12T17:15:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Early goals see Brentford beat persistent Fulham"
+    },
+    {
+      "desc": "Jack Moylan took his Championship goal tally to 15 with a brace as he added to 10-man Southampton's away day blues in a ",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-12T18:00:50.402955+00:00",
+      "link": "https://www.skysports.com/football/cardiff-city-vs-southampton/report/560740",
+      "published": "2026-12-12T17:15:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Cardiff slam four past 10-man Southampton"
+    },
+    {
+      "desc": "Eom Ji-sung's fifth goal of the season earned Swansea a 1-1 draw at Charlton.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-12T18:00:50.402974+00:00",
+      "link": "https://www.skysports.com/football/charlton-athletic-vs-swansea-city/report/560741",
+      "published": "2026-12-12T17:15:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Swansea hit back to hold Charlton"
+    },
+    {
+      "desc": "Highlights from the Premier League match between Liverpool and Leeds United.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-12T18:00:50.402994+00:00",
+      "link": "https://www.skysports.com/watch/video/13623103/liverpool-0-0-leeds-united-premier-league-highlights",
+      "published": "2026-12-12T17:14:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Liverpool and Leeds play out entertaining goalless draw"
+    },
+    {
+      "desc": "Highlights from the Premier League match between Ipswich and Newcastle.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-12T18:00:50.403015+00:00",
+      "link": "https://www.skysports.com/watch/video/13623100/ipswich-0-3-newcastle-premier-league-highlights",
+      "published": "2026-12-12T17:12:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Newcastle hit three inside TEN minutes to claim victory over Ipswich"
+    },
+    {
+      "desc": "MAN CITY are facing an uncertain future in the Premier League this season over their financial dealings. But we have a c",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-12T18:00:50.403038+00:00",
+      "link": "https://www.thesun.co.uk/sport/39222150/manchester-city-ticket-hotel-deal-premier-league-etihad/",
+      "published": "2026-12-12T17:06:06+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man City ticket and hotel deals for Premier League and Champions League matches at The Etihad this season"
+    },
+    {
+      "desc": "Match report: Liverpool play out Anfield draw with Leeds United Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T18:00:50.403065+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaTN4N1NJUDZGZkFWRzBmYUR3dUE4eVlTRnA3RUptR09hS2VOSzFtOTFXS0Z4OEZKWjVMYlRNa1U4OF8zSnptZ3puNk93RGZ0dGVtcXRaSE9zSElReHM4bDhYakFMc1JOWG9nWW11ZlJJU3VjOVhCcWx0S0ZneDNBcDNweWZENldfb0hTVm9JMWQ?oc=5",
+      "published": "2026-12-12T17:00:45+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Match report: Liverpool play out Anfield draw with Leeds United - Liverpool FC"
+    },
+    {
+      "desc": "Keane Lewis-Potter impressed in front of watching England boss Thomas Tuchel as Brentford secured a comfortable 2-0 vict",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-12T18:00:50.403087+00:00",
+      "link": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+      "published": "2026-12-12T17:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Lewis-Potter shines as Brentford cruise to win at Fulham"
+    },
     {
       "desc": "LIVERPOOL went three games without a win after fluffing their lines in a 0-0 draw at home to Leeds. It was Liverpool's f",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7120,6 +7270,26 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "‘One of his goals’ – David Beckham tipped to buy Man Utd by former team-mate as two ex-Red Devils join takeover call"
+    },
+    {
+      "desc": "Confirmed Chelsea line up vs Man City | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T18:00:50.403271+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHJpaFJzV2VvT1Axa2N6aWt4MlpxMlFBMWZfTDNLVlhmemRkNGhucm9NMlJnOUVKbG9jeFRpZ2I1R1FIWFZoVDdLQjZjMzI0VDNaVmpWaFRrbWRRRkxXaWRLeHpDRFk5UzZNcW10UnFobVJmUXZocm1ubGNHRmNBMzZRTmtnOWJSYmhZcw?oc=5",
+      "published": "2026-12-12T16:15:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Confirmed Chelsea line up vs Man City | News | Official Site - Chelsea Football Club"
+    },
+    {
+      "desc": "How do Chelsea feel about Enzo Maresca and Enzo Fernandez? We’re about to find out - The Athletic The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T18:00:50.403299+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMW9hZG9Td3hGU3JmdGRsS01CUUptcFh3TnJ1QzcwdjQtbGFfUnVnWDNXMW1EanBpMldLNW4xSzdDanBseTZBLS12NGktR0VwRXhLTmRINHAyZzM5UlFuWnJ3LVRaZ0YwMXFBSGY2T213alZFX0RzaW9OcDJRVHpIVkFac0dDNEJvTW1CbTQxb2JqeFlLdExCdlNpdFZodw?oc=5",
+      "published": "2026-12-12T16:12:07+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "How do Chelsea feel about Enzo Maresca and Enzo Fernandez? We’re about to find out - The Athletic - The New York Times"
     },
     {
       "desc": "CHELSEA reportedly placed an extra staff member on the bench last season to remind ex-boss Enzo Maresca to sub off playe",
@@ -8370,180 +8540,9 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Man City auditor investigated by finance regulator"
-    },
-    {
-      "desc": "Barrow AFC's FA Cup clash with Coventry picked for TV in-Cumbria",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T22:00:52.755931+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ09ZV2llWnRXOGs2RnAtUk9Qai1uR3lkM2ZpbDliWWZ0VlZjXzBYNHZVMzNHYkNvSFhqc0taUGlaS3ZwQXJpWDVrVk1CdmVQcHJ6bTJ2emRNaWVnTUtjTU1hdEREZFg0bXlCcTE4WmFZUF9idWVucVNiUVBrVmdmakVTQnFGNGFHMlQ5OGFR?oc=5",
-      "published": "2026-12-11T20:15:53+00:00",
-      "publisher": "https://www.in-cumbria.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Barrow AFC's FA Cup clash with Coventry picked for TV - in-Cumbria"
-    },
-    {
-      "desc": "Fantasy Show: Watch the Gameweek 15 episode IN FULL Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T01:00:50.443229+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdTBPM1BZaFZxRXh4RmxYV2F3Q1hCeHhoRG02UkpvVFZNNGJObW5zY3NCYzYtelF5cjV4d21vUUNIWjNmSFNPeHE5X3VKUUp2clA4N3NyYXFnZ3VmY3g5aGpMLVN6ZXA0RzFjeDR3d2xWdGZBRU15UXB4dDl2ZmN6cXlYQXZfUXJEamFncThlRDk4YzNzNUV0c2tpTmQ0QQ?oc=5",
-      "published": "2026-12-11T20:06:20+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Fantasy Show: Watch the Gameweek 15 episode IN FULL - Premier League"
-    },
-    {
-      "desc": "Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T23:00:48.503610+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02Q2ZFLUpXR0ZUNFFYRzg1VGR3bmN1NlVKTUFrVDd1cEFvX3JLNnEwS0E5RmVFSUZzRkk5M1VpNFlwUjJMUmRUTjE0Ny1lRTV3UEw2VlNhOTU?oc=5",
-      "published": "2026-12-11T20:04:44+00:00",
-      "publisher": "https://login.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "- Manchester City FC"
-    },
-    {
-      "desc": "Statement: Leafield Athletic womenscompetitions.thefa.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T22:00:52.755946+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQal9yMFZ5ZHVBalpRQnd2Z0dSSHB4UEsyYjBWeVZoX29VUW9kZ0RTN1JBLWtFbVBSN1RHYTJ6VU5VdF9yOWhZa0F4RUhHSVpQRTJCSVdDTHVMOHRsZW9nSXpOWVJqQjE4MDZ3N0lCWWdRdVpUTGtkck1GenNhYUJBWHVaRlBRb1F4RjdZMG81QVRjaEp5c1E?oc=5",
-      "published": "2026-12-11T19:55:21+00:00",
-      "publisher": "https://womenscompetitions.thefa.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Statement: Leafield Athletic - womenscompetitions.thefa.com"
-    },
-    {
-      "desc": "Romano Reveals Juventus & Newcastle Target Is ‘Very Happy’ at Lazio LiveScore",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T00:00:52.545330+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRDBRQkl6YWFCQmx2dHo3ZlZYajRhdWZseEcycGplajZEOG9yTmdoemV4dzA0Zm56WFhobVNoM1NOczR6ODRpRTNEeGlTY0FMX1lvcHl0X2NTV2d3b2hmVkVfZS1NMzAzVi1jeFhsbXlMZkkxalRjVlNXT0NPMFZZdWwycWUtT2NTU0k5YmdpLTJ4dzdOT3p2Z2RPcjBiVmNCMU1oNkVNSzk5aVAxUDBlVGd5RnVCaG1QZ1dHZmNxSHhqTl9UVlE?oc=5",
-      "published": "2026-12-11T19:50:44+00:00",
-      "publisher": "https://www.livescore.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano Reveals Juventus & Newcastle Target Is ‘Very Happy’ at Lazio - LiveScore"
-    },
-    {
-      "desc": "Hugo Lloris is hanging up the gloves at 39, Romano reports Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T20:00:53.015198+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBrT1VXLUpWckFXZEdURXp3d2txTkNFWnRna1hkNUlZMkRtRXg0YWlVWDBsdTV0Mk1TeER2amhLT2JULW5XYm5v?oc=5",
-      "published": "2026-12-11T19:44:57+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Hugo Lloris is hanging up the gloves at 39, Romano reports - Digg"
-    },
-    {
-      "desc": "ENGLAND will face Denmark, Colombia and Morocco in the World Cup group stage next summer as they target a third major ti",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-11T20:00:53.015217+00:00",
-      "link": "https://www.thesun.co.uk/sport/41354836/england-emma-hayes-usa-womens-world-cup-lionesses/",
-      "published": "2026-12-11T19:43:11+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "England learn draw for Women’s World Cup 2027 as they face collision course with Emma Hayes’ USA"
-    },
-    {
-      "desc": "Burnham Man City List: 54 Events and a Six-Monthly Meeting Plan (11 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T20:00:53.015233+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTjNPTDhkdGE3LUFFUFNtelo5MXk2ZWZnZUdDWnRWQ20yeXNEMndxQmlLeGZ4TDhUYlFBT2pKRml0R3JsUkM2ZjFCWlc4WC1hS1NuT1hwZlB2SW9XcXNfb2tSanlPTWFLMEFBUHJVemlnT0xhaWJFWWVRaS1KZVdxa1ZTUUlCSERzWVdKa1V4a1F2U3dKaEM1WXp3?oc=5",
-      "published": "2026-12-11T19:40:31+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Burnham Man City List: 54 Events and a Six-Monthly Meeting Plan (11 December) - The False 9"
-    },
-    {
-      "desc": "Fabrizio Romano delivers Aït-Nouri update, confirms Man United’s priorities Yahoo Sports",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T20:00:53.015248+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTHN6S1VZZzQ0MXpIRHRPZDNhMzFzYnY1VjRIdjFQZF9ObXpKQ3Q3VjBvUVBlbTYzWTlUajhoVGgzelhONENKbnVKbEFONEtPV2ZBekNZX2dmMEVhR0lwMmU0cHdSVHd1VGpoVy1NRWVXR0xSYmhjamd4dHo3M1VUckV1LWtZZDR6c0pWX285ZnBoZw?oc=5",
-      "published": "2026-12-11T19:30:00+00:00",
-      "publisher": "https://sports.yahoo.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano delivers Aït-Nouri update, confirms Man United’s priorities - Yahoo Sports"
-    },
-    {
-      "desc": "David Ornstein Issues Lamine Camara to Liverpool Transfer Update Ahead of January GiveMeSport",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T20:00:53.015262+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkhyOGZMMWNfM1NSUVQxdDBDVDlwcl9id1JRU1pvMEFWd2ltaU5LVHBlMHFhUUwzWEQ1cjdpLVpub0pDMXpLUEU0WENlWm1EdGZMcm1Lb2duYXNfdGgtVWJ5dExhdWtjT29QbWFMTDdGZHozZ05mYmFnb0NUQmVMenk3NUxKWEdkdWh6OGFn?oc=5",
-      "published": "2026-12-11T19:15:13+00:00",
-      "publisher": "https://www.givemesport.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "David Ornstein Issues Lamine Camara to Liverpool Transfer Update Ahead of January - GiveMeSport"
-    },
-    {
-      "desc": "Chelsea Initial Badge Set Chelsea FC Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T22:00:52.756014+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRlR5T1pBTVBhMm1aNXd0dXdVei1kTkhWdVdSN3lfZmlER0xZblFlOFBJcVZReTFBUEp0YWFfV0tRY0hyYmg4a0NoWkdjTW5WaFVNZWs4aXRaUDQyLWh2MEdkQVFxN05YSk5wQ0lnQWlidGljWEVxbFFRbXRXQ1NmeUtYaDN0ck4wZG95UFhtZWR4M1FjVFZPSkIxSFRlbHBuS2pGMmt3dXVtSzY5MlB2Z1lwY2ZXS0g3Q1JKTkY2dm1pRnE1LS10TjFheW1tRUhMZXJUZFdKMHIzdW1zcVE?oc=5",
-      "published": "2026-12-11T19:14:58+00:00",
-      "publisher": "https://store.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea Initial Badge Set - Chelsea FC Store"
-    },
-    {
-      "desc": "My Account | Tickets - Man City Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T22:00:52.756030+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
-      "published": "2026-12-11T19:09:45+00:00",
-      "publisher": "https://tickets.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "My Account | Tickets - Man City - Manchester City FC"
-    },
-    {
-      "desc": "'100 per cent': final decision made on Real Madrid star's future Goal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T19:01:03.306027+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZVRhQUVYNjdhM3JRZ0RLNUdpUWFLelZtUzN3alpLaUd6bG81cjg3emZtZWhHdXBNMzhOMzhwUVdNUXlsQTkxZk1BcjVsRGVxWGFGaWpieXZtNXB2OUFReG5UV3l6MU82dldpQTVXcUVBVUpueXYxcm9GMDhVc3ZacXRVQm9kalk0dHRHR0VSWi1IaF9EV3VhdUZhV1hOMkQ5VTlWTEt5cU1xV2pUNWI0?oc=5",
-      "published": "2026-12-11T18:57:06+00:00",
-      "publisher": "https://www.goal.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "'100 per cent': final decision made on Real Madrid star's future - Goal.com"
-    },
-    {
-      "desc": "Details of Andy Burnham's dealings with Manchester City while he served as mayor of Greater Manchester have been publish",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-11T20:00:53.015297+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13622299/andy-burnham-no-10-releases-details-of-54-events-where-prime-minister-met-with-man-city-officials-while-mayor-of-manchester",
-      "published": "2026-12-11T18:50:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Burnham met with Man City officials at 54 events"
-    },
-    {
-      "desc": "Fabrizio Romano: No Joao Felix-Barcelona talks in December despite 2027 return reports 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T21:00:54.892756+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82cmlOUzRSQS1haWdteHl6WEM0bWpfUlRzR1RRVDV4UTY1T0EtSnJXVnRTUWhCbHZHMzZBcGI5WldzV2xjRFY0YnVXVThGbGc?oc=5",
-      "published": "2026-12-11T18:48:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano: No Joao Felix-Barcelona talks in December despite 2027 return reports - 懂球帝"
-    },
-    {
-      "desc": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-11T19:01:03.306055+00:00",
-      "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T18:46:11+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Burnham releases list of 54 events showing dealings with Manchester City"
-    },
-    {
-      "desc": "The streaming giant, which already has the rights to the women's tournament next year, is said to have steamrolled its c",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-11T19:01:03.306102+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16363163/netflix-fifa-world-cup-streaming-us.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-11T18:41:12+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Netflix 'seals eye-watering deal to broadcast the World Cup' in huge blow to traditional big-name rivals"
     }
   ],
   "processed_urls": [
-    "https://www.skysports.com/football/spain-vs-england/report/554117",
     "https://www.thesun.co.uk/sport/41032781/arsenal-martin-zubimendi-injury-spain-england-nations-league",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVi1vT0FndzBibUhVY19jbW5rbVpDSXZzaEV5ZW5RdU1zNzZzVFNqZk5wT0UxcW5kcmhTamt0RXFUbE1xeFhiSjZDd3JKUGxJNklicGtsUXp1em9IdlhoX2VCTEJRVkV2ZmVHMHY4Q0RiREpWc3pRNmVDUmxFNlpqUGQwVzJiNzZNcndNRkwyUEtHcTBxYmRONA",
     "https://www.dailymail.com/sport/football/article-16297859/Declan-Rice-agrees-new-five-year-Arsenal-contract-Star-join-Bukayo-Saka-Gunners-highest-paid-player-350-000-week-days-midfielder-declared-extremely-lucky-play-Gunners.html",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16363395/arsenal-arteta-european-regression.html",
     "https://www.thesun.co.uk/sport/41359413/enzo-fernandez-chelsea-man-city-transfer",
     "https://www.thesun.co.uk/sport/41359604/manchester-united-mauricio-pochettino-sporting-dirdctor-jason-wilcox-ratcliffe",
-    "https://www.thesun.co.uk/sport/41368080/liverpool-leeds-draw-premier-league-calvert-lewin"
+    "https://www.thesun.co.uk/sport/41368080/liverpool-leeds-draw-premier-league-calvert-lewin",
+    "https://www.thesun.co.uk/sport/41362883/chelsea-extra-staff-bench-enzo-maresca-substitutes-man-city"
   ],
   "s_overflow": {},
   "schema_version": 4
