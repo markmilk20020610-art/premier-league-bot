@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2026-12-13",
     "errors": 0,
-    "input_tokens": 18146,
-    "output_tokens": 1891,
-    "requests": 3
+    "input_tokens": 23781,
+    "output_tokens": 2653,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -5828,41 +5828,6 @@
       "title": "切尔西双星凌晨5点被逐出酒店 主帅阿隆索私下谈话后仍将出战曼城",
       "updated_at": "2026-12-12T00:00:59.173036+00:00"
     },
-    "d52c8774d889": {
-      "article_title": "Arsenal suffer huge injury blow as star goes off holding hamstring during Spain vs England clash",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "12b7fb533d4aff74",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 148
-        }
-      ],
-      "created_at": "2026-11-15T23:00:58.470179+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "742d1f01c4e4138c",
-      "event_id": "d52c8774d889",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-15T23:00:58.470179+00:00",
-          "origin": "created",
-          "title": "Arsenal suffer huge injury blow as star goes off holding hamstring during Spain vs England clash",
-          "url": "https://www.thesun.co.uk/sport/41032781/arsenal-martin-zubimendi-injury-spain-england-nations-league"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41032781/arsenal-martin-zubimendi-injury-spain-england-nations-league",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 148,
-      "title": "阿森纳中场苏比门迪国家队比赛疑似腿筋受伤",
-      "updated_at": "2026-11-15T23:00:59.218056+00:00"
-    },
     "d7c8773b78bc": {
       "article_title": "Bungling Chelsea break three unwanted records in Forest defeat with Alonso losing same as Rosenior in fewer games",
       "attempts": 1,
@@ -6037,6 +6002,41 @@
       "telegram_message_id": 339,
       "title": "曼联老板阿夫拉姆·格雷泽打破沉默回应球迷抗议",
       "updated_at": "2026-12-06T10:44:25.083829+00:00"
+    },
+    "dc4c65edd34e": {
+      "article_title": "Devastated Chelsea star, 23, carried off in agony just 25 minutes into Man City clash",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "7971caa521193018",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 402
+        }
+      ],
+      "created_at": "2026-12-12T19:01:04.028954+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "47201b47a817ec29",
+      "event_id": "dc4c65edd34e",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-12T19:01:04.028954+00:00",
+          "origin": "created",
+          "title": "Devastated Chelsea star, 23, carried off in agony just 25 minutes into Man City clash",
+          "url": "https://www.thesun.co.uk/sport/41373073/chelsea-man-city-emmanuel-emegha-injury-xabi-alonso"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41373073/chelsea-man-city-emmanuel-emegha-injury-xabi-alonso",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 402,
+      "title": "切尔西新援埃梅加开场25分钟重伤被抬离，伊普斯维奇惨败后主帅奥尼尔帅位告急",
+      "updated_at": "2026-12-12T19:01:04.621624+00:00"
     },
     "dcf506cb0b2a": {
       "article_title": "Raya set to have scan on injury - how much would Arsenal miss him?",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-12",
-  "last_scan_at": "2026-12-12T18:00:50.399340+00:00",
+  "last_scan_at": "2026-12-12T19:00:59.421631+00:00",
   "last_summary_sent_at": "2026-12-11T22:01:24.324628+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,76 @@
     "updated_at": "2026-12-11T22:01:24.302553+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-12T19:00:59.423398+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T18:51:30+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss"
+    },
+    {
+      "desc": "IAN McCULLOUGH AT PORTMAN ROAD: Gary O'Neil's Ipswich future hangs by a thread after a first-half horror show at Portman",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-12T19:00:59.423421+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16363539/gary-oneil-ipswich-future-newcastle.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-12T18:50:46+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Gary O'Neil's Ipswich future hangs by a thread after Newcastle score THREE goals in opening 10 minutes as Tractor Boys drop into relegation "
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-12T19:00:59.423450+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published": "2026-12-12T18:47:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Liverpool latest: Szoboszlai targets improvement in final third"
+    },
+    {
+      "desc": "Cole Palmer and Morgan Rogers have both been included in Xabi Alonso's starting XI for Chelsea's clash with Manchester C",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-12T19:00:59.423478+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16364593/cole-palmer-morgan-rogers-man-city-start.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-12T18:40:40+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Cole Palmer's girlfriend Olivia Holder travels to Manchester to watch Chelsea star and close friend Morgan Rogers START against Man City - d"
+    },
+    {
+      "desc": "Colwill puts Chelsea ahead as a free-kick move skips the small talk Digg",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T19:00:59.423493+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBVbENTRzI2bnNXRWQwWGdBN2J4cDQzX0RrdUR6UFVNVW5QNWQ1d19oVkhkNERuak9RUG9Ua3dFX2k0UWQ3RWw4?oc=5",
+      "published": "2026-12-12T18:37:14+00:00",
+      "publisher": "https://digg.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Colwill puts Chelsea ahead as a free-kick move skips the small talk - Digg"
+    },
+    {
+      "desc": "COLE PALMER had fans marvelling about his masterstroke of an \"assist\" before Chelsea opened the scoring against Man City",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-12T19:00:59.423534+00:00",
+      "link": "https://www.thesun.co.uk/sport/41373076/chelsea-fans-assist-cole-palmer-man-city/",
+      "published": "2026-12-12T18:10:01+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Chelsea fans say Cole Palmer ‘deserves the assist’ for what he did before Levi Colwill goal at Man City"
+    },
+    {
+      "desc": "CHELSEA ace Emmanuel Emegha was carried off the pitch in agony after getting injured just 25 minutes into the Premier Le",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-12T19:00:59.423553+00:00",
+      "link": "https://www.thesun.co.uk/sport/41373073/chelsea-man-city-emmanuel-emegha-injury-xabi-alonso/",
+      "published": "2026-12-12T18:05:43+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Devastated Chelsea star, 23, carried off in agony just 25 minutes into Man City clash"
+    },
     {
       "desc": "CIARAN FOREMAN AT CRAVEN COTTAGE: At the sixth time of asking, Brentford dismantled Alvaro Arbeloa's side in their own b",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
@@ -7282,6 +7352,16 @@
       "title": "Confirmed Chelsea line up vs Man City | News | Official Site - Chelsea Football Club"
     },
     {
+      "desc": "Dias and Semenyo start as City make two changes Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T19:00:59.423771+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmxZdkdDcHhTMC1GdnZoRmlGNENYRGhkZjItUWt0b1dGYlEtWHpsYmVIZFBTUmg5dkJuTWh6ekNHY3R4d0ZWcEJhNWs5bzRMTkUxTGhHMUFON1czdGlFRTZOX3FfLWprcjJNVDBUYllUUDVpZUM2dzVyLVEzOHFudFYyTnNUNWNBTjdDSHZfS0FnWmNQ?oc=5",
+      "published": "2026-12-12T16:15:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Dias and Semenyo start as City make two changes - Manchester City FC"
+    },
+    {
       "desc": "How do Chelsea feel about Enzo Maresca and Enzo Fernandez? We’re about to find out - The Athletic The New York Times",
       "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-12T18:00:50.403299+00:00",
@@ -7512,6 +7592,16 @@
       "title": "- Manchester United Website"
     },
     {
+      "desc": "My Account | Tickets - Man City Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T19:00:59.423934+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
+      "published": "2026-12-12T13:46:32+00:00",
+      "publisher": "https://tickets.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "My Account | Tickets - Man City - Manchester City FC"
+    },
+    {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-12T14:00:46.305572+00:00",
@@ -7582,6 +7672,16 @@
       "title": "Nico Paz: Romano says Como keep him in January, summer exit likely - Dave.Sport"
     },
     {
+      "desc": "Romano: Nico Paz 100% staying at Como in January, Man Utd move unlikely until summer 2027 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T19:00:59.423967+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94T0RqTkoyaWMyTnhsTnExR3dQSTFKUjRJZVJ1QU5iZFZQU3dJSHNldHFnejNMMUhGV0s5bjV3cE1ZZjBTWG41N2RaU2NKM1k?oc=5",
+      "published": "2026-12-12T13:06:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano: Nico Paz 100% staying at Como in January, Man Utd move unlikely until summer 2027 - 懂球帝"
+    },
+    {
       "desc": "Daily Who Am I? Play 12 December Premier League GAME Premier League",
       "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-12T16:00:49.611716+00:00",
@@ -7590,6 +7690,16 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Daily Who Am I? Play 12 December Premier League GAME - Premier League"
+    },
+    {
+      "desc": "Watch: FA Trophy Hornchurch reaction Kidderminster Harriers",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-12T19:00:59.423984+00:00",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NNU1YSlhYckVyT3lNaFlUeVBFWE9nTnl2aGk5akVqdkFpb0NYdFMxZkZ3dzBTcDZ5WWgxVmhrZi1zY2RHUS1pYjNFM2x1em5qTUNHYkdWTndZSTJ2REZLd0xCMFltSlVHbV9kTnhtcFp4M3hFbHZkbTdGdXR1VzQ?oc=5",
+      "published": "2026-12-12T12:47:41+00:00",
+      "publisher": "https://harriers.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Watch: FA Trophy Hornchurch reaction - Kidderminster Harriers"
     },
     {
       "desc": "Checkout - Man City Shop Man City Shop",
@@ -7640,6 +7750,16 @@
       "publisher": "https://shop.tottenhamhotspur.com",
       "source": "https://rsshub.app/twitter/user/SpursOfficial",
       "title": "Luca Williams-Barnett Men's Elite Premier League Tottenham Hotspur Third Shirt 2026/27 I Spurs - Tottenham Hotspur"
+    },
+    {
+      "desc": "Instead of jubilation after England secured qualification to the 2027 World Cup on Saturday night, the media were met wi",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-12T19:00:59.424048+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16361973/leah-williamson-lionesses-captain-mean-girls-row.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-12T12:22:38+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "The Lionesses captain and the row over a 'mean girls pile-on': England star Leah Williamson parties with Olivia Dean but looks weary as her "
     },
     {
       "desc": "Liverpool Liverpool FC",
@@ -8420,130 +8540,9 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Former France and Spurs keeper Lloris retires at 39"
-    },
-    {
-      "desc": "THERE is a familiar defence in football when a club finds itself in trouble. It is not necessarily to explain what happe",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-12T00:00:52.544918+00:00",
-      "link": "https://www.thesun.co.uk/sport/41355687/man-city-karren-brady-premier-league/",
-      "published": "2026-12-11T22:02:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man City’s Premier League rivals openly amused by appeal as club face severe punishment over guilty verdict"
-    },
-    {
-      "desc": "Bolton secured a fourth straight Championship win for the first time since March 2013 as they beat Wrexham 1-0 on Friday",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-11T23:00:48.503461+00:00",
-      "link": "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/report/560739",
-      "published": "2026-12-11T22:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Iling-Junior fires Bolton past Wrexham - and to fourth straight win"
-    },
-    {
-      "desc": "Official Spurs Website Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T22:00:52.755672+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQURMcVpETjU4MFlVU0NCLWF6TWNWSmpQdmxfOUt2M0NCeUdWaEVxZ2t3cEprMWI4QjJQbVFyQU9BZ2xrZTNPZVp5QXM2NnY2MUNfS0JTVzJucWVrRU1KUGhnWEJDT0gyS1RWRU1Pb1lJVjRiY0IxZWE3dUhBVmYzQVVR?oc=5",
-      "published": "2026-12-11T21:59:35+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Official Spurs Website - Tottenham Hotspur"
-    },
-    {
-      "desc": "At 22 this boyish midfielder has lived what must feel like a much longer life, and seen and heard things nobody ever sho",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-11T22:00:52.755705+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16359231/Yehor-Yarmoliuk-Brentford-Ukraine-bombs.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-11T21:49:38+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "'I have friends in my hometown who never came back': Brentford's Ukrainian star YEHOR YARMOLIUK on fleeing Russian bombs and going from 'sta"
-    },
-    {
-      "desc": "Enzo Maresca likened the run up to last season's acrimonious exit from Chelsea to an unhappy divorce as Manchester City'",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-12T00:00:52.545046+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16362219/enzo-maresca-chelsea-exit-manchester-city.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-11T21:32:52+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Enzo Maresca insists he can NOT shed light on acrimonious Chelsea exit as Man City boss reveals explosive fallout with Stamford Bridge bosse"
-    },
-    {
-      "desc": "US broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-11T22:00:52.755798+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw30g4lge94lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T21:20:47+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Fox loses World Cup rights amid Netflix deal reports"
-    },
-    {
-      "desc": "Arsenal fired four past Everton in their first WSL game since head coach Renee Slegers was sacked.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-11T22:00:52.755815+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13622624/everton-1-4-arsenal-the-gunners-dominate-in-first-wsl-game-since-renee-slegers-sacking",
-      "published": "2026-12-11T21:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Arsenal rediscover clinical edge in post-Slegers Everton thrashing"
-    },
-    {
-      "desc": "Motsi equaliser helps City Under-18s secure draw in six goal thriller at Forest Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T22:00:52.755835+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHI0VjE5NU5YWjJhUVVmUmJjRmg5UW1qWmVZQ1JrUGNCR2VFbVhVRmo0SFgyYVZIckJtZlkzNmhCMHFadnVIRm1jWkEwV0JLZVAzMGFDQ3hmUGxUcFJ2VC1MZ1FrXzJLb0VGMFp5TkxHZ2M3MlpDUTBldDFkN3FLZy1kY1JZbG1JcDh2R3pPY1JkdkRSajBySTdYS1hCUUNzWXhWeFhOVWRUc1cwbURyaVo2ZDBDcEUw?oc=5",
-      "published": "2026-12-11T21:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Motsi equaliser helps City Under-18s secure draw in six goal thriller at Forest - Manchester City FC"
-    },
-    {
-      "desc": "Trent Alexander-Arnold: Romano says 'nothing' in Liverpool return Dave.Sport",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T21:00:54.892584+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdWVKR2hlZ0RlN21oM1pSRHBrYzczRGxxU0dIdldCMFBSeGlqQ2E2YmJ1S2VHREVGanZGLXVOS1FXM0xSdDg2Y0RaT0RiT2JvamdRUWV1ZWppOHlFTlF1eUdWbmJwZm50UWVJMjBTQVNoVG9rTk9nbjlFQlVVaXpLbXRlX0FTUQ?oc=5",
-      "published": "2026-12-11T20:41:00+00:00",
-      "publisher": "https://dave.sport",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Trent Alexander-Arnold: Romano says 'nothing' in Liverpool return - Dave.Sport"
-    },
-    {
-      "desc": "Man City Auditors BDO Face FRC Investigation Over 2010-18 Accounts (11 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-11T21:00:54.892604+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUTlacWZYOWtfanRUMEsyRW5jb0NiY1FZQ1RGWmVrcVhUS3FKX2k4VzdXQkJSckZWcEpZY3BBR05GYzlmWW5MUFNuZW1TLVNPUHNfUWlVMFA5cjhhY1gwSm1tNFBka3BiYnZ3SXFkcUZMSE05ZWZ4Y3Z0ME1pX0NxSGJNbGNHQW1xTnVpY3VkRQ?oc=5",
-      "published": "2026-12-11T20:38:01+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Man City Auditors BDO Face FRC Investigation Over 2010-18 Accounts (11 December) - The False 9"
-    },
-    {
-      "desc": "BASED on the way he is playing, Emi Martinez would be better off getting back to Birmingham rather than slagging it off.",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-11T21:00:54.892625+00:00",
-      "link": "https://www.thesun.co.uk/sport/41354860/troy-deeney-emi-martinez-birmingham-comments-chelsea/",
-      "published": "2026-12-11T20:17:17+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Birmingham might be a s***hole, but it’s my s***hole – Emi Martinez can do one, he’s talking big but playing poorly"
-    },
-    {
-      "desc": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League finan",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-11T21:00:54.892644+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T20:17:01+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Man City auditor investigated by finance regulator"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41032781/arsenal-martin-zubimendi-injury-spain-england-nations-league",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVi1vT0FndzBibUhVY19jbW5rbVpDSXZzaEV5ZW5RdU1zNzZzVFNqZk5wT0UxcW5kcmhTamt0RXFUbE1xeFhiSjZDd3JKUGxJNklicGtsUXp1em9IdlhoX2VCTEJRVkV2ZmVHMHY4Q0RiREpWc3pRNmVDUmxFNlpqUGQwVzJiNzZNcndNRkwyUEtHcTBxYmRONA",
     "https://www.dailymail.com/sport/football/article-16297859/Declan-Rice-agrees-new-five-year-Arsenal-contract-Star-join-Bukayo-Saka-Gunners-highest-paid-player-350-000-week-days-midfielder-declared-extremely-lucky-play-Gunners.html",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUpnMzZXbHdYMW1PSXJOMXprZWFRR2o1dlhYcmFCcjVreEtvYVVGcE5YaWhrZU51RkdrXzdMeXBfYnBySThCQTVWalRFQmE4RTI2cXNId2E4NnN6NWJOSGctOGpkbGhSaEdESkJodXYzakpRT3JoWl9JTFpMR0ExN2NDbFhkbTdPc0ZBdnNvWmZXTHBkRC14YmZoNzM",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41359413/enzo-fernandez-chelsea-man-city-transfer",
     "https://www.thesun.co.uk/sport/41359604/manchester-united-mauricio-pochettino-sporting-dirdctor-jason-wilcox-ratcliffe",
     "https://www.thesun.co.uk/sport/41368080/liverpool-leeds-draw-premier-league-calvert-lewin",
-    "https://www.thesun.co.uk/sport/41362883/chelsea-extra-staff-bench-enzo-maresca-substitutes-man-city"
+    "https://www.thesun.co.uk/sport/41362883/chelsea-extra-staff-bench-enzo-maresca-substitutes-man-city",
+    "https://www.thesun.co.uk/sport/41373073/chelsea-man-city-emmanuel-emegha-injury-xabi-alonso"
   ],
   "s_overflow": {},
   "schema_version": 4
