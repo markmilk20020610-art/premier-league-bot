@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 5,
+        "calls": 6,
         "errors": 0,
-        "requests": 5
+        "requests": 6
       }
     },
-    "calls": 5,
+    "calls": 6,
     "date": "2026-12-14",
     "errors": 0,
-    "input_tokens": 28949,
-    "output_tokens": 3000,
-    "requests": 5
+    "input_tokens": 34180,
+    "output_tokens": 3710,
+    "requests": 6
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2292,6 +2292,41 @@
       "telegram_message_id": 250,
       "title": "前曼联球星达伦·吉布森自曝成瘾挣扎，妻子曾以为他离世",
       "updated_at": "2026-11-26T02:50:58.281949+00:00"
+    },
+    "46d075e692a9": {
+      "article_title": "Crystal Palace 2 Man Utd 1: Red Devils beaten by bottom club as Mateta double leaves Pochettino’s men in relegation mire",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "06d9238438e4b023",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 413
+        }
+      ],
+      "created_at": "2026-12-13T21:00:51.244543+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "f7e39a1fee4d226c",
+      "event_id": "46d075e692a9",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-13T21:00:51.244543+00:00",
+          "origin": "created",
+          "title": "Crystal Palace 2 Man Utd 1: Red Devils beaten by bottom club as Mateta double leaves Pochettino’s men in relegation mire",
+          "url": "https://www.thesun.co.uk/sport/41381279/crystal-palace-man-utd-mateta-mbeumo-maguire-heaven"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41381279/crystal-palace-man-utd-mateta-mbeumo-maguire-heaven",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 413,
+      "title": "曼联1-2负水晶宫跌入降级区，马奎尔与队友头撞头",
+      "updated_at": "2026-12-13T21:00:52.141903+00:00"
     },
     "47612ed5d65a": {
       "article_title": "Man Utd ratings: Dorgu must be dropped but Yoro redeems himself vs Newcastle after recent shockers",
@@ -6248,41 +6283,6 @@
       "title": "德克兰·赖斯与阿森纳签下新长约，成为队内顶薪之一",
       "updated_at": "2026-12-08T11:01:04.966201+00:00"
     },
-    "e57ccde27d62": {
-      "article_title": "Tony Mowbray steps down as Blackburn Rovers manager with immediate effect due to health reasons - two years after bowel cancer battle forced",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "f8f232ca26b736a1",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 156
-        }
-      ],
-      "created_at": "2026-11-17T14:01:03.364545+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "178e48549a02b911",
-      "event_id": "e57ccde27d62",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-17T14:01:03.364545+00:00",
-          "origin": "created",
-          "title": "Tony Mowbray steps down as Blackburn Rovers manager with immediate effect due to health reasons - two years after bowel cancer battle forced",
-          "url": "https://www.dailymail.com/sport/football/article-16299041/Tony-Mowbray-steps-Blackburn-Rovers.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16299041/Tony-Mowbray-steps-Blackburn-Rovers.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 156,
-      "title": "托尼·莫布雷因健康原因即刻辞去布莱克本主帅职务",
-      "updated_at": "2026-11-17T14:01:04.132166+00:00"
-    },
     "e9ea4d3cdde5": {
       "article_title": "‘Distressed’ David Raya fights back tears as he is forced off against Newcastle in major Arsenal injury blow",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-13",
-  "last_scan_at": "2026-12-13T20:00:49.854415+00:00",
+  "last_scan_at": "2026-12-13T21:00:47.355680+00:00",
   "last_summary_sent_at": "2026-12-12T22:01:37.907734+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,76 @@
     "updated_at": "2026-12-12T22:01:37.884454+00:00"
   },
   "news_pool": [
+    {
+      "desc": "MAURICIO Pochettino faces spending Christmas in the relegation zone as Manchester United’s misery plunged to new depths.",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-13T21:00:47.357392+00:00",
+      "link": "https://www.thesun.co.uk/sport/41381279/crystal-palace-man-utd-mateta-mbeumo-maguire-heaven/",
+      "published": "2026-12-13T20:56:57+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Crystal Palace 2 Man Utd 1: Red Devils beaten by bottom club as Mateta double leaves Pochettino’s men in relegation mire"
+    },
+    {
+      "desc": "AYDEN HEAVEN made a calamitous error to gift Crystal Palace a two-goal advantage - just minutes after the Manchester Uni",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-13T21:00:47.357410+00:00",
+      "link": "https://www.thesun.co.uk/sport/41381055/man-utd-medical-staff-ayden-heaven-gaffe-crystal-palace/",
+      "published": "2026-12-13T20:46:24+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘A legitimate question’ – Man Utd medical stuff under scrutiny as star makes horror gaffe immediately after blow to head"
+    },
+    {
+      "desc": "Bayern Munich are planning a move for Tottenham Hotspur's Mikey Moore, Real Madrid's Trent Alexander-Arnold is not for s",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-13T21:00:47.357426+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T20:40:15+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Bayern want Spurs winger Moore - Monday's gossip"
+    },
+    {
+      "desc": "MANCHESTER UNITED stars Harry Maguire and Ayden Heaven HEADBUTTED one another in the latest farcical incident involving ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-13T21:00:47.357439+00:00",
+      "link": "https://www.thesun.co.uk/sport/41380895/maguire-heaven-head-clash-man-utd-crystal-palace/",
+      "published": "2026-12-13T20:22:20+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Harry Maguire and Man Utd team-mate HEADBUTT each other in farcical accident during Crystal Palace clash"
+    },
+    {
+      "desc": "After an incredible year for England and Bayern Munich, Harry Kane wins the inaugural Men's Footballer of the Year at 20",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-13T21:00:47.357453+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/crvg2yeplx2wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T20:21:25+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Kane wins inaugural Men's Footballer of the Year award"
+    },
+    {
+      "desc": "England captain Harry Kane ends the year with another award, as he's crowned BBC Sports Personality of the Year 2026, wi",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-13T21:00:47.357466+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T20:11:30+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Kane is crowned BBC's Sports Personality of the Year"
+    },
+    {
+      "desc": "Beata Olsson scores four goals in 16 remarkable first-half minutes as Liverpool blew Birmingham City away with a stateme",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-13T21:00:47.357480+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cqglr79yz5dlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T19:59:55+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Olsson scores four in 16 minutes as Liverpool beat Birmingham"
+    },
     {
       "desc": "FANS have brutally lashed out at Real Madrid - after one of their food offerings at the Bernabeu has gone viral for all ",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7092,6 +7162,16 @@
       "title": "Euro latest: Lazio win Rome derby, Torino hold Inter, Bayern lose at Hoffenheim"
     },
     {
+      "desc": "Highlights: Arsenal 4-1 Bournemouth Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T21:00:47.357539+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWVhvc3ZLellvNmdaRThTY3YwZEF2Rlh1cWl6alVScjZ1ZzRsN01Lc2hHVkh2Q2dGdlNoWHphZE40ZVVLTXBCMXl0enFxLTlpT1hRMHlObjVib2lwd2RsbnkydktiX1VubE0xb25fckRZMnFzX1VsT1d6ZzdmbXI4MmV3?oc=5",
+      "published": "2026-12-13T19:16:46+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Highlights: Arsenal 4-1 Bournemouth - Arsenal.com"
+    },
+    {
       "desc": "HARRY KANE capped off a golden year by becoming the first male footballer to win BBC Sports Personality of the Year in 1",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-13T20:00:49.856376+00:00",
@@ -7100,6 +7180,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Harry Kane celebrates with his kids in wholesome moment as England captain wins never-before-seen BBC SPOTY double"
+    },
+    {
+      "desc": "Liverpool open talks to sign €40m market opportunity LiveScore",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T21:00:47.357562+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZUNrckh4a3MzSEdsQXIxRUxxbkZfYktxVGNEVkk4RFF4ZHFpYjZadmgtbkNNYXd3SGtpTlliVGsyUW5lcjhpeWF5LVhOaE1nNjZveU01TVdnMDF6OXp1ZlJrcHl5ZDF0UWZ4UzhqM1JXQ1BTc2dwV1JpWmZrWUdKUGo2b2FJQ1FfWThoMlIzV0lGaWJJSEtyT0NEdnNyWEpkUklQaFhTYzhZclhMal8xVHY3amlnTGwyaHFGaThycUJlcTNrdXR3?oc=5",
+      "published": "2026-12-13T19:05:50+00:00",
+      "publisher": "https://www.livescore.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Liverpool open talks to sign €40m market opportunity - LiveScore"
     },
     {
       "desc": "Highlights from the Premier League match between Coventry and Aston Villa.",
@@ -7222,6 +7312,16 @@
       "title": "Why is Matheus Cunha not playing for Man Utd vs Crystal Palace?"
     },
     {
+      "desc": "Manchester United captain Maya le Tissier scores at both ends of the pitch as her side miss the chance to go third in th",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-13T21:00:47.357679+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T18:04:34+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Le Tissier scores at both ends as Man Utd held by Brighton"
+    },
+    {
       "desc": "MANCHESTER UNITED fans can still snap up top ticket deals to watch the Red Devils under new manager Mauricio Pochettino ",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-13T19:00:55.957196+00:00",
@@ -7260,6 +7360,26 @@
       "publisher": "https://www.arsenal.com",
       "source": "https://www.arsenal.com/rss/news",
       "title": "Arteta: \"We needed that win\" - Arsenal.com"
+    },
+    {
+      "desc": "Odegaard thrilled to see us kill game off Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T21:00:47.357711+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmRnbUc1YzNfdnMxLTdxcjdVeVdvV2FHTjgtTGdmS0VJQVdmVzFKOGFFOUxiTHdLMTc3dkFHQTlxNzZqSmNyMmktRnZmNU5la1J3cEc1Sm5UV0g5QkJNa0RYQWNwRzc0VjVIMlk5WHhDY1Nnam85WkdMUGdIUGhJLVU1ZjI2T1lpVXFV?oc=5",
+      "published": "2026-12-13T17:49:50+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Odegaard thrilled to see us kill game off - Arsenal.com"
+    },
+    {
+      "desc": "Every word from Arteta's post-Bournemouth press conference Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T21:00:47.357723+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa2pPalQyYVhBZ0luLUNMa1NXZC1obEljSnQ5WElBNHRpdmZlX0pjR0Zhak5kWXJoSkJkLS1LaWJrYnJZZjJTU2ZVOUg1bzVqdUM4TFVYVWdDNFg5bnVVcnN5OFc3alVpdVlhZS02NjdDdHhXUV8xY3hDaU9UeGEzcEZVLVJHR0hFbUxBN2ZpRjJxYzIwSEZmLTJHNXZJOFEy?oc=5",
+      "published": "2026-12-13T17:49:50+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Every word from Arteta's post-Bournemouth press conference - Arsenal.com"
     },
     {
       "desc": "VINICIUS JR'S closest confidants are trying to convince the Brazilian to leave Real Madrid, according to reports. Arsena",
@@ -7322,6 +7442,16 @@
       "title": "Report: Arsenal 4-1 Bournemouth - Arsenal.com"
     },
     {
+      "desc": "Washington Spirit hires former US U-20 manager Vicky Jepson as new head coach WTOP News",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T21:00:47.357762+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVmVtXzFkYXhKaHhxQ05CSm0tM0Y4YVhEVFNza1p2OWJKdEtja0psOTFsOHgyUHplOU5UbDR1VGppaGdvUEJmOEhTT3NlU1lfY1dJYnprM3J1QVNiX1ZLQ0w5aE1ERVFvVEpYaS1kQVZEN2RFa0FNc3hJeFNQcmgxSVIzOXFUQmExemdyT2hkRTRFNjVwdzRVeDVLRDRtaHBnb1hVX3MwX0xKcDR5RWhuQy13MU42aG5sSUdCdEZ3?oc=5",
+      "published": "2026-12-13T16:42:08+00:00",
+      "publisher": "https://wtop.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Washington Spirit hires former US U-20 manager Vicky Jepson as new head coach - WTOP News"
+    },
+    {
       "desc": "KATE FERDINAND showed off her stunning physique as she soaked up the sun while on holiday. The TV personality, 35, is ma",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-13T18:00:49.234248+00:00",
@@ -7350,6 +7480,16 @@
       "publisher": "https://www.semissourian.com",
       "source": "https://www.thefa.com/rss",
       "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fa... - seMissourian"
+    },
+    {
+      "desc": "West Ham drawn in Carabao Cup draw Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T21:00:47.357792+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMFU4dGExdzRMdkRQcGNpWVRfN0Rtb3JTU3RBazRqZUNGcURzTFBKX3hvZndsVEZ6dE92S0VEbjFMZmQxYlJOVWh3dXVxbElWOFEtQU5JVVRTdlo0YmZuUW9GclpVY1F2Y2M2enVYNzN3aU5kLWVvX09yYXZ2SU5rTmlNSmRaMms?oc=5",
+      "published": "2026-12-13T16:15:05+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "West Ham drawn in Carabao Cup draw - Premier League"
     },
     {
       "desc": "FREE TO WATCH: Highlights from the Premier League match between Brighton and Everton.",
@@ -8400,150 +8540,9 @@
       "publisher": "https://www.echo-news.co.uk",
       "source": "https://www.thefa.com/rss",
       "title": "Billericay through in FA Trophy after penalty shoot-out joy - Southend Echo"
-    },
-    {
-      "desc": "Sportsnet: Wild honour Zach Bogosian for reaching 1,000 NHL games Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T08:00:46.024982+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1Tm12bWtuYXdTYXIyX0V1TUpOZHBPQXVwcGY2UFI0R29obXlqcUpBc29BVS1ZWGNMTWMtckRYWElhM251T2Nn?oc=5",
-      "published": "2026-12-13T00:41:45+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Sportsnet: Wild honour Zach Bogosian for reaching 1,000 NHL games - Digg"
-    },
-    {
-      "desc": "Harry Kane targets return before season’s end after ankle surgery, ESPN reports Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T05:00:45.757131+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BcmFEeXJBX2kxZkYzRVFfMWRSTG9EQnZRNlFiLTRucHFOakRxV0RUV21LWm1oS0lEV0IwMjhyNTcteVhOcC04?oc=5",
-      "published": "2026-12-13T00:41:34+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Harry Kane targets return before season’s end after ankle surgery, ESPN reports - Digg"
-    },
-    {
-      "desc": "Romano reveals fresh development as Man United track 22-year-old South American Yahoo Sports",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T07:00:58.824242+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPajJ1aGpONFhIdU9VZndoWlEzNDk3dEtTbGRza3ZrOG9VazNvYWliNjNUMXFmVG10M1VoOWwzZnFVb1VkQXZzcUZadnR6bWQyX0pqb0V6TmlmbVg0S1dJY0djenBVRVlvejN3MWdkeXFGZ3pCai1BNndiYWY2N1dkcXpTelprbnVtRTQ0RW91anRGazlSYWlR?oc=5",
-      "published": "2026-12-13T00:00:00+00:00",
-      "publisher": "https://sports.yahoo.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano reveals fresh development as Man United track 22-year-old South American - Yahoo Sports"
-    },
-    {
-      "desc": "City 3-3 Chelsea: 8-minute highlights Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T02:00:50.587003+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbENONEpDdnF3R3lkaTJucU10M09mSzd4M2QzdE1mYmEzUGVINXozZUotNmxWdWw5M0ppV1poTy1PNHFKWlE1VmxNOGdDUzh6TVRUdkszSmhVc2tnT2FDTUpxS3JvWEdXejVhMkEtSUZnRkw3RTE0RFdBb2FxM0R1MWNRT0tUVTA0bzlmMUtYYnZqTEhremlz?oc=5",
-      "published": "2026-12-12T23:59:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "City 3-3 Chelsea: 8-minute highlights - Manchester City FC"
-    },
-    {
-      "desc": "CONOR COADY explained the genius behind Chelsea's set-piece success against Manchester City. Xabi Alonso's Blues stunned",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-13T00:00:58.775432+00:00",
-      "link": "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city/",
-      "published": "2026-12-12T23:52:23+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "England star breaks down how ‘genius’ Chelsea set piece coach terrorised Man City in pulsating Etihad clash"
-    },
-    {
-      "desc": "Hosts Boro sweep aside Kettering to book place in the last 32 of FA Trophy for the first time The Scarborough News",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T00:00:58.775478+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUlRUdnRnSGNPSElaM0V0bmZ5N21CcGVIUlN6STdiZGNyR3U0SGlRZUJjajVHSUdEeG5iVk53OGs2ZHpMZU1VWEVMNVdWWndZMTAtU0R2cHhLZHhYd0hGZ3F1QWRWMkhEZWswRzJIN0xERFFFRTNoM1R0QkJyZ3J0UVNrOGpicTZ0aEF0dU9pLXdCdC0zTnhuaEo0elhqT2VXbXpsLUdBRGU4dE1tUlNfMVNLNkVpQThqZ3F2VDVLaEhOZ08ySjU5dUh3?oc=5",
-      "published": "2026-12-12T23:16:00+00:00",
-      "publisher": "https://www.thescarboroughnews.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Hosts Boro sweep aside Kettering to book place in the last 32 of FA Trophy for the first time - The Scarborough News"
-    },
-    {
-      "desc": "Man Utd signings announced as Chelsea solution emerges LiveScore",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T03:00:59.608575+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc1ZKQmZicWJRWWgzSnB0alkzU2hHczNScjN5bXJzTDZXaTBDY2JrWlVUS1BCWFFVMzcwNGgyQmJmYV9wQjRaRVh5T2JpRGtuODhvLW5LWERhdlhzVHlVNEpPU0dMb1Z2cFIwMjFQdnNUVWtmQWNRS1N3TzF3NWNQR01GNElvOEpRb3NuZUpyUjlPTjcyUldwY0Z0RG5HLUp6MzZWUUF1ekxKQjlDT0NJbG9NV25GZkpmYzhRUF9NRXJZV3luUkNETFZLMA?oc=5",
-      "published": "2026-12-12T23:07:57+00:00",
-      "publisher": "https://www.livescore.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Man Utd signings announced as Chelsea solution emerges - LiveScore"
-    },
-    {
-      "desc": "JACK GAUGHAN: The England internationals - who both came through City's academy as youngsters - played up to the episode",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-12T23:00:47.789089+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16365211/Morgan-Rogers-speaks-audacious-HANDCUFFED-celebration-Cole-Palmer-Man-City-days-Mayfair-hotel-drama-saw-pair-hit-headlines.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-12T22:52:15+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "'It was a little joke with the fans - that's the kind of people we are': Morgan Rogers speaks out on audacious HANDCUFFS celebration after h"
-    },
-    {
-      "desc": "Trail Blazers beat Jazz 112-90 on the road, improve to 4-1 Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T00:36:44.106796+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBtcnBrci1JY0dHajZCRnV4eTh5M0dOZVJzejlPRUtUWUxMOGxKQmEzbm91VnFHZjdEYlc0VnpiSmdBRnpxTXVZ?oc=5",
-      "published": "2026-12-12T22:30:54+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Trail Blazers beat Jazz 112-90 on the road, improve to 4-1 - Digg"
-    },
-    {
-      "desc": "Match Pack: Brentford Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T00:36:44.106814+00:00",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GYjhZelVLUTVpRGtCWTJLYWV2SVJmYWd5STVyY29HRGthSVRPbzdFb1hHQy1reDYwZTlVYVI1SkhJS0VtcExiZ000QlJBZW5rRG1TbFZpSlphYl9QWk0yZDdxc3B0eDRGZUdheWppVk1LR2d1?oc=5",
-      "published": "2026-12-12T22:24:05+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Match Pack: Brentford - Premier League"
-    },
-    {
-      "desc": "Mikey at the double in stunning win for FC Köln Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T03:00:59.608672+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaU5CY2t3eFJEaFZfelpmcTZkWXR0MktwQ0xyTWZBUmJaMzdxWmJjZjJzZUkzUWhOeEdBbXRqU0ZyNEt4TjFZU29tb0xJWXBwNEdlZVFHelVFQ1ZVU2lqSndrYmVhNmQya2NSbDVNNWJoRUZjSlpjcWlESzlLOUFLZ2d0UXE0VWtzYVF0Q2szSzktRlNxUzMtSg?oc=5",
-      "published": "2026-12-12T22:24:00+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Mikey at the double in stunning win for FC Köln - Tottenham Hotspur"
-    },
-    {
-      "desc": "Levi Colwill looked a lot better without Wesley Fofana playing alongside him in the heart of Chelsea's defence against M",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-12T23:00:47.789127+00:00",
-      "link": "https://www.thesun.co.uk/sport/41374734/chelsea-colwill-shines-without-wesley-fofana-draws-man-city/",
-      "published": "2026-12-12T22:18:38+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Chelsea star looks a new man without Wesley Fofana in the team as Blues battle to Man City draw"
-    },
-    {
-      "desc": "The top stories and transfer rumours from Sunday's newspapers...",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-12T23:00:47.789151+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13623224/arsenal-transfer-news-real-madrid-star-vinicius-jr-off-the-table-as-club-draw-up-eight-man-january-shortlist-of-forward-targets-paper-talk",
-      "published": "2026-12-12T22:10:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table"
-    },
-    {
-      "desc": "Maidenhead United crash out of FA Trophy as managerial uncertainty remains Slough Express",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T05:00:45.757353+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYzdLRGp3TGRRaWlFQ1M5N0VCek4zN3dnYjMxcFZWY1RIcEVvUEZ1SEhydGc3eko0WGZTUlJMOG1ZZmcweFRPRjBybm5xQzhQS0xrZ2V1T2F3b0FrT04tV2x4eGlMVjhSaDRUQ2pWTm43aXNJNXBMczFrXzhGQTJTTEtIV0tuVUNFREtPN2hPY0RkMVJBRW51dFlBYk93RlR0ZmpPbm1BcUZiQVhkUi1FMGZpek93TElydWhvbzZ6dUZkTVVmd1VtRTdtcklUR0JCQklJanNUS2drUVVR?oc=5",
-      "published": "2026-12-12T22:08:00+00:00",
-      "publisher": "https://www.sloughexpress.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Maidenhead United crash out of FA Trophy as managerial uncertainty remains - Slough Express"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16299041/Tony-Mowbray-steps-Blackburn-Rovers.html",
     "https://www.thesun.co.uk/sport/41051780/peter-storey-arsenal-legend-league-cup-fa",
     "https://www.thesun.co.uk/sport/41052357/gary-neville-man-utd-diogo-dalot-noussair-mazraoui",
     "https://www.skysports.com/football/news/12040/13613327/arsenal-transfer-news-david-raya-jurrien-timber-and-piero-hincapie-close-to-finalising-new-contracts",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city",
     "https://www.thesun.co.uk/sport/41375652/glazers-sell-man-utd-mauricio-pochettino",
     "https://www.thesun.co.uk/sport/41378593/arsenal-bournemouth-martin-odegaard-double-refereeing-controversy",
-    "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584"
+    "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584",
+    "https://www.thesun.co.uk/sport/41381279/crystal-palace-man-utd-mateta-mbeumo-maguire-heaven"
   ],
   "s_overflow": {},
   "schema_version": 4
