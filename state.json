@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 1,
+        "calls": 2,
         "errors": 0,
-        "requests": 1
+        "requests": 2
       }
     },
-    "calls": 1,
+    "calls": 2,
     "date": "2026-12-14",
     "errors": 0,
-    "input_tokens": 5707,
-    "output_tokens": 778,
-    "requests": 1
+    "input_tokens": 12105,
+    "output_tokens": 1271,
+    "requests": 2
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -4918,41 +4918,6 @@
       "title": "B费暂停与曼联续约谈判：称现在不是合适时机",
       "updated_at": "2026-11-22T11:01:00.831825+00:00"
     },
-    "b564a15a290c": {
-      "article_title": "Man convicted for racist abuse of Real Madrid's Mbappe",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "f4e70b360b850850",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 155
-        }
-      ],
-      "created_at": "2026-11-17T13:01:04.878639+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "cab318056e6624e3",
-      "event_id": "b564a15a290c",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-17T13:01:04.878639+00:00",
-          "origin": "created",
-          "title": "Man convicted for racist abuse of Real Madrid's Mbappe",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjn504vweneyo"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cjn504vweneyo",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 155,
-      "title": "一名男子因对姆巴佩种族歧视辱骂被定罪",
-      "updated_at": "2026-11-17T13:01:05.563162+00:00"
-    },
     "b64d99cb8081": {
       "article_title": "Liverpool 0 Leeds 0: Reds rue missed chances against high-flying Whites",
       "attempts": 1,
@@ -5022,6 +4987,41 @@
       "telegram_message_id": 205,
       "title": "波切蒂诺首次执教曼联出战利物浦",
       "updated_at": "2026-11-22T14:01:00.701187+00:00"
+    },
+    "bb237c84b7a0": {
+      "article_title": "Arsenal thrash Bournemouth to go six points clear",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "ffefddfc23b11995",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 411
+        }
+      ],
+      "created_at": "2026-12-13T17:01:04.753600+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "de748bcad2f2381c",
+      "event_id": "bb237c84b7a0",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-13T17:01:04.753600+00:00",
+          "origin": "created",
+          "title": "Arsenal thrash Bournemouth to go six points clear",
+          "url": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 411,
+      "title": "阿森纳4-1伯恩茅斯，六分领跑英超",
+      "updated_at": "2026-12-13T17:01:05.526224+00:00"
     },
     "bb871788c30d": {
       "article_title": "Chelsea to stick with Xabi Alonso even though they’re in desperate need of guidance and lack anyone ready to provide it",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-13",
-  "last_scan_at": "2026-12-13T16:00:47.834414+00:00",
+  "last_scan_at": "2026-12-13T17:01:01.849027+00:00",
   "last_summary_sent_at": "2026-12-12T22:01:37.907734+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,66 @@
     "updated_at": "2026-12-12T22:01:37.884454+00:00"
   },
   "news_pool": [
+    {
+      "desc": "FREE TO WATCH: Highlights from the Premier League match between Brighton and Everton.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-13T17:01:01.851509+00:00",
+      "link": "https://www.skysports.com/watch/video/13623394/brighton-2-1-everton-premier-league-highlights",
+      "published": "2026-12-13T16:13:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "VAR-filled match sees Hurzeler finally earn first PL win in December"
+    },
+    {
+      "desc": "Arsenal Player Ratings vs Bournemouth: 4-1, Odegaard Scores Twice for a 9 The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T17:01:01.851536+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVRzWjdEc0xyRWk4NHJEa3dzQmpKdGt3RXFsMk9KN3cybWQ2Y0xiQ05ma1lvcHNkVk5BZ0VhRDlfbGVhMlgtaXRVNjFyU3otWjBNbkR0TWhUR3N6Z1RUVVA5dXFTV3IxMEZUU0xnek9IakVmam1oTkhESW43YVkzVWs2Q3JXRDdRcjJyTw?oc=5",
+      "published": "2026-12-13T16:01:22+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Arsenal Player Ratings vs Bournemouth: 4-1, Odegaard Scores Twice for a 9 - The False 9"
+    },
+    {
+      "desc": "Arsenal moved six points clear at the top of the Premier League as Martin Odegaard scored twice in a 4-1 win over Bourne",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-13T17:01:01.851552+00:00",
+      "link": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584",
+      "published": "2026-12-13T16:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Arsenal thrash Bournemouth to go six points clear"
+    },
+    {
+      "desc": "Brighton moved up to third in the Premier League table as they ended their winless and goalless run with a 2-1 win over ",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-13T17:01:01.851569+00:00",
+      "link": "https://www.skysports.com/football/brighton-and-hove-albion-vs-everton/report/559585",
+      "published": "2026-12-13T16:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Everton denied 'obvious' late penalty as Brighton win to go third"
+    },
+    {
+      "desc": "Norwich stretched their unbeaten run to 10 matches - with a fifth stalemate in a row - after they drew 2-2 at Lincoln on",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-13T17:01:01.851583+00:00",
+      "link": "https://www.skysports.com/football/lincoln-city-vs-norwich-city/report/560742",
+      "published": "2026-12-13T16:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Norwich hit back to hold Lincoln"
+    },
+    {
+      "desc": "Sunderland shared a lively 2-2 draw with Nottingham Forest at the Stadium of Light in a game where both sides led but ne",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-13T17:01:01.851598+00:00",
+      "link": "https://www.skysports.com/football/sunderland-vs-nottingham-forest/report/559593",
+      "published": "2026-12-13T16:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Sunderland move out of drop zone after lively draw with Forest"
+    },
     {
       "desc": "How Arsenal and Bournemouth's players rated in their Premier League match.",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -7112,6 +7172,16 @@
       "title": "Dibling STUNNER pulls one back for Everton against Brighton"
     },
     {
+      "desc": "Arsenal Direct",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T17:01:01.851722+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
+      "published": "2026-12-13T15:03:18+00:00",
+      "publisher": "https://arsenaldirect.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "- Arsenal Direct"
+    },
+    {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-13T16:00:47.838049+00:00",
@@ -7172,6 +7242,16 @@
       "title": "Former EFL stadium lies vacant after being owned by FOUR different clubs – but can’t be knocked down"
     },
     {
+      "desc": "Men's Nike Reece James White Chelsea 2026/27 Third Stadium Replica Jersey Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T17:01:01.851787+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNckxyZWd3VFVfbmFDOHR3YzktUXE4bTEyUE83Tm9Vb0NXZ0o5LUhuSmI0WWRQdkc0YjBYNmlMUGZlVEFDaGdBZXljOUNmZHc1cFFpMnRaclhSZDdndmVBcUkwaVA1WXNlNW8xN29STkV0QjlSWjhfZ1RJSzBPTnoxVV9YN0Mzb0tVMUFWcHdoYzF6WXZBUjdxOHZUbmdwTFFIS3drU1J3M29uTk5FcG1NMGNNQ1dSOFZwY1BiU0RFYkZMSWdUZ29hUFFpX3NoZWgyMkUySzdRdTdsZlE?oc=5",
+      "published": "2026-12-13T14:05:34+00:00",
+      "publisher": "https://usastore.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Men's Nike Reece James White Chelsea 2026/27 Third Stadium Replica Jersey - Chelsea Football Club"
+    },
+    {
       "desc": "City held to stalemate in gritty Palace test Manchester City FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-13T15:00:48.965991+00:00",
@@ -7180,6 +7260,16 @@
       "publisher": "https://www.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "City held to stalemate in gritty Palace test - Manchester City FC"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-13T17:01:01.851803+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published": "2026-12-13T14:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Sunderland latest: 'It felt like I scored in World Cup final!' says O'Nien"
     },
     {
       "desc": "Abbie Larkin finds the top corner with a stunning strike to score her second of the game and bring Crystal Palace level ",
@@ -7250,6 +7340,16 @@
       "publisher": "https://www.ysscores.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "Amid interest in signing Camara, Liverpool clarify… | Yalla Shoot - YSscores"
+    },
+    {
+      "desc": "Lamine Camara to Liverpool transfer timeline confirmed www.footballtransfers.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T17:01:01.851869+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQWRrXzhKaW9vVkpUWms4Q1FqME1oREx0YUY3aFpYb3MxQnRoYXZHRVByRWVYV0tBNnJPY0xKbnNTMVRYYURYY3lEdTdrdEE2YnFfU0NhU1FhckxEZmxUY1hCSkdOVE9jZ0FOZVVlOUVDVjhMeWdNQ2N1Q1hZUFpYX0FUOHN1U2JwQy05bVpiaGk4OGx1d0d3WW9nVnJCczJZNlJ1N0ZmMFR1TUxTV2hreTZsRV91X0NWSEtoS2ktRjRkM3pDcG9MNUMtdw?oc=5",
+      "published": "2026-12-13T13:00:00+00:00",
+      "publisher": "https://www.footballtransfers.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Lamine Camara to Liverpool transfer timeline confirmed - www.footballtransfers.com"
     },
     {
       "desc": "Follow Daily Mail Sport's live blog for all of Sunday's Premier League action, kicking off with Arsenal vs Bournemouth b",
@@ -8440,110 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Chelsea player ratings: Morgan Rogers delivers perfect response to controversy as Welbeck suffers total humiliation"
-    },
-    {
-      "desc": "Manchester City vs Chelsea manager reaction LIVE: Enzo Maresca, Xabi Alonso on controversial 3-3 thriller NewsBreak: Loc",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T21:00:47.493609+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbEJ3YWNwV0twWmlZUVpNaGdFUDYzM2lZeHAtWF9KaUpzTjFqNEQ1U3UyU2o2Uzhfd0NkSWV5UVV0MmEwVHZqOXoyRGNmNno4LWdDUWpkS29hWXA1QkhCeGxpa3Q1dnpMUWxXRmY5dGM3Rk9XaVpuTlpjQ1FKZ0FtdVhpX1A1NXhVc3Zsdy1QVkJyNXVIVzl4dkF4Y3RBQXFpaGlJdVpXQVd4elBIenAwQlduT0dhN240Y2VERTFEOFYyMk15OU0zWFVmRkRLOHMzS2FLUlljaS1INUFQLTQtWndR?oc=5",
-      "published": "2026-12-12T19:35:05+00:00",
-      "publisher": "https://www.newsbreak.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Manchester City vs Chelsea manager reaction LIVE: Enzo Maresca, Xabi Alonso on controversial 3-3 thriller - NewsBreak: Local News & Alerts"
-    },
-    {
-      "desc": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-12T20:00:49.009650+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T19:34:49+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Rogers and Palmer shine against former club - Man City v Chelsea player ratings"
-    },
-    {
-      "desc": "IF Manchester City are going, they are not going to go quietly. The future of the Etihad giants is at stake on Monday as",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-12T20:00:49.009693+00:00",
-      "link": "https://www.thesun.co.uk/sport/41373352/city-chelsea-colwill-var-thriller/",
-      "published": "2026-12-12T19:34:20+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man City 3 Chelsea 3: Colwill scores at both ends as Blues play out chaotic thriller against ex-boss Maresca"
-    },
-    {
-      "desc": "No. 15 Indiana holds off UCF to reach 12-0, Yahoo Sports reports Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T22:01:05.029949+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2cDBaYVJVUnJnbDRhaG1ZTHhGMUc2LXB6MzlNbkxUMllGeHBQQVJ1TnZLc1VuWXVCR1gtVVB3TkpzVEtnTFZn?oc=5",
-      "published": "2026-12-12T19:34:06+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "No. 15 Indiana holds off UCF to reach 12-0, Yahoo Sports reports - Digg"
-    },
-    {
-      "desc": "Maresca has no Chelsea regrets. The exit details? He’s not saying Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T22:01:05.029967+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9LRzljNHFzOVVDZVBYTWdOQ1BOaFFacHlqdjJnRm9WUGppVDFCNWRXMF9OT200MjJOcl9ZMTNXeXZ3a2Y2Y09J?oc=5",
-      "published": "2026-12-12T19:34:06+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Maresca has no Chelsea regrets. The exit details? He’s not saying - Digg"
-    },
-    {
-      "desc": "Pope Leo XIV urges Roma and Lazio to unite before derby, The Athletic reports Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T23:00:47.789771+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vQjZLR0tEX1lDM3pEUkxUMjZTdnJNeHdGZWZfWmhJWE9FbzNONlI5dE9oMEtiOVlyd3dFaElpa0lkdWwwYS1R?oc=5",
-      "published": "2026-12-12T19:34:06+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Pope Leo XIV urges Roma and Lazio to unite before derby, The Athletic reports - Digg"
-    },
-    {
-      "desc": "Ben Danford getting Maple Leafs call-up, @FriedgeHNIC reports Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T00:00:58.776006+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oTVc3QXJZV3lubHNXaHhEZjhrRk00WmZBeFF2UmNnVEhOamVOWXV4WUlFSkluUTBwM1lPd2hkX0dhY0tua1B3?oc=5",
-      "published": "2026-12-12T19:34:06+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Ben Danford getting Maple Leafs call-up, @FriedgeHNIC reports - Digg"
-    },
-    {
-      "desc": "Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T00:00:58.776022+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02Q2ZFLUpXR0ZUNFFYRzg1VGR3bmN1NlVKTUFrVDd1cEFvX3JLNnEwS0E5RmVFSUZzRkk5M1VpNFlwUjJMUmRUTjE0Ny1lRTV3UEw2VlNhOTU?oc=5",
-      "published": "2026-12-12T19:32:46+00:00",
-      "publisher": "https://login.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "- Manchester City FC"
-    },
-    {
-      "desc": "Fermín López makes it a double against Málaga, B/R Football reports Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T20:00:49.009721+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QcXdiTC1PVUJRdFM5UGNZWGo0UEZuT24wS2s1eV9fU2JWcDN5M3ZaX18tOUpNRTRBdFh4Z1FxdkZDNWdlRy1z?oc=5",
-      "published": "2026-12-12T19:26:50+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fermín López makes it a double against Málaga, B/R Football reports - Digg"
-    },
-    {
-      "desc": "Superb Sale stun Leinster in Champions Cup thriller BBC",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T23:00:47.789806+00:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3STlCMlRxS3J5RjllODVqZ2xzU19oZDNJR2UwTGhGS01FUXNlVTdnUVJtWjNtZF9kWUM0SDNqb0JLQkN4LWs0ejJzOEotQVd2dUpzMFFscndfeEVuNU1KYnZtdG9qSXhwbTZOMg?oc=5",
-      "published": "2026-12-12T19:25:09+00:00",
-      "publisher": "https://www.bbc.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Superb Sale stun Leinster in Champions Cup thriller - BBC"
     }
   ],
   "processed_urls": [
-    "https://www.bbc.co.uk/sport/football/articles/cjn504vweneyo",
     "https://www.dailymail.com/sport/football/article-16299041/Tony-Mowbray-steps-Blackburn-Rovers.html",
     "https://www.thesun.co.uk/sport/41051780/peter-storey-arsenal-legend-league-cup-fa",
     "https://www.thesun.co.uk/sport/41052357/gary-neville-man-utd-diogo-dalot-noussair-mazraoui",
@@ -8742,7 +8741,8 @@
     "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592",
     "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city",
     "https://www.thesun.co.uk/sport/41375652/glazers-sell-man-utd-mauricio-pochettino",
-    "https://www.thesun.co.uk/sport/41378593/arsenal-bournemouth-martin-odegaard-double-refereeing-controversy"
+    "https://www.thesun.co.uk/sport/41378593/arsenal-bournemouth-martin-odegaard-double-refereeing-controversy",
+    "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584"
   ],
   "s_overflow": {},
   "schema_version": 4
