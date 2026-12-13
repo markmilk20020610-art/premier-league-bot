@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 8,
+        "calls": 9,
         "errors": 0,
-        "requests": 8
+        "requests": 9
       }
     },
-    "calls": 8,
+    "calls": 9,
     "date": "2026-12-13",
     "errors": 0,
-    "input_tokens": 52634,
-    "output_tokens": 5626,
-    "requests": 8
+    "input_tokens": 58778,
+    "output_tokens": 6342,
+    "requests": 9
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3133,41 +3133,6 @@
       "title": "足球监管机构主席警告：曼城老板若上诉失败将被逐出俱乐部",
       "updated_at": "2026-11-26T08:00:59.387791+00:00"
     },
-    "6bdccb33fa06": {
-      "article_title": "Declan Rice New Contract: Verbal Deal Agreed at Arsenal - The False 9",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "2f5aae23597a7ea9",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 152
-        }
-      ],
-      "created_at": "2026-11-17T06:01:01.878971+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "aff4ddfa5a409a50",
-      "event_id": "6bdccb33fa06",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-17T06:01:01.878971+00:00",
-          "origin": "created",
-          "title": "Declan Rice New Contract: Verbal Deal Agreed at Arsenal - The False 9",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUpnMzZXbHdYMW1PSXJOMXprZWFRR2o1dlhYcmFCcjVreEtvYVVGcE5YaWhrZU51RkdrXzdMeXBfYnBySThCQTVWalRFQmE4RTI2cXNId2E4NnN6NWJOSGctOGpkbGhSaEdESkJodXYzakpRT3JoWl9JTFpMR0ExN2NDbFhkbTdPc0ZBdnNvWmZXTHBkRC14YmZoNzM"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUpnMzZXbHdYMW1PSXJOMXprZWFRR2o1dlhYcmFCcjVreEtvYVVGcE5YaWhrZU51RkdrXzdMeXBfYnBySThCQTVWalRFQmE4RTI2cXNId2E4NnN6NWJOSGctOGpkbGhSaEdESkJodXYzakpRT3JoWl9JTFpMR0ExN2NDbFhkbTdPc0ZBdnNvWmZXTHBkRC14YmZoNzM",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 152,
-      "title": "赖斯与阿森纳达成口头续约协议",
-      "updated_at": "2026-11-17T06:01:02.438829+00:00"
-    },
     "6c1ed58b6755": {
       "article_title": "RIATH AL-SAMARRAI: Arsenal are no longer a match for the best teams in Europe - they've regressed since last season and Mikel Arteta's 'wild",
       "attempts": 1,
@@ -5128,6 +5093,41 @@
       "title": "阿森纳vs曼城争议：多库投诉拉头发，廷贝尔逃过红牌",
       "updated_at": "2026-11-29T17:00:56.841380+00:00"
     },
+    "bf07373c855b": {
+      "article_title": "England star breaks down how ‘genius’ Chelsea set piece coach terrorised Man City in pulsating Etihad clash",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "9039118ab5d4a0d7",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 406
+        }
+      ],
+      "created_at": "2026-12-13T00:01:03.252735+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "816935e41ff5012e",
+      "event_id": "bf07373c855b",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-13T00:01:03.252735+00:00",
+          "origin": "created",
+          "title": "England star breaks down how ‘genius’ Chelsea set piece coach terrorised Man City in pulsating Etihad clash",
+          "url": "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 406,
+      "title": "科迪揭秘切尔西定位球教练如何击溃曼城",
+      "updated_at": "2026-12-13T00:01:03.800013+00:00"
+    },
     "bf3d19ffdf72": {
       "article_title": "Every word from Mikel Arteta's pre-Newcastle presser - Arsenal.com",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-13",
-  "last_scan_at": "2026-12-12T23:00:47.786340+00:00",
+  "last_scan_at": "2026-12-13T00:00:58.773476+00:00",
   "last_summary_sent_at": "2026-12-12T22:01:37.907734+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,26 @@
     "updated_at": "2026-12-12T22:01:37.884454+00:00"
   },
   "news_pool": [
+    {
+      "desc": "CONOR COADY explained the genius behind Chelsea's set-piece success against Manchester City. Xabi Alonso's Blues stunned",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-13T00:00:58.775432+00:00",
+      "link": "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city/",
+      "published": "2026-12-12T23:52:23+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "England star breaks down how ‘genius’ Chelsea set piece coach terrorised Man City in pulsating Etihad clash"
+    },
+    {
+      "desc": "Hosts Boro sweep aside Kettering to book place in the last 32 of FA Trophy for the first time The Scarborough News",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T00:00:58.775478+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUlRUdnRnSGNPSElaM0V0bmZ5N21CcGVIUlN6STdiZGNyR3U0SGlRZUJjajVHSUdEeG5iVk53OGs2ZHpMZU1VWEVMNVdWWndZMTAtU0R2cHhLZHhYd0hGZ3F1QWRWMkhEZWswRzJIN0xERFFFRTNoM1R0QkJyZ3J0UVNrOGpicTZ0aEF0dU9pLXdCdC0zTnhuaEo0elhqT2VXbXpsLUdBRGU4dE1tUlNfMVNLNkVpQThqZ3F2VDVLaEhOZ08ySjU5dUh3?oc=5",
+      "published": "2026-12-12T23:16:00+00:00",
+      "publisher": "https://www.thescarboroughnews.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Hosts Boro sweep aside Kettering to book place in the last 32 of FA Trophy for the first time - The Scarborough News"
+    },
     {
       "desc": "JACK GAUGHAN: The England internationals - who both came through City's academy as youngsters - played up to the episode",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
@@ -7070,6 +7090,16 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table"
+    },
+    {
+      "desc": "Pre-Brentford Press Conference Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T00:00:58.775545+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbDVYZW5nYWVCSDRoY2VicGFONHNYVVhRYk9IMGNWREkwMWxlUEtiYkppZlh6c2NaQm96ZWR5dngwTkFOeEgtUjRSZ0drT042VzRSLXJYSl9iakxqY1BqTzhiRFVoZjAxUkZMTFd3Sjc4N0dWZ24wRGFJakZGTUQ1RFB3?oc=5",
+      "published": "2026-12-12T22:04:15+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Pre-Brentford Press Conference - Premier League"
     },
     {
       "desc": "NEVER mind yellow or red cards, former defender Stephen Carr’s new business Solace is a great gift for Christmas and all",
@@ -7430,6 +7460,26 @@
       "publisher": "https://digg.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Pope Leo XIV urges Roma and Lazio to unite before derby, The Athletic reports - Digg"
+    },
+    {
+      "desc": "Ben Danford getting Maple Leafs call-up, @FriedgeHNIC reports Digg",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T00:00:58.776006+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oTVc3QXJZV3lubHNXaHhEZjhrRk00WmZBeFF2UmNnVEhOamVOWXV4WUlFSkluUTBwM1lPd2hkX0dhY0tua1B3?oc=5",
+      "published": "2026-12-12T19:34:06+00:00",
+      "publisher": "https://digg.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Ben Danford getting Maple Leafs call-up, @FriedgeHNIC reports - Digg"
+    },
+    {
+      "desc": "Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T00:00:58.776022+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02Q2ZFLUpXR0ZUNFFYRzg1VGR3bmN1NlVKTUFrVDd1cEFvX3JLNnEwS0E5RmVFSUZzRkk5M1VpNFlwUjJMUmRUTjE0Ny1lRTV3UEw2VlNhOTU?oc=5",
+      "published": "2026-12-12T19:32:46+00:00",
+      "publisher": "https://login.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "- Manchester City FC"
     },
     {
       "desc": "Fermín López makes it a double against Málaga, B/R Football reports Digg",
@@ -8490,60 +8540,9 @@
       "publisher": "https://sports.yahoo.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Real Madrid out-of-favour defender will not leave the club in January – Romano - Yahoo Sports"
-    },
-    {
-      "desc": "Confirmed Chelsea line up vs London City Lionesses | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T13:00:47.705002+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFFyRW13MXVxMU0tcURZZG5RTlJjMWhfOGdIRjE4V3R6UXNERk5Xa29aMkQ2QmcwY0FpTmJTUzZUQndZMENhMGJBVjFXV00xdDhFd1plalN5V0w2U1ptMWhGSTYxckR2MHVqU2xUMFYzWHMxRU1LeS1wMWJOd0ktWHZCLTM1UTVuUTM3SGZOVGN3aWtlNFdyYjRGeG5tR19y?oc=5",
-      "published": "2026-12-12T11:45:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Confirmed Chelsea line up vs London City Lionesses | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Birkenhead football club update after fight at match sees children in tears Liverpool Echo",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T12:00:48.820655+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT3VRaXBJdjJ4MWNla0JKdnVjakZIZE5fZFl3N1BMMTZJbkZvQUhabURsaHY1MElKM05nUEdoQnpWQ0t6ODRzUF81SDI0TEhncVUxajZiUU81dFlFbTJUR2h3YmljOG9neFpuOHR6eGVZVnZnREdtMDNFNkU2eUNhTmVNRkx4b0l5cllISWNjZXl6c05WSWp0RjhWdGRwUmvSAaQBQVVfeXFMTjhPWnN4V0dRblRNS0M2UTM0VklhdjdGYk1OUEM0cVpyUzZmeXEyM0FXVC01WXJvQThEV1RubnBROG04N0ZKN05ZVW5KM2ZhMHVDUnlKOHR6TDU1bHpjaUVfaVUxMTVhM2s5R3p3N3V5NGY4Nm5UbktHY1ExcE5YUFJ4cmtKWjhTVWEtd3Z4ODA4YWZTNzd3cUIxUXJuSGNkeEhETEk?oc=5",
-      "published": "2026-12-12T11:34:00+00:00",
-      "publisher": "https://www.liverpoolecho.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Birkenhead football club update after fight at match sees children in tears - Liverpool Echo"
-    },
-    {
-      "desc": "How much did Man United pay for Bruno Fernandes? Premier League News Now",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T17:00:48.009462+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLTBybFlZZmpQbFRfb2c3SEJwRGs3cWVuYzA0RGNuV1hTRzlZUzVCVmlMOTZ5d2dFMGd1VVQ5dkVpNFpzelo0MkxXU2Jxem5Zd1BhUUpLN2d5RTZQSWlEamZ1dV8ycHkxemtLU0lQZ0V1ZnBwNVoxYTJjaUhpblJBNXdHRTBZVF9IUnc?oc=5",
-      "published": "2026-12-12T11:17:30+00:00",
-      "publisher": "https://premierleaguenewsnow.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "How much did Man United pay for Bruno Fernandes? - Premier League News Now"
-    },
-    {
-      "desc": "ENZO FERNANDEZ stuck the knife into Chelsea AGAIN as he admitted he did not \"hesitate\" before making the transfer to Man",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-12T12:00:48.820707+00:00",
-      "link": "https://www.thesun.co.uk/sport/41359413/enzo-fernandez-chelsea-man-city-transfer/",
-      "published": "2026-12-12T11:09:08+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Enzo Fernandez sticks knife into Chelsea AGAIN and says ‘I didn’t hesitate for a second’ before £125m Man City move"
-    },
-    {
-      "desc": "Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T12:00:48.820733+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wYW5lVnJRcHE0dVRnSlVCd1pocWdEUHM3Z3BENkt1M3NIczVYWFB1RnkwcnBXRGJzQi1pQmhlazQ5b2FyTUxZLVpEeTZqZk83TGRMVnhoSlFQUQ?oc=5",
-      "published": "2026-12-12T11:06:35+00:00",
-      "publisher": "https://store.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "- Liverpool FC"
     }
   ],
   "processed_urls": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUpnMzZXbHdYMW1PSXJOMXprZWFRR2o1dlhYcmFCcjVreEtvYVVGcE5YaWhrZU51RkdrXzdMeXBfYnBySThCQTVWalRFQmE4RTI2cXNId2E4NnN6NWJOSGctOGpkbGhSaEdESkJodXYzakpRT3JoWl9JTFpMR0ExN2NDbFhkbTdPc0ZBdnNvWmZXTHBkRC14YmZoNzM",
     "https://www.dailymail.com/sport/football/article-16298047/Max-Dowman-England-goalscorer-Arsenal.html",
     "https://www.thesun.co.uk/sport/41044601/tottenham-snubbed-james-trafford-transfer-england",
     "https://www.bbc.co.uk/sport/football/articles/cjn504vweneyo",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41362883/chelsea-extra-staff-bench-enzo-maresca-substitutes-man-city",
     "https://www.thesun.co.uk/sport/41373073/chelsea-man-city-emmanuel-emegha-injury-xabi-alonso",
     "https://www.thesun.co.uk/sport/41373352/city-chelsea-colwill-var-thriller",
-    "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592"
+    "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592",
+    "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city"
   ],
   "s_overflow": {},
   "schema_version": 4
