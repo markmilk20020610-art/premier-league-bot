@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 26,
+        "calls": 1,
         "errors": 0,
-        "requests": 26
+        "requests": 1
       }
     },
-    "calls": 26,
-    "date": "2026-12-13",
+    "calls": 1,
+    "date": "2026-12-14",
     "errors": 0,
-    "input_tokens": 158702,
-    "output_tokens": 17183,
-    "requests": 26
+    "input_tokens": 5707,
+    "output_tokens": 778,
+    "requests": 1
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3133,6 +3133,41 @@
       "title": "足球监管机构主席警告：曼城老板若上诉失败将被逐出俱乐部",
       "updated_at": "2026-11-26T08:00:59.387791+00:00"
     },
+    "6b95a341d3e8": {
+      "article_title": "Arsenal 4 Bournemouth 1: Odegaard scores double as Gunners breeze past Cherries despite further refereeing controversy",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "5c3dedc3f4cc2165",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 410
+        }
+      ],
+      "created_at": "2026-12-13T16:00:53.120645+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "9562b6d39600bd1d",
+      "event_id": "6b95a341d3e8",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-13T16:00:53.120645+00:00",
+          "origin": "created",
+          "title": "Arsenal 4 Bournemouth 1: Odegaard scores double as Gunners breeze past Cherries despite further refereeing controversy",
+          "url": "https://www.thesun.co.uk/sport/41378593/arsenal-bournemouth-martin-odegaard-double-refereeing-controversy"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41378593/arsenal-bournemouth-martin-odegaard-double-refereeing-controversy",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 410,
+      "title": "阿森纳4-1伯恩茅斯：厄德高双响，点球争议再起",
+      "updated_at": "2026-12-13T16:00:53.723215+00:00"
+    },
     "6c1ed58b6755": {
       "article_title": "RIATH AL-SAMARRAI: Arsenal are no longer a match for the best teams in Europe - they've regressed since last season and Mikel Arteta's 'wild",
       "attempts": 1,
@@ -4952,41 +4987,6 @@
       "telegram_message_id": 400,
       "title": "利物浦主场0-0闷平利兹联，遭遇三连不胜",
       "updated_at": "2026-12-12T17:00:52.912463+00:00"
-    },
-    "b7b11d23f83c": {
-      "article_title": "Tottenham ‘turned down chance to sign James Trafford in cut-price transfer’ despite ‘loving’ England goalkeeper",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "b5ee2d708fc85f43",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 154
-        }
-      ],
-      "created_at": "2026-11-17T08:00:56.778613+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "ea4b6cf4b20e6a82",
-      "event_id": "b7b11d23f83c",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-17T08:00:56.778613+00:00",
-          "origin": "created",
-          "title": "Tottenham ‘turned down chance to sign James Trafford in cut-price transfer’ despite ‘loving’ England goalkeeper",
-          "url": "https://www.thesun.co.uk/sport/41044601/tottenham-snubbed-james-trafford-transfer-england"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41044601/tottenham-snubbed-james-trafford-transfer-england",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 154,
-      "title": "热刺2023年曾拒绝低价签下英格兰新门神特拉福德",
-      "updated_at": "2026-11-17T08:00:57.423072+00:00"
     },
     "baf19b6044ee": {
       "article_title": "Liverpool vs Manchester United - Premier League: Mauricio Pochettino takes charge of the Red Devils for the very first time as the rivals go",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-13",
-  "last_scan_at": "2026-12-13T15:00:48.963094+00:00",
+  "last_scan_at": "2026-12-13T16:00:47.834414+00:00",
   "last_summary_sent_at": "2026-12-12T22:01:37.907734+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,86 @@
     "updated_at": "2026-12-12T22:01:37.884454+00:00"
   },
   "news_pool": [
+    {
+      "desc": "How Arsenal and Bournemouth's players rated in their Premier League match.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-13T16:00:47.837771+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T15:56:27+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth"
+    },
+    {
+      "desc": "BRIGHTON clung on to earn a valuable three points against Everton. Goals by Pascal Gross and Charalampos Kostoulas had p",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-13T16:00:47.837806+00:00",
+      "link": "https://www.thesun.co.uk/sport/41378433/brighton-everton-match-report-kostoulas/",
+      "published": "2026-12-13T15:55:53+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Brighton 2 Everton 1: Fabian Hurzeler gets first ever December win as Seagulls move up to third place"
+    },
+    {
+      "desc": "MIKEL ARTETA avoided the ignominy of going seven games without a win. The last time an Arsenal manager produced that sta",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-13T16:00:47.837835+00:00",
+      "link": "https://www.thesun.co.uk/sport/41378593/arsenal-bournemouth-martin-odegaard-double-refereeing-controversy/",
+      "published": "2026-12-13T15:54:22+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Arsenal 4 Bournemouth 1: Odegaard scores double as Gunners breeze past Cherries despite further refereeing controversy"
+    },
+    {
+      "desc": "ARSENAL returned to winning ways in style as they smashes four past Bournemouth to break their bleak streak. Captain Mar",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-13T16:00:47.837891+00:00",
+      "link": "https://www.thesun.co.uk/sport/41376660/arsenal-player-ratings-bournemouth-odegaard-madueke/",
+      "published": "2026-12-13T15:52:49+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Arsenal player ratings: Odegaard delivers captain’s performance but Saka can’t return soon enough after Madueke no-show"
+    },
+    {
+      "desc": "An independent commission found the club guilty of operating a disguised funding scheme to inflate sponsorship revenues ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-13T16:00:47.837955+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16366305/Man-Citys-appeal-against-guilty-verdict-set-begin-TOMORROW-958-bombshell-report-branded-club-chiefs-liars-result-expected-mid-January.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-13T15:46:19+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Man City's appeal against guilty verdict set to begin TOMORROW after 958-page bombshell report branded club chiefs 'liars' - with result exp"
+    },
+    {
+      "desc": "ARSENAL fans can snap up top tickets to watch the Premier League champions take on their challengers from the best seats",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-13T16:00:47.837985+00:00",
+      "link": "https://www.thesun.co.uk/sport/39227637/arsenal-premier-league-champions-ticket-hotel-deal/",
+      "published": "2026-12-13T15:43:37+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Arsenal tickets and hospitality to top Premier League and Champions League matches at The Emirates Stadium"
+    },
+    {
+      "desc": "Tyler Dibling scores stunning first Everton goal to pull one back against Brighton.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-13T16:00:47.838007+00:00",
+      "link": "https://www.skysports.com/watch/video/13623371/goal-t-dibling-72-brighton-2-1-everton",
+      "published": "2026-12-13T15:34:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Dibling STUNNER pulls one back for Everton against Brighton"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-13T16:00:47.838049+00:00",
+      "link": "https://www.skysports.com/football/coventry-city-vs-aston-villa/live/559586",
+      "published": "2026-12-13T15:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Mbaye makes first PL start for Villa at Coventry LIVE!"
+    },
     {
       "desc": "Highlights of the Serie A match between Lazio and Roma.",
       "feed_origin": "https://www.skysports.com/rss/12040",
@@ -7292,6 +7372,16 @@
       "title": "vs Crystal Palace FC - Manchester United Website"
     },
     {
+      "desc": "Liverpool Will Not Sell Ryan Gravenberch in January Amid Lamine Camara Chase 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T16:00:47.838382+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iZ0xBMy1ZLTE3NmZKZHFfeVRCNGRwRk4zc3JqbE0tblhqYWxQeE1JV2NlTzBBdUZadU41LVMwY2UwVkxtc3RZV0ZQQ0tZNmc?oc=5",
+      "published": "2026-12-13T12:05:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Liverpool Will Not Sell Ryan Gravenberch in January Amid Lamine Camara Chase - 懂球帝"
+    },
+    {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-13T13:00:51.832221+00:00",
@@ -7452,6 +7542,26 @@
       "title": "David Ornstein: Sheikh Mansour 'essentially cleared' in Manchester City financial investigation - Tribuna.com"
     },
     {
+      "desc": "Man Utd: Romano delivers BIG verdict on Pochettino signing January targets Roberto Fernandez, David Raum TEAMtalk",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T16:00:47.838657+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUXM1blNmOVB3WC02MngtSV9jT0FoWTQyanFuYTFONE83ZzM5S2JKU204UWktNjg5MEpWR3VDNUpTcGxaTFJ5TDhBTnR3MS1EcjItYlAzVW4xdTdOZ2hfNjN4RDhmTEVZakNHc2dfeFhubkxmeTM4SmNfT3dGcUlYZHBOMHBLLVdfLXFOaFNyTTFpSW9IYkNYZjlGNmFJUEdPaTJpTDJfRzd2cGhFYVNWeTZRQjJCQWpTbGZoZkZ2ckU?oc=5",
+      "published": "2026-12-13T09:28:50+00:00",
+      "publisher": "https://www.teamtalk.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Man Utd: Romano delivers BIG verdict on Pochettino signing January targets Roberto Fernandez, David Raum - TEAMtalk"
+    },
+    {
+      "desc": "Romano reveals Man Utd decision reached on signing Fernandez, Raum in £33m January double deal Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T16:00:47.838687+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTkV0RXdUWHczaW9IMkNxSndUaHJyTDJGMGc2N0Vweks5anRsakJjQ0x3UVdjbDFVSnN6MUI3OExGaU8wUDY4OTZBeUFncmpCc1MtWFlwMVJyZ0xibFNVLXRFWWZBMVN5Q3JQblE1ak8yU1g4V1V1LTEwQnVYZHk5a3BMTnJtVVNlcFV6SEJfWWJOQmUxcU92YWF2UEJKTEFFa2F6YkZwVUFWeW45X2RDV1dqQW9wY0dvSENTV3pnazFrY1E?oc=5",
+      "published": "2026-12-13T09:22:27+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano reveals Man Utd decision reached on signing Fernandez, Raum in £33m January double deal - Football365"
+    },
+    {
       "desc": "Bryan Robson addresses the elephant in the room. 'It doesn't matter how big you are; if you lose focus, you can go down.",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-13T11:00:49.270039+00:00",
@@ -7500,6 +7610,26 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "UEFA Champions League tickets and official VIP packages from just £100pp to see football biggest stars live"
+    },
+    {
+      "desc": "When is the Champions League draw? Manchester United Website",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T16:00:47.838746+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2NZMk5RSURpcmlaZ2Y3ME1SWHk4UVhEaXFGWklhS2ZiWW9uMWZxakY0ZHV3WWtPMENFdTNpRGRRWmFVV25selFmcnBmZFpKSWYtbG40dUV5eEo4YVpnVEo5NHg2WXRkeC1YUVM5S0Vib3JLXzVZZHFsS2V2bENqVDI4V0tncDNqLWVaVTRn?oc=5",
+      "published": "2026-12-13T08:48:47+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "When is the Champions League draw? - Manchester United Website"
+    },
+    {
+      "desc": "Arsenal: Romano reveals huge Vinicius Jr update amid decision to leave Real Madrid in January claim Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T16:00:47.838774+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZTJieG9sV0JrNFRPVlFOOW9nSjQtV1NEbThBaHNvLWRsZzFJQV9LLVFTTWVyQ0hNWlJYS2RvRWVoYUNLdkhYSU5CMS12NXlOeFQ4MEZpaExDR0RoTUFRdzVBeENMa3ZVQUhWM3VPMGxVZl93LW5uOVVWcVZydTBqVXY4M3Y0c3hvNl9HNDd3Z1dOTVJ0a0k1YkgwVFNTeXJnOVo4MXN2RXNEY3JmX2o0Wnp3dXU?oc=5",
+      "published": "2026-12-13T08:47:27+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Arsenal: Romano reveals huge Vinicius Jr update amid decision to leave Real Madrid in January claim - Football365"
     },
     {
       "desc": "Neville told Rogers and Palmer there is a 'fine line between confidence and arrogance' and that they have had a 'look ab",
@@ -8410,140 +8540,9 @@
       "publisher": "https://www.bbc.com",
       "source": "https://www.thefa.com/rss",
       "title": "Superb Sale stun Leinster in Champions Cup thriller - BBC"
-    },
-    {
-      "desc": "City show fight in six-goal thriller Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T20:00:49.009744+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkhRRHlDeXgzb0ktOEhkNzNPRl9kYnVNUF9jSldla3lsNk12eGZGcjhSR1RyTi0zdWxEUjRtN0JPWnlMdG9qaThyRGJHeVBVRzFxaGF5a0Q0ZF9FRWFHZEk0UnZFdXNqS0VHWE1uSkF4NzA5dHphOFdYTHg1OThvMk4zNHlHM0xHZkF0S0oxYWlMVXFJRzBOY3B0RlF5TGs?oc=5",
-      "published": "2026-12-12T19:25:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "City show fight in six-goal thriller - Manchester City FC"
-    },
-    {
-      "desc": "David Ornstein reveals Liverpool and Chelsea stance on Lamine Camara Foot-Africa.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T20:00:49.009769+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2RmWGg1NFp0NG5oU09RcEhaSEdIajZURlZWUTJxNFM3WTVkTU82aXROTFlVSFF6Mk1DdEE3NUEtWnNvMzlyWTFiYXJodHVPQkJZZjl1UXdGWDIzSzB6MDU5SlEtRDEzTnFPMTJKRDlSRmludThMQVBiRDA3SWpjZXhGU2JrVlVUS2Y4dFBLYnBWZjlJS0JuRklXMVNDZXZ4Wnp3QTdJZHpxX2JrbkE?oc=5",
-      "published": "2026-12-12T19:23:51+00:00",
-      "publisher": "https://foot-africa.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "David Ornstein reveals Liverpool and Chelsea stance on Lamine Camara - Foot-Africa.com"
-    },
-    {
-      "desc": "MORGAN Rogers and Cole Palmer have left Chelsea fans in hysterics with their cheeky handcuff celebration. The England st",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-12T20:00:49.009793+00:00",
-      "link": "https://www.thesun.co.uk/sport/41373718/chelsea-morgan-rogers-cole-palmer-handcuff-celebration-man-city/",
-      "published": "2026-12-12T19:18:20+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Chelsea fans in hysterics as Morgan Rogers and Cole Palmer perform cheeky ‘handcuff’ celebration at Man City"
-    },
-    {
-      "desc": "Official Spurs Website Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T22:01:05.030020+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdk5oWVZoZ0V4OXh2bHo1QTVBMjdCYlM3cXFLWkNjZDJxdnI0Nk9QVTJwUjBBaGRRSjJqUk5nRG9sVFktcm5PVXNTT3R3NGw5TzZQRTlfR05yRHR5WmVPWHhRZE9rSFVnODhhUFV6SmZrbWNadFlmZmlzeGxpSGppQ21R?oc=5",
-      "published": "2026-12-12T19:16:18+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Official Spurs Website - Tottenham Hotspur"
-    },
-    {
-      "desc": "Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the Lea",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-12T21:00:47.493761+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T19:16:03+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "What does league meeting tell us about Hibs v Rangers final?"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-12T20:00:49.009814+00:00",
-      "link": "https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "published": "2026-12-12T19:15:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Leeds latest: Merson says Leeds looking good to qualify for Europe"
-    },
-    {
-      "desc": "MANCHESTER UNITED legend Wayne Rooney returned to his old stomping grounds after winning I’m A Celebrity… Get Me Out of ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-12T20:00:49.009836+00:00",
-      "link": "https://www.thesun.co.uk/sport/41372903/wayne-rooney-kai-man-utd-michael-carrick/",
-      "published": "2026-12-12T19:12:41+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Wayne Rooney watches son Kai net for Man Utd U18s after I’m A Celeb win as he’s joined by sacked boss Michael Carrick"
-    },
-    {
-      "desc": "FULHAM have left fans baffled after using six replacements against Brentford. Fans were left scratching their heads afte",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-12T20:00:49.009857+00:00",
-      "link": "https://www.thesun.co.uk/sport/41373297/fulham-six-subs-concussion-premier-league-brentford/",
-      "published": "2026-12-12T19:09:06+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Fans left baffled as little-known rule allows Fulham to make SIX subs despite not using concussion change"
-    },
-    {
-      "desc": "DANNY WELBECK was ruthlessly hooked off by manager Xabi Alonso after coming on as a sub in the first half. The experienc",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-12T20:00:49.009877+00:00",
-      "link": "https://www.thesun.co.uk/sport/41373605/danny-welbeck-chelsea-subbed-off-xabi-alonso/",
-      "published": "2026-12-12T19:07:55+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Danny Welbeck subbed off just 39 minutes after coming on for Chelsea as Xabi Alonso makes brutal decision"
-    },
-    {
-      "desc": "AFC Telford United win in FA Trophy on long trip north Shropshire Star",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T21:00:47.493858+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcUpKV216SHdueDBQc1ZocnNRaFhSQ3VYWGdXRFU1NzZsZ0w0YWh3Mk1wZkpCUFpuUGRRdVF4cmtWX05fUWl3RkhMUzQ4UEVuYU1xalZaUzhYd3VmSjdMWEVCV09NUEdOQlJXZ3dQUkIxU0VVUzdfOGlJWVdjTVBxQzh4a1dxRm5KaG5FQVltOGNEdGlMRHJGbG1DVHJyTmhZNDFYOGlrcDF0RE1OVWlqNjdtZzM1NXNPcUM4ZDdYS2pDTXctZUE?oc=5",
-      "published": "2026-12-12T19:05:00+00:00",
-      "publisher": "https://www.shropshirestar.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "AFC Telford United win in FA Trophy on long trip north - Shropshire Star"
-    },
-    {
-      "desc": "Carlisle United defeat Southport to advance in FA Trophy Cumbria Crack",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T20:00:49.009900+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY21iNFRKRERFUDViX1EyOTljMTNjcFliNmhidG1IalVlcTJWWUdVVmV2NzFPX0VsSmsxOU92T21WMFB6ZHZCNjQxaVYybmtaN1duTklIajlYLVhCWkxkbDRZbTVnMzIyOUZkaDU4bUNBc1BMVnBKb0tvRUotSnc0YjVzTzFTZjlUQ1VJRDBOV0dKa1hHdlV4dw?oc=5",
-      "published": "2026-12-12T19:04:29+00:00",
-      "publisher": "https://cumbriacrack.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Carlisle United defeat Southport to advance in FA Trophy - Cumbria Crack"
-    },
-    {
-      "desc": "Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-12T22:01:05.030095+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
-      "published": "2026-12-12T19:03:30+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "- Arsenal Direct"
-    },
-    {
-      "desc": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do th",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-12T20:00:49.009927+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T19:03:24+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Liverpool's goalscoring problems prove costly for Iraola"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41044601/tottenham-snubbed-james-trafford-transfer-england",
     "https://www.bbc.co.uk/sport/football/articles/cjn504vweneyo",
     "https://www.dailymail.com/sport/football/article-16299041/Tony-Mowbray-steps-Blackburn-Rovers.html",
     "https://www.thesun.co.uk/sport/41051780/peter-storey-arsenal-legend-league-cup-fa",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41373352/city-chelsea-colwill-var-thriller",
     "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592",
     "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city",
-    "https://www.thesun.co.uk/sport/41375652/glazers-sell-man-utd-mauricio-pochettino"
+    "https://www.thesun.co.uk/sport/41375652/glazers-sell-man-utd-mauricio-pochettino",
+    "https://www.thesun.co.uk/sport/41378593/arsenal-bournemouth-martin-odegaard-double-refereeing-controversy"
   ],
   "s_overflow": {},
   "schema_version": 4
