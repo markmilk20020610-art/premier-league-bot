@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 19,
+        "calls": 20,
         "errors": 0,
-        "requests": 19
+        "requests": 20
       }
     },
-    "calls": 19,
+    "calls": 20,
     "date": "2026-12-13",
     "errors": 0,
-    "input_tokens": 117535,
-    "output_tokens": 12678,
-    "requests": 19
+    "input_tokens": 123664,
+    "output_tokens": 13347,
+    "requests": 20
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3833,41 +3833,6 @@
       "title": "波切蒂诺向曼联球迷喊话：这将是特别赛季",
       "updated_at": "2026-11-18T20:00:59.084357+00:00"
     },
-    "8d165a7d6551": {
-      "article_title": "Push it to the Max! Dowman, 16, becomes England U21s youngest-ever goalscorer - as Arsenal starlet scores 89th-minute winner against France",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "cc2795012bc92866",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 153
-        }
-      ],
-      "created_at": "2026-11-17T07:00:56.353092+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "cea3159046a8f201",
-      "event_id": "8d165a7d6551",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-17T07:00:56.353092+00:00",
-          "origin": "created",
-          "title": "Push it to the Max! Dowman, 16, becomes England U21s youngest-ever goalscorer - as Arsenal starlet scores 89th-minute winner against France",
-          "url": "https://www.dailymail.com/sport/football/article-16298047/Max-Dowman-England-goalscorer-Arsenal.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16298047/Max-Dowman-England-goalscorer-Arsenal.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 153,
-      "title": "16岁道曼替补绝杀法国U21，创英格兰U21最年轻进球纪录",
-      "updated_at": "2026-11-17T07:00:57.029483+00:00"
-    },
     "8d1cddc16c7a": {
       "article_title": "PSG's Doue to have surgery on ruptured ACL",
       "attempts": 1,
@@ -4077,6 +4042,41 @@
       "telegram_message_id": 197,
       "title": "热刺17岁小将威廉姆斯-巴内特创队史第三年轻英超进球纪录",
       "updated_at": "2026-11-21T19:00:55.988725+00:00"
+    },
+    "975d55a8159b": {
+      "article_title": "Glazers ‘likely to SELL Man Utd if Mauricio Pochettino can’t turn things around’, say pals",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "4fbf951ec1a7d13f",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 407
+        }
+      ],
+      "created_at": "2026-12-13T10:00:56.078846+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "2d67a5495bad193d",
+      "event_id": "975d55a8159b",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-13T10:00:56.078846+00:00",
+          "origin": "created",
+          "title": "Glazers ‘likely to SELL Man Utd if Mauricio Pochettino can’t turn things around’, say pals",
+          "url": "https://www.thesun.co.uk/sport/41375652/glazers-sell-man-utd-mauricio-pochettino"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41375652/glazers-sell-man-utd-mauricio-pochettino",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 407,
+      "title": "太阳报：若波切蒂诺无法扭转颓势，格雷泽家族或出售曼联",
+      "updated_at": "2026-12-13T10:00:56.781455+00:00"
     },
     "9800a7712607": {
       "article_title": "Jude Bellingham scores 'the best goal of my life' as his stunning long-range volley helps Real Madrid come from behind to thump PSV Eindhove",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-13",
-  "last_scan_at": "2026-12-13T09:00:54.564037+00:00",
+  "last_scan_at": "2026-12-13T10:00:49.454827+00:00",
   "last_summary_sent_at": "2026-12-12T22:01:37.907734+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,36 @@
     "updated_at": "2026-12-12T22:01:37.884454+00:00"
   },
   "news_pool": [
+    {
+      "desc": "IT is a dire state of affairs at Manchester United when Marcus Rashford is seen as a potential saviour. The England forw",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-13T10:00:49.456842+00:00",
+      "link": "https://www.thesun.co.uk/sport/41375854/man-utd-marcus-rashford-mauricio-pochettino/",
+      "published": "2026-12-13T09:49:23+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Desperate Man Utd looking to Marcus Rashford to save season in sign of how far club have fallen"
+    },
+    {
+      "desc": "Transfer Rumours: Nico Paz deal on as Arsenal sense €150m signing opportunity LiveScore",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T10:00:49.456868+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOXRVWjcwbWYxbWhDMXphdW5WZ2dnY0c3UXV1YUFLQ0VWRndjSWFWWU9YbWROaEpqY01iaWR5OUxZeTdHWHJuMkNqZWtjZlBUSGE0RjB3WlJ5QXY0TWN4VERXRjlIVVJrdnVwd09iRmxGdmM0dndUZ05BRVN4eXg0R2xvM2g0SUFnOUZxQXhfT0VVZzNFM3NfUlRzdXQ4RDczVzNjazYtLU1KbUtuMWs1RkhSdWJfeUVnLWg5WDhKRjRtMnVRald6SlBkb1ZHSURYakM0MXFDeE9tdWxmSlExVElFSnI5TFk?oc=5",
+      "published": "2026-12-13T09:37:26+00:00",
+      "publisher": "https://www.livescore.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Transfer Rumours: Nico Paz deal on as Arsenal sense €150m signing opportunity - LiveScore"
+    },
+    {
+      "desc": "THE GLAZERS are reportedly likely to sell Manchester United if Mauricio Pochettino fails to turn the club's fortunes aro",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-13T10:00:49.456887+00:00",
+      "link": "https://www.thesun.co.uk/sport/41375652/glazers-sell-man-utd-mauricio-pochettino/",
+      "published": "2026-12-13T09:13:58+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Glazers ‘likely to SELL Man Utd if Mauricio Pochettino can’t turn things around’, say pals"
+    },
     {
       "desc": "ARSENAL are looking to end a six-game run without a win when Bournemouth visit the Emirates on Sunday. To mark the Emira",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -8510,40 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Chelsea ‘put extra staff member on bench to give Enzo Maresca substitution reminders’ during injury row"
-    },
-    {
-      "desc": "Lucy Bronze says Chelsea must maintain high standards as a 5-1 win against London City Lionesses puts them five points c",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-12T17:00:48.009111+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T15:45:29+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "'Every team wants to beat us' - Bronze praises Chelsea spirit"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-12T16:00:49.611159+00:00",
-      "link": "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592",
-      "published": "2026-12-12T15:30:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Man City vs Chelsea build-up LIVE on Sky!"
-    },
-    {
-      "desc": "Chelsea tighten their grip on top spot in the Women's Super League with a statement victory over high-flying London City",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-12T16:00:49.611196+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T15:28:40+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Chelsea's five-star statement win against London City"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16298047/Max-Dowman-England-goalscorer-Arsenal.html",
     "https://www.thesun.co.uk/sport/41044601/tottenham-snubbed-james-trafford-transfer-england",
     "https://www.bbc.co.uk/sport/football/articles/cjn504vweneyo",
     "https://www.dailymail.com/sport/football/article-16299041/Tony-Mowbray-steps-Blackburn-Rovers.html",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41373073/chelsea-man-city-emmanuel-emegha-injury-xabi-alonso",
     "https://www.thesun.co.uk/sport/41373352/city-chelsea-colwill-var-thriller",
     "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592",
-    "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city"
+    "https://www.thesun.co.uk/sport/41375076/conor-coady-reveals-chelsea-coach-terrorised-man-city",
+    "https://www.thesun.co.uk/sport/41375652/glazers-sell-man-utd-mauricio-pochettino"
   ],
   "s_overflow": {},
   "schema_version": 4
