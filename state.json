@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 6,
+        "calls": 7,
         "errors": 0,
-        "requests": 6
+        "requests": 7
       }
     },
-    "calls": 6,
+    "calls": 7,
     "date": "2026-12-14",
     "errors": 0,
-    "input_tokens": 34180,
-    "output_tokens": 3710,
-    "requests": 6
+    "input_tokens": 39453,
+    "output_tokens": 4416,
+    "requests": 7
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -5548,6 +5548,41 @@
       "title": "曼联客负纽卡陷降级区边缘，卡拉格质疑波切蒂诺不识阵容",
       "updated_at": "2026-12-03T03:01:19.326176+00:00"
     },
+    "cb7e93b1a79a": {
+      "article_title": "Harry Maguire and Man Utd team-mate HEADBUTT each other in farcical accident during Crystal Palace clash",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "eb58be31d9fbf894",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 414
+        }
+      ],
+      "created_at": "2026-12-13T22:00:59.676791+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "068ba54bd1529b9d",
+      "event_id": "cb7e93b1a79a",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-13T22:00:59.676791+00:00",
+          "origin": "created",
+          "title": "Harry Maguire and Man Utd team-mate HEADBUTT each other in farcical accident during Crystal Palace clash",
+          "url": "https://www.thesun.co.uk/sport/41380895/maguire-heaven-head-clash-man-utd-crystal-palace"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41380895/maguire-heaven-head-clash-man-utd-crystal-palace",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 414,
+      "title": "曼联防线闹剧：马奎尔与希文比赛中头部相撞",
+      "updated_at": "2026-12-13T22:01:00.399388+00:00"
+    },
     "cba254cd9edf": {
       "article_title": "Newcastle’s Saudi owners begin process of selling 25 per cent stake in club in order to fund 65,000-seater stadium",
       "attempts": 1,
@@ -6982,45 +7017,10 @@
       "telegram_message_id": 294,
       "title": "曼城就战平阿森纳五次关键判罚向裁判机构讨要说法",
       "updated_at": "2026-11-30T20:00:58.259091+00:00"
-    },
-    "fd54ef992cf2": {
-      "article_title": "Peter Storey dead at 81: Arsenal legend and Double winner dies as emotional tributes paid",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "80f71bf81752c42a",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 157
-        }
-      ],
-      "created_at": "2026-11-17T16:01:00.461639+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "3101c5b666c1291f",
-      "event_id": "fd54ef992cf2",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-17T16:01:00.461639+00:00",
-          "origin": "created",
-          "title": "Peter Storey dead at 81: Arsenal legend and Double winner dies as emotional tributes paid",
-          "url": "https://www.thesun.co.uk/sport/41051780/peter-storey-arsenal-legend-league-cup-fa"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://www.thesun.co.uk/sport/41051780/peter-storey-arsenal-legend-league-cup-fa",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 157,
-      "title": "阿森纳传奇彼得·斯托里逝世，享年81岁",
-      "updated_at": "2026-11-17T16:01:01.175769+00:00"
     }
   },
   "last_morning_report_date": "2026-12-13",
-  "last_scan_at": "2026-12-13T21:00:47.355680+00:00",
+  "last_scan_at": "2026-12-13T22:00:55.297988+00:00",
   "last_summary_sent_at": "2026-12-12T22:01:37.907734+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,86 @@
     "updated_at": "2026-12-12T22:01:37.884454+00:00"
   },
   "news_pool": [
+    {
+      "desc": "FOR an utter failure of a Manchester United manager, Ruben Amorim is fondly remembered by supporters for his home truths",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-13T22:00:55.300382+00:00",
+      "link": "https://www.thesun.co.uk/sport/41381548/man-utd-joshua-zirkzee-ayden-heaven-prove-amorim-right/",
+      "published": "2026-12-13T21:57:19+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Two Man Utd flops prove Ruben Amorim was right with history repeating itself two years on"
+    },
+    {
+      "desc": "Watch highlights from matchday 13 in the Bundesliga.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-13T22:00:55.300412+00:00",
+      "link": "https://www.bbc.co.uk/iplayer/episode/l005953j?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T21:50:21+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Bundesliga"
+    },
+    {
+      "desc": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless v",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-13T22:00:55.300458+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T21:37:00+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Man Utd stay in relegation zone after defeat by bottom side Palace"
+    },
+    {
+      "desc": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win agains",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-13T22:00:55.300495+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T21:29:13+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Arsenal thrash Bournemouth to extend lead at top of table"
+    },
+    {
+      "desc": "MANCHESTER UNITED fell to another crushing defeat to relegation rivals Crystal Palace. Mauricio Pochettino's side arrive",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-13T22:00:55.300515+00:00",
+      "link": "https://www.thesun.co.uk/sport/41380117/manchester-united-player-ratings/",
+      "published": "2026-12-13T21:14:12+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd player ratings: Ayden Heaven bullied by another burly striker as dreadful Zirkzee hooked at half time"
+    },
+    {
+      "desc": "Highlights from the Premier League match between Crystal Palace and Manchester United.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-13T22:00:55.300531+00:00",
+      "link": "https://www.skysports.com/watch/video/13623526/crystal-palace-2-1-manchester-united-premier-league-highlights",
+      "published": "2026-12-13T21:12:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Man Utd woes worsen as Mateta double sees bottom side Palace win"
+    },
+    {
+      "desc": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-13T22:00:55.300553+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T21:01:31+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd"
+    },
+    {
+      "desc": "Manchester United hit yet another new low as bottom club Crystal Palace beat them 2-1 to leave both sides level on point",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-13T22:00:55.300568+00:00",
+      "link": "https://www.skysports.com/football/crystal-palace-vs-manchester-united/report/559587",
+      "published": "2026-12-13T21:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Man Utd sink deeper into trouble after defeat at bottom club Palace"
+    },
     {
       "desc": "MAURICIO Pochettino faces spending Christmas in the relegation zone as Manchester United’s misery plunged to new depths.",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7180,6 +7260,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Harry Kane celebrates with his kids in wholesome moment as England captain wins never-before-seen BBC SPOTY double"
+    },
+    {
+      "desc": "Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T22:00:55.300731+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ySUZybDBnVUp5OUt5MFpyX1IwRUZvS3pTalNKOEFVbEhhRnJlUEF4RHE1NWNFLXR0Y2tGelRfclFSS2hCYkRVdGZUWk9ZZnVPU21UUWxxQmJlS3RMVEE?oc=5",
+      "published": "2026-12-13T19:14:32+00:00",
+      "publisher": "https://ticketing.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "- Liverpool FC"
     },
     {
       "desc": "Liverpool open talks to sign €40m market opportunity LiveScore",
@@ -7410,6 +7500,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Peter Butler dead at 60: Former West Ham star passes away after losing brave cancer battle"
+    },
+    {
+      "desc": "Romano: Nothing to Trent Alexander-Arnold Liverpool Return Talk 懂球帝",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T22:00:55.300945+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NZFp0aXYtbE04Y1c0QXBSbTFfU0hyNGg5bXlta3V6RnQ2WjhJdTFKalRfTXBGaUdyMm9fSVlYNENBejJlM1p3VmF2UmdqUXM?oc=5",
+      "published": "2026-12-13T17:19:00+00:00",
+      "publisher": "https://m.dongqiudi.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano: Nothing to Trent Alexander-Arnold Liverpool Return Talk - 懂球帝"
     },
     {
       "desc": "",
@@ -7740,6 +7840,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Former EFL stadium lies vacant after being owned by FOUR different clubs – but can’t be knocked down"
+    },
+    {
+      "desc": "Mbeumo leads Cameroon into AFCON finals Manchester United Website",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-13T22:00:55.301145+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX0w5eHBzUDNFcldpLXp1bkRtQUprS0pZQjZVWW1yYXJzQjdzcF9RbmZFUEJqNHYyTldueEk3VkVsdkc4MThnZDhMd3ByN2o1eVFNeG9sSDFHTC1zRDdqQVJvbGtoZnV2SkNNMU5wVWpPSVdnd2Q5SnFBZ3dRVS11eGdn?oc=5",
+      "published": "2026-12-13T14:11:14+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Mbeumo leads Cameroon into AFCON finals - Manchester United Website"
     },
     {
       "desc": "Men's Nike Reece James White Chelsea 2026/27 Third Stadium Replica Jersey Chelsea Football Club",
@@ -8430,120 +8540,9 @@
       "publisher": "https://cumbriacrack.com",
       "source": "https://www.thefa.com/rss",
       "title": "Barrow resist late Avro fightback in FA Trophy - Cumbria Crack"
-    },
-    {
-      "desc": "Alexander-Arnold to stay at Real Madrid in January, Romano says no winter exit talks 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T07:00:58.824123+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WRU5fTXdGRmE3VlphNy1KZFZkTVlYdEVFa21ORGFNR1NTeWYzVmhwci1MeklvV0F0MWVPNkJTc0x4UGVXT1lSRkdZbWRwTjA?oc=5",
-      "published": "2026-12-13T05:35:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Alexander-Arnold to stay at Real Madrid in January, Romano says no winter exit talks - 懂球帝"
-    },
-    {
-      "desc": "Man City showed character and personality again. But is it masking deeper flaws under Maresca? The New York Times",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T06:00:46.539502+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRlBNX0h0U3FGbWhaRlhmZEw1Q3NFZGplclA4UnNpR09IRHpwQkRiWHlKU2pIUlNxTVJMNmRoQ3JheGt1aE85RkVIclhFQ2o2WWwwN29wQXRuWTltWW8xb3ZZam1aa1JzZ0hPRHNGamZpSGFoZW5TRWlhTVh2ZlVsc0pxNnViaW5qanZVaVp2d1RranpLMHAyM3R6Z19lTFFR?oc=5",
-      "published": "2026-12-13T05:23:19+00:00",
-      "publisher": "https://www.nytimes.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Man City showed character and personality again. But is it masking deeper flaws under Maresca? - The New York Times"
-    },
-    {
-      "desc": "UNBREAKABLE! The Non-League Football Paper",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T07:00:58.824150+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdElmdzZkdnpBUUxYbFB4aGZtMlRyY3BaTVBadVVpaWhLY2tKOTdIcEpMcHJqVU54RWVTS3YxWkttWUk2bDAtaUNfZF9ZMkc4N1NFOWFGekF0VVcyWjFFWHA0RUQzTHV3TjJOcGVYRXhpdjdlUE9kSXVCMm5IM1l2aVBoTnVCMEpqelQ3R3RHWk0wRkxE?oc=5",
-      "published": "2026-12-13T05:00:51+00:00",
-      "publisher": "https://www.thenonleaguefootballpaper.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "UNBREAKABLE! - The Non-League Football Paper"
-    },
-    {
-      "desc": "OWLS ON SONG TO CLIMB TO THE TOP! The Non-League Football Paper",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T06:00:46.539520+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRHpHV19DYmdQazZnaHl0dnBlTTBkbWFMc2R2Zk05d2IxeGZOYVpydG1pUnp1WFRUWWUtN2d2VVJtaHBDdWlUQ3k1Rm9PSzVVV0o4cjdEMXhWR0ZncVU5WktUQmtzMm1UbjEtakNCcTRxWTc1eGx6MkVIWVJTMFNXTGRNZVNiNDdvSzVUSWxWa21aOUVDZ3B5REREYXJYTnZ4WHlPMi1NRkpwaGJSdjdvSzRyLWJzVVJVNl9HWTRlZ2c3cVU?oc=5",
-      "published": "2026-12-13T05:00:49+00:00",
-      "publisher": "https://www.thenonleaguefootballpaper.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "OWLS ON SONG TO CLIMB TO THE TOP! - The Non-League Football Paper"
-    },
-    {
-      "desc": "FOREST WOMEN IN THE HAT FOR FA CUP FOURTH ROUND Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T06:00:46.539537+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0NKWmlLcmVmMzlIMzFVc3NFT2NBa1p1bHQwaXU4VVowRzhBb1g4S2szMlhKYVc2cm9qSFUxR0xFVm5rWDMwRzB6QnZLbVRwbkQ4ODA4ZWFiVS1Wb1VRN0MzWTNreGN0blQyblBqdEs0WFdwY0NIcGhEdGNLMU1kQzdzcjNjRm9ZaGRvMElnNkZJOHprTGFKWg?oc=5",
-      "published": "2026-12-13T04:57:43+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "FOREST WOMEN IN THE HAT FOR FA CUP FOURTH ROUND - Premier League"
-    },
-    {
-      "desc": "City v Chelsea: Live Premier League updates Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T11:00:49.270571+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPajZLVzBLVTJnOVJ0N1JHRUF3LXNvVnIxbldoZlZIdkV3b3lJdkFtZmw0ZjREWU9rcWZpZ2tQOVNnZlRlbUYxNFpJN1NVdmR4ZVMzSkh2dlJKQzZtSkZfbXc1MnhWZFNDUzJnTldNSFlyUGRQZVB2eWc0cXhzR2ZnWkJqV2ROaUdnbHhmSmh5U1Jjdw?oc=5",
-      "published": "2026-12-13T04:57:33+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "City v Chelsea: Live Premier League updates - Premier League"
-    },
-    {
-      "desc": "Live Blog | Wolves vs Millwall Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T05:00:45.757036+00:00",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84VEhuRXRQalRFVmRBYzFHemNBOUNMSno1Rlh1UGl5MkpQZkx1UnIyLUFtaGl3VlREcFhXUlkzM0I4YnoxQUNNNUFpZzAwNFFxSTBOYnVyVG5zeFp3M2lOaFhDWUJZaWtxZlY2Y2JjOVJoaTd1TzExTkpZQmM3QUk?oc=5",
-      "published": "2026-12-13T04:57:31+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Live Blog | Wolves vs Millwall - Premier League"
-    },
-    {
-      "desc": "Short Highlights: Brentford Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T07:00:58.824188+00:00",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MdnlkZ04wX0FiUDVhT3E1ckFXWXlEUG9iNzNWLWlhZUZ3UEZ5Mi1YLUV2S0ZXME91bThHU1BQeGFpSXVWbnQ3UWE4a3BnR0pCR0pnNGhsWDZ4cmJaMzlfa2sxYzJ1WHRCVEJzYTZRX2p2YjlhbTFEM203VW8?oc=5",
-      "published": "2026-12-13T04:56:48+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Short Highlights: Brentford - Premier League"
-    },
-    {
-      "desc": "My Account | Tickets - Man City Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T08:00:46.024955+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
-      "published": "2026-12-13T01:53:47+00:00",
-      "publisher": "https://tickets.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "My Account | Tickets - Man City - Manchester City FC"
-    },
-    {
-      "desc": "Carrick reveals Rashford picked up an \"issue\" Manchester United Website",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T09:00:54.566273+00:00",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KbWdjVUlVczdrbExjWm1TLVBPZ0M2SW43UlF3ZVZZS0tmQzA2ZjdLYkpIOUd1RGxZUFVwblZmdGJZZTJvWXh1RVRuNWRiT2h6RXZqX1lZTzZsRFRGTnVlY2pmUUphSGhha1ZxX3dVRlMtR0hYaGZhTWI2YzFUeEU?oc=5",
-      "published": "2026-12-13T01:24:46+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Carrick reveals Rashford picked up an \"issue\" - Manchester United Website"
-    },
-    {
-      "desc": "Billericay through in FA Trophy after penalty shoot-out joy Southend Echo",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-13T08:00:46.024968+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzNrVWdMZU4zX3p3LVByYjNyTG9xR3FVTk8xUGxGMEU2dmJFZnRzN2JQTFJ6UjQzdTBSdFFGWWk3LUkyelBlU1NkT2N4dy15MHhoclFHMWxFd0w0QUtzSndQN1hSSVVQM1pqTi1wcWp6WWRYei1FQy1pZUFfUzBiQlQ3eGQwS2VCWWxEVkFnM1FEbEFMT0E?oc=5",
-      "published": "2026-12-13T01:05:05+00:00",
-      "publisher": "https://www.echo-news.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Billericay through in FA Trophy after penalty shoot-out joy - Southend Echo"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41051780/peter-storey-arsenal-legend-league-cup-fa",
     "https://www.thesun.co.uk/sport/41052357/gary-neville-man-utd-diogo-dalot-noussair-mazraoui",
     "https://www.skysports.com/football/news/12040/13613327/arsenal-transfer-news-david-raya-jurrien-timber-and-piero-hincapie-close-to-finalising-new-contracts",
     "https://www.bbc.co.uk/sport/football/articles/c933g4eegmp8o",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41375652/glazers-sell-man-utd-mauricio-pochettino",
     "https://www.thesun.co.uk/sport/41378593/arsenal-bournemouth-martin-odegaard-double-refereeing-controversy",
     "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584",
-    "https://www.thesun.co.uk/sport/41381279/crystal-palace-man-utd-mateta-mbeumo-maguire-heaven"
+    "https://www.thesun.co.uk/sport/41381279/crystal-palace-man-utd-mateta-mbeumo-maguire-heaven",
+    "https://www.thesun.co.uk/sport/41380895/maguire-heaven-head-clash-man-utd-crystal-palace"
   ],
   "s_overflow": {},
   "schema_version": 4
