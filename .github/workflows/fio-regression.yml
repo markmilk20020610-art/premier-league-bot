@@ -26,6 +26,7 @@ jobs:
     timeout-minutes: 30
     env:
       PYTHONPATH: tools/ci_stub:.
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - name: Checkout repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4
@@ -73,28 +74,37 @@ jobs:
           python - <<'PY'
           import pathlib
           import re
+          import subprocess
           pat = re.compile(
               r'AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9]{20,}|'
               r'ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|'
               r'BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY')
+          # 只扫描 Git 跟踪的源文件：测试生成的日志/JSON/报告与 __pycache__ 字节码
+          # 都不是仓库内容；历史失败正是因为 .pyc 内嵌了测试假 key 常量。
           # 已知误报：历史报告引用了测试占位符、交付测试文件内嵌假 key。
-          # 二者均为仓库长期存在的测试夹具，不是真实凭证；其他文件不放行。
           allowlisted_false_positives = {
               'V1.0_远程推送与CI验证报告.md',
               'tests/test_delivery_v12.py',
           }
+          tracked = subprocess.check_output(
+              ['git', 'ls-files', '-z']).decode('utf-8', 'ignore').split('\0')
           hits = []
-          for p in pathlib.Path('.').rglob('*'):
-              if not p.is_file() or '.git' in p.parts:
+          for rel in tracked:
+              if not rel:
                   continue
-              if p.name in allowlisted_false_positives or str(p) in allowlisted_false_positives:
+              p = pathlib.Path(rel)
+              if not p.is_file():
+                  continue
+              norm = p.as_posix()
+              if p.name in allowlisted_false_positives or norm in allowlisted_false_positives:
                   continue
               try:
                   text = p.read_text(encoding='utf-8', errors='ignore')
               except OSError:
                   continue
               if pat.search(text):
-                  hits.append(str(p))
+                  hits.append(norm)
+          print('secret_scan tracked_files:', len(tracked) - 1)
           print('secret_scan hits:', len(hits))
           if hits:
               raise SystemExit('possible secrets: ' + ', '.join(hits[:10]))
