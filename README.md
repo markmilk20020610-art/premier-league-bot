@@ -191,3 +191,80 @@ bash scripts/publish.sh -m "fix: 说清改了什么" bot.py tests/xxx.py
 
 推送后 `verify` job 会自动跑一遍（`check_no_cache` + 快速测试 + 源码完整性），
 结果见 Actions 页面。
+
+## FIOS 开发仓扩展回归（隔离能力，不等于生产上线）
+
+### 模块地图
+
+七层生产工作流（现有生产链路）：
+
+| 层 | 主要模块 | 状态 |
+|---|---|---|
+| L1 公开来源 | `feed_registry.py` / `source_graph.py` | 生产可用 |
+| L2 采集调度 | `bot.py` / `state_store.py` | 生产可用 |
+| L3 提取标准化 | `body_pipeline.py` / `entity_key.py` / `sport_scope.py` | 生产可用 |
+| L4 验证与证据 | `claims.py` / `evidence.py`；开发仓 `fact_store.py` / `event_support_store.py` / `fact_history.py` | 生产为基础判定，P15 链路仅在隔离库 |
+| L5 情报分析 | `event_aggregate.py` / `signals.py`；`signal_lab.py` | 隔离库，`NEED_MORE_DATA`，未接生产 |
+| L6 编辑决策 | `editorial_queue.py` / `review_store.py` | 三端文案渲染，`PUBLISH_IMPLEMENTED=False` |
+| L7 推送反馈 | `bot.py` Telegram 路径 | 仅 Telegram；无平台回执 |
+
+FIOS 七大子系统（独立规划 / 隔离实现）：
+
+| 子系统 | 开发仓对应 | 状态 |
+|---|---|---|
+| 1 公开情报采集 | `feed_registry.py` / `source_graph.py` | 有基础，未独立部署 |
+| 2 AI 信息理解 | `claim_grain.py` / `entity_resolve.py` / `event_subject.py` | 有基础，未独立部署 |
+| 3 证据核验 | `fact_store.py` / `event_evidence.py` / `event_support_store.py` | 隔离库完整 |
+| 4 关系图谱 | `entities` / `relationships` 相关模块 | 部分：有效时间与证据绑定待补 |
+| 5 多源信号融合 | `signal_lab.py` | 49 观测 / 4 点亮 / `NEED_MORE_DATA` |
+| 6 概率预测 | `predictions` / `outcomes` / 评估协议 | 无样本外与校准，**不生成概率** |
+| 7 决策预警 | 阈值与触发规格 | 未实测，未自动推送 |
+
+### 测试入口
+
+```bash
+# 原入口（固定 36 模块，若要跳过真实 git 测试加 --fast）
+python tests/run_all.py --fast
+
+# 扩展入口（原模块 + PHASE-15—18，双轨，不改原入口语义）
+python tests/run_all_extended.py --fast \
+  --report-json fio-extended.json --report-md fio-extended.md \
+  --previous-json <上一轮报告.json>
+```
+
+本地若无 `requests` / `google-genai`，把 `tools/ci_stub` 放到 `PYTHONPATH`
+即可使用与 CI 相同的内存桩：
+
+```bash
+PYTHONPATH=tools/ci_stub:. python tests/run_all_extended.py --fast
+```
+
+当前基线（HEAD `0cd7b30`）：原入口 `1119/0F/0E/0S`；扩展入口 `1420/0F/0E/0S`，
+其中 PHASE-15/16/17/18 = `189 / 21 / 52 / 39`（phase18 含 5 个失败注入补强）。
+`phase01` 的 `148 = 3F + 1E` 是独立历史基线，未修、未删、未从分母移除。
+
+### 一键回放
+
+```bash
+python tools/fio_roadmap/replay_all.py --workdir <隔离目录>
+```
+
+按依赖顺序执行：既有 Registry 只读校验 → E2E 回放 → Signal 观测 →
+Registry 重建 → Query 回放 → 一致性校验；关键失败即停止，
+记录源库/副本 SHA256、退出状态、只读与真实数据标识。
+**回放成功不等于平台发布成功。**
+
+### CI
+
+`.github/workflows/fio-regression.yml` 在 push / PR / 手动触发时运行：
+原入口 + 扩展回归、PHASE-15—18 覆盖检查、密钥扫描、报告 artifact。
+权限为 `contents: read`；不使用仓库 secrets；不连生产库；不发布内容。
+
+### 边界
+
+- 开发仓完成 ≠ 生产上线：`D:/premier-league-bot` 严格只读，
+  `schema.py` 未改，DEF-10 主键迁移需专项授权，未执行 DDL。
+- 没有真实平台凭证或送达回执；`PUBLISH_IMPLEMENTED=False`；
+  发送尝试不等于送达。
+- `NEED_MORE_DATA` 不得写成可发布/已校准；无样本外结果不生成概率。
+- 历史失败记录见 `PHASE15_DEFECT_REPAIR_LOG.txt` 与本仓库各阶段报告。

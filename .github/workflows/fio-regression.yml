@@ -1,0 +1,113 @@
+name: FIO Extended Regression
+
+# 开发仓工程质量门禁（FIO-ROADMAP 阶段 2B）
+# 只跑测试、回放和密钥扫描；不连生产库、不使用平台凭证、不发布任何内容。
+# 权限最小化：contents: read，无 secrets、无 write token。
+
+on:
+  push:
+    branches:
+      - feat/topic-verifier-v22-t2-acquisition
+  pull_request:
+    branches:
+      - feat/topic-verifier-v22-t2-acquisition
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fio-regression-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  regress:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONPATH: tools/ci_stub:.
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065   # v5
+        with:
+          python-version: '3.13'
+          cache: pip
+
+      - name: Verify stub-only environment
+        run: |
+          python -c "import requests, sys; assert hasattr(requests, 'exceptions'); print('stub env ok:', sys.version.split()[0])"
+
+      - name: Baseline regression (original entry, unchanged)
+        run: |
+          set -o pipefail
+          python tests/run_all.py --fast 2>&1 | tee fio-base.log
+
+      - name: Extended regression (BASE + PHASE-15-18)
+        run: |
+          set -o pipefail
+          python tests/run_all_extended.py --fast \
+            --report-json fio-extended.json --report-md fio-extended.md \
+            2>&1 | tee fio-extended.log
+
+      - name: PHASE-15-18 coverage check
+        run: |
+          python - <<'PY'
+          import json
+          data = json.load(open('fio-extended.json', encoding='utf-8'))
+          mods = {m['module']: m['tests'] for m in data['modules']}
+          print('module counts:', mods)
+          for p in ('15', '16', '17', '18'):
+              key = 'PHASE-' + p
+              assert mods.get(key, 0) > 0, key + ' missing from extended run'
+          assert data['totals']['fail'] == 0
+          assert data['totals']['error'] == 0
+          assert data['base_entry_unchanged'] is True
+          print('PHASE-15-18 coverage: OK')
+          PY
+
+      - name: Secret scan (no repository secrets used)
+        run: |
+          python - <<'PY'
+          import pathlib
+          import re
+          pat = re.compile(
+              r'AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9]{20,}|'
+              r'ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|'
+              r'BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY')
+          # 已知误报：历史报告引用了测试占位符、交付测试文件内嵌假 key。
+          # 二者均为仓库长期存在的测试夹具，不是真实凭证；其他文件不放行。
+          allowlisted_false_positives = {
+              'V1.0_远程推送与CI验证报告.md',
+              'tests/test_delivery_v12.py',
+          }
+          hits = []
+          for p in pathlib.Path('.').rglob('*'):
+              if not p.is_file() or '.git' in p.parts:
+                  continue
+              if p.name in allowlisted_false_positives or str(p) in allowlisted_false_positives:
+                  continue
+              try:
+                  text = p.read_text(encoding='utf-8', errors='ignore')
+              except OSError:
+                  continue
+              if pat.search(text):
+                  hits.append(str(p))
+          print('secret_scan hits:', len(hits))
+          if hits:
+              raise SystemExit('possible secrets: ' + ', '.join(hits[:10]))
+          PY
+
+      - name: Upload reports (always)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fio-regression-reports
+          path: |
+            fio-base.log
+            fio-extended.log
+            fio-extended.json
+            fio-extended.md
+          if-no-files-found: warn
