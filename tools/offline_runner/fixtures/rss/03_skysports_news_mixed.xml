@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  FIO-DEV-RUN-01 fixture 03
+  绑定来源：skysports_news（feed_registry: mixed_sport / verified）
+  用途：足球与其他体育混合。期望结果：2 条足球保留、2 条非足球剔除。
+  其中足球第 1 条与 fixture 01 的 "Arsenal lose appeal against Dowman red card" 是
+  同一事件的不同报道（标题不同、域名不同）——用于观察「去重不会误杀跨源同事件」。
+-->
+<rss version="2.0">
+  <channel>
+    <title>SkySports | News</title>
+    <link>https://www.skysports.com</link>
+    <description>All the latest sports news from Sky Sports</description>
+
+    <item>
+      <title>FA rejects Arsenal appeal over Dowman red card</title>
+      <link>https://www.skysports.com/football/news/11095/13300011/fa-rejects-arsenal-appeal-over-dowman-red-card</link>
+      <description>Arsenal's appeal against Myles Dowman's red card has been rejected by an independent panel, the FA has confirmed.</description>
+      <pubDate>Mon, 16 Nov 2026 11:05:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>Everton appoint new academy director</title>
+      <link>https://www.skysports.com/football/news/11095/13300012/everton-appoint-new-academy-director</link>
+      <description>Everton have appointed a new academy director following a review of their youth pathway.</description>
+      <pubDate>Mon, 16 Nov 2026 09:45:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>Norris fastest in final Las Vegas practice</title>
+      <link>https://www.skysports.com/f1/news/12433/13300013/norris-fastest-in-final-practice</link>
+      <description>Lando Norris set the fastest time in final practice for the Las Vegas Grand Prix.</description>
+      <pubDate>Mon, 16 Nov 2026 11:35:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>Fury confirms rematch clause is active</title>
+      <link>https://www.skysports.com/boxing/news/12183/13300014/fury-confirms-rematch-clause</link>
+      <description>Tyson Fury says the rematch clause in his contract remains active after Saturday's bout.</description>
+      <pubDate>Mon, 16 Nov 2026 08:20:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

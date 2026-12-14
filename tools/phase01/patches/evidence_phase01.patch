@@ -1,0 +1,21 @@
+--- a/evidence.py
++++ b/evidence.py
+@@ -700,12 +700,16 @@
+             if _name_like(tokens[i]) and _name_like(tokens[i + 2]):
+                 found.add(low[i])
+                 found.add(low[i + 2])
+ 
+-    # 路径 4：没有角色词的单人名。只在「人名就是事件核心」的类型上启用，
++    # 路径 4：没有角色词的单人名。除「人名就是事件核心」的类型外，
++    # 标题里只要出现人物动作词也启用（P0-4 修复）：原条件只看事件类型，
++    # "Chelsea eye Dowman as summer priority" 这类无类型词的标题抽不出人名，
++    # 而全名写法能抽出来，_hard_conflict 的「人物不同」一票失效。
+     # 且必须紧邻人物动作词，避免把 "Arsenal beat Chelsea at Emirates"
+     # 里的 Emirates 误判成球员（那会让同一场比赛的两篇报道互相判为不同事件）。
+-    if primary_event_type(text) in PERSON_CENTRIC_TYPES:
++    if (primary_event_type(text) in PERSON_CENTRIC_TYPES
++            or any(t in PERSON_VERBS for t in low)):
+         for i in range(n):
+             if not _name_like(tokens[i]):
+                 continue
+             if i + 1 < n and low[i + 1] in PERSON_VERBS:

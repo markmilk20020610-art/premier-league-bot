@@ -457,6 +457,15 @@ _DISMISS_ABSTRACT = re.compile(
     re.I,
 )
 
+# 纪律语境词。出现在标题里时，`dismissal` / `dismissed` 指的是「被罚下/被驳回
+# 申诉」，不是「被解雇」。只在 `_managerial_context` 里用作否决条件。
+_DISCIPLINE_CONTEXT = re.compile(
+    r"\b(red card|second yellow|sending[- ]off|sent off|appeal|appeals|"
+    r"bans?|banned|suspension|suspended|tribunal|panel|"
+    r"misconduct|upheld|overturn(?:ed|s)?|points deduction)\b",
+    re.I,
+)
+
 
 def _managerial_context(title):
     """标题里的解雇类词是否处于「主教练/管理层」语境。"""
@@ -469,6 +478,13 @@ def _managerial_context(title):
         return True
     # 没有职位词，而 dismiss 的宾语是抽象名词 → 驳回/淡化，不是解雇
     if _DISMISS_ABSTRACT.search(text):
+        return False
+    # 纪律语境优先于「人名 + dismissal」模式：`Dowman dismissal` 是
+    # 道曼被罚下（sending off），不是「解雇了道曼」。没有这一条，
+    # 下一条的人名模式会把任何一个大写词当成主教练名字，于是
+    # 「Panel rejects Arsenal challenge over Dowman dismissal」被判成换帅，
+    # 与同事件的另两条稿（DISCIPLINE）分成两个事件。
+    if _DISCIPLINE_CONTEXT.search(text):
         return False
     for rx in (_MANAGER_NAME_AFTER, _MANAGER_NAME_BEFORE,
                _MANAGER_NAME_AFTER_PHRASE):
@@ -704,7 +720,14 @@ def person_names(title):
     # 路径 4：没有角色词的单人名。只在「人名就是事件核心」的类型上启用，
     # 且必须紧邻人物动作词，避免把 "Arsenal beat Chelsea at Emirates"
     # 里的 Emirates 误判成球员（那会让同一场比赛的两篇报道互相判为不同事件）。
-    if primary_event_type(text) in PERSON_CENTRIC_TYPES:
+    #
+    # FIO-PHASE-02 D4 修复：原条件要求 `primary_event_type` 落在
+    # PERSON_CENTRIC_TYPES 里，但那个分类器对 "Rodri out for the season"、
+    # "Isak strikes twice" 这类标题经常给出 MATCH / OTHER，于是单姓人名
+    # 一个都抽不出来（PHASE-01 的 T3-01）。这里补一条「标题里出现人物动作词」
+    # 的旁路：动作词 + 紧邻大写词的组合本身就是强证据，不需要类型分类背书。
+    if (primary_event_type(text) in PERSON_CENTRIC_TYPES
+            or any(lt in PERSON_VERBS for lt in low)):
         for i in range(n):
             if not _name_like(tokens[i]):
                 continue
@@ -849,6 +872,21 @@ def _jaccard(a, b):
 RELATED_THRESHOLD = 0.30
 # 「同一篇稿子被转载」的判定线：标题（或正文）几乎一字不差
 REPRINT_THRESHOLD = 0.80
+
+# ---- P13-15：标题撞车 ≠ 同一篇稿 ----
+# 实测反例（黄金集 G6）：
+#   "Manchester United announce major Pochettino decision"
+#   "Manchester United announce major stadium decision"
+# 两句话共用 5 个词，包含度算出 0.83 ≥ 阈值，于是**两件不同的事**
+# 被并成 1 个来源组 —— 直接把「2 家独立报道」压成「1 家」。
+# 这不是罕见句式：同一家俱乐部的两条新闻，标题前半截往往一模一样。
+#
+# 判据：两边摘要都够长（≥8 个不同词）却几乎不重叠时，标题里的重合
+# 只是句式重合。此时必须看正文，不能只看标题。
+# 反过来，正文高度一致（≥0.85）仍然照旧合并 —— 改标题洗稿要能抓到。
+DESC_MIN_TOKENS = 8
+DESC_DISJOINT = 0.45      # 正文相似度低于此值视为「讲的是两件事」
+TITLE_ONLY_STRONG = 0.90  # 标题近乎逐字相同才允许不看正文合组
 
 
 def _rec_tokens(record):
@@ -1013,13 +1051,22 @@ def _report_similarity(a, b):
     词少且完全相同，一旦放行就会把任意两篇稿子判成转载，等于废掉多源印证。
     """
     t = _jaccard(_rec_tokens(a), _rec_tokens(b))
-    if t >= REPRINT_THRESHOLD:
-        return t
     da, db = a.get("desc_tokens") or set(), b.get("desc_tokens") or set()
-    if len(da) >= 8 and len(db) >= 8:
-        d = _jaccard(da, db)
-        if d >= 0.85 and t >= RELATED_THRESHOLD:
-            return max(t, d)
+    long_desc = len(da) >= DESC_MIN_TOKENS and len(db) >= DESC_MIN_TOKENS
+    d = _jaccard(da, db) if long_desc else 0.0
+    if long_desc and d >= 0.85 and t >= RELATED_THRESHOLD:
+        # 正文几乎一字不差：改标题洗稿，仍然算同一篇稿
+        return max(t, d)
+    if t >= REPRINT_THRESHOLD:
+        # 标题撞车但正文互斥 → 两件事，不能因为标题像就并组。
+        # 这里**不再给「标题几乎一样」开后门**：黄金集 G7 就是
+        # 两家媒体用同一句标题、写互相矛盾的合同年限——标题一字不差，
+        # 但它们是两条独立报道，压成 1 组等于凭空消灭一个来源。
+        # 标题相似的唯一合法用途是「正文缺失时的兜底」，而那时
+        # long_desc 为假，走的还是下面的返回值。
+        if long_desc and d < DESC_DISJOINT:
+            return d
+        return t
     return t
 
 
@@ -1222,7 +1269,8 @@ def detect_conflict(source_claims, model_conflict_flag=False, records=None):
     return False, "", ""
 
 
-def evaluate(evidence_url, records, source_claims=None, model_conflict_flag=False):
+def evaluate(evidence_url, records, source_claims=None, model_conflict_flag=False,
+             related_records=None):
     """计算证据状态，返回结构化结果（供主程序与日志共用）。
 
     返回：
@@ -1234,6 +1282,17 @@ def evaluate(evidence_url, records, source_claims=None, model_conflict_flag=Fals
         "evidence_url_matched": bool,
         "official_rejected": [域名, ...],   官方域名指向了别的事件
       }
+
+    `related_records`（FIO-PHASE-02 G1）：调用方**已经完成事件聚类**时传入
+    整簇记录，本函数不再用 `filter_related` 按标题相似度重判一次同一性。
+
+    为什么需要这个参数：聚类层（`event_aggregate._cluster`）认的是「同族 +
+    同主体 + 时间窗」的联合判据，`filter_related` 认的是标题相似度。同一个
+    事件里两条措辞完全不同稿（「Arsenal lose appeal…」与「Dowman suspension
+    stands…」）会被前者合进一个事件、又被后者判成不相关，于是
+    `independent_groups=2` 而 `evidence_status=SINGLE_SOURCE`——同一份记录集
+    在同一个事件里给出两个互相矛盾的结论。默认 None 保持原有行为，
+    生产链路里 `evidence_url` 自证那一路不受影响。
     """
     # 允许传入原始记录（str / {url,title}）或已规范化的记录，统一成后者
     if records and not (isinstance(records[0], dict) and "canonical" in records[0]):
@@ -1271,7 +1330,8 @@ def evaluate(evidence_url, records, source_claims=None, model_conflict_flag=Fals
         return result(UNVERIFIED, "evidence_url 是聚合器跳转链接，无法定位原始报道")
 
     # 只统计「说的是同一件具体事件」的记录，否则新闻池里几百条无关稿件会把一切都算成多源
-    related = filter_related(records, anchor)
+    related = (list(related_records) if related_records is not None
+               else filter_related(records, anchor))
     non_agg = [r for r in related if r["source_class"] != "AGGREGATOR"]
     if not non_agg:
         return result(UNVERIFIED, "相关报道全部来自聚合器链接，无法定位原始来源")

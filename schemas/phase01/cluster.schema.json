@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "phase01.cluster",
+  "type": "object",
+  "required": [
+    "cluster_id",
+    "claim_id",
+    "domains",
+    "trusted",
+    "cluster_type",
+    "member_count",
+    "independent_units_for_claim"
+  ],
+  "properties": {
+    "cluster_id": {
+      "type": "str"
+    },
+    "claim_id": {
+      "type": "str"
+    },
+    "domains": {
+      "type": "list"
+    },
+    "trusted": {
+      "type": "bool"
+    },
+    "member_count": {
+      "type": "int"
+    },
+    "independent_units_for_claim": {
+      "type": "int"
+    },
+    "member_evidence_ids": {
+      "type": "list"
+    }
+  },
+  "enum": {},
+  "note": "本文件是本批对象的最小契约；enum 里列出允许值。"
+}

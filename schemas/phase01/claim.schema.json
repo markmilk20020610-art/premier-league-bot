@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "phase01.claim",
+  "type": "object",
+  "required": [
+    "claim_id",
+    "event_id",
+    "claim_text",
+    "claim_type",
+    "first_seen_at",
+    "claim_status"
+  ],
+  "properties": {
+    "claim_id": {
+      "type": "str"
+    },
+    "event_id": {
+      "type": "str"
+    },
+    "claim_type": {
+      "type": "str"
+    }
+  },
+  "enum": {
+    "claim_type": [
+      "FACTUAL_CLAIM",
+      "INTERPRETATION",
+      "SPECULATION",
+      "UNVERIFIED_CLAIM"
+    ],
+    "claim_status": [
+      "SUPPORTED",
+      "CONFLICTING",
+      "UNVERIFIED"
+    ]
+  },
+  "note": "本文件是本批对象的最小契约；enum 里列出允许值。"
+}

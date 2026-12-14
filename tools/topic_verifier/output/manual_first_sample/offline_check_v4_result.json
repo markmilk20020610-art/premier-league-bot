@@ -1,0 +1,85 @@
+{
+  "file": "D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\manual_first_sample\\bbc_var_20261109_manual_v4.json",
+  "file_sha256": "ef56db431f93696dff39d63b79d79262dc0e636a1b8007d0b6d4e6235d02cd92",
+  "file_bytes": 2783,
+  "file_lines": 85,
+  "published_raw": "2026-11-09",
+  "published_normalized": "2026-11-09T00:00:00+08:00",
+  "checks_total": 12,
+  "checks_passed": 12,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "id": "S1",
+      "name": "v4 JSON 可解析",
+      "status": "PASS",
+      "detail": "root=dict, schema_version='tv-manual-1', bytes=2783, lines=85"
+    },
+    {
+      "id": "S2",
+      "name": "除 published 外 v3 与 v4 结构一致",
+      "status": "PASS",
+      "detail": "v4_minus_published == v3 : True；仅 sources[0] 新增键：['published']"
+    },
+    {
+      "id": "S3",
+      "name": "raw_text SHA256 不变",
+      "status": "PASS",
+      "detail": "sha256=9a2fe9ec7f8f977ad1e8cac387bafaadaa14da8f0a21135cc61c3ec768cd2c39, chars=178, bytes_identical_to_v3=True"
+    },
+    {
+      "id": "S4",
+      "name": "span 及偏移不变",
+      "status": "PASS",
+      "detail": "span_len=59, find=119, offset=[119, 178], occurrences=1, ue_identical_to_v3=True"
+    },
+    {
+      "id": "S5",
+      "name": "三条 Link 不变",
+      "status": "PASS",
+      "detail": "links=3, identical_to_v3=True, link_ids=['LINK-BBC-001', 'LINK-BBC-002', 'LINK-BBC-003']"
+    },
+    {
+      "id": "S6",
+      "name": "V-8 禁止字段零命中",
+      "status": "PASS",
+      "detail": "hits=none"
+    },
+    {
+      "id": "S7",
+      "name": "published 被代码正常解析为日期精度",
+      "status": "PASS",
+      "detail": "published='2026-11-09', 无时间分量=True, _ISO_PATTERN 匹配=True, parse_iso_datetime -> 2026-11-09T00:00:00+08:00 (tzinfo=UTC+08:00)"
+    },
+    {
+      "id": "S8",
+      "name": "记录归一化结果（含 V-7 静态预演）",
+      "status": "PASS",
+      "detail": "normalize_iso_datetime('2026-11-09') = '2026-11-09T00:00:00+08:00'；topic.as_of 归一化 = '2026-11-11T08:00:00+08:00'；published < as_of = True（静态预演，非运行时证明）"
+    },
+    {
+      "id": "S9",
+      "name": "记录 v4 文件 SHA256",
+      "status": "PASS",
+      "detail": "sha256=ef56db431f93696dff39d63b79d79262dc0e636a1b8007d0b6d4e6235d02cd92, bytes=2783, expected=ef56db431f93696dff39d63b79d79262dc0e636a1b8007d0b6d4e6235d02cd92"
+    },
+    {
+      "id": "S10",
+      "name": "v1 / v2 / v3 未被覆盖",
+      "status": "PASS",
+      "detail": "v1=0514ea3a4c336b08b56177a8e7e7a27db28d297e5b0851cd2e36ba16e20faa62, v2=1a02d19e15d43ff0fc9a5cb7d9d91e72b08b42a46cc6a89c5234402ca7bb723f, v3=73f06689976fe79eafb18f03d5957e9bf3924c9007b8b1ac95a97d2a136dbb70"
+    },
+    {
+      "id": "S11",
+      "name": "全文无残留 type 键",
+      "status": "PASS",
+      "detail": "residual=none"
+    },
+    {
+      "id": "S12",
+      "name": "实体计数与 v3 一致",
+      "status": "PASS",
+      "detail": "counts={'sources': 1, 'evidences': 1, 'claims': 1, 'elements': 3, 'links': 3}"
+    }
+  ]
+}

@@ -72,7 +72,14 @@ MEASURED_AT = "2026-10-31"
 
 def _feed(source_id, feed_url, publisher, domain, sport_category,
           source_scope, verification_status=UNVERIFIED, verified_at="",
-          evidence="", enabled=True, note=""):
+          evidence="", enabled=True, note="", item_check=None):
+    """登记一个源。
+
+    `item_check=None` 表示「按 scope 推导」——`mixed_sport` 必须逐条分类，
+    `football_only` 不必。显式设 True 用于「登记为足球专属、
+    但实测会混进其他项目」的源（见 FIO-DEV-RUN-02 的 The Sun）。
+    显式设 False 用于「scope 是 mixed_sport 但已核实只出足球」的源。
+    """
     return {
         "source_id": source_id,
         "feed_url": feed_url,
@@ -85,6 +92,7 @@ def _feed(source_id, feed_url, publisher, domain, sport_category,
         "verified_at": verified_at,
         "verification_evidence": evidence,
         "note": note,
+        "item_check": item_check,
     }
 
 
@@ -142,7 +150,9 @@ FEEDS = (
     _feed("thesun_football", "https://www.thesun.co.uk/sport/football/feed/",
           "The Sun", "thesun.co.uk", ss.FOOTBALL, FOOTBALL_ONLY,
           VERIFIED, MEASURED_AT, "200",
-          note="注意是 .co.uk；thesun.com SSL 证书错误"),
+          note="注意是 .co.uk；thesun.com SSL 证书错误。"
+               "FIO-DEV-RUN-02 实测该 feed 混入 F1 稿，故要求逐条检查",
+          item_check=True),
 
     # ---- 4. 顶级名记与转会/跟队信源 ----
     _feed("twitter_ornstein", "https://rsshub.app/twitter/user/David_Ornstein",
@@ -254,9 +264,18 @@ def is_usable(feed_url):
 def requires_item_check(feed_url):
     """该源是否必须逐条做领域分类。
 
-    `football_only` 不强制（否则每条都要跑一遍正则，且官方源偶尔发错内容
-    由推送前复核兜底）；`mixed_sport` 必须逐条分类；`unknown` 不采集。
+    默认按 scope 推导：`mixed_sport` 必须逐条分类，`football_only` 不必，
+    `unknown` 不采集。但推导对 The Sun 失效——它登记成足球专属频道，
+    实测 feed 里混着 F1 稿（FIO-DEV-RUN-02 的 T5 场景）。
+    「域名/频道是足球」推不出「每条都是足球」，所以允许逐源显式覆盖：
+
+      item_check=True   —— 该源必须逐条看（哪怕 scope 是 football_only）
+      item_check=False  —— 该源已核实只出足球，跳过逐条（哪怕 scope 是 mixed_sport）
+      item_check=None   —— 按 scope 推导（默认）
     """
+    e = entry_for(feed_url)
+    if e is not None and e.get("item_check") is not None:
+        return bool(e["item_check"])
     return scope_of(feed_url) == MIXED_SPORT
 
 

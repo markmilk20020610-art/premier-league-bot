@@ -86,6 +86,10 @@ COMPOSITE_WINDOW_HOURS = 48
 # 方向是反的——越是措辞相似的两件不同事，相关度越高，越会被合并。
 # 硬冲突现在是无条件否决，不存在任何放行阈值。
 
+# 同义改写规则的时间窗（FIO-PHASE-02 G1）。比复合规则（48h）更紧：
+# 同义改写本来就该发生在同一轮报道里，超过 36 小时更像第二轮进展。
+PARAPHRASE_WINDOW_HOURS = 36
+
 
 def _family(event_type):
     return TYPE_FAMILY.get((event_type or "").upper().strip(), "")
@@ -346,6 +350,39 @@ def _composite_same(a, b, sim):
         fa, sim, "未知" if hours is None else "{:.1f}h".format(hours))
 
 
+def _paraphrase_same(a, b):
+    """同义改写判定：同族 + 同主体 + 无硬冲突 + 时间窗内。
+
+    这是 G1「统一口径」的落实点：**唯一**一份实现，放在聚合层，
+    `event_identity` 只调用它、不另写一份。原先第三票在 `event_identity`
+    里自己算事件族，用的是关键词子串匹配；聚合层用的是事件类型分类器，
+    两边对 `suspension` 这类词形给出不同答案，于是同一个事件在
+    「分组」与「判决」里得到相反结论。
+
+    四个条件必须同时成立。缺时间戳时**不放行**——不能因为「时间不明」
+    就给一条更宽的合并规则。
+    """
+    fa, fb = a["family"], b["family"]
+    if not fa or fa != fb:
+        return False, "事件族不同（{} vs {}）".format(fa or "空", fb or "空")
+
+    clubs_a, clubs_b = a["clubs"], b["clubs"]
+    if clubs_a and clubs_b and not (clubs_a & clubs_b):
+        return False, "主体不同：{} vs {}".format(sorted(clubs_a), sorted(clubs_b))
+    if not clubs_a and not clubs_b:
+        # 双方都认不出俱乐部时，要求人物有交集，否则「某球员受伤」会跟
+        # 「某球员续约」因为同族而合并。
+        if not (a["persons"] & b["persons"]):
+            return False, "无共同主体"
+
+    hours = _hours_between(a["ts"], b["ts"])
+    if hours is None:
+        return False, "时间不明，不启用同义改写规则"
+    if hours > PARAPHRASE_WINDOW_HOURS:
+        return False, "相隔 {:.1f}h 超过 {}h".format(hours, PARAPHRASE_WINDOW_HOURS)
+    return True, "同族 {} + 同主体 + {:.1f}h 内".format(fa, hours)
+
+
 def _link(a, b):
     """判断两条报道是否同一事件。返回 (bool, 依据)。
 
@@ -355,10 +392,14 @@ def _link(a, b):
       3. same_event —— 既有五维判定
       4. 同一主角  —— 补人名抽取不对称造成的误拆分
       5. 复合规则  —— 补 same_event 的类型族盲区
+      6. 同义改写  —— 补复合规则的相关度门槛（措辞完全不同但同一件事）
 
     第 2 步必须在第 3 步之前：`same_event` 本身会把「C 罗退役」和
     「梅西退役」判成同一事件（两条标题的人名都抽不出来，人物维度是空集，
     它只能靠标题相似度 0.6 放行）。硬冲突先否决，才挡得住这类错误合并。
+
+    第 6 步必须在第 2 步之后：它不知道「谁跟谁冲突」，只能靠硬冲突
+    已经被前面挡掉这件事来保证安全。
     """
     if a["canonical"] and a["canonical"] == b["canonical"]:
         return True, "同一 URL"
@@ -379,6 +420,9 @@ def _link(a, b):
     ok2, why2 = _composite_same(a, b, sim)
     if ok2:
         return True, "same_event 未命中（{}）→ {}".format(why, why2)
+    ok3, why3 = _paraphrase_same(a, b)
+    if ok3:
+        return True, "复合规则未命中（{}）→ {}".format(why2, why3)
     return False, why2 or why
 
 
@@ -588,8 +632,11 @@ def build_events(items, now=None):
             tzinfo=datetime.timezone.utc)))
         eid = "ev_" + _fingerprint(anchor["canonical"], anchor["canonical"])[:12]
 
-        # 可信度：复用既有证据体系，不另造一套
-        verdict = ev.evaluate(anchor["link"], records)
+        # 可信度：复用既有证据体系，不另造一套。
+        # `related_records=records`：整簇已经被 `_cluster` 判为同一事件，
+        # 不要再用 `filter_related` 的标题相似度重判一次——那样会出现
+        # 「同一事件里 independent_groups=2 但 evidence_status=SINGLE_SOURCE」。
+        verdict = ev.evaluate(anchor["link"], records, related_records=records)
         cred = _cred_from_status(verdict.get("status"))
 
         events.append({

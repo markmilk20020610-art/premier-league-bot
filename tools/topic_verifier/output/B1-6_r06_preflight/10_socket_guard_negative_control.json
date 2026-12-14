@@ -1,0 +1,21 @@
+{
+  "evidence_key": "10_socket_guard_negative_control",
+  "purpose": "验证 socket 守护确实生效，排除「守护未加载导致空验证」",
+  "guard_dir": "D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\B1-6_r06_preflight\\_socket_guard",
+  "env_injected": {
+    "PYTHONPATH": "D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\B1-6_r06_preflight\\_socket_guard"
+  },
+  "sitecustomize_check": {
+    "returncode": 0,
+    "stdout": "sitecustomize loaded from D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\B1-6_r06_preflight\\_socket_guard\\sitecustomize.py\n",
+    "stderr": ""
+  },
+  "probe": {
+    "command_note": "inline: socket.socket().connect(('127.0.0.1', 9))",
+    "returncode": 0,
+    "stdout": "GUARD_EFFECTIVE: NETWORK_BLOCKED_BY_R06_PREFLIGHT_GUARD\n",
+    "stderr": ""
+  },
+  "guard_effective": true,
+  "generated_at_utc": "2026-11-11T03:45:50.361342+00:00"
+}

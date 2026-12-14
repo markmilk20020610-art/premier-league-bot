@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "phase01.raw_item",
+  "type": "object",
+  "required": [
+    "raw_item_id",
+    "source_domain",
+    "original_url",
+    "canonical_url",
+    "title",
+    "fetched_at",
+    "content_hash",
+    "fetch_status",
+    "raw_path"
+  ],
+  "properties": {
+    "raw_item_id": {
+      "type": "str"
+    },
+    "content_hash": {
+      "type": "str"
+    },
+    "raw_path": {
+      "type": "str"
+    }
+  },
+  "enum": {},
+  "note": "本文件是本批对象的最小契约；enum 里列出允许值。"
+}

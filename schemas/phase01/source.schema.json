@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "phase01.source",
+  "type": "object",
+  "required": [
+    "source_id",
+    "domain",
+    "name",
+    "source_type",
+    "scope",
+    "credibility_tier",
+    "independence_group",
+    "publication_status",
+    "last_checked"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "str"
+    },
+    "domain": {
+      "type": "str"
+    },
+    "source_type": {
+      "type": "str"
+    },
+    "credibility_tier": {
+      "type": "str"
+    },
+    "independence_group": {
+      "type": "str"
+    },
+    "raw_item_ids": {
+      "type": "list"
+    }
+  },
+  "enum": {},
+  "note": "本文件是本批对象的最小契约；enum 里列出允许值。"
+}

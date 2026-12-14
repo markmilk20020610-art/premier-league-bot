@@ -1,0 +1,47 @@
+--- a/feed_registry.py
++++ b/feed_registry.py
+@@ -71,9 +71,9 @@
+ 
+ 
+ def _feed(source_id, feed_url, publisher, domain, sport_category,
+           source_scope, verification_status=UNVERIFIED, verified_at="",
+-          evidence="", enabled=True, note=""):
++          evidence="", enabled=True, note="", item_check=None):
+     return {
+         "source_id": source_id,
+         "feed_url": feed_url,
+         "publisher": publisher,
+@@ -84,8 +84,9 @@
+         "verification_status": verification_status,
+         "verified_at": verified_at,
+         "verification_evidence": evidence,
+         "note": note,
++        "item_check": bool(item_check),
+     }
+ 
+ 
+ # ==================== 登记表 ====================
+@@ -141,9 +142,10 @@
+           note="足球频道专属；dailymail.co.uk 已 301 到 .com"),
+     _feed("thesun_football", "https://www.thesun.co.uk/sport/football/feed/",
+           "The Sun", "thesun.co.uk", ss.FOOTBALL, FOOTBALL_ONLY,
+           VERIFIED, MEASURED_AT, "200",
+-          note="注意是 .co.uk；thesun.com SSL 证书错误"),
++          note="注意是 .co.uk；thesun.com SSL 证书错误",
++          item_check=True),   # 实测混入 F1，见 FIO-DEV-RUN-02 scope_sun
+ 
+     # ---- 4. 顶级名记与转会/跟队信源 ----
+     _feed("twitter_ornstein", "https://rsshub.app/twitter/user/David_Ornstein",
+           "David Ornstein", "rsshub.app", ss.FOOTBALL, FOOTBALL_ONLY,
+@@ -256,8 +258,11 @@
+ 
+     `football_only` 不强制（否则每条都要跑一遍正则，且官方源偶尔发错内容
+     由推送前复核兜底）；`mixed_sport` 必须逐条分类；`unknown` 不采集。
+     """
++    entry = entry_for(feed_url) or {}
++    if entry.get("item_check"):
++        return True
+     return scope_of(feed_url) == MIXED_SPORT
+ 
+ 
+ def validate_registry():

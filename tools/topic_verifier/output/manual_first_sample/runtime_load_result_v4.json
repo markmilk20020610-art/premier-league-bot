@@ -1,0 +1,227 @@
+{
+  "target_path": "D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\manual_first_sample\\bbc_var_20261109_manual_v4.json",
+  "target_sha256": "ef56db431f93696dff39d63b79d79262dc0e636a1b8007d0b6d4e6235d02cd92",
+  "target_bytes": 2783,
+  "repo": "D:\\yuewei-intelligence-dev",
+  "branch": "feat/topic-verifier-v22-t2-acquisition",
+  "head": "f8c0ce4461f63190a79de21933c4f9ea72823de1",
+  "python": "3.13.14",
+  "sources_before": {
+    "tools/topic_verifier/models.py": "8528006600bb227ca722d73241a310c2a7e5301782e5198efb8d175809241a56",
+    "tools/topic_verifier/manual_input.py": "4b89ffc805d361cbc00093809e1abf95df4fcd5fc9a0456b78f4eee580edefc3",
+    "tools/topic_verifier/input_handler.py": "bff0707576eca9fb5cabba044f2e33050372e65017782515cf42ab8859a1d765",
+    "tools/topic_verifier/cli.py": "5735f7d27d4053a56324116b57b7ba189c0cf895327ae0220332c00d781c36b0"
+  },
+  "sources_after_import": {
+    "tools/topic_verifier/models.py": "8528006600bb227ca722d73241a310c2a7e5301782e5198efb8d175809241a56",
+    "tools/topic_verifier/manual_input.py": "4b89ffc805d361cbc00093809e1abf95df4fcd5fc9a0456b78f4eee580edefc3",
+    "tools/topic_verifier/input_handler.py": "bff0707576eca9fb5cabba044f2e33050372e65017782515cf42ab8859a1d765",
+    "tools/topic_verifier/cli.py": "5735f7d27d4053a56324116b57b7ba189c0cf895327ae0220332c00d781c36b0"
+  },
+  "load_ok": true,
+  "elapsed_s": 0.048849,
+  "bundle_type": "ManualBundle",
+  "schema_version": "tv-manual-1",
+  "has_rejections": false,
+  "rejected_items": [],
+  "rejected_count": 0,
+  "warnings": [],
+  "warning_count": 0,
+  "graph_stats": {
+    "record_count": 1,
+    "origin_count": 0,
+    "underlying_evidence_count": 1,
+    "claim_count": 1,
+    "element_count": 3,
+    "link_count": 3,
+    "relation_count": 0,
+    "proof_count": 0,
+    "conflict_count": 0
+  },
+  "topic": {
+    "topic_id": "tp_b2692ea9113fd982",
+    "as_of": "2026-11-11T08:00:00+08:00",
+    "title": "BBC Sport VAR incident analysis - 9 November 2026",
+    "source_url": "https://bbc.co.uk/sport/football/articles/c6n9r93dnr9do"
+  },
+  "record": {
+    "record_id": "bbc_var_20261109_01",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6n9r93dnr9do",
+    "canonical_url": "https://bbc.co.uk/sport/football/articles/c6n9r93dnr9do",
+    "publisher_id": "bbc.co.uk",
+    "fetch_status": "manual_paste",
+    "is_countable": true,
+    "published": "2026-11-09T00:00:00+08:00",
+    "published_input_raw": "2026-11-09",
+    "fetched_at": null,
+    "raw_text_len": 178,
+    "raw_text_sha256": "9a2fe9ec7f8f977ad1e8cac387bafaadaa14da8f0a21135cc61c3ec768cd2c39"
+  },
+  "claim": {
+    "claim_id": "CL-BBC-001",
+    "claim_evidence_model": "FACT_ABOUT_STATEMENT",
+    "derived_from_claim_id": null,
+    "element_count": 3
+  },
+  "links": [
+    {
+      "link_id": "LINK-BBC-001",
+      "element_id": "EL-BBC-001",
+      "verification_status": "UNVERIFIED",
+      "span_in_record_raw_text": true,
+      "span_find_index": 119
+    },
+    {
+      "link_id": "LINK-BBC-002",
+      "element_id": "EL-BBC-002",
+      "verification_status": "UNVERIFIED",
+      "span_in_record_raw_text": true,
+      "span_find_index": 119
+    },
+    {
+      "link_id": "LINK-BBC-003",
+      "element_id": "EL-BBC-003",
+      "verification_status": "UNVERIFIED",
+      "span_in_record_raw_text": true,
+      "span_find_index": 119
+    }
+  ],
+  "v7": {
+    "executed": true,
+    "published_parse_calls": [
+      {
+        "field_name": "$.sources[0].published",
+        "input": "2026-11-09",
+        "output_iso": "2026-11-09T00:00:00+08:00",
+        "tzinfo": "UTC+08:00"
+      }
+    ],
+    "as_of_parse_calls": [
+      {
+        "field_name": "as_of",
+        "input": "2026-11-11T08:00:00+08:00",
+        "output_iso": "2026-11-11T08:00:00+08:00",
+        "tzinfo": "UTC+08:00"
+      }
+    ],
+    "code_site": "manual_input.py:503-508（唯一以 field_name 结尾为 .published 的 parse 调用点）",
+    "published_normalized": "2026-11-09T00:00:00+08:00",
+    "as_of_normalized": "2026-11-11T08:00:00+08:00",
+    "comparison": "2026-11-09T00:00:00+08:00 > 2026-11-11T08:00:00+08:00 -> False",
+    "raised": false,
+    "conclusion": "V-7 分支已执行，比较结果为 False，未抛错，记录被接受"
+  },
+  "parse_calls": [
+    {
+      "field_name": "as_of",
+      "input": "2026-11-11T08:00:00+08:00",
+      "output_iso": "2026-11-11T08:00:00+08:00",
+      "tzinfo": "UTC+08:00"
+    },
+    {
+      "field_name": "$.sources[0].published",
+      "input": "2026-11-09",
+      "output_iso": "2026-11-09T00:00:00+08:00",
+      "tzinfo": "UTC+08:00"
+    }
+  ],
+  "span_validation_evidence": {
+    "find_span_call_count": 4,
+    "find_span_calls": [
+      {
+        "span_len": 59,
+        "offset": [
+          119,
+          178
+        ],
+        "result": "exact"
+      },
+      {
+        "span_len": 59,
+        "offset": [
+          119,
+          178
+        ],
+        "result": "exact"
+      },
+      {
+        "span_len": 59,
+        "offset": [
+          119,
+          178
+        ],
+        "result": "exact"
+      },
+      {
+        "span_len": 59,
+        "offset": [
+          119,
+          178
+        ],
+        "result": "exact"
+      }
+    ],
+    "check_link_span_call_count": 6,
+    "check_link_span_calls": [
+      {
+        "link_id": "LINK-BBC-001",
+        "record_id": "bbc_var_20261109_01",
+        "span_len": 59,
+        "span_in_raw": true,
+        "outcome": "OK"
+      },
+      {
+        "link_id": "LINK-BBC-002",
+        "record_id": "bbc_var_20261109_01",
+        "span_len": 59,
+        "span_in_raw": true,
+        "outcome": "OK"
+      },
+      {
+        "link_id": "LINK-BBC-003",
+        "record_id": "bbc_var_20261109_01",
+        "span_len": 59,
+        "span_in_raw": true,
+        "outcome": "OK"
+      },
+      {
+        "link_id": "LINK-BBC-001",
+        "record_id": "bbc_var_20261109_01",
+        "span_len": 59,
+        "span_in_raw": true,
+        "outcome": "OK"
+      },
+      {
+        "link_id": "LINK-BBC-002",
+        "record_id": "bbc_var_20261109_01",
+        "span_len": 59,
+        "span_in_raw": true,
+        "outcome": "OK"
+      },
+      {
+        "link_id": "LINK-BBC-003",
+        "record_id": "bbc_var_20261109_01",
+        "span_len": 59,
+        "span_in_raw": true,
+        "outcome": "OK"
+      }
+    ],
+    "validate_call_count": 1,
+    "validate_calls": [
+      {
+        "outcome": "OK",
+        "elapsed_ms": 0.03
+      }
+    ]
+  },
+  "net_attempts": [],
+  "net_attempt_count": 0,
+  "heavy_modules_loaded": [],
+  "sources_after": {
+    "tools/topic_verifier/models.py": "8528006600bb227ca722d73241a310c2a7e5301782e5198efb8d175809241a56",
+    "tools/topic_verifier/manual_input.py": "4b89ffc805d361cbc00093809e1abf95df4fcd5fc9a0456b78f4eee580edefc3",
+    "tools/topic_verifier/input_handler.py": "bff0707576eca9fb5cabba044f2e33050372e65017782515cf42ab8859a1d765",
+    "tools/topic_verifier/cli.py": "5735f7d27d4053a56324116b57b7ba189c0cf895327ae0220332c00d781c36b0"
+  },
+  "sources_unmodified": true
+}

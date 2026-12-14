@@ -1,0 +1,95 @@
+--- a/bot.py
++++ b/bot.py
+@@ -851,8 +851,78 @@
+             kept.append(it)
+     return kept, unknown
+ 
+ 
++def _dedupe_items_observed(items):
++    """跨源去重的**逐条**结果（P0-4）。原函数逻辑逐行复制，不改变行为。
++
++    原实现用 `continue` 丢弃重复项，丢弃动作不留痕迹，线上只能看到
++    「进 20 条出 17 条」，看不到是哪 3 条、因为 URL 还是标题被丢。
++    返回 (保留列表, 决策列表)；决策项含 index / action / reason / duplicate_of。
++    """
++    seen_links, seen_titles, unique, decisions = set(), set(), [], []
++    for idx, it in enumerate(items):
++        link_key = _normalize_link(it.get("link"))
++        title_key = _normalize_title(it.get("title"))
++        rec = {"index": idx, "title": (it.get("title") or "")[:100],
++               "link": (it.get("link") or "")[:140]}
++        if link_key and link_key in seen_links:
++            rec.update(action="REJECT", reason="URL_DUPLICATE")
++            decisions.append(rec)
++            continue
++        if len(title_key) >= 12 and title_key in seen_titles:
++            rec.update(action="REJECT", reason="TITLE_DUPLICATE")
++            decisions.append(rec)
++            continue
++        if link_key:
++            seen_links.add(link_key)
++        if len(title_key) >= 12:
++            seen_titles.add(title_key)
++        rec.update(action="KEEP", reason="FIRST_OCCURRENCE")
++        decisions.append(rec)
++        unique.append(it)
++    return unique, decisions
++
++
++def _filter_by_freshness_observed(items, hours, require_published=True):
++    """时效过滤的**逐条**结果（P0-4）。
++
++    补齐原函数不返回的三类信息：
++      · STALE_DROPPED —— 超龄条目被静默丢弃，既不在 kept 也不在 unknown；
++      · FUTURE_TIME   —— 发布时间超前来得及容忍度；
++      · SKEW_TOLERATED—— 轻微超前后仍在容忍度内（会被保留）。
++    返回 (保留, unknown 计数, 决策列表)；保留与计数必须与原函数一致。
++    """
++    tol = FUTURE_SKEW_TOLERANCE_MIN / 60.0
++    kept, unknown, decisions = [], 0, []
++    for idx, it in enumerate(items):
++        age = _age_hours(it.get("published"))
++        rec = {"index": idx, "title": (it.get("title") or "")[:100],
++               "published": str(it.get("published"))[:40],
++               "age_hours": None if age is None else round(age, 4)}
++        if age is None:
++            if require_published:
++                rec.update(action="REJECT", reason="UNKNOWN_TIME")
++                unknown += 1
++            else:
++                rec.update(action="KEEP", reason="NO_PUBLISHED_ALLOWED")
++                kept.append(it)
++            decisions.append(rec)
++            continue
++        if age < -tol:
++            rec.update(action="REJECT", reason="FUTURE_TIME")
++            unknown += 1
++        elif age <= hours:
++            rec.update(action="KEEP",
++                       reason="SKEW_TOLERATED" if age < 0 else "WITHIN_WINDOW")
++            kept.append(it)
++        else:
++            rec.update(action="REJECT", reason="STALE_DROPPED",
++                       overshoot_hours=round(age - hours, 4))
++        decisions.append(rec)
++    return kept, unknown, decisions
++
++
+ def _fetch_one_source(url, headers):
+     """抓取单个源（主源失败则自动走降级），返回 (url, items, status)。
+ 
+     抽成独立函数是为了丢进线程池并发执行——原先 19 个源串行等网络，
+@@ -930,9 +1000,12 @@
+     if scope == feeds.UNKNOWN_SCOPE:
+         print(f"::warning title=UnregisteredFeed::"
+               f"{source_url} 未在 feed_registry 登记，整源丢弃（未登记的源不得采集）")
+         return []
+-    if scope == feeds.FOOTBALL_ONLY:
++    # P0-5：football_only 不等于「不需要逐条检查」。登记为足球专属、
++    # 但实测混入其他项目的源（The Sun 体育 feed 出现过 F1 稿件），
++    # 由 feed_registry 的逐源开关 item_check 单独要求逐条分类。
++    if scope == feeds.FOOTBALL_ONLY and not feeds.requires_item_check(source_url):
+         return items
+ 
+     kept, dropped = [], []
+     for it in items:

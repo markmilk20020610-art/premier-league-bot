@@ -1,0 +1,7 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta property="article:published_time" content="2026-11-16T06:40:00+00:00">
+</head><body><article class="article-body">
+<p>The page has a full article body but the title element is absent, so any consumer that relies on the document title gets an empty string and must decide whether to fall back to the first heading.</p>
+<p>This matters for deduplication, because title fingerprints are the primary key for cross-source duplicate detection, and an empty title quietly disables that check for the record.</p>
+<p>The body itself is well formed with three paragraphs, which is enough for the paragraph gate but the missing title still has to be reported as a failure rather than silently accepted.</p>
+</article></body></html>

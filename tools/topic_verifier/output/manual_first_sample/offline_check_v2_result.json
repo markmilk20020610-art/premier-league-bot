@@ -1,0 +1,166 @@
+{
+  "v1": {
+    "path": "D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\manual_first_sample\\bbc_var_20261109_manual.json",
+    "bytes": 2769,
+    "sha256": "0514ea3a4c336b08b56177a8e7e7a27db28d297e5b0851cd2e36ba16e20faa62"
+  },
+  "v2": {
+    "path": "D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\manual_first_sample\\bbc_var_20261109_manual_v2.json",
+    "bytes": 2793,
+    "sha256": "1a02d19e15d43ff0fc9a5cb7d9d91e72b08b42a46cc6a89c5234402ca7bb723f"
+  },
+  "changed_lines": [
+    {
+      "line": 34,
+      "before": "          \"type\": \"ACTOR\",",
+      "after": "          \"element_type\": \"ACTOR\","
+    },
+    {
+      "line": 40,
+      "before": "          \"type\": \"ACTION\",",
+      "after": "          \"element_type\": \"ACTION\","
+    },
+    {
+      "line": 46,
+      "before": "          \"type\": \"OUTCOME\",",
+      "after": "          \"element_type\": \"OUTCOME\","
+    }
+  ],
+  "raw_text_sha256": "9a2fe9ec7f8f977ad1e8cac387bafaadaa14da8f0a21135cc61c3ec768cd2c39",
+  "span": "reported just two VAR errors after eight rounds of matches.",
+  "span_len": 59,
+  "span_offset_actual": [
+    119,
+    178
+  ],
+  "checks": [
+    {
+      "check": "行数一致",
+      "result": "PASS",
+      "detail": "85 行"
+    },
+    {
+      "check": "仅 3 行发生变化",
+      "result": "PASS",
+      "detail": "3 行：[34, 40, 46]"
+    },
+    {
+      "check": "变化仅为键名 type→element_type",
+      "result": "PASS",
+      "detail": "L34: \"type\": \"ACTOR\", → \"element_type\": \"ACTOR\",；L40: \"type\": \"ACTION\", → \"element_type\": \"ACTION\",；L46: \"type\": \"OUTCOME\", → \"element_type\": \"OUTCOME\","
+    },
+    {
+      "check": "JSON 可解析",
+      "result": "PASS",
+      "detail": "UTF-8 + json.loads 成功，2793 B"
+    },
+    {
+      "check": "三个元素均为 element_type",
+      "result": "PASS",
+      "detail": "EL-BBC-001=ACTOR；EL-BBC-002=ACTION；EL-BBC-003=OUTCOME"
+    },
+    {
+      "check": "elements 内不存在旧 type 字段",
+      "result": "PASS",
+      "detail": "仍含 type 的元素：无"
+    },
+    {
+      "check": "全文无残留 \"type\": 键",
+      "result": "PASS",
+      "detail": "残留 0 处"
+    },
+    {
+      "check": "枚举值保持 ACTOR/ACTION/OUTCOME",
+      "result": "PASS",
+      "detail": "['ACTOR', 'ACTION', 'OUTCOME']"
+    },
+    {
+      "check": "枚举值合法",
+      "result": "PASS",
+      "detail": "全部 ∈ 9 种 ElementType"
+    },
+    {
+      "check": "正文 SHA256 未变",
+      "result": "PASS",
+      "detail": "实算 9a2fe9ec7f8f977ad1e8cac387bafaadaa14da8f0a21135cc61c3ec768cd2c39"
+    },
+    {
+      "check": "正文哈希声明未变",
+      "result": "PASS",
+      "detail": "9a2fe9ec7f8f977ad1e8cac387bafaadaa14da8f0a21135cc61c3ec768cd2c39"
+    },
+    {
+      "check": "正文逐字节与 v1 相同",
+      "result": "PASS",
+      "detail": "178 字符"
+    },
+    {
+      "check": "span 原文未变",
+      "result": "PASS",
+      "detail": "'reported just two VAR errors after eight rounds of matches.'"
+    },
+    {
+      "check": "span 偏移未变",
+      "result": "PASS",
+      "detail": "[119, 178]"
+    },
+    {
+      "check": "偏移与实际一致",
+      "result": "PASS",
+      "detail": "实算 [119, 178]"
+    },
+    {
+      "check": "span 唯一出现",
+      "result": "PASS",
+      "detail": "1 次"
+    },
+    {
+      "check": "V-8 结论字段扫描",
+      "result": "PASS",
+      "detail": "命中 无"
+    },
+    {
+      "check": "ID 格式合法",
+      "result": "PASS",
+      "detail": "9 个"
+    },
+    {
+      "check": "ID 唯一",
+      "result": "PASS",
+      "detail": "唯一 9/9"
+    },
+    {
+      "check": "Link 关联与取值",
+      "result": "PASS",
+      "detail": "3 条全部有效"
+    },
+    {
+      "check": "verification_status 仍为 UNVERIFIED",
+      "result": "PASS",
+      "detail": "['UNVERIFIED', 'UNVERIFIED', 'UNVERIFIED']"
+    },
+    {
+      "check": "claim_evidence_model 未变",
+      "result": "PASS",
+      "detail": "FACT_ABOUT_STATEMENT"
+    },
+    {
+      "check": "无新增 Claim",
+      "result": "PASS",
+      "detail": "1 个"
+    },
+    {
+      "check": "无 derived_from_claim_id",
+      "result": "PASS",
+      "detail": "未出现该字段"
+    },
+    {
+      "check": "时间格式与 V-7",
+      "result": "PASS",
+      "detail": "2026-11-09T00:00:00Z ≤ 2026-11-11T00:00:00Z"
+    }
+  ],
+  "pass": 25,
+  "fail": 0,
+  "note": "纯静态核验；未调用 load_manual_bundle，未执行 T3，无网络"
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "tv-manual-1",
+  "topic": {
+    "title": "BBC Sport VAR incident analysis - 9 November 2026",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6n9r93dnr9do",
+    "as_of": "2026-11-11T00:00:00Z"
+  },
+  "sources": [
+    {
+      "record_id": "bbc_var_20261109_01",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6n9r93dnr9do",
+      "published": "2026-11-09T00:00:00Z",
+      "fetch_status": "manual_paste",
+      "raw_text": "The Key Match Incidents (KMI) Panel, which looks at every contentious decision and votes whether it is right or wrong, reported just two VAR errors after eight rounds of matches.",
+      "raw_text_sha256": "9a2fe9ec7f8f977ad1e8cac387bafaadaa14da8f0a21135cc61c3ec768cd2c39"
+    }
+  ],
+  "evidences": [
+    {
+      "ue_id": "UE-BBC-001",
+      "record_id": "bbc_var_20261109_01",
+      "span": "reported just two VAR errors after eight rounds of matches.",
+      "span_offset": [119, 178]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CL-BBC-001",
+      "claim_text": "The article states that the KMI Panel reported two VAR errors after eight rounds of matches.",
+      "claim_evidence_model": "FACT_ABOUT_STATEMENT",
+      "elements": [
+        {
+          "element_id": "EL-BBC-001",
+          "element_type": "ACTOR",
+          "value": "KMI Panel",
+          "is_material": true
+        },
+        {
+          "element_id": "EL-BBC-002",
+          "element_type": "ACTION",
+          "value": "reported",
+          "is_material": true
+        },
+        {
+          "element_id": "EL-BBC-003",
+          "element_type": "OUTCOME",
+          "value": "two VAR errors after eight rounds of matches",
+          "is_material": true
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "link_id": "LINK-BBC-001",
+      "claim_id": "CL-BBC-001",
+      "ue_id": "UE-BBC-001",
+      "element_id": "EL-BBC-001",
+      "supporting_evidence_span": "reported just two VAR errors after eight rounds of matches.",
+      "span_offset": [119, 178],
+      "support_type": "direct",
+      "verification_status": "UNVERIFIED"
+    },
+    {
+      "link_id": "LINK-BBC-002",
+      "claim_id": "CL-BBC-001",
+      "ue_id": "UE-BBC-001",
+      "element_id": "EL-BBC-002",
+      "supporting_evidence_span": "reported just two VAR errors after eight rounds of matches.",
+      "span_offset": [119, 178],
+      "support_type": "direct",
+      "verification_status": "UNVERIFIED"
+    },
+    {
+      "link_id": "LINK-BBC-003",
+      "claim_id": "CL-BBC-001",
+      "ue_id": "UE-BBC-001",
+      "element_id": "EL-BBC-003",
+      "supporting_evidence_span": "reported just two VAR errors after eight rounds of matches.",
+      "span_offset": [119, 178],
+      "support_type": "direct",
+      "verification_status": "UNVERIFIED"
+    }
+  ]
+}

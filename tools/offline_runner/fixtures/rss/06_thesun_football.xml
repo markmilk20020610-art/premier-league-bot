@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  FIO-DEV-RUN-01 fixture 06
+  绑定来源：thesun_football（feed_registry: football_only / verified / note 明确其为足球频道）
+  用途：FIO-DEV-RUN-01 §九 的 The Sun 观察样例。
+        第 3 条刻意放一条 F1 稿件（拉斯维加斯大奖赛），用于观察：
+          · 来源登记为 football_only 时，采集层是否逐条分类；
+          · 该条会不会进入候选池；
+          · 后续领域检查在什么条件下才会对它生效。
+        本条 fixture 不修改任何登记，也不修改过滤逻辑，只做观测。
+-->
+<rss version="2.0">
+  <channel>
+    <title>The Sun | Football</title>
+    <link>https://www.thesun.co.uk/sport/football/</link>
+    <description>Football news from The Sun</description>
+
+    <item>
+      <title>Arsenal eye January move for midfielder</title>
+      <link>https://www.thesun.co.uk/sport/football/31000001/arsenal-january-midfielder-move/</link>
+      <description>Arsenal are monitoring a Serie A midfielder ahead of the January window, according to reports.</description>
+      <pubDate>Mon, 16 Nov 2026 11:30:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>Ten Hag defends selection after defeat</title>
+      <link>https://www.thesun.co.uk/sport/football/31000002/ten-hag-defends-selection/</link>
+      <description>The manager defended his team selection after a second consecutive home defeat.</description>
+      <pubDate>Mon, 16 Nov 2026 10:50:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>Verstappen wins Las Vegas Grand Prix</title>
+      <link>https://www.thesun.co.uk/sport/f1/31000003/verstappen-wins-las-vegas-grand-prix/</link>
+      <description>Max Verstappen won the Las Vegas Grand Prix ahead of Lando Norris, closing the gap at the top of the standings.</description>
+      <pubDate>Mon, 16 Nov 2026 11:40:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

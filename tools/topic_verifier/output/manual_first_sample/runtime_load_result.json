@@ -1,0 +1,312 @@
+{
+  "target_path": "D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\manual_first_sample\\bbc_var_20261109_manual_v3.json",
+  "target_sha256": "73f06689976fe79eafb18f03d5957e9bf3924c9007b8b1ac95a97d2a136dbb70",
+  "target_bytes": 2750,
+  "repo": "D:\\yuewei-intelligence-dev",
+  "branch": "feat/topic-verifier-v22-t2-acquisition",
+  "head": "f8c0ce4461f63190a79de21933c4f9ea72823de1",
+  "python": "3.13.14",
+  "sources_before": {
+    "tools/topic_verifier/models.py": "8528006600bb227ca722d73241a310c2a7e5301782e5198efb8d175809241a56",
+    "tools/topic_verifier/manual_input.py": "4b89ffc805d361cbc00093809e1abf95df4fcd5fc9a0456b78f4eee580edefc3",
+    "tools/topic_verifier/input_handler.py": "bff0707576eca9fb5cabba044f2e33050372e65017782515cf42ab8859a1d765",
+    "tools/topic_verifier/cli.py": "5735f7d27d4053a56324116b57b7ba189c0cf895327ae0220332c00d781c36b0"
+  },
+  "sources_after_import": {
+    "tools/topic_verifier/models.py": "8528006600bb227ca722d73241a310c2a7e5301782e5198efb8d175809241a56",
+    "tools/topic_verifier/manual_input.py": "4b89ffc805d361cbc00093809e1abf95df4fcd5fc9a0456b78f4eee580edefc3",
+    "tools/topic_verifier/input_handler.py": "bff0707576eca9fb5cabba044f2e33050372e65017782515cf42ab8859a1d765",
+    "tools/topic_verifier/cli.py": "5735f7d27d4053a56324116b57b7ba189c0cf895327ae0220332c00d781c36b0"
+  },
+  "load_ok": true,
+  "elapsed_s": 0.058686,
+  "bundle_type": "ManualBundle",
+  "schema_version": "tv-manual-1",
+  "has_rejections": false,
+  "rejected_items": [],
+  "rejected_count": 0,
+  "warnings": [],
+  "warning_count": 0,
+  "graph_stats": {
+    "record_count": 1,
+    "origin_count": 0,
+    "underlying_evidence_count": 1,
+    "claim_count": 1,
+    "element_count": 3,
+    "link_count": 3,
+    "relation_count": 0,
+    "proof_count": 0,
+    "conflict_count": 0
+  },
+  "summary": {
+    "schema_version": "tv-manual-1",
+    "topic_id": "tp_b2692ea9113fd982",
+    "stats": {
+      "record_count": 1,
+      "origin_count": 0,
+      "underlying_evidence_count": 1,
+      "claim_count": 1,
+      "element_count": 3,
+      "link_count": 3,
+      "relation_count": 0,
+      "proof_count": 0,
+      "conflict_count": 0
+    },
+    "rejected_count": 0,
+    "warning_count": 0,
+    "rejected_items": [],
+    "warnings": []
+  },
+  "topic": {
+    "topic_id": "tp_b2692ea9113fd982",
+    "mode": "json",
+    "as_of": "2026-11-11T08:00:00+08:00",
+    "title": "BBC Sport VAR incident analysis - 9 November 2026",
+    "source_url": "https://bbc.co.uk/sport/football/articles/c6n9r93dnr9do"
+  },
+  "record": {
+    "record_id": "bbc_var_20261109_01",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6n9r93dnr9do",
+    "canonical_url": "https://bbc.co.uk/sport/football/articles/c6n9r93dnr9do",
+    "publisher_id": "bbc.co.uk",
+    "fetch_status": "manual_paste",
+    "is_countable": true,
+    "title": "",
+    "published": null,
+    "fetched_at": null,
+    "content_type": "text/html",
+    "raw_text_len": 178,
+    "raw_text_sha256": "9a2fe9ec7f8f977ad1e8cac387bafaadaa14da8f0a21135cc61c3ec768cd2c39",
+    "raw_text_sha256_matches_target_file": true
+  },
+  "underlying_evidence": {
+    "ue_id": "UE-BBC-001",
+    "record_ids": [
+      "bbc_var_20261109_01"
+    ],
+    "evidence_text_len": 59,
+    "evidence_text_equals_span": true,
+    "evidence_sha256": "aa158dcd1f5c531ea731ce7813a5dec6a5239dfbeec3dc609044cdb577c65f3b",
+    "independence_status": "UNVERIFIED"
+  },
+  "claim": {
+    "claim_id": "CL-BBC-001",
+    "claim_text": "The article states that the KMI Panel reported two VAR errors after eight rounds of matches.",
+    "claim_evidence_model": "FACT_ABOUT_STATEMENT",
+    "claim_kind": null,
+    "derived_from_claim_id": null,
+    "element_count": 3,
+    "elements": [
+      {
+        "element_id": "EL-BBC-001",
+        "element_type": "ACTOR",
+        "value": "KMI Panel",
+        "is_material": true,
+        "source_span": null
+      },
+      {
+        "element_id": "EL-BBC-002",
+        "element_type": "ACTION",
+        "value": "reported",
+        "is_material": true,
+        "source_span": null
+      },
+      {
+        "element_id": "EL-BBC-003",
+        "element_type": "OUTCOME",
+        "value": "two VAR errors after eight rounds of matches",
+        "is_material": true,
+        "source_span": null
+      }
+    ]
+  },
+  "links": [
+    {
+      "link_id": "LINK-BBC-001",
+      "claim_id": "CL-BBC-001",
+      "element_id": "EL-BBC-001",
+      "ue_id": "UE-BBC-001",
+      "record_id": "bbc_var_20261109_01",
+      "support_type": "direct",
+      "verification_status": "UNVERIFIED",
+      "span_len": 59,
+      "span_in_record_raw_text": true,
+      "span_find_index": 119,
+      "element_exists_in_claim": true,
+      "ue_exists": true,
+      "record_exists": true,
+      "registered_in_graph_links": true
+    },
+    {
+      "link_id": "LINK-BBC-002",
+      "claim_id": "CL-BBC-001",
+      "element_id": "EL-BBC-002",
+      "ue_id": "UE-BBC-001",
+      "record_id": "bbc_var_20261109_01",
+      "support_type": "direct",
+      "verification_status": "UNVERIFIED",
+      "span_len": 59,
+      "span_in_record_raw_text": true,
+      "span_find_index": 119,
+      "element_exists_in_claim": true,
+      "ue_exists": true,
+      "record_exists": true,
+      "registered_in_graph_links": true
+    },
+    {
+      "link_id": "LINK-BBC-003",
+      "claim_id": "CL-BBC-001",
+      "element_id": "EL-BBC-003",
+      "ue_id": "UE-BBC-001",
+      "record_id": "bbc_var_20261109_01",
+      "support_type": "direct",
+      "verification_status": "UNVERIFIED",
+      "span_len": 59,
+      "span_in_record_raw_text": true,
+      "span_find_index": 119,
+      "element_exists_in_claim": true,
+      "ue_exists": true,
+      "record_exists": true,
+      "registered_in_graph_links": true
+    }
+  ],
+  "cross_checks": {
+    "records_for_evidence": [
+      "bbc_var_20261109_01"
+    ],
+    "claims_for_evidence": [
+      "CL-BBC-001"
+    ],
+    "elements_for_evidence": [
+      "EL-BBC-001",
+      "EL-BBC-002",
+      "EL-BBC-003"
+    ],
+    "links_for_evidence": [
+      "LINK-BBC-001",
+      "LINK-BBC-002",
+      "LINK-BBC-003"
+    ],
+    "links_for_element": {
+      "EL-BBC-001": [
+        "LINK-BBC-001"
+      ],
+      "EL-BBC-002": [
+        "LINK-BBC-002"
+      ],
+      "EL-BBC-003": [
+        "LINK-BBC-003"
+      ]
+    },
+    "relations_for_claim": []
+  },
+  "span_validation_evidence": {
+    "find_span_call_count": 4,
+    "find_span_calls": [
+      {
+        "span_len": 59,
+        "raw_len": 178,
+        "offset": [
+          119,
+          178
+        ],
+        "result": "exact"
+      },
+      {
+        "span_len": 59,
+        "raw_len": 178,
+        "offset": [
+          119,
+          178
+        ],
+        "result": "exact"
+      },
+      {
+        "span_len": 59,
+        "raw_len": 178,
+        "offset": [
+          119,
+          178
+        ],
+        "result": "exact"
+      },
+      {
+        "span_len": 59,
+        "raw_len": 178,
+        "offset": [
+          119,
+          178
+        ],
+        "result": "exact"
+      }
+    ],
+    "check_link_span_call_count": 6,
+    "check_link_span_calls": [
+      {
+        "link_id": "LINK-BBC-001",
+        "record_id": "bbc_var_20261109_01",
+        "raw_len": 178,
+        "span_len": 59,
+        "span_in_raw": true,
+        "outcome": "OK"
+      },
+      {
+        "link_id": "LINK-BBC-002",
+        "record_id": "bbc_var_20261109_01",
+        "raw_len": 178,
+        "span_len": 59,
+        "span_in_raw": true,
+        "outcome": "OK"
+      },
+      {
+        "link_id": "LINK-BBC-003",
+        "record_id": "bbc_var_20261109_01",
+        "raw_len": 178,
+        "span_len": 59,
+        "span_in_raw": true,
+        "outcome": "OK"
+      },
+      {
+        "link_id": "LINK-BBC-001",
+        "record_id": "bbc_var_20261109_01",
+        "raw_len": 178,
+        "span_len": 59,
+        "span_in_raw": true,
+        "outcome": "OK"
+      },
+      {
+        "link_id": "LINK-BBC-002",
+        "record_id": "bbc_var_20261109_01",
+        "raw_len": 178,
+        "span_len": 59,
+        "span_in_raw": true,
+        "outcome": "OK"
+      },
+      {
+        "link_id": "LINK-BBC-003",
+        "record_id": "bbc_var_20261109_01",
+        "raw_len": 178,
+        "span_len": 59,
+        "span_in_raw": true,
+        "outcome": "OK"
+      }
+    ],
+    "validate_call_count": 1,
+    "validate_calls": [
+      {
+        "outcome": "OK",
+        "elapsed_ms": 0.045
+      }
+    ]
+  },
+  "net_attempts": [],
+  "net_attempt_count": 0,
+  "heavy_modules_loaded": [],
+  "sources_after": {
+    "tools/topic_verifier/models.py": "8528006600bb227ca722d73241a310c2a7e5301782e5198efb8d175809241a56",
+    "tools/topic_verifier/manual_input.py": "4b89ffc805d361cbc00093809e1abf95df4fcd5fc9a0456b78f4eee580edefc3",
+    "tools/topic_verifier/input_handler.py": "bff0707576eca9fb5cabba044f2e33050372e65017782515cf42ab8859a1d765",
+    "tools/topic_verifier/cli.py": "5735f7d27d4053a56324116b57b7ba189c0cf895327ae0220332c00d781c36b0"
+  },
+  "sources_unmodified": true
+}

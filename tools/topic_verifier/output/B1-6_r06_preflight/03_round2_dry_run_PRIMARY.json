@@ -1,0 +1,29 @@
+{
+  "evidence_key": "03_round2_dry_run_PRIMARY",
+  "mode": "PRIMARY",
+  "phase": "dry-run",
+  "script_path": "D:\\tmp\\b1_6_round2_probe.py",
+  "script_bytes": 19419,
+  "script_sha256_before": "57ef4057882fe0a3bd9bffbe477cc4ffdcd204759aaff9411495d6f6d516fd07",
+  "script_sha256_after": "57ef4057882fe0a3bd9bffbe477cc4ffdcd204759aaff9411495d6f6d516fd07",
+  "script_unchanged": true,
+  "command": [
+    "C:\\Users\\Administrator\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "D:\\tmp\\b1_6_round2_probe.py",
+    "--dry-run"
+  ],
+  "command_line": "C:\\Users\\Administrator\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe D:\\tmp\\b1_6_round2_probe.py --dry-run",
+  "cwd": "D:\\yuewei-intelligence-dev",
+  "env_TV_INCLUDE_NETWORK": null,
+  "env_injected": {},
+  "python_executable": "C:\\Users\\Administrator\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "python_version": "3.13.14",
+  "started_at_utc": "2026-11-11T03:45:06.183345+00:00",
+  "finished_at_utc": "2026-11-11T03:45:08.004796+00:00",
+  "duration_ms": 1821,
+  "returncode": 0,
+  "stdout": "=== DRY-RUN：不会发送任何网络请求 ===\n\n[a1] 10 条（上限 16）\n  A-01     A-01    bbc.co.uk              SUPPORTED reliable=True  https://www.bbc.com/sport/football/articles/c98rzr51rlvpo\n  A-02     A-02    bbc.co.uk              SUPPORTED reliable=True  https://www.bbc.com/sport/football/articles/c6n9r93dnr9do\n  A-03     A-03    bbc.co.uk              SUPPORTED reliable=True  https://www.bbc.com/sport/football/articles/c91463n3mlzlo\n  A-04     A-04    bbc.co.uk              SUPPORTED reliable=True  https://www.bbc.com/sport/football/articles/c39wz9llg255o\n  A-05     A-05    theguardian.com        SUPPORTED reliable=True  https://www.theguardian.com/football/2026/nov/08/brighton-brentford-premier-league-match-report\n  A-06     A-06    theguardian.com        SUPPORTED reliable=True  https://www.theguardian.com/football/2026/nov/09/premier-league-10-talking-points-weekend-action\n  A-07     A-07    theguardian.com        SUPPORTED reliable=True  https://www.theguardian.com/football/2026/oct/30/manchester-city-financial-charges-guilty-marc-g\n  A-08     A-08    skysports.com          SUPPORTED reliable=True  https://www.skysports.com/football/news/13610387/tom-brady-leaves-birmingham-nfl-legend-and-mino\n  A-09     A-09    skysports.com          SUPPORTED reliable=True  https://www.skysports.com/football/news/13610315/michael-carrick-future-man-utd-will-not-rush-de\n  A-10     A-10    espn.com               SUPPORTED reliable=True  https://www.espn.com/soccer/story/_/id/50435016/chelsea-staff-fantasy-premier-league-leaks\n\n[a2] 10 条（上限 16）\n  A-11     A-11    espn.com               SUPPORTED reliable=True  https://www.espn.com/soccer/story/_/id/50430907/manchester-united-transfers-carrick-premier-leag\n  A-12     A-12    independent.co.uk      SUPPORTED reliable=True  https://www.independent.co.uk/sport/football/manchester-united-michael-carrick-ratcliffe-glazers\n  A-13     A-13    independent.co.uk      SUPPORTED reliable=True  https://www.independent.co.uk/sport/football/man-united-aston-villa-premier-league-result-report\n  A-14     N-1     standard.co.uk         SUPPORTED reliable=True  https://www.standard.co.uk/sport/football/why-conte-will-not-man-utd-manager-pochettino-b1304385\n  A-15     N-2     standard.co.uk         SUPPORTED reliable=True  https://www.standard.co.uk/sport/football/arsenal-fc-injury-ceedach-oneill-b1304262.html\n  A-16     N-3     bbc.co.uk              SUPPORTED reliable=True  https://www.bbc.com/sport/football/articles/c8wy9yzyzxnko\n  A-17     P-1     nytimes.com            SUPPORTED reliable=True  https://www.nytimes.com/athletic/7768165/2026/11/09/michael-carrick-sacked-manchester-united/\n  A-18     A-18    thetimes.com           SUPPORTED reliable=True  https://www.thetimes.com/sport/football/article/tom-brady-quits-birmingham-city-sky-bet-champion\n  A-19     A-19    standard.co.uk         SUPPORTED reliable=True  https://www.standard.co.uk/sport/football/brentford-fc-thiago-red-card-verdict-appeal-b1304371.h\n  A-20     A-20    dailymail.com          SUPPORTED reliable=True  https://www.dailymail.com/sport/football/article-16279641/Michael-Carrick-sack-Man-United-Mauric\n\n[b] 5 条（上限 16）\n  B-01     B-01    premierleague.com      SUPPORTED reliable=True  https://www.premierleague.com/en/news/4674118/premier-league-sets-football-principles-for-202627\n  B-02     B-02    thefa.com              SUPPORTED reliable=True  http://www.thefa.com/news/2026/nov/05/the-fa-and-wsl-football-announce-landmark-acl-research-pro\n  B-03     B-03    arsenal.com            SUPPORTED reliable=True  https://www.arsenal.com/news/the-numbers-behind-our-joint-best-start-in-140-years-adCnY5m121Av\n  B-04     B-04    unknown:gov.uk         UNKNOWN   reliable=False  https://www.gov.uk/government/news/five-non-executive-directors-appointed-to-the-independent-foo\n  B-05     B-05    judiciary.uk           SUPPORTED reliable=True  https://www.judiciary.uk/judgments/national-crime-agency-v-the-football-association-premier-leag\n\n[js] 1 条（上限 16）\n  A-JS-01  A-JS-01 premierleague.com      SUPPORTED reliable=True  https://www.premierleague.com/en/match/2645292/manchester-united-vs-aston-villa/overview\n\n合计基础请求数：26；最坏（每条 1 次重试）：52\nC 组：本轮不纳入，不发送请求\n结果落盘目录：D:\\tmp\nDRY-RUN 结束，未调用 fetch_many。\n",
+  "stderr": "",
+  "files_created_in_D_tmp": [],
+  "files_created_in_repo_output": []
+}

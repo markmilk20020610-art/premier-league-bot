@@ -1,0 +1,146 @@
+{
+  "sample": "D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\manual_first_sample\\bbc_var_20261109_manual.json",
+  "sample_bytes": 2769,
+  "sample_sha256": "0514ea3a4c336b08b56177a8e7e7a27db28d297e5b0851cd2e36ba16e20faa62",
+  "raw_text_sha256": "9a2fe9ec7f8f977ad1e8cac387bafaadaa14da8f0a21135cc61c3ec768cd2c39",
+  "span": "reported just two VAR errors after eight rounds of matches.",
+  "span_len": 59,
+  "span_offset_actual": [
+    119,
+    178
+  ],
+  "span_offset_declared": [
+    119,
+    178
+  ],
+  "checks": [
+    {
+      "check": "JSON 可解析",
+      "result": "PASS",
+      "detail": "UTF-8 解码 + json.loads 成功，2769 B"
+    },
+    {
+      "check": "schema_version",
+      "result": "PASS",
+      "detail": "实际 'tv-manual-1'，要求 'tv-manual-1'"
+    },
+    {
+      "check": "顶层字段齐备",
+      "result": "PASS",
+      "detail": "存在：['topic', 'sources', 'evidences', 'claims', 'links']"
+    },
+    {
+      "check": "V-8 结论字段扫描",
+      "result": "PASS",
+      "detail": "命中 无"
+    },
+    {
+      "check": "raw_text SHA256",
+      "result": "PASS",
+      "detail": "实算 9a2fe9ec7f8f977ad1e8cac387bafaadaa14da8f0a21135cc61c3ec768cd2c39；声明 9a2fe9ec7f8f977ad1e8cac387bafaadaa14da8f0a21135cc61c3ec768cd2c39"
+    },
+    {
+      "check": "span 是严格连续子串",
+      "result": "PASS",
+      "detail": "raw_text.find(span) = 119"
+    },
+    {
+      "check": "span 唯一出现",
+      "result": "PASS",
+      "detail": "出现 1 次"
+    },
+    {
+      "check": "span 偏移与声明一致",
+      "result": "PASS",
+      "detail": "实算 [119, 178]；声明 [119, 178]"
+    },
+    {
+      "check": "span 长度",
+      "result": "PASS",
+      "detail": "59 字符（门槛 SPAN_MIN_CHARS=80 仅供参考）"
+    },
+    {
+      "check": "ID 格式合法",
+      "result": "PASS",
+      "detail": "非法 无（正则 ^[A-Za-z][A-Za-z0-9_.:-]{0,63}$）"
+    },
+    {
+      "check": "ID 全局唯一",
+      "result": "PASS",
+      "detail": "重复 无；共 9 个"
+    },
+    {
+      "check": "fetch_status 合法",
+      "result": "PASS",
+      "detail": "'manual_paste' ∈ ['PARSER_UNAVAILABLE', 'extract_partial', 'fetch_blocked', 'manual_paste', 'ok', 'timeout', 'unsupported_format']"
+    },
+    {
+      "check": "elements[].element_type 字段名",
+      "result": "FAIL",
+      "detail": "EL-BBC-001: 缺 'element_type'（实际提供 type）；EL-BBC-002: 缺 'element_type'（实际提供 type）；EL-BBC-003: 缺 'element_type'（实际提供 type）"
+    },
+    {
+      "check": "element_type 取值 EL-BBC-001",
+      "result": "PASS",
+      "detail": "'ACTOR' ∈ ['ACTION', 'ACTOR', 'AMOUNT', 'AUTHORITY', 'COUNT', 'DATE', 'OUTCOME', 'SCOPE', 'TERM']"
+    },
+    {
+      "check": "element_type 取值 EL-BBC-002",
+      "result": "PASS",
+      "detail": "'ACTION' ∈ ['ACTION', 'ACTOR', 'AMOUNT', 'AUTHORITY', 'COUNT', 'DATE', 'OUTCOME', 'SCOPE', 'TERM']"
+    },
+    {
+      "check": "element_type 取值 EL-BBC-003",
+      "result": "PASS",
+      "detail": "'OUTCOME' ∈ ['ACTION', 'ACTOR', 'AMOUNT', 'AUTHORITY', 'COUNT', 'DATE', 'OUTCOME', 'SCOPE', 'TERM']"
+    },
+    {
+      "check": "claim_evidence_model 合法",
+      "result": "PASS",
+      "detail": "'FACT_ABOUT_STATEMENT' ∈ ['DERIVED_QUANTITY', 'FACT_ABOUT_DOCUMENT', 'FACT_ABOUT_STATEMENT', 'FACT_ABOUT_WORLD']"
+    },
+    {
+      "check": "Link 引用与取值",
+      "result": "PASS",
+      "detail": "3 条 link 全部指向有效实体"
+    },
+    {
+      "check": "verification_status 未被升级",
+      "result": "PASS",
+      "detail": "被升级：无（全部 UNVERIFIED）"
+    },
+    {
+      "check": "evidence.record_id 存在",
+      "result": "PASS",
+      "detail": "bbc_var_20261109_01"
+    },
+    {
+      "check": "record.url 与 topic.source_url 同源",
+      "result": "PASS",
+      "detail": "record=https://www.bbc.co.uk/sport/football/articles/c6n9r93dnr9do | topic=https://www.bbc.co.uk/sport/football/articles/c6n9r93dnr9do"
+    },
+    {
+      "check": "topic.as_of 格式",
+      "result": "PASS",
+      "detail": "2026-11-11T00:00:00Z"
+    },
+    {
+      "check": "source.published 格式",
+      "result": "PASS",
+      "detail": "2026-11-09T00:00:00Z"
+    },
+    {
+      "check": "published ≤ as_of（V-7）",
+      "result": "PASS",
+      "detail": "2026-11-09T00:00:00Z ≤ 2026-11-11T00:00:00Z"
+    },
+    {
+      "check": "Q6 双单元结构（语义）",
+      "result": "FAIL",
+      "detail": "FACT_ABOUT_STATEMENT 按计划 §1.7.1 须拆为「陈述事实单元 + 内容事实单元」并由 derived_from_claim_id 关联；本样本仅 1 个 claim，无内容事实单元"
+    }
+  ],
+  "pass": 23,
+  "fail": 2,
+  "note": "本脚本不调用 load_manual_bundle，不执行 T3，不发网络请求"
+}

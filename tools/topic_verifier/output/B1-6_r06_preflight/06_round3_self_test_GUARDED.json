@@ -1,0 +1,31 @@
+{
+  "evidence_key": "06_round3_self_test_GUARDED",
+  "mode": "GUARDED",
+  "phase": "self-test",
+  "script_path": "D:\\tmp\\b1_6_round3_pdf_probe.py",
+  "script_bytes": 18353,
+  "script_sha256_before": "9895920bc6677d838b92116c7d68f060c03d1955b88c149c18b1869a7c398cb8",
+  "script_sha256_after": "9895920bc6677d838b92116c7d68f060c03d1955b88c149c18b1869a7c398cb8",
+  "script_unchanged": true,
+  "command": [
+    "C:\\Users\\Administrator\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "D:\\tmp\\b1_6_round3_pdf_probe.py",
+    "--self-test"
+  ],
+  "command_line": "C:\\Users\\Administrator\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe D:\\tmp\\b1_6_round3_pdf_probe.py --self-test",
+  "cwd": "D:\\yuewei-intelligence-dev",
+  "env_TV_INCLUDE_NETWORK": null,
+  "env_injected": {
+    "PYTHONPATH": "D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\B1-6_r06_preflight\\_socket_guard"
+  },
+  "python_executable": "C:\\Users\\Administrator\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "python_version": "3.13.14",
+  "started_at_utc": "2026-11-11T03:45:11.406416+00:00",
+  "finished_at_utc": "2026-11-11T03:45:13.027614+00:00",
+  "duration_ms": 1621,
+  "returncode": 0,
+  "stdout": "=== SELF-TEST（合成对象，非样本；不联网） ===\n字段数=31 缺失=无 多余=无\n正常 PDF → PASS；json 可序列化：通过\n截断的 PDF → FAIL_TRUNCATED（即使 status=PARSER_UNAVAILABLE、detected_format=pdf）：通过\nHTTP 200 + HTML → FAIL_NOT_PDF_MAGIC（http_ok 与 pdf_path_ok 已分离）：通过\nHTTP 202 + 空体 → FAIL_HTTP：通过\nHTTP 403 → FAIL_HTTP（非 PASS）：通过\nmagic 正确但 format=html → FAIL_FORMAT：通过\n验收计数：4/5 → FAIL（passed=4，threshold=5）：通过\n验收计数：5/5 → PASS：通过\nSELF-TEST 通过。\n",
+  "stderr": "",
+  "files_created_in_D_tmp": [],
+  "files_created_in_repo_output": []
+}

@@ -241,3 +241,7 @@ run_telemetry.log
 
 # commit_state.sh 拉下来的远端 state 临时副本
 .state-remote.json
+
+# Topic Verifier runtime output artifacts (date-partitioned directories only)
+# 只忽略 YYYY-MM-DD 形态的运行时目录；output/ 下人工撰写的治理文档与测试证据不再被忽略。
+tools/topic_verifier/output/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/

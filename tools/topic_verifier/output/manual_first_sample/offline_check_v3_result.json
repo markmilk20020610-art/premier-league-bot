@@ -1,0 +1,95 @@
+{
+  "file": "D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\manual_first_sample\\bbc_var_20261109_manual_v3.json",
+  "file_sha256": "73f06689976fe79eafb18f03d5957e9bf3924c9007b8b1ac95a97d2a136dbb70",
+  "file_bytes": 2750,
+  "file_lines": 84,
+  "checks_total": 14,
+  "checks_passed": 14,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "id": "C01",
+      "name": "JSON 可解析",
+      "status": "PASS",
+      "detail": "root=dict, schema_version='tv-manual-1', bytes=2750, lines=84"
+    },
+    {
+      "id": "C02",
+      "name": "正文 SHA256 正确",
+      "status": "PASS",
+      "detail": "computed=9a2fe9ec7f8f977ad1e8cac387bafaadaa14da8f0a21135cc61c3ec768cd2c39, declared=9a2fe9ec7f8f977ad1e8cac387bafaadaa14da8f0a21135cc61c3ec768cd2c39, chars=178"
+    },
+    {
+      "id": "C03",
+      "name": "Evidence Span 精确匹配",
+      "status": "PASS",
+      "detail": "find=119, occurrences=1, span_chars=59"
+    },
+    {
+      "id": "C04",
+      "name": "span_offset 仍为 [119,178]",
+      "status": "PASS",
+      "detail": "declared=[119, 178], find=119, find+len=178"
+    },
+    {
+      "id": "C05",
+      "name": "三个 element 字段名均为 element_type",
+      "status": "PASS",
+      "detail": "count=3, element_type=['ACTOR', 'ACTION', 'OUTCOME'], residual_type_key=[None, None, None]"
+    },
+    {
+      "id": "C06",
+      "name": "Claim 仍为 FACT_ABOUT_STATEMENT",
+      "status": "PASS",
+      "detail": "claim_evidence_model='FACT_ABOUT_STATEMENT', claims=1"
+    },
+    {
+      "id": "C07",
+      "name": "三条 Link 引用关系正确",
+      "status": "PASS",
+      "detail": "links=3, element_ids=['EL-BBC-001', 'EL-BBC-002', 'EL-BBC-003'], problems=none"
+    },
+    {
+      "id": "C08",
+      "name": "所有 Link 仍为 UNVERIFIED",
+      "status": "PASS",
+      "detail": "verification_status=['UNVERIFIED', 'UNVERIFIED', 'UNVERIFIED']"
+    },
+    {
+      "id": "C09",
+      "name": "V-8 禁止字段为零",
+      "status": "PASS",
+      "detail": "hits=none, forbidden=['claim_level', 'element_level', 'gate', 'publishable_subset']"
+    },
+    {
+      "id": "C10",
+      "name": "未增加任何 Claim 或 Evidence（数量与 ID 集合同 v2）",
+      "status": "PASS",
+      "detail": "counts_v3={'sources': 1, 'evidences': 1, 'claims': 1, 'elements': 3, 'links': 3, 'relations': 0, 'origins': 0, 'independence_proofs': 0, 'conflicts': 0}, counts_v2={'sources': 1, 'evidences': 1, 'claims': 1, 'elements': 3, 'links': 3, 'relations': 0, 'origins': 0, 'independence_proofs': 0, 'conflicts': 0}, ids_equal=True"
+    },
+    {
+      "id": "C11",
+      "name": "记录 v3 文件 SHA256",
+      "status": "PASS",
+      "detail": "sha256=73f06689976fe79eafb18f03d5957e9bf3924c9007b8b1ac95a97d2a136dbb70, bytes=2750, expected=73f06689976fe79eafb18f03d5957e9bf3924c9007b8b1ac95a97d2a136dbb70"
+    },
+    {
+      "id": "C12",
+      "name": "published 已按裁决移除（差异完整性）",
+      "status": "PASS",
+      "detail": "source_keys=['fetch_status', 'raw_text', 'raw_text_sha256', 'record_id', 'url'], published_present=False"
+    },
+    {
+      "id": "C13",
+      "name": "v1 / v2 未被覆盖",
+      "status": "PASS",
+      "detail": "v1=0514ea3a4c336b08b56177a8e7e7a27db28d297e5b0851cd2e36ba16e20faa62, v2=1a02d19e15d43ff0fc9a5cb7d9d91e72b08b42a46cc6a89c5234402ca7bb723f"
+    },
+    {
+      "id": "C14",
+      "name": "全文无残留 type 键",
+      "status": "PASS",
+      "detail": "residual=none"
+    }
+  ]
+}

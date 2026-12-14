@@ -1,0 +1,89 @@
+{
+  "generated_at_utc": "2026-11-11T03:45:16.130293+00:00",
+  "python_version": "3.13.14",
+  "runs": [
+    {
+      "key": "01_round2_self_test_PRIMARY",
+      "mode": "PRIMARY",
+      "phase": "self-test",
+      "returncode": 0,
+      "duration_ms": 1730,
+      "script_sha256": "57ef4057882fe0a3bd9bffbe477cc4ffdcd204759aaff9411495d6f6d516fd07",
+      "script_unchanged": true,
+      "files_created": []
+    },
+    {
+      "key": "02_round2_self_test_GUARDED",
+      "mode": "GUARDED",
+      "phase": "self-test",
+      "returncode": 0,
+      "duration_ms": 1487,
+      "script_sha256": "57ef4057882fe0a3bd9bffbe477cc4ffdcd204759aaff9411495d6f6d516fd07",
+      "script_unchanged": true,
+      "files_created": []
+    },
+    {
+      "key": "03_round2_dry_run_PRIMARY",
+      "mode": "PRIMARY",
+      "phase": "dry-run",
+      "returncode": 0,
+      "duration_ms": 1821,
+      "script_sha256": "57ef4057882fe0a3bd9bffbe477cc4ffdcd204759aaff9411495d6f6d516fd07",
+      "script_unchanged": true,
+      "files_created": []
+    },
+    {
+      "key": "04_round2_dry_run_GUARDED",
+      "mode": "GUARDED",
+      "phase": "dry-run",
+      "returncode": 0,
+      "duration_ms": 1470,
+      "script_sha256": "57ef4057882fe0a3bd9bffbe477cc4ffdcd204759aaff9411495d6f6d516fd07",
+      "script_unchanged": true,
+      "files_created": []
+    },
+    {
+      "key": "05_round3_self_test_PRIMARY",
+      "mode": "PRIMARY",
+      "phase": "self-test",
+      "returncode": 0,
+      "duration_ms": 1787,
+      "script_sha256": "9895920bc6677d838b92116c7d68f060c03d1955b88c149c18b1869a7c398cb8",
+      "script_unchanged": true,
+      "files_created": []
+    },
+    {
+      "key": "06_round3_self_test_GUARDED",
+      "mode": "GUARDED",
+      "phase": "self-test",
+      "returncode": 0,
+      "duration_ms": 1621,
+      "script_sha256": "9895920bc6677d838b92116c7d68f060c03d1955b88c149c18b1869a7c398cb8",
+      "script_unchanged": true,
+      "files_created": []
+    },
+    {
+      "key": "07_round3_dry_run_PRIMARY",
+      "mode": "PRIMARY",
+      "phase": "dry-run",
+      "returncode": 0,
+      "duration_ms": 1588,
+      "script_sha256": "9895920bc6677d838b92116c7d68f060c03d1955b88c149c18b1869a7c398cb8",
+      "script_unchanged": true,
+      "files_created": []
+    },
+    {
+      "key": "08_round3_dry_run_GUARDED",
+      "mode": "GUARDED",
+      "phase": "dry-run",
+      "returncode": 0,
+      "duration_ms": 1412,
+      "script_sha256": "9895920bc6677d838b92116c7d68f060c03d1955b88c149c18b1869a7c398cb8",
+      "script_unchanged": true,
+      "files_created": []
+    }
+  ],
+  "all_returncode_zero": true,
+  "all_scripts_unchanged": true,
+  "any_file_created": false
+}

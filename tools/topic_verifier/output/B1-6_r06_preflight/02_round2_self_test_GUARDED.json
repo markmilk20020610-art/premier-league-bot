@@ -1,0 +1,31 @@
+{
+  "evidence_key": "02_round2_self_test_GUARDED",
+  "mode": "GUARDED",
+  "phase": "self-test",
+  "script_path": "D:\\tmp\\b1_6_round2_probe.py",
+  "script_bytes": 19419,
+  "script_sha256_before": "57ef4057882fe0a3bd9bffbe477cc4ffdcd204759aaff9411495d6f6d516fd07",
+  "script_sha256_after": "57ef4057882fe0a3bd9bffbe477cc4ffdcd204759aaff9411495d6f6d516fd07",
+  "script_unchanged": true,
+  "command": [
+    "C:\\Users\\Administrator\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "D:\\tmp\\b1_6_round2_probe.py",
+    "--self-test"
+  ],
+  "command_line": "C:\\Users\\Administrator\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe D:\\tmp\\b1_6_round2_probe.py --self-test",
+  "cwd": "D:\\yuewei-intelligence-dev",
+  "env_TV_INCLUDE_NETWORK": null,
+  "env_injected": {
+    "PYTHONPATH": "D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\B1-6_r06_preflight\\_socket_guard"
+  },
+  "python_executable": "C:\\Users\\Administrator\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "python_version": "3.13.14",
+  "started_at_utc": "2026-11-11T03:45:04.656756+00:00",
+  "finished_at_utc": "2026-11-11T03:45:06.144763+00:00",
+  "duration_ms": 1487,
+  "returncode": 0,
+  "stdout": "=== SELF-TEST（合成对象，非样本；不联网） ===\n字段数=28 缺失=无 多余=无\njson 可序列化：通过\nE-1: PASS 16/20\nE-2: PASS 4/5\nE-6: PASS | E-6R: PASS\n边界断言：15/20→FAIL、ok→E-6/E-6R FAIL 均通过\n重试覆盖与可序列化：通过（E-1 取重试后 20/20）\nSELF-TEST 通过。\n",
+  "stderr": "",
+  "files_created_in_D_tmp": [],
+  "files_created_in_repo_output": []
+}

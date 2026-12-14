@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  FIO-DEV-RUN-01 fixture 01
+  绑定来源：bbc_football（feed_registry: football_only / verified）
+  用途：正常足球新闻。全部条目都应通过采集层领域过滤、跨源去重与时效过滤。
+  固定时间锚：fixed-time = 2026-11-16T12:00:00+00:00（以下 pubDate 均在该时刻之前 8h 内）
+-->
+<rss version="2.0">
+  <channel>
+    <title>BBC Sport | Football | UK Edition</title>
+    <link>https://www.bbc.co.uk/sport/football</link>
+    <description>Football news from BBC Sport</description>
+
+    <item>
+      <title>Arsenal lose appeal against Dowman red card</title>
+      <link>https://www.bbc.co.uk/sport/football/articles/c1a2b3c4d5e6</link>
+      <description>The FA has rejected Arsenal's appeal against the red card shown to Myles Dowman, meaning the defender will serve a three-match ban.</description>
+      <pubDate>Mon, 16 Nov 2026 10:30:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>Chelsea injury update ahead of weekend fixture</title>
+      <link>https://www.bbc.co.uk/sport/football/articles/c2b3c4d5e6f7</link>
+      <description>Chelsea expect two first-team players to return to training this week, but remain without their captain.</description>
+      <pubDate>Mon, 16 Nov 2026 09:15:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>Manchester City confirm Rodri contract extension</title>
+      <link>https://www.bbc.co.uk/sport/football/articles/c3c4d5e6f7g8</link>
+      <description>Manchester City have confirmed that midfielder Rodri has signed a new contract running to 2030.</description>
+      <pubDate>Mon, 16 Nov 2026 07:40:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>Liverpool team news: two returns for Anfield trip</title>
+      <link>https://www.bbc.co.uk/sport/football/articles/c4d5e6f7g8h9</link>
+      <description>Liverpool welcome back two squad members for the weekend, with one defender still suspended.</description>
+      <pubDate>Mon, 16 Nov 2026 05:20:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

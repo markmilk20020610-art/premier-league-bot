@@ -1,0 +1,93 @@
+{
+  "stage": "c",
+  "started_at": "2026-11-11T00:23:33.700915+00:00",
+  "finished_at": "2026-11-11T00:23:57.181984+00:00",
+  "python": "3.13.14",
+  "env_TV_INCLUDE_NETWORK": "1",
+  "max_response_bytes": 2097152,
+  "count": 3,
+  "results": [
+    {
+      "id": "C-01",
+      "requested_url": "https://resources.premierleague.pulselive.com/premierleague/document/2026/08/04/ed027f9c-8d75-4693-adc2-89342cbb09c5/Handbook_2026-27_PL-Youth-Rules_Digital.pdf",
+      "final_url": "https://resources.premierleague.pulselive.com/premierleague/document/2026/08/04/ed027f9c-8d75-4693-adc2-89342cbb09c5/Handbook_2026-27_PL-Youth-Rules_Digital.pdf",
+      "status": "PARSER_UNAVAILABLE",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "mime": "application/pdf",
+      "charset": "",
+      "content_length": 1866772,
+      "body_len": 1866772,
+      "sha256": "173ad1d4ce98c8554a0387299e19d94dedcac8268ffba95811275a2867f404da",
+      "truncated": false,
+      "redirects": [
+        "https://resources.premierleague.pulselive.com/premierleague/document/2026/08/04/ed027f9c-8d75-4693-adc2-89342cbb09c5/Handbook_2026-27_PL-Youth-Rules_Digital.pdf"
+      ],
+      "detected_format": "pdf",
+      "elapsed_ms": 8208,
+      "error_kind": "pdf_detected",
+      "error_detail": "检测到 PDF；本机无解析器，须人工粘贴",
+      "fetched_at": "2026-11-11T00:23:33+00:00",
+      "extraction": {
+        "skipped": "pdf_no_parser",
+        "reason": "pdf"
+      },
+      "retry_allowed": false
+    },
+    {
+      "id": "C-03",
+      "requested_url": "https://find-and-update.company-information.service.gov.uk/company/00035668/filing-history/MzUwNzg0MzI1NmFkaXF6a2N4/document?format=pdf&download=0",
+      "final_url": "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/JKZPvs_rlllObRcY0ZELgLQkCBJwZS3LSrqawquw20o/application-pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAWRGBDBV3MLLNWCX4%2F20261111%2Feu-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261111T002332Z&X-Amz-Expires=60&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEH8aCWV1LXdlc3QtMiJHMEUCIDz%2Frl671EjGrQh8XjUm%2FAlVNIxPwC%2BOXrvGP8Gk2quVAiEAxFTYgts8hMNUJX0Ukxz0JobYhkqPLQ9rmmw%2BZqw9EDIqgQQISBAFGgw0NDkyMjkwMzI4MjIiDBvatqAj9oWPkv4w9CreAx9AKn3jIxzoac6xcIp0K3gXLq5LP9G0dSAAaaVJQshoGWtWnz8BAmwYlQNnw6ODH%2FdiJVHfAPoXIuj79h4GZDT37tO2rKOOG08SP%2Fv%2BxdGJP8jJCe6J5dL1p5qhQOi8bDVIcwIjNV7eddsAceJzWE8ovmTlh3%2FX%2BDCLJ4U1CyHuGr7mrOl6yRVTJELrSOSFkWBrNe39%2Br3%2BDvbIZb%2F8wVYvbwPY9WnrNKGsR%2FDjZER1pFTRwyx4AyGeIkYzfjmAp9t%2B2eJT4m1F9uyx%2F7ZhX8EFWAD1etg%2FLDmURS5JH0iQISe69o3AUrv9iHVwqZnpVTpoFM78Ao1MvXL%2Bp6CAHkNNODPo%2Bbq2gjy8T86wDJJw3snOLchrkPc%2B04y%2Be%2FGimNQugTcSH7k6AWLzPTn1S8pO1yUAxDtSlfES%2F8tre2qzoKSyagF3whsQKqjLLn2HsRlqty4yX%2BtuQ9EHo97X1l41OjZxVKVHYkQK2Y44EBLuzAs5iCy6nl0tlRIiYWbng1wkaOse9qou4vjXNq98CrzErwy8F6noH5SSQ3OYPMSGNp9Kc8sJYrOk%2F2SX0l9IqXaBcrAPAi9q9e1nvfx7mWlwDvkFFGnaOwiBLGhi4NHC3ZdaysSxb0HhZWFAd5YwzMnO1wY6pQHx7r8MeXRt%2B5De1Aun7A9kMxtsOtXcisb0JM1o2CraWumafl5FZN1b%2BM2FmIWN9Xa0lYafv2LXZNkJgNgnLOqE0ULO8rLOaIhRC3Ype4wprpJguPFe32SBwL7VgSHY1%2FnTKrM3huKPn1926FCFpZbvU2kthpjC60A8dTPVkBLJIT63AQkOdjP4UjzdRCPmGWXhqSH2qFf4OcZXRkYKIRiTNGzL%2BaQ%3D&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22companies_house_document.pdf%22&X-Amz-Signature=4b544d868d79896a0c4b1e5995cce9de7602f079351d70eaef56d86c87951a83",
+      "status": "PARSER_UNAVAILABLE",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "mime": "application/pdf",
+      "charset": "",
+      "content_length": 1747464,
+      "body_len": 1747464,
+      "sha256": "0512da803aef88fc431d42259d4b58850d82bb858b802e977d4a8dc019c5ef82",
+      "truncated": false,
+      "redirects": [
+        "https://find-and-update.company-information.service.gov.uk/company/00035668/filing-history/MzUwNzg0MzI1NmFkaXF6a2N4/document?format=pdf&download=0",
+        "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/JKZPvs_rlllObRcY0ZELgLQkCBJwZS3LSrqawquw20o/application-pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAWRGBDBV3MLLNWCX4%2F20261111%2Feu-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261111T002332Z&X-Amz-Expires=60&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEH8aCWV1LXdlc3QtMiJHMEUCIDz%2Frl671EjGrQh8XjUm%2FAlVNIxPwC%2BOXrvGP8Gk2quVAiEAxFTYgts8hMNUJX0Ukxz0JobYhkqPLQ9rmmw%2BZqw9EDIqgQQISBAFGgw0NDkyMjkwMzI4MjIiDBvatqAj9oWPkv4w9CreAx9AKn3jIxzoac6xcIp0K3gXLq5LP9G0dSAAaaVJQshoGWtWnz8BAmwYlQNnw6ODH%2FdiJVHfAPoXIuj79h4GZDT37tO2rKOOG08SP%2Fv%2BxdGJP8jJCe6J5dL1p5qhQOi8bDVIcwIjNV7eddsAceJzWE8ovmTlh3%2FX%2BDCLJ4U1CyHuGr7mrOl6yRVTJELrSOSFkWBrNe39%2Br3%2BDvbIZb%2F8wVYvbwPY9WnrNKGsR%2FDjZER1pFTRwyx4AyGeIkYzfjmAp9t%2B2eJT4m1F9uyx%2F7ZhX8EFWAD1etg%2FLDmURS5JH0iQISe69o3AUrv9iHVwqZnpVTpoFM78Ao1MvXL%2Bp6CAHkNNODPo%2Bbq2gjy8T86wDJJw3snOLchrkPc%2B04y%2Be%2FGimNQugTcSH7k6AWLzPTn1S8pO1yUAxDtSlfES%2F8tre2qzoKSyagF3whsQKqjLLn2HsRlqty4yX%2BtuQ9EHo97X1l41OjZxVKVHYkQK2Y44EBLuzAs5iCy6nl0tlRIiYWbng1wkaOse9qou4vjXNq98CrzErwy8F6noH5SSQ3OYPMSGNp9Kc8sJYrOk%2F2SX0l9IqXaBcrAPAi9q9e1nvfx7mWlwDvkFFGnaOwiBLGhi4NHC3ZdaysSxb0HhZWFAd5YwzMnO1wY6pQHx7r8MeXRt%2B5De1Aun7A9kMxtsOtXcisb0JM1o2CraWumafl5FZN1b%2BM2FmIWN9Xa0lYafv2LXZNkJgNgnLOqE0ULO8rLOaIhRC3Ype4wprpJguPFe32SBwL7VgSHY1%2FnTKrM3huKPn1926FCFpZbvU2kthpjC60A8dTPVkBLJIT63AQkOdjP4UjzdRCPmGWXhqSH2qFf4OcZXRkYKIRiTNGzL%2BaQ%3D&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22companies_house_document.pdf%22&X-Amz-Signature=4b544d868d79896a0c4b1e5995cce9de7602f079351d70eaef56d86c87951a83"
+      ],
+      "detected_format": "pdf",
+      "elapsed_ms": 13212,
+      "error_kind": "pdf_detected",
+      "error_detail": "检测到 PDF；本机无解析器，须人工粘贴",
+      "fetched_at": "2026-11-11T00:23:41+00:00",
+      "extraction": {
+        "skipped": "pdf_no_parser",
+        "reason": "pdf"
+      },
+      "retry_allowed": false
+    },
+    {
+      "id": "C-04",
+      "requested_url": "https://www.judiciary.uk/wp-content/uploads/2025/01/DKH-Retail-and-others-v-City-Football-Group-Ltd-21.11.24.pdf",
+      "final_url": "https://www.judiciary.uk/wp-content/uploads/2025/01/DKH-Retail-and-others-v-City-Football-Group-Ltd-21.11.24.pdf",
+      "status": "PARSER_UNAVAILABLE",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "mime": "application/pdf",
+      "charset": "",
+      "content_length": 229581,
+      "body_len": 229581,
+      "sha256": "f758d6c44070e59f86793f683e51eee8a0c1298bd48ec25848047b3fd0ea2377",
+      "truncated": false,
+      "redirects": [
+        "https://www.judiciary.uk/wp-content/uploads/2025/01/DKH-Retail-and-others-v-City-Football-Group-Ltd-21.11.24.pdf"
+      ],
+      "detected_format": "pdf",
+      "elapsed_ms": 2050,
+      "error_kind": "pdf_detected",
+      "error_detail": "检测到 PDF；本机无解析器，须人工粘贴",
+      "fetched_at": "2026-11-11T00:23:55+00:00",
+      "extraction": {
+        "skipped": "pdf_no_parser",
+        "reason": "pdf"
+      },
+      "retry_allowed": false
+    }
+  ]
+}

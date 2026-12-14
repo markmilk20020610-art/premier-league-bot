@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  FIO-DEV-RUN-01 fixture 02
+  绑定来源：skysports_news（feed_registry: mixed_sport / verified，全站综合体育 feed）
+  用途：全部条目都不是足球。期望结果：采集层逐条分类后 4 条全部剔除，
+        候选池为 0，运行以 NO_CANDIDATES 结束，拒绝原因落盘。
+-->
+<rss version="2.0">
+  <channel>
+    <title>SkySports | News</title>
+    <link>https://www.skysports.com</link>
+    <description>All the latest sports news from Sky Sports</description>
+
+    <item>
+      <title>Verstappen takes pole for Las Vegas Grand Prix</title>
+      <link>https://www.skysports.com/f1/news/12433/13300001/verstappen-takes-pole-for-las-vegas-grand-prix</link>
+      <description>Max Verstappen will start the Las Vegas Grand Prix from pole position after a late qualifying lap.</description>
+      <pubDate>Mon, 16 Nov 2026 11:20:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>Scheffler holds two-shot lead at season finale</title>
+      <link>https://www.skysports.com/golf/news/12176/13300002/scheffler-holds-two-shot-lead</link>
+      <description>Scottie Scheffler carded a four-under 68 to take a two-shot lead into the final round.</description>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>Humphries beats Littler in Grand Slam final</title>
+      <link>https://www.skysports.com/darts/news/12040/13300003/humphries-beats-littler</link>
+      <description>Luke Humphries beat Luke Littler 16-14 in a deciding-leg finish to win the Grand Slam of Darts.</description>
+      <pubDate>Mon, 16 Nov 2026 06:00:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>England name squad for autumn rugby Test</title>
+      <link>https://www.skysports.com/rugby-union/news/12321/13300004/england-name-squad</link>
+      <description>England have named a 23-man squad for Saturday's autumn international at Twickenham.</description>
+      <pubDate>Mon, 16 Nov 2026 10:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

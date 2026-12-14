@@ -20,6 +20,7 @@ import event_aggregate as evagg
 import evidence as ev
 import feed_registry as feeds
 import importance as imp
+import intake_trace as intake
 import redact
 import review_store
 import schema as out_schema
@@ -145,6 +146,116 @@ FRESHNESS_ALLOW_UNKNOWN = False
 # 并发抓取路数。19 个源串行要 40~50 秒，Actions 按分钟计费，串行纯属浪费。
 # 不设更高并发，是为了避免同时打 11 个 news.google.com 降级查询被限流。
 FETCH_CONCURRENCY = 6
+
+# ==================== 正文抽取开关（FIO-PHASE-02 B 线）====================
+# 默认关闭：生产链路现在只吃 RSS <description>（160 字符），改成真正文会同时
+# 改变 token 消耗、AI 判断依据和推送长度——这种变化不能靠一次提交悄悄上线，
+# 必须先在隔离运行器里跑通、比对，再由负责人决定何时打开。
+# 打开方式（本地/CI）：BODY_EXTRACTION_ENABLED=1 或直接改这里的默认值。
+BODY_EXTRACTION_ENABLED = os.environ.get("BODY_EXTRACTION_ENABLED", "").strip() in (
+    "1", "true", "TRUE", "yes", "on")
+# 单轮最多抽多少条。抽正文是逐条 HTTP 请求，19 个源 × 10 条 = 190 次请求，
+# 在 Actions 上既慢又容易被限流；先限制在候选池规模以内。
+BODY_EXTRACTION_MAX_ITEMS = int(os.environ.get("BODY_EXTRACTION_MAX_ITEMS", "40"))
+
+# 采集可观测性（C 线）：设为 True 时，fetch_rss_sources 会把每条候选在
+# 每个过滤阶段的去向记进 IntakeTrace，供 `take_intake_trace()` 取用。
+# 默认 False 是为了不在生产里多存一份对象——但即使为 False，
+# 过滤逻辑本身也已经有逐条结果（trace 为 None 时只是不收集）。
+INTAKE_TRACE_ENABLED = os.environ.get("INTAKE_TRACE_ENABLED", "").strip() in (
+    "1", "true", "TRUE", "yes", "on")
+
+# 最近一次采集的逐条记录。`take_intake_trace()` 取走并清空语义与此无关：
+# 取走只是读，不重置，避免「读一次就丢」导致两次读结果不同。
+_LAST_INTAKE_TRACE = None
+
+# 最近一次正文抽取的批次报告（B 线）。关闭开关时为 None。
+_LAST_BODY_REPORT = None
+
+# ==================== 正式情报库桥接（FIO-PHASE-03 T-P0-02 等） ====================
+# 只写不读、默认关闭、失败不抛。开关解析复用一个白名单解析器，
+# 避免「非空字符串即 True」把 "0"/"false"/"no" 误开。
+_INTEL_TRUE_VALUES = ("1", "true", "yes", "on")
+
+
+def _intel_flag(name):
+    return os.environ.get(name, "").strip().lower() in _INTEL_TRUE_VALUES
+
+
+def _intel_bridge_enabled():
+    """桥接总开关（事件/条目/来源写入）。读不到或格式错一律视为关。"""
+    return _intel_flag("FIO_INTEL_BRIDGE_ENABLED")
+
+
+def _intel_claims_enabled():
+    """Claim/Evidence 写入开关。依赖桥接总开关，但独立控制。"""
+    return _intel_flag("FIO_INTEL_CLAIMS_ENABLED")
+
+
+def _intel_trace_enabled():
+    """IntakeTrace 落库开关。依赖桥接总开关，但独立控制。"""
+    return _intel_flag("FIO_INTEL_TRACE_ENABLED")
+
+
+def _event_domains(event, program_records):
+    """事件的来源域名集合。用于 events.domains 列（T-P0-02）。"""
+    domains = []
+    for it in (program_records or []):
+        d = _domain_of(it)
+        if d and d not in domains:
+            domains.append(d)
+    ev_url = (event or {}).get("evidence_url") or ""
+    if ev_url:
+        try:
+            host = urlparse(ev_url).netloc.lower()
+            for prefix in ("www.", "m.", "amp."):
+                if host.startswith(prefix):
+                    host = host[len(prefix):]
+            if host and host not in domains:
+                domains.append(host)
+        except Exception:
+            pass
+    return domains
+
+
+def _domain_of_url(url):
+    """从 URL 字符串提取域名（供桥接层 claim 的 publisher 兜底用）。"""
+    if not url:
+        return ""
+    try:
+        host = urlparse(url).netloc.lower()
+    except Exception:
+        return ""
+    for prefix in ("www.", "m.", "amp."):
+        if host.startswith(prefix):
+            host = host[len(prefix):]
+    return host
+
+
+def _intel_merge_stats(acc, snap):
+    """把一轮内多个桥接会话的统计合并成整轮快照（T-P2-03 写入监控）。
+
+    为什么需要合并：事件写入与 Trace 落库各用一个 Bridge（各自 open/close），
+    单看任何一个都答不出「这一轮到底尝试了多少、成功多少、被限流多少」。
+    计数类字段相加；errors 拼接；标识类字段取第一个非空。
+    """
+    if not snap:
+        return acc or {}
+    out = dict(acc or {})
+    identity = ("errors", "db_path", "batch_id", "started_at", "finished_at",
+                "duration_ms", "resolved_event_id", "enabled", "event_created")
+    for key, value in snap.items():
+        if key in identity or not isinstance(value, int):
+            continue
+        out[key] = out.get(key, 0) + value
+    out["errors"] = (out.get("errors") or []) + list(snap.get("errors") or [])
+    for key in ("db_path", "batch_id", "started_at", "resolved_event_id", "enabled"):
+        if snap.get(key) and not out.get(key):
+            out[key] = snap[key]
+    if snap.get("finished_at"):
+        out["finished_at"] = snap["finished_at"]
+    out["duration_ms"] = int(out.get("duration_ms") or 0) + int(snap.get("duration_ms") or 0)
+    return out
 
 # ==================== 极速与权威 RSS 监控矩阵 (全明星情报网) ====================
 # V1.3 §F1 审计 B：源列表不再写在这里。
@@ -579,11 +690,43 @@ def _parse_pub_date(text):
 
 
 def _age_hours(published):
-    """返回发布至今的小时数；无日期返回 None。"""
+    """返回发布至今的小时数；无日期返回 None。
+
+    容忍三种输入：日期时间对象、ISO 字符串、空值。FIO-PHASE-02 补后两种——
+    解析器给出的通常是 datetime，但降级抓取、手工补录、以及部分源给空
+    字符串这三种情况都真实存在，原先 `now - ""` 会直接 TypeError 打断
+    整批采集。
+
+    这里刻意**不用** `isinstance(published, datetime.datetime)`：测试会用
+    冻结时钟替换 `bot.datetime` 模块，替换后的类对象与「真实的 datetime
+    实例」不是同一个类，isinstance 会返回 False，于是一个正常的 datetime
+    被当成数字去 `fromtimestamp(float(x))`，抛错后按「时间未知」处理，
+    整批条目被时效闸门丢光——而日志上只看得到 UNKNOWN_TIME。
+    改用鸭子类型判断，谁被替换都不影响。
+    """
     if published is None:
         return None
+    if isinstance(published, str):
+        text = published.strip()
+        if not text:
+            return None
+        try:
+            published = datetime.datetime.fromisoformat(
+                text.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if hasattr(published, "tzinfo") and hasattr(published, "timestamp"):
+        moment = published
+    else:
+        try:
+            moment = datetime.datetime.fromtimestamp(
+                float(published), datetime.timezone.utc)
+        except (TypeError, ValueError, OSError):
+            return None
     now = datetime.datetime.now(datetime.timezone.utc)
-    return (now - published).total_seconds() / 3600.0
+    if getattr(moment, "tzinfo", None) is None:
+        moment = moment.replace(tzinfo=datetime.timezone.utc)
+    return (now - moment).total_seconds() / 3600.0
 
 
 def _age_label(published):
@@ -806,26 +949,82 @@ def _normalize_title(title):
     return "".join(ch for ch in text.lower() if ch.isalnum())
 
 
-def _dedupe_items(items):
-    """跨源去重：链接指纹或标题指纹命中即视为重复，保留先出现的条目。"""
-    seen_links, seen_titles, unique = set(), set(), []
+def _domain_of(item):
+    """条目的发布方域名。用于判断「同题」是不是同一家自己重复发。
+
+    优先用 link 的 host：`source` 是逻辑 feed 地址（降级抓取时可能是
+    news.google.com），拿它判发布会把「Google News 转载的两家媒体」
+    误判成同一家。
+    """
+    for key in ("link", "feed_origin"):
+        url = (item or {}).get(key) or ""
+        if not url:
+            continue
+        try:
+            host = urlparse(url).netloc.lower()
+        except Exception:
+            host = ""
+        if host:
+            for prefix in ("www.", "m.", "amp."):
+                if host.startswith(prefix):
+                    host = host[len(prefix):]
+            return host
+    return ""
+
+
+def _dedupe_items(items, trace=None):
+    """跨源去重：链接指纹命中即视为重复；标题指纹**同域**命中才视为重复。
+
+    FIO-PHASE-02 C 线修的一处真实缺陷：原实现按标题指纹全局去重，
+    BBC 与 Reuters 跑同一句标题（通讯社通稿的常态）时，后到的那家会被
+    当成重复**静默丢弃**——而它恰恰是「第二个独立来源」，是
+    `MULTIPLE_INDEPENDENT_SOURCES` 唯一的成立条件。丢一条，可信度就永久
+    停在 SINGLE_SOURCE，且日志上看不出任何异常。
+
+    URL 去重仍然全局：同一个 URL 就是同一篇文章，跟谁发的无关。
+    标题去重收窄到同域：同一家媒体重复发同一标题，才是真的重复。
+
+    转载折叠归 `evidence.independent_sources` 管（它比标题更严：
+    要正文相似度 + 通讯社标记），不在这一层做——两层各管一件事。
+
+    `trace` 传入时逐条留痕，判定结果与不传时完全一致。
+    """
+    seen_links, seen_titles, unique = set(), {}, []
     for it in items:
         link_key = _normalize_link(it.get("link"))
         title_key = _normalize_title(it.get("title"))
+        domain = _domain_of(it)
         if link_key and link_key in seen_links:
+            if trace is not None:
+                trace.record(it, "DEDUPE", "REJECT", "URL_DUPLICATE",
+                             {"link_key": link_key})
             continue
         # 过短标题（如 "Transfer news"）参与标题去重容易误杀，仅在足够长时启用
-        if len(title_key) >= 12 and title_key in seen_titles:
+        if len(title_key) >= 12 and domain and domain in seen_titles.get(title_key, ()):
+            if trace is not None:
+                trace.record(it, "DEDUPE", "REJECT", "TITLE_DUPLICATE",
+                             {"title_key": title_key, "domain": domain})
             continue
         if link_key:
             seen_links.add(link_key)
         if len(title_key) >= 12:
-            seen_titles.add(title_key)
+            seen_titles.setdefault(title_key, set()).add(domain)
         unique.append(it)
+        if trace is not None:
+            if len(title_key) >= 12 and len(seen_titles.get(title_key, ())) > 1:
+                # 跨源同题：保留，但标注出来。它是证据，不是噪声。
+                trace.record(it, "DEDUPE", "KEEP", "CROSS_SOURCE_SAME_TITLE",
+                             {"title_key": title_key, "domain": domain,
+                              "note": "同题不同发布方，作为独立来源保留"})
+            else:
+                trace.record(it, "DEDUPE", "KEEP",
+                             "FIRST_OCCURRENCE" if (link_key or title_key) else "UNIQUE",
+                             {"link_key": link_key, "title_key": title_key,
+                              "domain": domain})
     return unique
 
 
-def _filter_by_freshness(items, hours, require_published=True):
+def _filter_by_freshness(items, hours, require_published=True, trace=None):
     """只保留发布至今不超过 hours 小时的条目。
 
     返回 (保留的条目, 因时间不可信被排除的条数)。
@@ -834,6 +1033,9 @@ def _filter_by_freshness(items, hours, require_published=True):
     旧逻辑 `age is None → 保留`，于是「源没给 pubDate」成了绕过时效的后门：
     一篇三天前的稿子只要没有时间戳，就能被当成突发新闻推出去。
     突发新闻的前提是「刚发生」——无法证明时间，就不能算突发。
+
+    FIO-PHASE-02 C4：超龄条目以前是**静默丢弃**（既不进 kept 也不进 unknown），
+    现在传 trace 时记为 `STALE_DROPPED`。判定逻辑与阈值一个字都没动。
     """
     kept, unknown = [], 0
     for it in items:
@@ -841,14 +1043,30 @@ def _filter_by_freshness(items, hours, require_published=True):
         if age is None:
             if require_published:
                 unknown += 1
+                if trace is not None:
+                    trace.record(it, "FRESHNESS", "REJECT", "UNKNOWN_TIME",
+                                 {"hours_window": hours})
                 continue
             kept.append(it)
+            if trace is not None:
+                trace.record(it, "FRESHNESS", "KEEP", "SKEW_TOLERATED",
+                             {"hours_window": hours, "note": "require_published=False"})
             continue
         if age < -(FUTURE_SKEW_TOLERANCE_MIN / 60.0):
             unknown += 1        # 发布时间在未来：时钟不可信，等同「时间未知」
+            if trace is not None:
+                trace.record(it, "FRESHNESS", "REJECT", "FUTURE_TIME",
+                             {"age_hours": round(age, 2)})
             continue
         if age <= hours:
             kept.append(it)
+            if trace is not None:
+                trace.record(it, "FRESHNESS", "KEEP", "WITHIN_WINDOW",
+                             {"age_hours": round(age, 2), "hours_window": hours})
+            continue
+        if trace is not None:
+            trace.record(it, "FRESHNESS", "REJECT", "STALE_DROPPED",
+                         {"age_hours": round(age, 2), "hours_window": hours})
     return kept, unknown
 
 
@@ -913,34 +1131,89 @@ def _source_health(source_status):
             "total": ok + degraded + failed}
 
 
-def _filter_items_by_sport(items, source_url, scope=None, label=""):
+def _filter_items_by_sport(items, source_url, scope=None, label="", trace=None,
+                           item_check=None):
     """采集层的领域过滤（V1.3 §F1 审计 B / C）。
 
     三种采集范围的处理：
-      · `football_only` —— 已核实只出足球，直接放行（推送前仍会复核，见 sport_gate）
+      · `football_only` —— 已核实只出足球，**默认**直接放行（推送前仍复核）
       · `mixed_sport`   —— 综合体育源，**每一条**都必须分类为 Football 才保留
       · `unknown`       —— 未登记来源，整源丢弃。宁可少一个源，也不赌它是足球源。
 
     为什么综合体育源不能只靠「域名是 Sky Sports」放行：
     域名只说明媒体是谁，不说明这条稿子写的是哪个项目。
+
+    FIO-PHASE-02 C1：`football_only` 的「直接放行」是整批 `return items`，
+    只要登记表把它标成足球源，里面混进 F1 也照单全收（The Sun 实测如此）。
+    现在改为：该源若被 `feed_registry.requires_item_check()` 要求逐条检查，
+    就对每条做**单向**判定——只有明确命中其他项目才拒绝，判不出项目时放行。
+
+    为什么是单向：足球源里 90% 的稿子是足球，`classify_sport` 对
+    「Arsenal 2-1 Chelsea」这类纯比分的标题可能给 UNKNOWN。若按 mixed_sport
+    的「必须正面判定为足球」来卡，合法足球新闻会被大量误杀（任务书 C1 第 2 条）。
+    单向规则把误杀压到零，代价是「判不出项目的非足球稿」仍会漏过——
+    这一层由推送前 `_sport_gate` 兜底，两层职责不重叠。
     """
     if not items:
         return items
     scope = scope or feeds.scope_of(source_url)
+    if item_check is None:
+        item_check = feeds.requires_item_check(source_url)
+
     if scope == feeds.UNKNOWN_SCOPE:
         print(f"::warning title=UnregisteredFeed::"
               f"{source_url} 未在 feed_registry 登记，整源丢弃（未登记的源不得采集）")
+        if trace is not None:
+            for it in items:
+                trace.record(it, "SPORT_FILTER", "REJECT", "UNREGISTERED_FEED",
+                             {"source_url": source_url})
         return []
-    if scope == feeds.FOOTBALL_ONLY:
+
+    if scope == feeds.FOOTBALL_ONLY and not item_check:
+        if trace is not None:
+            for it in items:
+                trace.record(it, "SPORT_FILTER", "PASS", "FOOTBALL_ONLY_SCOPE_TRUSTED",
+                             {"source_url": source_url,
+                              "note": "登记为足球专属源，采集层不逐条分类"})
         return items
 
     kept, dropped = [], []
     for it in items:
         verdict = sport.classify_sport(it.get("title"), it.get("desc"), it.get("link"))
-        if verdict.allowed:
-            kept.append(it)
+        if scope == feeds.FOOTBALL_ONLY:
+            # 单向：只在明确判出「别的项目」时拒绝
+            if verdict.category in sport.ALLOWED_CATEGORIES or verdict.category == sport.UNKNOWN:
+                kept.append(it)
+                if trace is not None:
+                    code = ("FOOTBALL_ITEM_PASS"
+                            if verdict.category in sport.ALLOWED_CATEGORIES
+                            else "SPORT_UNKNOWN_IN_FOOTBALL_FEED")
+                    trace.record(it, "SPORT_FILTER", "KEEP", code,
+                                 {"source_url": source_url,
+                                  "category": verdict.category,
+                                  "verdict_reason": verdict.reason[:80]})
+            else:
+                dropped.append((it.get("title"), verdict))
+                if trace is not None:
+                    trace.record(it, "SPORT_FILTER", "REJECT", "NON_FOOTBALL_REJECTED",
+                                 {"source_url": source_url,
+                                  "category": verdict.category,
+                                  "verdict_reason": verdict.reason[:80]})
         else:
-            dropped.append((it.get("title"), verdict))
+            if verdict.allowed:
+                kept.append(it)
+                if trace is not None:
+                    trace.record(it, "SPORT_FILTER", "KEEP", "MIXED_SPORT_ITEM_FOOTBALL",
+                                 {"source_url": source_url,
+                                  "category": verdict.category})
+            else:
+                dropped.append((it.get("title"), verdict))
+                if trace is not None:
+                    trace.record(it, "SPORT_FILTER", "REJECT", "MIXED_SPORT_ITEM_OTHER",
+                                 {"source_url": source_url,
+                                  "category": verdict.category,
+                                  "verdict_reason": verdict.reason[:80]})
+
     if dropped:
         print(f"[INFO] 领域过滤 {label or source_url}：{len(items)} 条 → {len(kept)} 条"
               f"（剔除 {len(dropped)} 条非足球）")
@@ -949,7 +1222,53 @@ def _filter_items_by_sport(items, source_url, scope=None, label=""):
     return kept
 
 
-def fetch_rss_sources():
+def take_intake_trace():
+    """取最近一次采集的逐条记录（FIO-PHASE-02 C 线）。
+
+    返回 None 表示「本进程还没跑过 fetch_rss_sources」，不是「没有记录」。
+    区分这两者很重要：前者是未执行（NOT_RUN），后者才是「跑过且每条都通过」。
+    """
+    return _LAST_INTAKE_TRACE
+
+
+def take_body_report():
+    """取最近一次正文抽取批次报告（B 线）。None = 本轮没开正文抽取。"""
+    return _LAST_BODY_REPORT
+
+
+def _default_body_fetcher(url):
+    """生产用正文抓取：一次 GET，超时与 RSS 抓取一致。"""
+    resp = requests.get(
+        url,
+        headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"},
+        timeout=(5, 10))
+    ctype_header = resp.headers.get("Content-Type", "text/html; charset=utf-8")
+    mime = ctype_header.split(";")[0].strip() or "text/html"
+    charset = "utf-8"
+    if "charset=" in ctype_header.lower():
+        charset = ctype_header.lower().split("charset=")[-1].split(";")[0].strip() or "utf-8"
+    return resp.content, mime, charset, resp.status_code
+
+
+def fetch_rss_sources(trace=None, body_fetcher=None):
+    """抓取全部 RSS 源，返回 (候选条目, 各源状态)。
+
+    FIO-PHASE-02 的两处接入（都不改变默认行为）：
+
+      · `trace`：传入 `intake_trace.IntakeTrace` 时，逐条记录每个阶段的去向；
+        传 None 时行为与 PHASE-01 完全一致（只是不再静默——判定逻辑本来就没变）。
+      · `BODY_EXTRACTION_ENABLED`：默认 False。打开后候选池里每条都会经过
+        `body_pipeline.attach_bodies`，正文挂在 `item["body"]` 上，
+        原始 RSS 字段完整保留在 `item["original_feed"]`。
+
+    `body_fetcher` 允许注入，是为了让离线运行器用 fixture 字节走同一条代码路径。
+    """
+    global _LAST_INTAKE_TRACE
+    if trace is None and INTAKE_TRACE_ENABLED:
+        trace = intake.IntakeTrace()
+    if trace is not None:
+        _LAST_INTAKE_TRACE = trace
+
     headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
     rss_items = []
     source_status = {}
@@ -965,7 +1284,7 @@ def fetch_rss_sources():
                 continue
             # V1.3 §F1 审计 B：综合体育源逐条分类，非足球在这里就丢掉，
             # 不让它进候选池——池子越干净，后面每一道门要处理的东西越少。
-            items = _filter_items_by_sport(items, url)
+            items = _filter_items_by_sport(items, url, trace=trace)
             source_status[url] = status
             rss_items.extend(items)
 
@@ -973,7 +1292,7 @@ def fetch_rss_sources():
     source_status = {u: source_status.get(u, "MISSING") for u in RSS_FEEDS}
 
     raw_count = len(rss_items)
-    rss_items = _dedupe_items(rss_items)
+    rss_items = _dedupe_items(rss_items, trace=trace)
     if raw_count != len(rss_items):
         print(f"[INFO] 跨源去重：{raw_count} 条 → {len(rss_items)} 条（剔除 {raw_count - len(rss_items)} 条重复）")
 
@@ -982,11 +1301,15 @@ def fetch_rss_sources():
     after_dedupe = len(rss_items)
     require_published = not FRESHNESS_ALLOW_UNKNOWN
     fresh, untrusted = _filter_by_freshness(rss_items, FRESHNESS_HOURS,
-                                            require_published=require_published)
+                                            require_published=require_published,
+                                            trace=trace)
     used_hours = FRESHNESS_HOURS
     if len(fresh) < MIN_FRESH_CANDIDATES:
+        # 放宽重跑会把 FRESHNESS 记两遍；trace 的 funnel 按 stage 取最后一条，
+        # 所以最终记录的是硬上限这一轮的结果，与实际返回值一致。
         widened, untrusted = _filter_by_freshness(rss_items, FRESHNESS_HARD_CAP_HOURS,
-                                                  require_published=require_published)
+                                                  require_published=require_published,
+                                                  trace=trace)
         print(f"[WARN] {FRESHNESS_HOURS}h 内仅 {len(fresh)} 条（低于 {MIN_FRESH_CANDIDATES}），"
               f"放宽到硬上限 {FRESHNESS_HARD_CAP_HOURS}h → {len(widened)} 条")
         fresh = widened
@@ -1003,6 +1326,38 @@ def fetch_rss_sources():
     # 按发布时间倒序：最新的排最前，模型对靠前内容的注意力明显更强
     epoch = datetime.datetime.min.replace(tzinfo=datetime.timezone.utc)
     fresh.sort(key=lambda x: x.get("published") or epoch, reverse=True)
+
+    # ---- 正文抽取接入（B 线）。默认关闭，关闭时连模块都不 import。----
+    if BODY_EXTRACTION_ENABLED and fresh:
+        import body_pipeline
+        fetcher = body_fetcher or _default_body_fetcher
+        fresh, body_report = body_pipeline.attach_bodies(
+            fresh, fetcher=fetcher, enabled=True,
+            max_items=BODY_EXTRACTION_MAX_ITEMS)
+        print(f"[INFO] 正文抽取：{body_report['attempted']} 条 → "
+              f"成功 {body_report['success']} / 部分 {body_report['partial']} / "
+              f"失败 {body_report['failed']}")
+        if trace is not None:
+            for row in body_report["items"]:
+                idx = row.get("index")
+                if idx is None or idx >= len(fresh):
+                    continue
+                it = fresh[idx]
+                code = {"EXTRACTION_SUCCESS": "BODY_EXTRACTED",
+                        "EXTRACTION_PARTIAL": "BODY_PARTIAL",
+                        "EXTRACTION_FAILED": "BODY_FAILED",
+                        "EXTRACTION_SKIPPED": "BODY_DISABLED"}.get(
+                            row["status"], "BODY_FAILED")
+                decision = "KEEP" if row["status"] != "EXTRACTION_FAILED" else "DEGRADE"
+                trace.record(it, "BODY_EXTRACTION", decision, code,
+                             {"char_count": row.get("char_count", 0),
+                              "reason_codes": row.get("reason_codes", [])})
+        _LAST_BODY_REPORT = body_report
+    elif trace is not None:
+        for it in fresh:
+            trace.record(it, "BODY_EXTRACTION", "SKIP", "BODY_DISABLED",
+                         {"switch": "BODY_EXTRACTION_ENABLED=False"})
+
     return fresh, source_status
 
 # ==================== 24 小时新闻池（早报的原料仓） ====================
@@ -4086,6 +4441,12 @@ def _deliver_card(state, event, card):
 
 
 def run_scan_mode(state, start_time):
+    # 正式情报库桥接（FIO-PHASE-03-CORRECTION-01）：整轮共用一个轮次标识，
+    # 使「事件写入」与「Trace 落库」落在同一个 batch_id 下；关闭开关时
+    # 这两个变量只是空值，不产生任何行为差异。
+    _intel_round_at = ""
+    _intel_stats_acc = {}
+
     rss_items, source_status = fetch_rss_sources()
     discovered_count = len(rss_items)
     health = _source_health(source_status)
@@ -4430,6 +4791,55 @@ def run_scan_mode(state, start_time):
                     event_id=(reusable or {}).get("event_id"),
                     article_title=article_title,
                 )
+
+            # ---- FIO-PHASE-03 T-P0-02 / T-P0-01：正式情报库桥接（只写不读）----
+            # 默认关闭；关闭时连 import 都不发生，行为与 PHASE-02 逐字节等价。
+            # 写库失败只记 warning，绝不影响下面的投递。
+            if _intel_bridge_enabled():
+                _bridge = None
+                try:
+                    import intel_bridge as _ib
+                    if not _intel_round_at:
+                        _intel_round_at = _now_iso()
+                    _bridge = _ib.Bridge(round_key=_intel_round_at)
+                    _bridge.open()
+                    # 写入事件 + 原始条目（T-P0-02）
+                    _scan_stats = _bridge.record_scan(
+                        {
+                            "event_id": event.get("event_id"),
+                            "title": event.get("title") or event_title,
+                            "article_title": event.get("article_title") or article_title,
+                            "evidence_status": event.get("evidence_status") or "",
+                            "evidence_url": event.get("evidence_url") or evidence_url,
+                            "event_fingerprint": event.get("event_fingerprint") or "",
+                            "event_type": (model_result or {}).get("event_type") or "",
+                            "evidence_refs": event.get("evidence_refs") or [],
+                            "domains": _event_domains(event, program_records),
+                        },
+                        program_records,
+                        observed_at=_intel_round_at,
+                    )
+                    # 写入 Claim / Evidence（T-P0-01，独立开关，默认关）
+                    # A3：必须用「库内最终 event_id」——指纹命中时它会与生产 ID
+                    # 不同，直接用生产 ID 会让 Claim 挂到一个不存在的事件上。
+                    if _intel_claims_enabled():
+                        _bridge.record_claims(
+                            (_scan_stats or {}).get("resolved_event_id")
+                            or event.get("event_id"),
+                            [{"title": article_title or event_title,
+                              "publisher": (program_records[0] or {}).get("publisher") if program_records else "",
+                              "domain": _domain_of_url(evidence_url)}],
+                            program_records,
+                            observed_at=_intel_round_at,
+                        )
+                except Exception as _e:   # 桥接层任何异常都不影响投递
+                    print(f"[WARN] 情报库桥接失败（不影响投递）：{type(_e).__name__}: {_e}")
+                finally:
+                    if _bridge is not None:
+                        _intel_stats_acc = _intel_merge_stats(
+                            _intel_stats_acc, _bridge.flush_stats())
+                        _bridge.close()
+
             # 自动退出审核的记录已经是 PENDING_DELIVERY，不能再走一次 begin_delivery
             # （PENDING_DELIVERY → PENDING_DELIVERY 不是合法迁移，会抛 StateError）。
             # 这种记录只需补计一次投递尝试。
@@ -4492,6 +4902,36 @@ def run_scan_mode(state, start_time):
                     print(f"[WARN] COMMITTED 落盘失败，下次启动将自动补提交（不会重发）：{e}")
                 state_updated = True
                 print(f"[SUCCESS] 消息发送成功！message_id={message_ids}")
+
+    # ---- FIO-PHASE-03 T-P0-04：IntakeTrace 落库（只写不读，失败不抛）----
+    # 把本轮采集 trace 持久化到 stage_runs，使「为什么被拒」事后可查。
+    # 默认关闭；trace 为 None（本轮未收集）时不写。
+    if _intel_bridge_enabled() and _intel_trace_enabled():
+        _trace = take_intake_trace()
+        if _trace is not None and getattr(_trace, "rows", None):
+            _tb = None
+            try:
+                import intel_bridge as _ib
+                if not _intel_round_at:
+                    _intel_round_at = _now_iso()
+                # 与事件写入共用同一个 round_key，Trace 与事件才落在同一批次下
+                _tb = _ib.Bridge(round_key=_intel_round_at)
+                _tb.open()
+                _tb.record_stage_runs(_trace.rows, observed_at=_intel_round_at)
+            except Exception as _e:
+                print(f"[WARN] Trace 落库失败（不影响主流程）：{type(_e).__name__}: {_e}")
+            finally:
+                if _tb is not None:
+                    _intel_stats_acc = _intel_merge_stats(
+                        _intel_stats_acc, _tb.flush_stats())
+                    _tb.close()
+
+    # ---- FIO-PHASE-03-CORRECTION-01 T-P2-03：桥接写入监控 ----
+    # 一条结构化日志，回答「这一轮 attempts/written/deduped/limited/failed 各多少」。
+    # 关闭开关时这里整段不执行，生产日志与之前逐字节一致。
+    if _intel_bridge_enabled() and _intel_stats_acc:
+        print("[INTEL_STATS] " + json.dumps(
+            _intel_stats_acc, ensure_ascii=False, sort_keys=True, default=str))
 
     log_telemetry({
         "start_time": start_time,

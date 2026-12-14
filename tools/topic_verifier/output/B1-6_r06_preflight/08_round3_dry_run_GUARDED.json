@@ -1,0 +1,31 @@
+{
+  "evidence_key": "08_round3_dry_run_GUARDED",
+  "mode": "GUARDED",
+  "phase": "dry-run",
+  "script_path": "D:\\tmp\\b1_6_round3_pdf_probe.py",
+  "script_bytes": 18353,
+  "script_sha256_before": "9895920bc6677d838b92116c7d68f060c03d1955b88c149c18b1869a7c398cb8",
+  "script_sha256_after": "9895920bc6677d838b92116c7d68f060c03d1955b88c149c18b1869a7c398cb8",
+  "script_unchanged": true,
+  "command": [
+    "C:\\Users\\Administrator\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "D:\\tmp\\b1_6_round3_pdf_probe.py",
+    "--dry-run"
+  ],
+  "command_line": "C:\\Users\\Administrator\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe D:\\tmp\\b1_6_round3_pdf_probe.py --dry-run",
+  "cwd": "D:\\yuewei-intelligence-dev",
+  "env_TV_INCLUDE_NETWORK": null,
+  "env_injected": {
+    "PYTHONPATH": "D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\B1-6_r06_preflight\\_socket_guard"
+  },
+  "python_executable": "C:\\Users\\Administrator\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "python_version": "3.13.14",
+  "started_at_utc": "2026-11-11T03:45:14.694446+00:00",
+  "finished_at_utc": "2026-11-11T03:45:16.107296+00:00",
+  "duration_ms": 1412,
+  "returncode": 0,
+  "stdout": "=== DRY-RUN：不会发送任何网络请求 ===\nMAX_RESPONSE_BYTES = 2097152 (2.0 MiB)\n单批上限 = 16；本组 5 条\n\n  C-01   标注体积=1.9MB            发布方=Premier League\n         Premier League Youth Development Rules 2026/27\n         https://resources.premierleague.pulselive.com/premierleague/document/2026/08/04/ed027f9c-8d75-4693-adc2-89342cbb09c5/Handbook_2026-27_PL-Youth-Rules_Digital.pdf\n         出处：B1-6_URL_FREEZE_CANDIDATES.md:132\n  C-03   标注体积=SIZE_UNVERIFIED  发布方=Companies House\n         THE LIVERPOOL FOOTBALL CLUB AND ATHLETIC GROUNDS LIMITED — accounts to 31 May 2025\n         https://find-and-update.company-information.service.gov.uk/company/00035668/filing-history/MzUwNzg0MzI1NmFkaXF6a2N4/document?format=pdf&download=0\n         出处：B1-6_URL_FREEZE_CANDIDATES.md:134\n  C-04   标注体积=SIZE_UNVERIFIED  发布方=Judiciary of England and Wales\n         DKH Retail Ltd & Ors v City Football Group Ltd (2024-11-21)\n         https://www.judiciary.uk/wp-content/uploads/2025/01/DKH-Retail-and-others-v-City-Football-Group-Ltd-21.11.24.pdf\n         出处：B1-6_URL_FREEZE_CANDIDATES.md:135\n  C-06   标注体积=279KB            发布方=Premier League\n         Code of Conduct for Gambling Related Agreements in Football\n         https://resources.premierleague.pulselive.com/premierleague/document/2026/02/19/7e5b96f2-050b-4a22-8dc5-bf0811692cad/Code-of-Conduct-for-Gambling-Related-Agreements-in-Football.pdf\n         出处：B1-6_POST_ROUND2_BLOCKER_RESEARCH.md（B.1 表）\n  C-07   标注体积=0.8MB            发布方=Premier League\n         Premier League Commitment Regarding Discriminatory and Abusive Conduct\n         https://resources.premierleague.com/premierleague/document/2021/08/27/ff0e0706-b63c-4c27-aafe-94faeaa1d759/PL-Commitment-re.-abusive-and-discriminatory-conduct-August-2021-.pdf\n         出处：B1-6_POST_ROUND2_BLOCKER_RESEARCH.md（B.1 表）\n\n合计基础请求数：5；最坏（每条 1 次重试）：10\n不测：{'C-02': 'GAP（按裁决保留，不寻找替代）', 'C-05': 'GAP（按裁决保留，不寻找替代）'}\n结果落盘目录：D:\\tmp\nDRY-RUN 结束，未调用 fetch_many。\n",
+  "stderr": "",
+  "files_created_in_D_tmp": [],
+  "files_created_in_repo_output": []
+}

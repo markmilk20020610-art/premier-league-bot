@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  FIO-DEV-RUN-01 fixture 05
+  绑定来源：dailymail_football（feed_registry: football_only / verified）
+  用途：重复条目与同事件不同来源。
+    条目 1：标题与 fixture 01 第 1 条完全相同、链接不同 → 应被标题指纹去重
+    条目 2：链接指向 fixture 01 第 1 条但带 utm 跟踪参数 → 应被 clean_url 归一后链接去重
+    条目 3：标题只有两个词 "Transfer news" → 低于 12 字阈值，不得参与标题去重（不得被误杀）
+-->
+<rss version="2.0">
+  <channel>
+    <title>Daily Mail | Football</title>
+    <link>https://www.dailymail.com/sport/football</link>
+    <description>Football news and transfers</description>
+
+    <item>
+      <title>Arsenal lose appeal against Dowman red card</title>
+      <link>https://www.dailymail.com/sport/football/article-14000001/arsenal-appeal-rejected</link>
+      <description>Arsenal's appeal against Myles Dowman's red card has been rejected, the club confirmed on Monday.</description>
+      <pubDate>Mon, 16 Nov 2026 10:35:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>Arsenal lose appeal against Dowman red card</title>
+      <link>https://www.bbc.co.uk/sport/football/articles/c1a2b3c4d5e6?utm_source=newsletter&amp;utm_medium=email&amp;ocid=social</link>
+      <description>Syndicated copy of the same report, carrying tracking parameters.</description>
+      <pubDate>Mon, 16 Nov 2026 10:31:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>Transfer news</title>
+      <link>https://www.dailymail.com/sport/football/article-14000003/transfer-news-live</link>
+      <description>Live blog: the latest January window developments.</description>
+      <pubDate>Mon, 16 Nov 2026 09:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+{
+  "src": "D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\manual_first_sample\\bbc_var_20261109_manual_v2.json",
+  "dst": "D:\\yuewei-intelligence-dev\\tools\\topic_verifier\\output\\manual_first_sample\\bbc_var_20261109_manual_v3.json",
+  "src_bytes": 2793,
+  "src_sha256": "1a02d19e15d43ff0fc9a5cb7d9d91e72b08b42a46cc6a89c5234402ca7bb723f",
+  "src_line_count": 85,
+  "target_line_hits": [
+    12
+  ],
+  "dst_bytes": 2750,
+  "dst_sha256": "73f06689976fe79eafb18f03d5957e9bf3924c9007b8b1ac95a97d2a136dbb70",
+  "byte_length_delta": -43,
+  "dst_line_count": 84,
+  "removed_line_no": 12,
+  "removed_line_content": "      \"published\": \"2026-11-09T00:00:00Z\",",
+  "structural_equal_to_v2_minus_published": true,
+  "v1_untouched_expected_sha256": "0514ea3a4c336b08b56177a8e7e7a27db28d297e5b0851cd2e36ba16e20faa62",
+  "v2_untouched_expected_sha256": "1a02d19e15d43ff0fc9a5cb7d9d91e72b08b42a46cc6a89c5234402ca7bb723f"
+}

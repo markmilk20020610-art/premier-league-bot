@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  FIO-DEV-RUN-01 fixture 04
+  绑定来源：thefa（feed_registry: football_only / degraded_fallback）
+  用途：缺内容与缺时间的边界样例。
+    条目 1：正文极短但合法 —— 应保留，desc 近空但不报错
+    条目 2：完全没有 pubDate —— 期望在时效阶段以「时间未知」被拒绝（require_published=True）
+    条目 3：title 为空 —— 解析器应回退为「无标题」，不得抛异常
+    条目 4：description 是 CDATA HTML —— 应被 _clean_text 剥标签、压缩空白
+-->
+<rss version="2.0">
+  <channel>
+    <title>The FA | News</title>
+    <link>https://www.thefa.com/news</link>
+    <description>The Football Association</description>
+
+    <item>
+      <title>FA Cup third round draw confirmed</title>
+      <link>https://www.thefa.com/news/2026/nov/16/fa-cup-third-round-draw</link>
+      <description>Ties to be played in January.</description>
+      <pubDate>Mon, 16 Nov 2026 09:50:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>FA statement on grassroots funding review</title>
+      <link>https://www.thefa.com/news/2026/nov/16/grassroots-funding-review</link>
+      <description>The FA has published the terms of reference for its grassroots funding review.</description>
+    </item>
+
+    <item>
+      <link>https://www.thefa.com/news/2026/nov/16/untitled-notice</link>
+      <description>A notice published without a headline by the source feed.</description>
+      <pubDate>Mon, 16 Nov 2026 10:10:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>FA publishes disciplinary panel outcomes</title>
+      <link>https://www.thefa.com/news/2026/nov/16/disciplinary-panel-outcomes</link>
+      <description><![CDATA[<p>The FA has published <b>seven</b> disciplinary outcomes from last week's hearings.</p><p>Two cases were adjourned.</p>]]></description>
+      <pubDate>Mon, 16 Nov 2026 08:30:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
