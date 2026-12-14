@@ -11,7 +11,11 @@ import unittest
 
 import tools.phase15.e2e_scenarios as SC
 
-BASELINE = r"D:\英超\deliverables\FIO-PHASE-14-EXECUTION-01\db\chain14.db"
+# CI 上由 tools/ci_fixtures/phase14_baseline.py 生成结构等价隔离库并注入路径。
+# 本地未设置环境变量时仍使用原有 PHASE-14 交付库，行为不变。
+# skipUnless 的条件与理由不做任何修改：基线不在位就仍然 SKIP，不伪造 PASS。
+BASELINE = (os.environ.get("FIO_P14_BASELINE")
+            or r"D:\英超\deliverables\FIO-PHASE-14-EXECUTION-01\db\chain14.db")
 
 
 class T1_FixtureScenarios(unittest.TestCase):

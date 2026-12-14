@@ -41,6 +41,16 @@ jobs:
         run: |
           python -c "import requests, sys; assert hasattr(requests, 'exceptions'); print('stub env ok:', sys.version.split()[0])"
 
+      # PHASE-14 真实基线库含第三方新闻正文且是 WAL 活库，不进版本控制。
+      # 这里从受版本控制的脚本重建结构等价隔离库，让 T2_RealReplay 的
+      # 5 项测试按原断言真实执行；不连生产库、不读凭据、不降级断言。
+      - name: Build PHASE-14 CI fixture baseline
+        run: |
+          python tools/ci_fixtures/phase14_baseline.py \
+            --out "$RUNNER_TEMP/fio-phase14/chain14.db" \
+            --manifest "$RUNNER_TEMP/fio-phase14/manifest.json"
+          echo "FIO_P14_BASELINE=$RUNNER_TEMP/fio-phase14/chain14.db" >> "$GITHUB_ENV"
+
       - name: Baseline regression (original entry, unchanged)
         run: |
           set -o pipefail
@@ -66,7 +76,11 @@ jobs:
           assert data['totals']['fail'] == 0
           assert data['totals']['error'] == 0
           assert data['base_entry_unchanged'] is True
-          print('PHASE-15-18 coverage: OK')
+          # 环境缺失造成的 SKIP 不能再冒充覆盖：5 项真实回放必须在 CI 实跑。
+          assert data['totals']['skip'] == 0, (
+              'unexpected SKIP in extended regression: '
+              + json.dumps(data['skipped'], ensure_ascii=False))
+          print('PHASE-15-18 coverage: OK (skip=0)')
           PY
 
       - name: Secret scan (no repository secrets used)
