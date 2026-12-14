@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 5,
+        "calls": 6,
         "errors": 0,
-        "requests": 5
+        "requests": 6
       }
     },
-    "calls": 5,
+    "calls": 6,
     "date": "2026-12-15",
     "errors": 0,
-    "input_tokens": 31791,
-    "output_tokens": 3042,
-    "requests": 5
+    "input_tokens": 38262,
+    "output_tokens": 3633,
+    "requests": 6
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -87,41 +87,6 @@
       "telegram_message_id": 307,
       "title": "北安普顿解雇主帅克里斯·霍格",
       "updated_at": "2026-12-02T12:00:58.881038+00:00"
-    },
-    "0405dda1c690": {
-      "article_title": "Chelsea star Pedro Neto restrained by Craig Bellamy as he clashes with Wales bench after being sent off for Portugal",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "1b6744745d34d232",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 162
-        }
-      ],
-      "created_at": "2026-11-18T00:00:57.601716+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "ca6e093e0d80ce03",
-      "event_id": "0405dda1c690",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-18T00:00:57.601716+00:00",
-          "origin": "created",
-          "title": "Chelsea star Pedro Neto restrained by Craig Bellamy as he clashes with Wales bench after being sent off for Portugal",
-          "url": "https://www.thesun.co.uk/sport/41055183/portuga-wales-pedro-neto-red-card-craig-bellamy"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41055183/portuga-wales-pedro-neto-red-card-craig-bellamy",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 162,
-      "title": "佩德罗·内托染红后与威尔士替补席冲突，贝拉米出面拉架",
-      "updated_at": "2026-11-18T00:00:58.171273+00:00"
     },
     "057aae8f541e": {
       "article_title": "Sporting 2 Man Utd 2: Lammens horror show costs Pochettino first win in rollercoaster clash after TWO howlers",
@@ -5828,6 +5793,41 @@
       "title": "巴尼特中场伊赛亚·诺埃尔-威廉姆斯被控三项强奸罪及一项与儿童进行性交流罪",
       "updated_at": "2026-11-24T14:00:56.286932+00:00"
     },
+    "d36f3a926a18": {
+      "article_title": "Hull stars wear JAMIE O’HARA MASK after scoring vs Spurs with fans hailing it as ‘greatest celebration in Prem history’",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "a0cbbd94af2c6c35",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 419
+        }
+      ],
+      "created_at": "2026-12-14T21:00:56.638729+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "2a73ba93faeebdfc",
+      "event_id": "d36f3a926a18",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-14T21:00:56.638729+00:00",
+          "origin": "created",
+          "title": "Hull stars wear JAMIE O’HARA MASK after scoring vs Spurs with fans hailing it as ‘greatest celebration in Prem history’",
+          "url": "https://www.thesun.co.uk/sport/41391146/hull-city-tottenham-jamie-ohara-mask-goal-celebration"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41391146/hull-city-tottenham-jamie-ohara-mask-goal-celebration",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 419,
+      "title": "赫尔城球员戴奥哈拉面具庆祝，嘲讽热刺门将失误",
+      "updated_at": "2026-12-14T21:00:57.271593+00:00"
+    },
     "d406549a7eee": {
       "article_title": "Why Man City believe they will WIN Premier League fight despite 958-page dossier accusing 9 chiefs of £830m ‘sham’ plot",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-14",
-  "last_scan_at": "2026-12-14T20:00:59.164622+00:00",
+  "last_scan_at": "2026-12-14T21:00:53.092455+00:00",
   "last_summary_sent_at": "2026-12-13T22:01:27.064980+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,126 @@
     "updated_at": "2026-12-13T22:01:27.042623+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Official Spurs Website Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-14T21:00:53.095858+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPank5QjR5cFJJaFdPUXE1enkybHJBUWFrTHJVT2FUU0dIMGowTkstRUxtcWpfRjF3aHQ5Z3UxLXBQOTN1MGk4VDRpUWgzY0xBSHRGSGhYMXYtTWh0VDRDWlRnYWRYYzlzTC1RTW5tajdwTklBbXF0N0RBWDVuTUk3VHRTVlVQT1NpTS1jWnBoVVlmYXlOZjZfU1BVOA?oc=5",
+      "published": "2026-12-14T20:43:34+00:00",
+      "publisher": "https://www.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Official Spurs Website - Tottenham Hotspur"
+    },
+    {
+      "desc": "Arsenal vs Man Utd Referee: Jarred Gillett, James Bell on VAR (20 December) The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-14T21:00:53.095893+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTEFKMXdhT3NadDNQM2xUUGYzaXQ1ekQ1SWxUc3d4M3ptblhUSy1nSFU5SHRQSDI4VTR1TmFHWmZqQmlndFl3UkoyNFU2QlV1WVg4VUFzNThWbGJwWTBadEhFb0hBTEt6NXdJYVM3MWdYTGpKMVFNNmgxNFRQUkt1Q3NlN0M4MVQyeDdvYTFrbXBYNnNrdVREcm9IOGZuSHd1QVV4azNB?oc=5",
+      "published": "2026-12-14T20:43:09+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Arsenal vs Man Utd Referee: Jarred Gillett, James Bell on VAR (20 December) - The False 9"
+    },
+    {
+      "desc": "HULL have pulled off one of the most brutal celebrations after scoring against Tottenham - and it involves a hilarious m",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-14T21:00:53.095920+00:00",
+      "link": "https://www.thesun.co.uk/sport/41391194/what-mask-do-hull-players-put-on-against-tottenham/",
+      "published": "2026-12-14T20:39:59+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "What mask do Hull players keep putting on during Premier League match against Tottenham?"
+    },
+    {
+      "desc": "HULL CITY stars left fans in stitches by celebrating their goals against Tottenham by wearing a mask of ex-Spurs star Ja",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-14T21:00:53.095948+00:00",
+      "link": "https://www.thesun.co.uk/sport/41391146/hull-city-tottenham-jamie-ohara-mask-goal-celebration/",
+      "published": "2026-12-14T20:34:05+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Hull stars wear JAMIE O’HARA MASK after scoring vs Spurs with fans hailing it as ‘greatest celebration in Prem history’"
+    },
+    {
+      "desc": "ARSENAL are top of the Premier League for Christmas once again after a convincing 4-1 win over Bournemouth. Boss Mikel A",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-14T21:00:53.095974+00:00",
+      "link": "https://www.thesun.co.uk/sport/41390613/arsenal-martin-odegaard-kai-havertz-bournemouth-tactics/",
+      "published": "2026-12-14T20:19:47+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "How Arsenal’s ‘NBA pick-and-roll’ ploy crushed Bournemouth to get Mikel Arteta’s men back to winning ways"
+    },
+    {
+      "desc": "Fabrizio Romano reports retirement of Italian defender Francesco Acerbi — Interia Sport UA.NEWS",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-14T21:00:53.096004+00:00",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRnViR0NhU1NVekYtOERvNXhXQU0tNVB2NTBkZi00bWRMZ0ZoRW9YVjBiSlRZc1loaXkzTFhLVE0tWmx0MzVjMEVIVXBFeFNoUExlcTJ1aUliNDB1SFBlNHRPNE1OdzIydk95NkFhQXdTVmNjTjJFMGpuTWprTUhMdFpSM0tVS21BbkQ5a0pVblJ3SWZDc3dSM1pHNGR3QThIMkM5SmpnajVvTXpBUFppM2ZqcGttVDR2MFlsNGZQQnZxeEZTOWsyb05oMU0?oc=5",
+      "published": "2026-12-14T20:12:12+00:00",
+      "publisher": "https://ua.news",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano reports retirement of Italian defender Francesco Acerbi — Interia Sport - UA.NEWS"
+    },
+    {
+      "desc": "Bristol City / Liverpool - Women's FA Cup - undefined, undefined Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-14T21:00:53.096032+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXRxRk42Tm1ySk5DNzZGVUhvOEZ1ODVUckQwU3FrMktKMEE2dGgwRjdJeFB3aElXSGNtVlJfWTViUW91M3FUbTlyTE12RUxlUDlHc3JGSGtEZFprVVlRclVuWUNIZ3Uyc2NyLXMxMFlUM0hFZ2JaZXZGdmh2VXdMV0toanFJTE1tSUMzUjRabGR2YVpwTzJQQml3?oc=5",
+      "published": "2026-12-14T20:09:26+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Bristol City / Liverpool - Women's FA Cup - undefined, undefined - Liverpool FC"
+    },
+    {
+      "desc": "Jamie Carragher says Manchester United have to stop trying to play like a top team away from home if they are to improve",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-14T21:00:53.096054+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13623900/manchester-united-have-got-to-stop-playing-like-a-top-team-away-from-home-and-need-to-play-like-a-relegation-side-says-jamie-carragher",
+      "published": "2026-12-14T20:04:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Carra: Man Utd must stop trying to play like a top team away from home"
+    },
+    {
+      "desc": "NICK POWELL has opened up about discovering Sir Alex Ferguson's retirement after waking up from surgery. The midfielder ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-14T21:00:53.096079+00:00",
+      "link": "https://www.thesun.co.uk/sport/41390616/man-utd-nick-powell-surgery-tumour-alex-ferguson-retired/",
+      "published": "2026-12-14T20:03:23+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Former Man Utd star woke up from ‘horrendous’ surgery on tumour to discover Sir Alex Ferguson had retired"
+    },
+    {
+      "desc": "QUINTON FORTUNE has hailed Manchester United fans for their patience during the club's nightmare season, claiming suppor",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-14T21:00:53.096103+00:00",
+      "link": "https://www.thesun.co.uk/sport/41390878/man-utd-fans-hailed-for-restraint-during-difficulties/",
+      "published": "2026-12-14T20:02:47+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘Others would’ve thrown things!’ – Man Utd fans hailed for restraint during nightmare season by former star"
+    },
+    {
+      "desc": "Steven Gerrard has told Arne Slot to 'just don't really speak' about his time at Liverpool after the former Reds boss re",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-14T21:00:53.096141+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16369047/Steven-Gerrard-tells-Arne-Slot-quiet-Liverpool-legend-says-former-team-terrible-boring-Dutchman-season-ex-boss-complained-hed-charge-hadnt-won-league.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-14T19:57:15+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Steven Gerrard tells Arne Slot to keep quiet: Liverpool legend says his former team were 'terrible' and 'boring' under Dutchman last season "
+    },
+    {
+      "desc": "Forever Blue Membership 2026/27 – Available Now! Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-14T21:00:53.096169+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMlRpTS0zRXVuam5GNTFDTDZieXNKTE1wOFdRa3B1Y083ZlRDekxsUUJWNEwxeGFaUVM0dUlONjQ4OHM1LVZncXdRNmFNeVdjTjU0dEtkSkZkSjVaWEo2ZFN0clVvUGozem9KZ2ZwaUhLTDd5eVFLd3pmOVY0X1RJTHpXcjFQX3lYLU1YU08tVjNUaThH?oc=5",
+      "published": "2026-12-14T19:20:16+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Forever Blue Membership 2026/27 – Available Now! - Premier League"
+    },
     {
       "desc": "Liverpool to play Bristol City in Women's FA Cup fourth round Liverpool FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7070,6 +7190,16 @@
       "publisher": "https://www.mancity.com",
       "source": "https://www.thefa.com/rss",
       "title": "City to play London City Lionesses in Women's FA Cup fourth round - Manchester City FC"
+    },
+    {
+      "desc": "Women’s FA Cup draw reveals Chelsea’s fourth round opponents | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-14T21:00:53.096281+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZURKRGg2c0dMX1Y3Q1JDOXJMOEFZZTlKMVg4Unp5c3JXVG5oeUtNLXJBeDhsaElMUXU3U1pzX2FYQ2pOcGQzS3daeU5jNmNyc3l3Vy1CZjZnSnQxMGtEdkk5dDZmSk5FaXRDajdkcHdabnB5T1E3VzV2Q2ZjRnFfNTlUUWhhSDQ3anhuX01ZeVAyekxWQndwdDhLNlNucWo0SGc?oc=5",
+      "published": "2026-12-14T19:00:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Women’s FA Cup draw reveals Chelsea’s fourth round opponents | News | Official Site - Chelsea Football Club"
     },
     {
       "desc": "Welcome to Daily Mail Sport's live coverage for the latest updates of Hull City's Premier League clash with Tottenham.",
@@ -7130,6 +7260,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Charity renews calls for temporary concussion subs"
+    },
+    {
+      "desc": "OLIVER HOLT: Mauricio Pochettino's arrival in Manchester has not had the immediate galvanising effect on United's player",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-14T21:00:53.096415+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16368097/Mauricio-Pochettino-Manchester-United-crisis-dead-cat-bounce.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-14T18:31:47+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Mauricio Pochettino's new manager bounce at Man United has become a dead cat bounce and the crisis has got worse since he arrived"
     },
     {
       "desc": "",
@@ -7412,6 +7552,16 @@
       "title": "Which Non-League clubs are in the FA Trophy fourth round proper? Full draw revealed - The Non-League Football Paper"
     },
     {
+      "desc": "Hartlepool United learn opponents in fourth round of FA Trophy & prizemoney available Hartlepool Mail",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-14T21:00:53.096911+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV1hHZjROSlBXUF9ramVFN0VYSVpXcUxrVDFBTG1qcTNTYjFZMDNISXRQSlhsd0h1V2x5S2JuSTNkdGFYQ1V5TmNSNGRzT1NxRmN5RTF3UGVhelZ5RWV5WWoxdVZoc2VVTU1TYkJLUjRGaWJHSDZxSVJBVFN1MFUzSEVWQ1VvMTFGUkxBYm1Ga213b0RyNDdteE1jTk4wUUhiZkI3WTNmdFduaTAyR3FTSnhKb3BIUlJCZGM1Z19tNDk4VVhGdkU1R3NiWmpUYmtLQTR3RlEwNkMzQzJRWjBQckJVeDZaTk5rT3RwOWl3?oc=5",
+      "published": "2026-12-14T15:57:00+00:00",
+      "publisher": "https://www.hartlepoolmail.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Hartlepool United learn opponents in fourth round of FA Trophy & prizemoney available - Hartlepool Mail"
+    },
+    {
       "desc": "THE EFL has confirmed that every fixture will be shown live on Sky Sports over the festive period. From December 26 to J",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-14T16:00:53.182160+00:00",
@@ -7580,6 +7730,16 @@
       "publisher": "https://www.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Wieke Kaptein signs new contract at Chelsea | News | Official Site - Chelsea Football Club"
+    },
+    {
+      "desc": "Wieke Kaptein on Chelsea's 'new legacy', personal growth and team targets | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-14T21:00:53.097151+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2RuejVBUGN5b05YS0lZS2lZbWNRREJnT2pzMnk0NFcwbkZMdmZIY3BhamFmYnBYV1RNcHMwcTVfdHU0T3VKWDZ4UklsR1R6MGJFaFBIcnpZbnFSMTJEYXRWUjBTNjJWRFlNTlVRNmxrZ1lpYy1EcFlMV24zRHVfN0dKN2NmYUFqYWdEZEhuXzlYQ0luQ1dvSWY2elpPT2FIU2twZXJOTVZXVWR6dXRhbQ?oc=5",
+      "published": "2026-12-14T15:00:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Wieke Kaptein on Chelsea's 'new legacy', personal growth and team targets | News | Official Site - Chelsea Football Club"
     },
     {
       "desc": "Analysis: Wieke Kaptein's importance to Chelsea as she signs new deal | News | Official Site Chelsea Football Club",
@@ -8380,170 +8540,9 @@
       "publisher": "https://www.salisburyjournal.co.uk",
       "source": "https://www.thefa.com/rss",
       "title": "Whites knocked out of FA Trophy after 5-1 loss at Boreham Wood - Salisbury Journal"
-    },
-    {
-      "desc": "BRUNO GUIMARAES clapped back at his critics on Sunday after netting a crucial goal in Arsenal's 4-1 win over Bournemouth",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-14T10:00:55.949936+00:00",
-      "link": "https://www.thesun.co.uk/sport/41382808/bruno-guimaraes-arsenal-jamie-carragher-criticism-response/",
-      "published": "2026-12-14T09:26:51+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "‘A lot of lies’ – Bruno Guimaraes claps back at Jamie Carragher after Arsenal star was branded ‘fake’"
-    },
-    {
-      "desc": "Price Changes Fantasy Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T10:00:55.949952+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tZ0lZME5fTXAzVXRBMThrNEQ3NVVWQjR2NXc0NlcwVXN6ZHRXcmp3U3lxLV9TQ09xck1UT2toS2haSTdkVml6ZHB4aEUzRkVYUTFLSklYb2RlTVNTeHU0?oc=5",
-      "published": "2026-12-14T09:15:51+00:00",
-      "publisher": "https://fantasy.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Price Changes - Fantasy Premier League"
-    },
-    {
-      "desc": "FPL GW16 Wildcard Draft: Haaland Captain, Brentford Trio thefalse9.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T10:00:55.949968+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwdEhneGZSZXRLb0hHY3ktZzhhM01UdWZCNkFrQTJycW81QTdRQXhkeUpDT0xMWThxYTVmZVFKZ04zTE9VU0pieXl4a0h0YUJ3RXlrUEdVNVpaanJ5WGo1dUJwUnBRSjNXYVE?oc=5",
-      "published": "2026-12-14T09:14:29+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "FPL GW16 Wildcard Draft: Haaland Captain, Brentford Trio - thefalse9.com"
-    },
-    {
-      "desc": "Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T12:00:54.901655+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
-      "published": "2026-12-14T09:13:49+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "- Arsenal Direct"
-    },
-    {
-      "desc": "Every word from Pochettino's press conference Manchester United Website",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T12:00:54.901672+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWmNWZDdGRklwd0xmbmQ2bXktUVE0T3ZtRDR6VXdVeUgtQVd0YUZ6LUxQeFVHeG9YUkJvNmUtaEFuWVNQVFNkdlZnempKczBuWnMzX05UazZKT3B4UkoxYVJRSmM1RWt1M2lSNnI3a1F1WnhwQ1dQQWJrLWdONk8tczgtSnVLN3hsYUFNdzZxTDJqREloYUFNRXJBbVRVVmNSZ3c?oc=5",
-      "published": "2026-12-14T09:06:51+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Every word from Pochettino's press conference - Manchester United Website"
-    },
-    {
-      "desc": "Coming soon: Maresca’s City v Bradford press conference Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T10:00:55.949985+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ19vei1DWUtSWTd6RFcyX1g0UU9jb3hzZEdablQ4RWpBZTFxRGdVNDNLNDJJR2d5d3ltS196R2RQamlyRWZnXy0tZUVGYURaVWhZSEVRSjRoNnJiN3h3QTFFZEFwNGVaaTZrVU1EdGEyYU5zSXItV2g1Rk5KVDR3dTZxNmNxOWZPTWsybHVIanRsUXpsdktfZFhzWFR4dWFJa01HTjF0ZXJnekxDUlc5eg?oc=5",
-      "published": "2026-12-14T09:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Coming soon: Maresca’s City v Bradford press conference - Manchester City FC"
-    },
-    {
-      "desc": "Liverpool open talks to sign €40m market opportunity www.footballtransfers.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T16:00:53.183261+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQzBJc3h1RGlGUlJYX2dYSUc1MVpkVHM3eGoxOVpYYmREZWx2aXJRTXNyYWpSQnJRWGdrbjhQa0xCX2l1VFA2ZHI3WFFTUkx4akpKaEtab2VaXzZ6cmtKem1tWDRGa01mLWZUNVVjZGJrN3hiUE1INE1RVUt2aUNsYTBFYXFKMllyOU9GLTVVYjU2S01Fc21PZ0tmSGVGRy15STVWb29FZGpYSW5vNGF4UnJwTzc2RkFRV3dla2tPbmdiUQ?oc=5",
-      "published": "2026-12-14T09:00:00+00:00",
-      "publisher": "https://www.footballtransfers.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Liverpool open talks to sign €40m market opportunity - www.footballtransfers.com"
-    },
-    {
-      "desc": "FORGET jingle bells, the only thing ringing at Old Trafford this Christmas are alarms. Mauricio Pochettino's downtrodden",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-14T09:00:58.363699+00:00",
-      "link": "https://www.thesun.co.uk/sport/41382648/man-utd-airport-crystal-palace-loss-bottom-table-christmas/",
-      "published": "2026-12-14T08:55:59+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd flops leave Manchester Airport at 1am after Palace defeat as they face being bottom on Christmas"
-    },
-    {
-      "desc": "Albion outline stadium and ticketing changes for 2027/28 season Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T14:01:04.877212+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbjR0OHZTNUtMVEo1N3pRendWUTREaXcwcUtsT2wwV3BsYl8zejlCRUxfeDdnb2ZVZm84bzMyQ2xzX21GNlFPLVpxVk9ReFJXc3lIZ3JWdlBWLVE0S3AwZERsem81blBmYWZpdEYtQzJqdE80UUNyU2luY3NwMnNqMWVBTnFlV3ZVS1U0SXZ1TVpMU0VEdm9EN29oQU56R3VxNDd2Zk9oTnhMTm8y?oc=5",
-      "published": "2026-12-14T08:53:50+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Albion outline stadium and ticketing changes for 2027/28 season - Premier League"
-    },
-    {
-      "desc": "LEEDS are planning a staggering £1BILLION rebuild of their legendary Elland Road ground that would increase capacity to ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-14T09:00:58.363718+00:00",
-      "link": "https://www.thesun.co.uk/sport/41382452/premier-league-leeds-elland-road-stadium-rebuild/",
-      "published": "2026-12-14T08:46:53+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Premier League club planning £1BILLION stadium project which will see capacity rise to 53,000"
-    },
-    {
-      "desc": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules b",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-14T09:00:58.363736+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T08:44:40+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Man City appeal against financial breaches verdict under way"
-    },
-    {
-      "desc": "FPL player price changes - risers, fallers and top transfers for Gameweek 16 Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T09:00:58.363752+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVjlEWEJPMk5waXk0M3JTVnF5STZOZ2k2c0Fpbl9WSTlITWpQQW5sM29DQk5ieXlWWFpUNFZSeEI1bl9SamxrYm5LbDRLWktZa2tIZjc1d0JaRlUzdlJndTJGeVQ0N2VFd3AtR3VUWjRuYWtGTjFwWlU2SFh3cE9DUzJ5TVpzRkkwbEZBNmlFRjZGVHVhdWtydFlLTmQ4T2w4MFlBalBPZkdMcFlzS1hoVFZyc1RDb0ZOOGNN?oc=5",
-      "published": "2026-12-14T08:37:30+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "FPL player price changes - risers, fallers and top transfers for Gameweek 16 - Premier League"
-    },
-    {
-      "desc": "WAYNE ROONEY was caught in an awkward moment after presenting Amy Hunt with her award at SPOTY. The Manchester United le",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-14T09:00:58.363767+00:00",
-      "link": "https://www.thesun.co.uk/sport/41382691/wayne-rooney-awkward-kiss-amy-hunt/",
-      "published": "2026-12-14T08:35:59+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Wayne Rooney in awkward double kiss fail with Amy Hunt as I’m A Celeb winner presents runner with SPOTY award"
-    },
-    {
-      "desc": "Jaye's Watford Reaction Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T09:00:58.363780+00:00",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wcUVmVlU3WmNIdzZnZm1Md3NhaTZwWnZ1bC1ndlBzRklSWFBUZ053TmVnd3liTE5mRWtlWWJCeFBOYWN5OHJiOXVOV2lwSnM3eWFVR0NWa0ZmTFVuNWVsZXlyRTRKSkJCUUZ4SmQ0aDVyeFM4Y1FJ?oc=5",
-      "published": "2026-12-14T08:29:51+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Jaye's Watford Reaction - Premier League"
-    },
-    {
-      "desc": "Colbran strikes late as Worthing get better of Forest Green Rovers to make FA Trophy progress SussexWorld",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T09:00:58.363794+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcVZEVmVaX2Z4aTBWU1BrVFlxZXZENnhvTm5ISE5KOXRzOU1XMjJmRy1UY3JaVHZMTmF4OHRuV25hRVJEN2ZuSnBQWklTSGxhZmhOMmlmSDJiYS10bk5Nd05JbDcxTk92R0dRZmNDb2FJeUc3Q1FjTzcwVVduYktuOUxOU0RHb2ZSS3doazJIZlZiNXNyMVhOeFU0c29MTkFBWTRsSGw2aWs0MG40M2NpdERnaV9udkpi?oc=5",
-      "published": "2026-12-14T08:29:00+00:00",
-      "publisher": "https://www.sussexexpress.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Colbran strikes late as Worthing get better of Forest Green Rovers to make FA Trophy progress - SussexWorld"
-    },
-    {
-      "desc": "Ruben Dias Fit: Man City Reporters Doubt Barcelona Move Daily Beirut",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T09:00:58.363806+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3p4NzZWR1FreTNlcU9GMzl4MnpIVlJVTnVmNkt1ME8yMHZJWFBBRFIzd3RKZVMtLVEtNXNjdVZ4czV0R2o1Mzl1RGktVzJtRDNtTWFiWTdMRDBWbEYtVy1Mc21EcC16Y1FoSUExaTFRSnp5NGZjY08wMTVScVFsS0sxdkhZbzI1bnFiRFF4eGRJRlVLd2R3?oc=5",
-      "published": "2026-12-14T08:28:44+00:00",
-      "publisher": "https://dailybeirut.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Ruben Dias Fit: Man City Reporters Doubt Barcelona Move - Daily Beirut"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41055183/portuga-wales-pedro-neto-red-card-craig-bellamy",
     "https://www.thesun.co.uk/sport/41053612/man-utd-silvia-tuya-first-female-coach",
     "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeHBlU1BNVGNveTN6THpJQmhfRFkzdzhlVU0yUVVFSHd4Q0phcHVBTmpOWmFSMnJpYlpLYzFOWE5od2d5ZnE3bmxadzdtbmY4X0xkMVA3SjNyMUZsR0lLWHRZZmZrMlUzUEVtZmxMajVkUVQ3NFZnNGYtT3FCR1JUYUhIVXJLRy1nNUNtdFZhTTFWeDlodldXbjNMM29vMlV5X2lkdWxkZ25Na0U0QW9fMEZmUnViZUlXNjBCam80aDZFZlhWSVY1VGVCbmUwTWtXbEdHTVFwdXRMMXZuOWVXdUZJUHRyQXR3ZVpGbWhQYXJqNU0",
     "https://www.thesun.co.uk/sport/41055832/man-utd-news-mauricio-pochettino-usa-frewell-statement",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41380895/maguire-heaven-head-clash-man-utd-crystal-palace",
     "https://www.skysports.com/football/news/12040/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat",
     "https://www.thesun.co.uk/sport/41382648/man-utd-airport-crystal-palace-loss-bottom-table-christmas",
-    "https://www.thesun.co.uk/sport/41383606/man-city-appeal-premier-league-financial-breaches"
+    "https://www.thesun.co.uk/sport/41383606/man-city-appeal-premier-league-financial-breaches",
+    "https://www.thesun.co.uk/sport/41391146/hull-city-tottenham-jamie-ohara-mask-goal-celebration"
   ],
   "s_overflow": {},
   "schema_version": 4
