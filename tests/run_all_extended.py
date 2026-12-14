@@ -15,6 +15,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import importlib.metadata as metadata
 import json
 import os
@@ -50,6 +51,45 @@ def _git(args: list[str]) -> str:
                                        text=True).strip()
     except Exception:
         return "NOT_AVAILABLE"
+
+
+def _git_identity(args: list[str]) -> tuple[str, str]:
+    """返回 `(值, 取不到的原因)`。取不到时为 "unavailable" —— 不拿别的 HEAD 冒充。"""
+    try:
+        out = subprocess.check_output(["git", *args], cwd=ROOT,
+                                      stderr=subprocess.PIPE,
+                                      text=True).strip()
+    except Exception as exc:                    # noqa: BLE001
+        return "unavailable", f"{type(exc).__name__}: {exc}"
+    if not out:
+        return "unavailable", "git 返回空字符串"
+    return out, ""
+
+
+def _fixture_identity() -> dict:
+    """夹具身份：以被测代码实际读到的文件为准，声明值只用于交叉核对。"""
+    path = os.environ.get("FIO_P14_BASELINE") or ""
+    declared = os.environ.get("FIO_P14_FIXTURE_SHA256") or ""
+    out = {"fixture_path": path, "fixture_sha256": "unavailable",
+           "fixture_sha256_source": "unavailable", "fixture_sha256_error": ""}
+    if path and Path(path).is_file():
+        got = hashlib.sha256(Path(path).read_bytes()).hexdigest()
+        out["fixture_sha256"] = got
+        if declared and declared != got:
+            out["fixture_sha256_source"] = (
+                "computed_from_file; env 声明 "
+                f"{declared[:12]}… 与实际 {got[:12]}… 不一致")
+        else:
+            out["fixture_sha256_source"] = "computed_from_file" + (
+                "; matches FIO_P14_FIXTURE_SHA256" if declared else "")
+    elif declared:
+        out["fixture_sha256"] = declared
+        out["fixture_sha256_source"] = "env_declared_file_missing"
+        out["fixture_sha256_error"] = f"FIO_P14_BASELINE 文件不存在：{path}"
+    else:
+        out["fixture_sha256_error"] = (
+            "未设置 FIO_P14_BASELINE / FIO_P14_FIXTURE_SHA256")
+    return out
 
 
 def _iter_tests(suite):
@@ -155,12 +195,30 @@ def _main(argv=None) -> int:
             deps[name] = metadata.version(name)
         except metadata.PackageNotFoundError:
             deps[name] = "NOT_INSTALLED"
+    # 版本身份：被测代码提交 / 报告生成仓库 HEAD / 夹具哈希 三者分开记录。
+    # 取不到就写 unavailable + 原因，绝不用其它仓库 HEAD 冒充被测提交。
+    tested_commit, tested_err = _git_identity(["rev-parse", "HEAD"])
+    reporting_head, reporting_err = _git_identity(["rev-parse", "HEAD"])
+    fixture = _fixture_identity()
     report = {
         "schema": REPORT_SCHEMA,
         "executed_at": datetime.now(timezone.utc).isoformat(),
-        "head": _git(["rev-parse", "HEAD"]),
+        "tested_commit": tested_commit,
+        "tested_commit_source": "git rev-parse HEAD（cwd=被测代码树根）",
+        "tested_commit_error": tested_err,
+        "reporting_repository_head": reporting_head,
+        "reporting_repository_head_source":
+            "git rev-parse HEAD（cwd=报告生成目录；与本报告写入同一棵树时两者必然相等）",
+        "reporting_repository_head_error": reporting_err,
+        "fixture_path": fixture["fixture_path"],
+        "fixture_sha256": fixture["fixture_sha256"],
+        "fixture_sha256_source": fixture["fixture_sha256_source"],
+        "fixture_sha256_error": fixture["fixture_sha256_error"],
+        # 向后兼容别名：head 仅代表 tested_commit，不再作其它解释
+        "head": tested_commit,
         "branch": _git(["branch", "--show-current"]),
         "python": sys.version.split()[0],
+        "python_version": sys.version.split()[0],
         "python_executable": sys.executable,
         "platform": platform.platform(),
         "dependencies": deps,
@@ -205,9 +263,14 @@ def _main(argv=None) -> int:
     if args.report_md:
         lines = ["# 扩展回归测试报告", "",
                  f"- 执行时间: {report['executed_at']}",
-                 f"- HEAD: {report['head']}",
+                 f"- tested_commit: {report['tested_commit']}",
+                 f"- reporting_repository_head: "
+                 f"{report['reporting_repository_head']}",
+                 f"- fixture_sha256: {report['fixture_sha256']}",
+                 f"- HEAD: {report['head']}（等于 tested_commit）",
                  f"- 分支: {report['branch']}",
-                 f"- Python: {report['python']}",
+                 f"- Python: {report['python_version']}",
+                 f"- 平台: {report['platform']}",
                  f"- 命令: {report['command']}",
                  f"- 用例: {report['totals']['tests']} "
                  f"(PASS {report['totals']['pass']} / FAIL {report['totals']['fail']}"

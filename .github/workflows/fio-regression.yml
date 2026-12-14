@@ -44,12 +44,45 @@ jobs:
       # PHASE-14 真实基线库含第三方新闻正文且是 WAL 活库，不进版本控制。
       # 这里从受版本控制的脚本重建结构等价隔离库，让 T2_RealReplay 的
       # 5 项测试按原断言真实执行；不连生产库、不读凭据、不降级断言。
-      - name: Build PHASE-14 CI fixture baseline
+      - name: Build and validate PHASE-14 CI fixture baseline
         run: |
+          set -euo pipefail
+          FIXTURE_DIR="$RUNNER_TEMP/fio-phase14"
+          mkdir -p "$FIXTURE_DIR"
           python tools/ci_fixtures/phase14_baseline.py \
-            --out "$RUNNER_TEMP/fio-phase14/chain14.db" \
-            --manifest "$RUNNER_TEMP/fio-phase14/manifest.json"
-          echo "FIO_P14_BASELINE=$RUNNER_TEMP/fio-phase14/chain14.db" >> "$GITHUB_ENV"
+            --out "$FIXTURE_DIR/chain14.db" \
+            --manifest "$FIXTURE_DIR/fixture-manifest.json"
+          SHA=$(sha256sum "$FIXTURE_DIR/chain14.db" | awk '{print $1}')
+          python - "$FIXTURE_DIR" "$SHA" <<'PY'
+          import json
+          import sqlite3
+          import sys
+          from pathlib import Path
+
+          d, sha = Path(sys.argv[1]), sys.argv[2]
+          manifest = json.loads(
+              (d / "fixture-manifest.json").read_text(encoding="utf-8"))
+          assert sha == manifest["sha256"], (
+              f"manifest sha mismatch: file={sha} manifest={manifest['sha256']}")
+          expect = {"sources": 6, "raw_items": 49, "claims": 43,
+                    "evidence": 49, "events": 49}
+          for key, val in expect.items():
+              assert manifest["counts"][key] == val, (
+                  key, manifest["counts"][key], val)
+          conn = sqlite3.connect(f"file:{d / 'chain14.db'}?mode=ro", uri=True)
+          try:
+              for key, val in expect.items():
+                  got = conn.execute(
+                      f'SELECT COUNT(*) FROM "{key}"').fetchone()[0]
+                  assert got == val, (key, got, val)
+          finally:
+              conn.close()
+          (d / "fixture-sha-before.txt").write_text(sha + "\n",
+                                                    encoding="utf-8")
+          print("fixture verification OK:", sha)
+          PY
+          echo "FIO_P14_BASELINE=$FIXTURE_DIR/chain14.db" >> "$GITHUB_ENV"
+          echo "FIO_P14_FIXTURE_SHA256=$SHA" >> "$GITHUB_ENV"
 
       - name: Baseline regression (original entry, unchanged)
         run: |
@@ -67,12 +100,17 @@ jobs:
         run: |
           python - <<'PY'
           import json
+          import os
           data = json.load(open('fio-extended.json', encoding='utf-8'))
           mods = {m['module']: m['tests'] for m in data['modules']}
           print('module counts:', mods)
+          print('tested_commit:', data['tested_commit'])
+          print('fixture_sha256:', data['fixture_sha256'])
           for p in ('15', '16', '17', '18'):
               key = 'PHASE-' + p
               assert mods.get(key, 0) > 0, key + ' missing from extended run'
+          assert data['totals']['tests'] == 1420, data['totals']
+          assert data['totals']['pass'] == 1420, data['totals']
           assert data['totals']['fail'] == 0
           assert data['totals']['error'] == 0
           assert data['base_entry_unchanged'] is True
@@ -80,8 +118,40 @@ jobs:
           assert data['totals']['skip'] == 0, (
               'unexpected SKIP in extended regression: '
               + json.dumps(data['skipped'], ensure_ascii=False))
-          print('PHASE-15-18 coverage: OK (skip=0)')
+          # 报告必须记录被测提交，且与本次 workflow 的提交一致。
+          assert data['tested_commit'] == os.environ.get('GITHUB_SHA'), (
+              'tested_commit mismatch:', data['tested_commit'],
+              os.environ.get('GITHUB_SHA'))
+          assert data['fixture_sha256'] == os.environ.get(
+              'FIO_P14_FIXTURE_SHA256'), 'fixture sha mismatch in report'
+          print('PHASE-15-18 coverage: OK (1420 pass / 0 skip / tested_commit ok)')
           PY
+
+      - name: Verify fixture integrity after tests
+        if: always()
+        run: |
+          FIXTURE_DIR="$RUNNER_TEMP/fio-phase14"
+          if [ ! -f "$FIXTURE_DIR/fixture-sha-before.txt" ]; then
+            echo "fixture-sha-before.txt missing; fixture step did not complete"
+            exit 1
+          fi
+          BEFORE=$(cat "$FIXTURE_DIR/fixture-sha-before.txt")
+          AFTER=$(sha256sum "$FIXTURE_DIR/chain14.db" | awk '{print $1}')
+          echo "fixture sha256 before: $BEFORE"
+          echo "fixture sha256 after : $AFTER"
+          echo "$AFTER" > "$FIXTURE_DIR/fixture-sha-after.txt"
+          test "$BEFORE" = "$AFTER"
+
+      - name: Copy fixture evidence for artifact
+        if: always()
+        run: |
+          FIXTURE_DIR="$RUNNER_TEMP/fio-phase14"
+          for f in fixture-manifest.json fixture-sha-before.txt fixture-sha-after.txt; do
+            if [ -f "$FIXTURE_DIR/$f" ]; then
+              cp "$FIXTURE_DIR/$f" .
+            fi
+          done
+          ls -l fixture-manifest.json fixture-sha-before.txt fixture-sha-after.txt 2>/dev/null || true
 
       - name: Secret scan (no repository secrets used)
         run: |
@@ -134,4 +204,7 @@ jobs:
             fio-extended.log
             fio-extended.json
             fio-extended.md
+            fixture-manifest.json
+            fixture-sha-before.txt
+            fixture-sha-after.txt
           if-no-files-found: warn
