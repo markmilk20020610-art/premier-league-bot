@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 14,
+        "calls": 15,
         "errors": 0,
-        "requests": 14
+        "requests": 15
       }
     },
-    "calls": 14,
+    "calls": 15,
     "date": "2026-12-15",
     "errors": 0,
-    "input_tokens": 91999,
-    "output_tokens": 8913,
-    "requests": 14
+    "input_tokens": 97236,
+    "output_tokens": 9449,
+    "requests": 15
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -472,41 +472,6 @@
       "telegram_message_id": 403,
       "title": "曼城3-3切尔西：科尔威尔乌龙+双VAR争议，马雷斯卡旧主对决",
       "updated_at": "2026-12-12T20:00:53.621376+00:00"
-    },
-    "1009a6e2a56e": {
-      "article_title": "Mauricio Pochettino says he is ‘following my heart’ in farewell message to USA as he jets in to start work at Man Utd",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "19092d3e89dfe41b",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 165
-        }
-      ],
-      "created_at": "2026-11-18T08:00:57.032350+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "6a41390cec30dde8",
-      "event_id": "1009a6e2a56e",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-18T08:00:57.032350+00:00",
-          "origin": "created",
-          "title": "Mauricio Pochettino says he is ‘following my heart’ in farewell message to USA as he jets in to start work at Man Utd",
-          "url": "https://www.thesun.co.uk/sport/41055832/man-utd-news-mauricio-pochettino-usa-frewell-statement"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://www.thesun.co.uk/sport/41055832/man-utd-news-mauricio-pochettino-usa-frewell-statement",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 165,
-      "title": "波切蒂诺告别美国队，飞抵曼联上任",
-      "updated_at": "2026-11-18T08:00:57.569404+00:00"
     },
     "10ac37e1f9b5": {
       "article_title": "Mikel Arteta slapped with touchline BAN just 14 minutes into Arsenal’s clash against Man City",
@@ -3903,6 +3868,41 @@
       "title": "卡拉格炮轰切尔西防线：科尔威尔和福法纳像新手，不买中卫没戏",
       "updated_at": "2026-11-24T11:00:56.259761+00:00"
     },
+    "8caa7608c105": {
+      "article_title": "Toothless Tottenham hand Hull win as Tigers move up to sixth",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "853d85b06041ef69",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 423
+        }
+      ],
+      "created_at": "2026-12-15T05:01:08.549996+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "2f9a057674dfeb84",
+      "event_id": "8caa7608c105",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-15T05:01:08.549996+00:00",
+          "origin": "created",
+          "title": "Toothless Tottenham hand Hull win as Tigers move up to sixth",
+          "url": "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/report/559589"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/report/559589",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 423,
+      "title": "赫尔城2-0热刺升第六，热刺门将乌龙送礼",
+      "updated_at": "2026-12-15T05:01:09.785404+00:00"
+    },
     "8cf58fbfb0ec": {
       "article_title": "Mauricio Pochettino's Man United rallying cry: New boss promises fans it will be a 'SPECIAL' season - despite club sitting in drop zone - as",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-15",
-  "last_scan_at": "2026-12-15T04:00:49.042736+00:00",
+  "last_scan_at": "2026-12-15T05:01:05.085405+00:00",
   "last_summary_sent_at": "2026-12-14T22:01:29.443320+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,36 @@
     "updated_at": "2026-12-14T22:01:29.420315+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Van Hecke Injury Update: Fit for Anfield, Tosin Has Calf Problem (15 December) The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-15T05:01:05.087467+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa19jdG9Zd2x0S0pBN3BuVFphT29RdE0wcjNEQnlLTzFPc3p2eFVKV1I3ZlM5bm5QQkFuZ0FRMzJGbmprX1FNcWx5S3JCT3B3cEJIWmplTy1CdUVCQmJmcHVwUEp4ZjhNNDhGVG54ejBuc2FhWWhTaVZBUzRlWEwyWG4yVGdjN3JUOXJPWVpjUnVnMnZoemZsMnRybmloQlVhUEE?oc=5",
+      "published": "2026-12-15T04:43:50+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Van Hecke Injury Update: Fit for Anfield, Tosin Has Calf Problem (15 December) - The False 9"
+    },
+    {
+      "desc": "Man City News Today: Appeal Opens in London, Maresca Comments and Bradford Tie (15 December) The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-15T05:01:05.087490+00:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WMEZRUVhUTlNKMnVBd1huYl9mRWM3eGlzcVU3a0JRcVcxVnRmTmUxT0NvS2tsWUw2ampSZU93amUxNEVyT09LazM5NUE1cElaRmpoSDB0YWN3Qi03eUZhY05XNlZya0tvMkJMdjNCQ0xFMFNxYVZlT0RwVQ?oc=5",
+      "published": "2026-12-15T04:37:22+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Man City News Today: Appeal Opens in London, Maresca Comments and Bradford Tie (15 December) - The False 9"
+    },
+    {
+      "desc": "Hull City News Today: Spurs Win, McBurnie Injury and Man City Trip (15 December) The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-15T05:01:05.087508+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IUVBTUmRKX1RSWDZHclNrYUFldHRnX2pBZ0E0UWM4RlVQTnpfSWZzZl8wVjhlOVVjSG9qR1RtcWh0ejFoZkJIWVB1UXJTZTdaWVN1V1BwczhIOVJQSXhVLURQV3BjSlpyZTZWNjhBbllTVWJjWjBnWE9lR20?oc=5",
+      "published": "2026-12-15T04:34:24+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Hull City News Today: Spurs Win, McBurnie Injury and Man City Trip (15 December) - The False 9"
+    },
     {
       "desc": "Under 18s - 2020 - Red Bull International Cup Liverpool FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -8510,40 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Ex-Prem star accuses Joao Felix of calling him ‘f***ing dwarf’ – ‘nothing like this has happened to me in 12 years’"
-    },
-    {
-      "desc": "[Dec 14] Arsenal beat Bournemouth 4-1, Odegaard hits 50 goals, Arteta on team meeting, and more Buttondown",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T14:01:04.876643+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMzFnYUhueEx2c2ZKSW55U3NScWVNWDVMUk1ZMjluYnF4TnlZcFFUZU5LOW5JUXNTRW4yRGVQcUtjdnFiQlBIRW1XanZaLVd5UndFMzVYVHNWUkZzbjNreUhsRWUxcWlEc0ZDM2cyckNRRHh3dnpiSjNrX2d4TUpwNUhmQkxVZG9CN3UtN2l5eGxCWE83U0E?oc=5",
-      "published": "2026-12-14T13:08:17+00:00",
-      "publisher": "https://buttondown.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "[Dec 14] Arsenal beat Bournemouth 4-1, Odegaard hits 50 goals, Arteta on team meeting, and more - Buttondown"
-    },
-    {
-      "desc": "Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has died aged 79.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-14T14:01:04.876662+00:00",
-      "link": "https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T13:07:47+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "'A force of nature' - Rangers & Scotland winger Johnston dies"
-    },
-    {
-      "desc": "Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-14T14:01:04.876680+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T13:07:01+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Can Man Utd find an answer to their defensive mess?"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41055832/man-utd-news-mauricio-pochettino-usa-frewell-statement",
     "https://www.bbc.co.uk/sport/football/articles/cm782wnwzvq3o",
     "https://www.dailymail.com/sport/football/article-16302359/man-united-jj-gabriel-real-madrid-legal-fight.html",
     "https://www.bbc.co.uk/sport/football/articles/c69q8jy924y4o",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41383606/man-city-appeal-premier-league-financial-breaches",
     "https://www.thesun.co.uk/sport/41391146/hull-city-tottenham-jamie-ohara-mask-goal-celebration",
     "https://www.thesun.co.uk/sport/41392047/patrice-evra-accuses-qpr-throwing-man-city-clash",
-    "https://www.skysports.com/football/news/12040/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus"
+    "https://www.skysports.com/football/news/12040/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus",
+    "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/report/559589"
   ],
   "s_overflow": {},
   "schema_version": 4
