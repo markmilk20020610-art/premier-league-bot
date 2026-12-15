@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 9,
+        "calls": 10,
         "errors": 0,
-        "requests": 9
+        "requests": 10
       }
     },
-    "calls": 9,
+    "calls": 10,
     "date": "2026-12-15",
     "errors": 0,
-    "input_tokens": 64478,
-    "output_tokens": 6022,
-    "requests": 9
+    "input_tokens": 70034,
+    "output_tokens": 6717,
+    "requests": 10
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3448,6 +3448,41 @@
       "title": "南安普顿2-0米德尔斯堡：Spygate恩怨再燃，赛后爆发激烈冲突",
       "updated_at": "2026-11-28T01:00:59.100594+00:00"
     },
+    "79f4f24e74dd": {
+      "article_title": "Man Utd legend Patrice Evra accuses QPR of deliberately THROWING Man City clash which saw Aguero win title",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "c4f1dcbd570b8520",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 421
+        }
+      ],
+      "created_at": "2026-12-15T00:01:08.775603+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "64b424580863c297",
+      "event_id": "79f4f24e74dd",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-15T00:01:08.775603+00:00",
+          "origin": "created",
+          "title": "Man Utd legend Patrice Evra accuses QPR of deliberately THROWING Man City clash which saw Aguero win title",
+          "url": "https://www.thesun.co.uk/sport/41392047/patrice-evra-accuses-qpr-throwing-man-city-clash"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41392047/patrice-evra-accuses-qpr-throwing-man-city-clash",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 421,
+      "title": "埃弗拉指控QPR故意输球送曼城夺冠",
+      "updated_at": "2026-12-15T00:01:09.532998+00:00"
+    },
     "7d1923ae5ee1": {
       "article_title": "Moment Bayern legend Manuel Neuer injures himself in freak accident cutting a CAKE",
       "attempts": 1,
@@ -4392,41 +4427,6 @@
       "telegram_message_id": 169,
       "title": "哈塞尔巴因克喊话帕尔默：用表现逼图赫尔重召你进英格兰队",
       "updated_at": "2026-11-18T15:01:01.244994+00:00"
-    },
-    "a50e644842e2": {
-      "article_title": "Man Utd to make Silvia Tuya their first EVER female coach as Mauricio Pochettino creates history with Red Devils staff",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "57f31954d08fb5d0",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 163
-        }
-      ],
-      "created_at": "2026-11-18T02:00:57.420695+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "cc08b8e7d9c2bed1",
-      "event_id": "a50e644842e2",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-18T02:00:57.420695+00:00",
-          "origin": "created",
-          "title": "Man Utd to make Silvia Tuya their first EVER female coach as Mauricio Pochettino creates history with Red Devils staff",
-          "url": "https://www.thesun.co.uk/sport/41053612/man-utd-silvia-tuya-first-female-coach"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://www.thesun.co.uk/sport/41053612/man-utd-silvia-tuya-first-female-coach",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 163,
-      "title": "曼联将任命队史首位女性教练西尔维娅·图亚",
-      "updated_at": "2026-11-18T02:00:58.001239+00:00"
     },
     "a6b0aca12c89": {
       "article_title": "England punished by UEFA! FA hit with fine and suspended away fan ban after discriminatory chants in Spain - Goal.com",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-15",
-  "last_scan_at": "2026-12-14T23:00:47.903194+00:00",
+  "last_scan_at": "2026-12-15T00:01:01.357222+00:00",
   "last_summary_sent_at": "2026-12-14T22:01:29.443320+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,76 @@
   },
   "news_pool": [
     {
+      "desc": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-15T00:01:01.359257+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T23:43:46+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare"
+    },
+    {
+      "desc": "PATRICE EVRA has accused QPR of deliberately handing Manchester City the 2011/12 Premier League title. The 45-year-old M",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-15T00:01:01.359300+00:00",
+      "link": "https://www.thesun.co.uk/sport/41392047/patrice-evra-accuses-qpr-throwing-man-city-clash/",
+      "published": "2026-12-14T23:15:20+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd legend Patrice Evra accuses QPR of deliberately THROWING Man City clash which saw Aguero win title"
+    },
+    {
+      "desc": "MANCHESTER UNITED are open to letting Joshua Zirkzee leave in the winter transfer window so they can bring in a new cent",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-15T00:01:01.359334+00:00",
+      "link": "https://www.thesun.co.uk/sport/41390251/man-utd-joshua-zirkzee-ayden-heaven-transfer-crystal-palace/",
+      "published": "2026-12-14T23:10:38+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd ready to let Joshua Zirkzee AND Ayden Heaven find new clubs in transfer window after Crystal Palace horror show"
+    },
+    {
+      "desc": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-15T00:01:01.359369+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T23:10:23+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?"
+    },
+    {
+      "desc": "Jason Cundy confessed that he was the mastermind behind Hull's bizarre Jamie O'Hara mask celebration as the Tigers thras",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-15T00:01:01.359394+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16369477/Jason-Cundy-mastermind-Hull-bizarre-Jamie-OHara-mask-celebration-hysterics-Spurs-defeat-tiger-costume.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-14T23:09:05+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Hull City boss Sergej Jakirovic spoils the party after his players conspired with wind-up merchant Jason Cundy to mock Spurs with bizarre Ja"
+    },
+    {
+      "desc": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with hi",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-15T00:01:01.359428+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T23:05:20+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Who has made Troy's Premier League team of the week?"
+    },
+    {
+      "desc": "The accusations relate to the actions of coaches at Gartcairn Women FC.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-15T00:01:01.359457+00:00",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T22:50:52+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club"
+    },
+    {
       "desc": "Manchester United's season keeps going from bad to worse, and Sunday's defeat by rock-bottom Crystal Palace was perhaps ",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-14T23:00:47.904947+00:00",
@@ -7060,6 +7130,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Patrice Evra claims QPR '100 per cent threw the game' against Man City to prevent Man United from winning 2012 title: 'It was the biggest ro"
+    },
+    {
+      "desc": "Roberto De Zerbi says Tottenham gave Hull City a \"big gift for Christmas\" after errors from Antonin Kinsky and Mohammed ",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-15T00:01:01.359489+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus",
+      "published": "2026-12-14T22:31:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "De Zerbi: We gave Hull a 'big gift for Christmas'"
     },
     {
       "desc": "MATT BARLOW AT MKM STADIUM: Roberto De Zerbi will find no consolation in the fact Hull City have done this to others. In",
@@ -7190,6 +7270,16 @@
       "publisher": "https://login.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "- Manchester City FC"
+    },
+    {
+      "desc": "Transfer: Galatasaray Unwilling to Sell Osimhen to Manchester United in January – Romano Real Broadcasting Network",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-15T00:01:01.359618+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRW55SDZfbHAtb0tER0U3NFVjNDlqU0RaVXU5MVdFTzlXaWo4VjVUeFowMGZsVm5qazNHQVJ0SkpfdVBBMl9NSktRMGREVloxNDRmVnhRT1pTanNybFlWWWZJLUdrekxKZUNzNlhmZnE5OXdhWjJBWkxQT2hnb29STWxsNEtQMV9maVEwNS1RdnM1R1JoUm42Q3l0Z0ZwZU5PY0ZDazlZWmkyTV9jMlhOY3RtQ1NmMzlQSjNj?oc=5",
+      "published": "2026-12-14T21:18:12+00:00",
+      "publisher": "https://therealmediang.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Transfer: Galatasaray Unwilling to Sell Osimhen to Manchester United in January – Romano - Real Broadcasting Network"
     },
     {
       "desc": "A DOCUMENTARY from 2018 on Manchester United’s 1974 relegation was entitled Too Good To Go Down. They weren’t then and a",
@@ -7340,6 +7430,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Steven Gerrard tells Arne Slot to keep quiet: Liverpool legend says his former team were 'terrible' and 'boring' under Dutchman last season "
+    },
+    {
+      "desc": "City v Bradford - 15 Dec 2026 Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-15T00:01:01.359809+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUldKZHY4Vjl6SnFGU3VTUWZwY3FPTWt0WWNOQXBrQzFhTWRGWjg1LUpHbUFDQUZab3AyZFhJcjlIb3poaTNtVVQybG9OdmdSUlQweHc4ZmtJUkhPazR0aHZBUktkOG5MSXhIOVJPa2RKOTFVN0p0cUNjVlNRZHdZNDU5UFBXNGVEbXRBM2p3UmszeEZLOXc?oc=5",
+      "published": "2026-12-14T19:54:45+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "City v Bradford - 15 Dec 2026 - Manchester City FC"
     },
     {
       "desc": "Forever Blue Membership 2026/27 – Available Now! Premier League",
@@ -7580,6 +7680,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Fans spot huge marks on Luke Shaw’s neck during Man Utd loss to Crystal Palace as reason revealed"
+    },
+    {
+      "desc": "The top stories and transfer rumours from Tuesday's newspapers...",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-15T00:01:01.359997+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13623854/arsenal-transfer-news-psg-join-race-for-gunners-target-rb-leipzig-winger-antonio-nusa-paper-talk",
+      "published": "2026-12-14T17:18:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Papers: PSG join race for Arsenal target Nusa"
     },
     {
       "desc": "Pochettino's reaction to Palace defeat Manchester United Website",
@@ -8430,120 +8540,9 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Merson: Keeping Man Utd up isn't hard - I could do it for free!"
-    },
-    {
-      "desc": "Leeds United and Hull City impacted as extra FA Cup TV picks confirmed Yorkshire Post",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T14:01:04.876897+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV09WZldQSFp1cW13bThXVVduT2dZaVh3SUJCSEpLZURTS3JmZEp1VDBkaWwtNGw0cE1rMDREUTEzbDgyZVF0RzlDV2d0X0RYWmw2Wjc3SDF5YzMtN21oeVI1ZHBTUUhtNmRndWNtb3hrdUVGWWRZRFI2SEhPcU1lTmd3MzFJSTNMZEFjM3ZlTERaS3Q1eHhiQXY2UVlpWVlnX0xBdnAzRlFtU2dRUnczc0xxQXE0YjZ4M2c?oc=5",
-      "published": "2026-12-14T12:12:00+00:00",
-      "publisher": "https://www.yorkshirepost.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Leeds United and Hull City impacted as extra FA Cup TV picks confirmed - Yorkshire Post"
-    },
-    {
-      "desc": "Barclays Community Icon of the Month, December 2026: Gemma, Crystal Palace Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T14:01:04.876912+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1kzNW1QTDFxLTdwb044RThqc3gwQk90SHdDTml4Z05Nc05ZbF9WY01wU0VtbHdMWHhFT296QUxkeGR2SVFKZWtiOUpVWUxmN1NPdUpkY2FBYlZTMURneGIwbE9hM25VV1A4TnZyM1ZqN0JhYTJyUUtUOVpEaHlSTUYxeGtHU3BsbHVxZW42cmw1ZTl3SFhVcDZ5UFhEUWJhT2JQZEdmQU5zWTNqVjI2empjY1hVTnROdlE?oc=5",
-      "published": "2026-12-14T12:01:49+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Barclays Community Icon of the Month, December 2026: Gemma, Crystal Palace - Premier League"
-    },
-    {
-      "desc": "Coming soon: 'The Kop' – a new LFC Original celebrates 120 years of Anfield's famous stand Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T14:01:04.876928+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORDU4ODY5YUhjWS1GaXg0Vkg2X0VSUE1xUzRESlpCYjdKVFI3V3MtVWY5X2RKVmdhNDRZcTBKWUExLXp1NjB4QThYTjk0Y0NCQVZ1QzEtSk1TSFNvejdKbDdzSXJSaXJ1c0lDejktblpFWkl1b2V4NXF1SUQ1ZW8tc3F3SmM3X0NzX3V4V1QyMEY4TnVOekttMVcyRTBBLVpGeHF3VW1QSjRjSGpMam9raTNGdExaVXc?oc=5",
-      "published": "2026-12-14T12:01:49+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Coming soon: 'The Kop' – a new LFC Original celebrates 120 years of Anfield's famous stand - Liverpool FC"
-    },
-    {
-      "desc": "Mbeumo leads Cameroon into AFCON finals Manchester United Website",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T16:00:53.183009+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX0w5eHBzUDNFcldpLXp1bkRtQUprS0pZQjZVWW1yYXJzQjdzcF9RbmZFUEJqNHYyTldueEk3VkVsdkc4MThnZDhMd3ByN2o1eVFNeG9sSDFHTC1zRDdqQVJvbGtoZnV2SkNNMU5wVWpPSVdnd2Q5SnFBZ3dRVS11eGdn?oc=5",
-      "published": "2026-12-14T12:00:55+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Mbeumo leads Cameroon into AFCON finals - Manchester United Website"
-    },
-    {
-      "desc": "Van de Ven one booking from Anfield ban as Van Hecke doubt clouds Hull trip LiveScore",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T14:01:04.876943+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMHNqTnFtdkRFWEF0RDVBRjRFVmZVaThQWkVTYkZlTHA1LUloZ2t6YWhHN1plSERTRzFYOGNJLUs0dEFLNXdYSEp6eVVtZG5WdEI4RVpoMmJySzQxeVppSTQyTUEzTy03eURrS2JkSmFBa0xXT3YzNVFveVlwYmJiSXdEUF93bHZzWERVbXNLck5tVjlNUmduM0FRcUdueHplcE9VU2huaE8tYXRRX2VLd3o0aDJ0dGZXQy1KdWlhaWFSM2RFeVlCT3FiWVBodUlkbEJiVnBmMnNWRXU1Q25mN2FLUDI?oc=5",
-      "published": "2026-12-14T12:00:28+00:00",
-      "publisher": "https://www.livescore.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Van de Ven one booking from Anfield ban as Van Hecke doubt clouds Hull trip - LiveScore"
-    },
-    {
-      "desc": "Transfer: Fabrizio Romano reveals Galatasaray's stance on selling Osimhen to Man Utd Daily Post Nigeria",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T14:01:04.876957+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM0dCTXhnbVhVd2tkVTItNFRrcWlCSXctSTlLVVhMbzU4d1RjMGlBM0FfeVdScGRCUzhMV0JGOHQ4NnNzczVPMUxNbEZCOGxkWTJHVXlWTVFMRXZiV1RxTTdoVUR5ODR5SkJ1NlByTVhYNDhrd28xTV84cEJNeUFhcmQzdE9ORUV4aEFkcXNRSWpUSmFWV3RCenVBSUhGSklONm16LUhQd3BNeUs1ZFltcVYzVEU1UQ?oc=5",
-      "published": "2026-12-14T11:59:41+00:00",
-      "publisher": "https://dailypost.ng",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Transfer: Fabrizio Romano reveals Galatasaray's stance on selling Osimhen to Man Utd - Daily Post Nigeria"
-    },
-    {
-      "desc": "MANCHESTER UNITED legend Dwight Yorke is adamant even he could play against Harry Maguire, Luke Shaw and the rest of Mau",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-14T12:00:54.901296+00:00",
-      "link": "https://www.thesun.co.uk/sport/41385143/man-utd-harry-maguire-luke-shaw-dwight-yorke/",
-      "published": "2026-12-14T11:58:05+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "I could play against Harry Maguire and Luke Shaw and I’m 55 YEARS OLD, says legendary Man Utd striker"
-    },
-    {
-      "desc": "How to watch Inter Milan v Arsenal Women live on TV Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T12:00:54.901323+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZEt5VVZGNU50clQ4Zl83aU1COGZCREZ4OFZMRnluSEhPbjU3eks5TkI4NEJhbFFzb1pPcnNQQzM3NjdPOVZ3emNKQ2QtQlp3ZFBtWkp0TnZhRnNZMnlKT3dBR0FUTnFLcklib1FrQnB3NFpFX1dQcmN6cVdCRGhmRVpvVWxNR0ZSUWNzNXhra0k2Ul9ZNWFBQw?oc=5",
-      "published": "2026-12-14T11:46:34+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "How to watch Inter Milan v Arsenal Women live on TV - Arsenal.com"
-    },
-    {
-      "desc": "MICHAEL CARRICK started Joshua Zirkzee once in 32 matches. Mauricio Pochettino has started him five times in seven games",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-14T12:00:54.901344+00:00",
-      "link": "https://www.thesun.co.uk/sport/41383818/man-utd-pochettino-zirkzee-mistake/",
-      "published": "2026-12-14T11:42:39+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Mauricio Pochettino’s repeated mistake is one glaring reason why Man Utd are where they are"
-    },
-    {
-      "desc": "The FA Cup Latest News Lancashire Evening Post",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-14T19:00:56.981238+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12NEpuYWQyT3Jfb3VJdEUybWQxM2Izb1JscEJRQjFVbkRPampnQUM5U3hrd2JtQXE1VF9RaUVBbFFTamZwSjZZakpFXzlsWUU?oc=5",
-      "published": "2026-12-14T11:39:20+00:00",
-      "publisher": "https://www.lep.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "The FA Cup Latest News - Lancashire Evening Post"
-    },
-    {
-      "desc": "CHRIS WHEELER: In a poll of more than 10,700 fans by the MUST, the number in favour of bulldozing the club's home of nea",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-14T13:00:59.990733+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16367859/Man-United-fans-rebel-against-plans-bulldoze-Old-Trafford-2bn-Wembley-North-just-one-four-supporting-it.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-14T11:37:50+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Man United fans rebel against plans to bulldoze Old Trafford for £2bn 'Wembley of the North' - with just one in four now supporting it"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41053612/man-utd-silvia-tuya-first-female-coach",
     "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeHBlU1BNVGNveTN6THpJQmhfRFkzdzhlVU0yUVVFSHd4Q0phcHVBTmpOWmFSMnJpYlpLYzFOWE5od2d5ZnE3bmxadzdtbmY4X0xkMVA3SjNyMUZsR0lLWHRZZmZrMlUzUEVtZmxMajVkUVQ3NFZnNGYtT3FCR1JUYUhIVXJLRy1nNUNtdFZhTTFWeDlodldXbjNMM29vMlV5X2lkdWxkZ25Na0U0QW9fMEZmUnViZUlXNjBCam80aDZFZlhWSVY1VGVCbmUwTWtXbEdHTVFwdXRMMXZuOWVXdUZJUHRyQXR3ZVpGbWhQYXJqNU0",
     "https://www.thesun.co.uk/sport/41055832/man-utd-news-mauricio-pochettino-usa-frewell-statement",
     "https://www.bbc.co.uk/sport/football/articles/cm782wnwzvq3o",
@@ -8742,7 +8741,8 @@
     "https://www.skysports.com/football/news/12040/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat",
     "https://www.thesun.co.uk/sport/41382648/man-utd-airport-crystal-palace-loss-bottom-table-christmas",
     "https://www.thesun.co.uk/sport/41383606/man-city-appeal-premier-league-financial-breaches",
-    "https://www.thesun.co.uk/sport/41391146/hull-city-tottenham-jamie-ohara-mask-goal-celebration"
+    "https://www.thesun.co.uk/sport/41391146/hull-city-tottenham-jamie-ohara-mask-goal-celebration",
+    "https://www.thesun.co.uk/sport/41392047/patrice-evra-accuses-qpr-throwing-man-city-clash"
   ],
   "s_overflow": {},
   "schema_version": 4
