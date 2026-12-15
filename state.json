@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 10,
+        "calls": 11,
         "errors": 0,
-        "requests": 10
+        "requests": 11
       }
     },
-    "calls": 10,
+    "calls": 11,
     "date": "2026-12-15",
     "errors": 0,
-    "input_tokens": 70034,
-    "output_tokens": 6717,
-    "requests": 10
+    "input_tokens": 75476,
+    "output_tokens": 7338,
+    "requests": 11
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -87,6 +87,41 @@
       "telegram_message_id": 307,
       "title": "北安普顿解雇主帅克里斯·霍格",
       "updated_at": "2026-12-02T12:00:58.881038+00:00"
+    },
+    "05776260187c": {
+      "article_title": "De Zerbi: We gave Hull a 'big gift for Christmas'",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "e7ac4690af774557",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 422
+        }
+      ],
+      "created_at": "2026-12-15T01:01:01.124849+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "0174410c647fb650",
+      "event_id": "05776260187c",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-15T01:01:01.124849+00:00",
+          "origin": "created",
+          "title": "De Zerbi: We gave Hull a 'big gift for Christmas'",
+          "url": "https://www.skysports.com/football/news/12040/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.skysports.com/football/news/12040/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 422,
+      "title": "赫尔城2-0热刺升第六，德泽尔比称送礼",
+      "updated_at": "2026-12-15T01:01:01.878858+00:00"
     },
     "057aae8f541e": {
       "article_title": "Sporting 2 Man Utd 2: Lammens horror show costs Pochettino first win in rollercoaster clash after TWO howlers",
@@ -4463,41 +4498,6 @@
       "title": "欧足联处罚英格兰足总：罚款并缓期执行客场球迷禁令",
       "updated_at": "2026-11-19T20:00:56.027158+00:00"
     },
-    "a74b6424bfe7": {
-      "article_title": "Arsenal transfer news: David Ornstein drops interesting update on Eli Junior Kroupi ahead of January - Sports Mole",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "d33dfa8e9e5814d1",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 164
-        }
-      ],
-      "created_at": "2026-11-18T07:00:56.861234+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "ee50a10fb40f37a7",
-      "event_id": "a74b6424bfe7",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-18T07:00:56.861234+00:00",
-          "origin": "created",
-          "title": "Arsenal transfer news: David Ornstein drops interesting update on Eli Junior Kroupi ahead of January - Sports Mole",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeHBlU1BNVGNveTN6THpJQmhfRFkzdzhlVU0yUVVFSHd4Q0phcHVBTmpOWmFSMnJpYlpLYzFOWE5od2d5ZnE3bmxadzdtbmY4X0xkMVA3SjNyMUZsR0lLWHRZZmZrMlUzUEVtZmxMajVkUVQ3NFZnNGYtT3FCR1JUYUhIVXJLRy1nNUNtdFZhTTFWeDlodldXbjNMM29vMlV5X2lkdWxkZ25Na0U0QW9fMEZmUnViZUlXNjBCam80aDZFZlhWSVY1VGVCbmUwTWtXbEdHTVFwdXRMMXZuOWVXdUZJUHRyQXR3ZVpGbWhQYXJqNU0"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeHBlU1BNVGNveTN6THpJQmhfRFkzdzhlVU0yUVVFSHd4Q0phcHVBTmpOWmFSMnJpYlpLYzFOWE5od2d5ZnE3bmxadzdtbmY4X0xkMVA3SjNyMUZsR0lLWHRZZmZrMlUzUEVtZmxMajVkUVQ3NFZnNGYtT3FCR1JUYUhIVXJLRy1nNUNtdFZhTTFWeDlodldXbjNMM29vMlV5X2lkdWxkZ25Na0U0QW9fMEZmUnViZUlXNjBCam80aDZFZlhWSVY1VGVCbmUwTWtXbEdHTVFwdXRMMXZuOWVXdUZJUHRyQXR3ZVpGbWhQYXJqNU0",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 164,
-      "title": "奥恩斯坦独家：阿森纳关注小将克鲁皮，冬窗动向引关注",
-      "updated_at": "2026-11-18T07:00:57.624775+00:00"
-    },
     "a8605c8f4a40": {
       "article_title": "Manchester won't always be blue - Pochettino",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-15",
-  "last_scan_at": "2026-12-15T00:01:01.357222+00:00",
+  "last_scan_at": "2026-12-15T01:00:53.406812+00:00",
   "last_summary_sent_at": "2026-12-14T22:01:29.443320+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7120,6 +7120,26 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "What should Man United do now? Vote for how YOU would run the club - from team selection calls to transfer window spending as Red Devils try"
+    },
+    {
+      "desc": "Gallery: Emi Martinez is a Blue! Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-15T01:00:53.410023+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVjNHcDE4QzVoY3NkVDJxYVBYR2ZxLWMzTU5iRHZkRjE1WFBUNkkwTUx5LVJHZHFDdHBqdEt2cFNKLTFTTWw1UDdkRnVOZU1raUpZV0tHQmlkSjFHQW9TMkE4TjZvc1FzVzBSRjhHTzZfcTNGUUdmS2JHSmlzNkRWeTlR?oc=5",
+      "published": "2026-12-14T22:36:30+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Gallery: Emi Martinez is a Blue! - Premier League"
+    },
+    {
+      "desc": "Como Cup schedule confirmed! Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-15T01:00:53.410051+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVYkZyVG4xb0dpLW0wTFNlWVhDTEsxV1dUZ1M0RjRVeDdaV3lLNTNJWDlqYVBCOHFOOXB5anJGenZxVDZIV0hIR1ZuWjhHN2RfNGJRcGJvYnFWbkFKemE4SnVJT2NLdVhUR1JKbjRiaTdKa1pxVENUZ2ZQTHAyUQ?oc=5",
+      "published": "2026-12-14T22:33:48+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Como Cup schedule confirmed! - Premier League"
     },
     {
       "desc": "Patrice Evra has accused Queens Park Rangers of deliberately throwing their match against Manchester City at the end of ",
@@ -7360,6 +7380,16 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "Four Liverpool players nominated for FC 27 Team of the Year - Liverpool FC"
+    },
+    {
+      "desc": "Coming soon: 'The Kop' – a new LFC Original celebrates 120 years of Anfield's famous stand Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-15T01:00:53.410374+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORDU4ODY5YUhjWS1GaXg0Vkg2X0VSUE1xUzRESlpCYjdKVFI3V3MtVWY5X2RKVmdhNDRZcTBKWUExLXp1NjB4QThYTjk0Y0NCQVZ1QzEtSk1TSFNvejdKbDdzSXJSaXJ1c0lDejktblpFWkl1b2V4NXF1SUQ1ZW8tc3F3SmM3X0NzX3V4V1QyMEY4TnVOekttMVcyRTBBLVpGeHF3VW1QSjRjSGpMam9raTNGdExaVXc?oc=5",
+      "published": "2026-12-14T20:32:39+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Coming soon: 'The Kop' – a new LFC Original celebrates 120 years of Anfield's famous stand - Liverpool FC"
     },
     {
       "desc": "ARSENAL are top of the Premier League for Christmas once again after a convincing 4-1 win over Bournemouth. Boss Mikel A",
@@ -7610,6 +7640,16 @@
       "publisher": "https://www.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Every word from Pochettino's press conference - Manchester United Website"
+    },
+    {
+      "desc": "Man Utd: Benjamin Sesko ‘really sad’ as Mauricio Pochettino holds direct talks TEAMtalk",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-15T01:00:53.410667+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ21wM1BCMm1Pb3kxbHA4S2J5VXlwMzEzTl9zeVI3OGVkYmIwdlZoNXFHdjh2d3kxR1ZiWUdrT1NBQmRILXQ0Ym5XMXliVlpndGxBT01KSzM4VVpoejF1ZmE4TnJCUTFVRFlIODdRVjNwbGNaUjVuR05uV0FpRkZjUE81UU1aZk1uWFN2enZ1NUJ1SU41SGc?oc=5",
+      "published": "2026-12-14T18:03:39+00:00",
+      "publisher": "https://www.teamtalk.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Man Utd: Benjamin Sesko ‘really sad’ as Mauricio Pochettino holds direct talks - TEAMtalk"
     },
     {
       "desc": "Checkout - Man City Shop Man City Shop",
@@ -8500,50 +8540,9 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Marcus Rashford still won't settle at Man United, the commentary 'national treasure' and a rival to Jude Bellingham for next England captain"
-    },
-    {
-      "desc": "Powell speaks with incredible candour about why he will never consider himself a United player, the tumour that wrecked ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-14T13:00:59.990624+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16353521/nick-powell-manchester-united-tumour-wigan.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-14T12:29:56+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "'I woke up from surgery on my tumour to see Sir Alex had resigned. It was horrendous': NICK POWELL on shock discovery in Man United medical,"
-    },
-    {
-      "desc": "BEAU GREAVES was struggling to release a dart from her grip not long ago. Dartitis-one of the worst afflictions a profes",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-14T13:00:59.990639+00:00",
-      "link": "https://www.thesun.co.uk/sport/41385381/beau-greaves-world-championship-darts-dartitis/",
-      "published": "2026-12-14T12:24:02+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "How Beau Greaves battled back from career-ending affliction to become second woman ever to win at World Championship"
-    },
-    {
-      "desc": "FORMER Arsenal midfielder Stefan Schwarz has urged Viktor Gyokeres to \"make it difficult\" for Mikel Arteta by putting in",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-14T13:00:59.990655+00:00",
-      "link": "https://www.thesun.co.uk/sport/41385012/viktor-gyokeres-told-make-difficult-arteta-arsenal-overthink/",
-      "published": "2026-12-14T12:18:19+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Viktor Gyokeres told to ‘make it difficult’ for Mikel Arteta by former Arsenal star who says striker is ‘overthinking’"
-    },
-    {
-      "desc": "Sky Sports' Paul Merson believes keeping Manchester United in the Premier League is not difficult and that he could guid",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-14T13:00:59.990676+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13623707/keeping-man-utd-in-premier-league-isnt-as-hard-as-mauricio-pochettino-claims-says-paul-merson",
-      "published": "2026-12-14T12:15:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Merson: Keeping Man Utd up isn't hard - I could do it for free!"
     }
   ],
   "processed_urls": [
-    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeHBlU1BNVGNveTN6THpJQmhfRFkzdzhlVU0yUVVFSHd4Q0phcHVBTmpOWmFSMnJpYlpLYzFOWE5od2d5ZnE3bmxadzdtbmY4X0xkMVA3SjNyMUZsR0lLWHRZZmZrMlUzUEVtZmxMajVkUVQ3NFZnNGYtT3FCR1JUYUhIVXJLRy1nNUNtdFZhTTFWeDlodldXbjNMM29vMlV5X2lkdWxkZ25Na0U0QW9fMEZmUnViZUlXNjBCam80aDZFZlhWSVY1VGVCbmUwTWtXbEdHTVFwdXRMMXZuOWVXdUZJUHRyQXR3ZVpGbWhQYXJqNU0",
     "https://www.thesun.co.uk/sport/41055832/man-utd-news-mauricio-pochettino-usa-frewell-statement",
     "https://www.bbc.co.uk/sport/football/articles/cm782wnwzvq3o",
     "https://www.dailymail.com/sport/football/article-16302359/man-united-jj-gabriel-real-madrid-legal-fight.html",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41382648/man-utd-airport-crystal-palace-loss-bottom-table-christmas",
     "https://www.thesun.co.uk/sport/41383606/man-city-appeal-premier-league-financial-breaches",
     "https://www.thesun.co.uk/sport/41391146/hull-city-tottenham-jamie-ohara-mask-goal-celebration",
-    "https://www.thesun.co.uk/sport/41392047/patrice-evra-accuses-qpr-throwing-man-city-clash"
+    "https://www.thesun.co.uk/sport/41392047/patrice-evra-accuses-qpr-throwing-man-city-clash",
+    "https://www.skysports.com/football/news/12040/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus"
   ],
   "s_overflow": {},
   "schema_version": 4
