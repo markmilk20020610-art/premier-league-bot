@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 8,
+        "calls": 9,
         "errors": 0,
-        "requests": 8
+        "requests": 9
       }
     },
-    "calls": 8,
+    "calls": 9,
     "date": "2026-12-17",
     "errors": 0,
-    "input_tokens": 55401,
-    "output_tokens": 4680,
-    "requests": 8
+    "input_tokens": 61723,
+    "output_tokens": 5410,
+    "requests": 9
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -4393,41 +4393,6 @@
       "title": "曼联主场0-4惨败布伦特福德，波切蒂诺执教首秀遭羞辱",
       "updated_at": "2026-11-28T19:01:02.878787+00:00"
     },
-    "a27433cef50d": {
-      "article_title": "Cole Palmer is ‘better than some of the other guys’ in England squad, says Chelsea legend who tells star to step up",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "c88123459abe8a26",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 169
-        }
-      ],
-      "created_at": "2026-11-18T15:01:00.593612+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "4d1d969fcf05ba27",
-      "event_id": "a27433cef50d",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-18T15:01:00.593612+00:00",
-          "origin": "created",
-          "title": "Cole Palmer is ‘better than some of the other guys’ in England squad, says Chelsea legend who tells star to step up",
-          "url": "https://www.thesun.co.uk/sport/41059532/cole-palmer-hasselbaink-england-tuchel-chelsea"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41059532/cole-palmer-hasselbaink-england-tuchel-chelsea",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 169,
-      "title": "哈塞尔巴因克喊话帕尔默：用表现逼图赫尔重召你进英格兰队",
-      "updated_at": "2026-11-18T15:01:01.244994+00:00"
-    },
     "a6b0aca12c89": {
       "article_title": "England punished by UEFA! FA hit with fine and suspended away fan ban after discriminatory chants in Spain - Goal.com",
       "attempts": 1,
@@ -6283,6 +6248,41 @@
       "title": "德克兰·赖斯与阿森纳签下新长约，成为队内顶薪之一",
       "updated_at": "2026-12-08T11:01:04.966201+00:00"
     },
+    "e705165b8f60": {
+      "article_title": "Ronald Araujo and James McConnell suspended for Carabao Cup semi-final first leg - Liverpool FC",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "5c7411b03a6c934e",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 429
+        }
+      ],
+      "created_at": "2026-12-16T23:01:02.270549+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "1204bffabeeaf3a6",
+      "event_id": "e705165b8f60",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-16T23:01:02.270549+00:00",
+          "origin": "created",
+          "title": "Ronald Araujo and James McConnell suspended for Carabao Cup semi-final first leg - Liverpool FC",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlRmd0pMemxzOXRaYjRrM0hLdUZIUFpkTi1QQ0V2Wi1ybV84enhYcVNaTjZXWThWN1pMazFlM29ROTJHS1JjeGRidHpxckNYZVRFOUZXeVFTcWZDcUtRSWdmX2E0UjJGcjR0Y0RXSmlDc3FoZy13MXpJUzdEQ3FWV2tNZnFhdldYUkhTcmg1ektXeENtRXZOX0ZXY2c0T3k1M2pKa1phMkk5QmdRS29nUHZ4Yw"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlRmd0pMemxzOXRaYjRrM0hLdUZIUFpkTi1QQ0V2Wi1ybV84enhYcVNaTjZXWThWN1pMazFlM29ROTJHS1JjeGRidHpxckNYZVRFOUZXeVFTcWZDcUtRSWdmX2E0UjJGcjR0Y0RXSmlDc3FoZy13MXpJUzdEQ3FWV2tNZnFhdldYUkhTcmg1ektXeENtRXZOX0ZXY2c0T3k1M2pKa1phMkk5QmdRS29nUHZ4Yw",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 429,
+      "title": "利物浦4-2伯恩茅斯晋级联赛杯四强，阿劳霍与麦康奈尔首回合停赛",
+      "updated_at": "2026-12-16T23:01:02.824803+00:00"
+    },
     "e9ea4d3cdde5": {
       "article_title": "‘Distressed’ David Raya fights back tears as he is forced off against Newcastle in major Arsenal injury blow",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-17",
-  "last_scan_at": "2026-12-16T22:00:54.353660+00:00",
+  "last_scan_at": "2026-12-16T23:00:56.551743+00:00",
   "last_summary_sent_at": "2026-12-16T22:01:29.738640+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,96 @@
   },
   "news_pool": [
     {
+      "desc": "Who was Liverpool's Carlsberg Player of the Match against Bournemouth? Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T23:00:56.555250+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSk5EUHlvUHpaSmtPWVh0Q1BUN1RuYktJRjQ4QTBoeTUweEdVRXhYT3VZTVZ4Nnp3czF1RUFGTG9aeVMteldBZE1CTXNMYlZKVVhzeXZuM1hjNmtBdzVkMnJ4WWs1NXh2dEZTM1l2RDZmUDZXcWVpTjZsMllSNUgwTnJ3TExWeThfVzRIT09uRlhsZ04z?oc=5",
+      "published": "2026-12-16T22:52:22+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Who was Liverpool's Carlsberg Player of the Match against Bournemouth? - Liverpool FC"
+    },
+    {
+      "desc": "Maresca Explains Ait Nouri Struggles and Challenges Cherki at City BeritaJejaring.co.id",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T23:00:56.555330+00:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtYmtKZkJkbUZRWFZMVlo3RTA1X1BiWWt2Ym9PZDN0VGRqSGh4ZlUtSGRsTXpOY1NtRE5jMGdGcW5Ydkk5X0pLOGkxamlkSWpNTXBQVnl5UWZWandpdm9aOXA3b2FtVTAwOG4xY1VR?oc=5",
+      "published": "2026-12-16T22:42:00+00:00",
+      "publisher": "https://beritajejaring.co.id",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Maresca Explains Ait Nouri Struggles and Challenges Cherki at City - BeritaJejaring.co.id"
+    },
+    {
+      "desc": "Report: Inter Milan 1-6 Arsenal Women Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T23:00:56.555357+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT05PSXFJeWUzVmdKdE10ZndQV05uUkF3M0xlMFdyajBuNVZFS1dYSTZCb0VpUGlrZEQ3cWVkOVhJeW1JU1hJREEtWHpmVkc3VXZSdmJuTHhqY3RMSF82cFBXeFF1QWFZZnRQOXFnWnlvUmwxX1RXbEJnd01fODU4UHVYQWE?oc=5",
+      "published": "2026-12-16T22:36:16+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Report: Inter Milan 1-6 Arsenal Women - Arsenal.com"
+    },
+    {
+      "desc": "Ronald Araujo and James McConnell suspended for Carabao Cup semi-final first leg Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T23:00:56.555402+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlRmd0pMemxzOXRaYjRrM0hLdUZIUFpkTi1QQ0V2Wi1ybV84enhYcVNaTjZXWThWN1pMazFlM29ROTJHS1JjeGRidHpxckNYZVRFOUZXeVFTcWZDcUtRSWdmX2E0UjJGcjR0Y0RXSmlDc3FoZy13MXpJUzdEQ3FWV2tNZnFhdldYUkhTcmg1ektXeENtRXZOX0ZXY2c0T3k1M2pKa1phMkk5QmdRS29nUHZ4Yw?oc=5",
+      "published": "2026-12-16T22:17:55+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Ronald Araujo and James McConnell suspended for Carabao Cup semi-final first leg - Liverpool FC"
+    },
+    {
+      "desc": "THE issue Manchester United have with squad planning is they do not know which league they will be in next season. Whene",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-16T23:00:56.555430+00:00",
+      "link": "https://www.thesun.co.uk/sport/41413832/man-utd-keep-sell-transfer-fernandes/",
+      "published": "2026-12-16T22:03:11+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd face critical 2027 in transfer market.. but of 24 top stars who should Pochettino keep and who needs to be axed?"
+    },
+    {
+      "desc": "Man City dropped into the Women's Champions League play-offs for a place in the quarter-finals despite a 3-0 win over Au",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-16T23:00:56.555452+00:00",
+      "link": "https://www.skysports.com/football/manchester-city-women-vs-austria-wien-women/report/578280",
+      "published": "2026-12-16T22:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Man City drop into WCL play-offs despite Austria Wien victory"
+    },
+    {
+      "desc": "Chelsea sealed an automatic spot in the Women's Champions League quarter-finals with an emphatic 4-0 win at OH Leuven to",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-16T23:00:56.555473+00:00",
+      "link": "https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
+      "published": "2026-12-16T22:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium"
+    },
+    {
+      "desc": "UWCL league phase ends in style with victory over Austria Wien Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T23:00:56.555498+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjhvdS0wQ1ZhTXh2YnNaTTRyb1pIZ09MNVpYcFZXWVVzazJSd2FheDF5TVh1QU4tNTRBZzhNeVVpV2ZnSURrQ3RHRWFROGxBNG9Dd1RYeER6SDBVM3VxQ191bjJKdGRGNnM1NlJnR18yZ3RJWEtSdlgzbUJHR3JteWZNVklKMzcwdzhkbXptODRXOGs?oc=5",
+      "published": "2026-12-16T22:00:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "UWCL league phase ends in style with victory over Austria Wien - Manchester City FC"
+    },
+    {
+      "desc": "Victor Munoz scored twice as Liverpool’s young guns delivered in an entertaining 4-2 win over Bournemouth in the quarter",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-16T23:00:56.555519+00:00",
+      "link": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
+      "published": "2026-12-16T21:57:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Munoz scores twice to help Liverpool into Carabao Cup semi-finals"
+    },
+    {
       "desc": "WHATEVER happens in the rest of James McConnell’s career, they can never take away the goal he will always remember. On ",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-16T22:00:54.356236+00:00",
@@ -7050,6 +7140,36 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Liverpool 4 Bournemouth 2: McConnell scores first goal & Nyoni caps win with stunning solo strike as Reds book semi spot"
+    },
+    {
+      "desc": "When is the 2026/27 Carabao Cup semi-final draw? Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T23:00:56.555562+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaEpvMV9yd1ZSVlE3cXJBRll0VG5URGt5SUdlVUIxM0xmaXBKZzE1V0xhMmduc0hFazMtOHRHa1V4SlBtdGc4WWpGUl9nSjE5VXExSFNPYTZTdGJOaDBQRjBUckQ1VmhTTzdpa0E5MzQ4NjZGZS0tSGZ4c2NqT0I0VzRJbXl4TzVRbXZuamVvOEV3dw?oc=5",
+      "published": "2026-12-16T21:54:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "When is the 2026/27 Carabao Cup semi-final draw? - Manchester City FC"
+    },
+    {
+      "desc": "When is the UEFA Women’s Champions League knockout phase draw? Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T23:00:56.555606+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWUkxWVUzU1ppcjFJVGU2RUt2cEJzV3Bod2cyaHo4Q3ZPRlNtWDRuTUN1TU52S3YtcDc0OG53NWRFV3BoN3BuNXRwRjlKcXZzM0t4TDF2SUtfMFZrSW5tNWhIcExWNE11eFREXzdMYmYxaC0wbnVJbzF0VFNOXzY5S2xGdjloR21BQjV2ZG0tLU1wT0hmSmpZVTRJMXR0SDZVTTkzOUgtN0FNdkZEcGx4UjJ6bmo?oc=5",
+      "published": "2026-12-16T21:50:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "When is the UEFA Women’s Champions League knockout phase draw? - Manchester City FC"
+    },
+    {
+      "desc": "Cristiano Ronaldo Jr.'s Potential Salary at Al Nassr: How Much Could He Earn at 16? beIN SPORTS",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T23:00:56.555633+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdHJIYVVGME13VHNQclI2UHVaMl9iNnN1MW8yS19OeWY4NnROY1J5NzBBUUdGaXlvcVp4U281a01HeTNmZjI1MUc2RklQdjZtcTdTa0xJSTBXZk5VN25BN0d0WXRHNmtZTlFaTEtfRm1JSHJ3a1VyaVVhVjVMM3RpRmhLMFdZcXA1Mndwa2llUkp3M2hfTkFHTkNZcXNkUXlzWDR3MGwtVE00dnExVW9fTC1YNFdrSk9NLWw0QnBSb1pBS3pBeUxwRUs2Mk5JVU9XalZqRFRrZw?oc=5",
+      "published": "2026-12-16T21:43:38+00:00",
+      "publisher": "https://www.beinsports.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Cristiano Ronaldo Jr.'s Potential Salary at Al Nassr: How Much Could He Earn at 16? - beIN SPORTS"
     },
     {
       "desc": "BRIGHTON are set for a tough Conference League clash in Athens' flaming-hot Olympic stadium against a Panathinaikos side",
@@ -7072,6 +7192,16 @@
       "title": "Palace latest: Have Eagles gained edge over Sunderland in battle of strugglers?"
     },
     {
+      "desc": "Subway Players Cup quarter-final opponents confirmed Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T23:00:56.555693+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOelBJQTFxRC1FV0hCOTFvUkZVZ01nVHFsM3pKUWZTclowenN0LTk4UmJOS0FURHNmNnBodjhLUXZaTFludXNqakdGRWJEUUNiZUtaMTRDSW9EakV4cnBJMElGR0Q4LVVHaFpkamt2VXBob05hWGliNGlvUVlsVnhTRXZBNWR2Tjl3SnNXeFZpeEsyQ0pFdjBHM1RMSXlFbW9fc1NGcG5BMF9tY05ZMjBJ?oc=5",
+      "published": "2026-12-16T21:36:14+00:00",
+      "publisher": "https://www.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Subway Players Cup quarter-final opponents confirmed - Tottenham Hotspur"
+    },
+    {
       "desc": "Crystal Palace secured back-to-back victories for the first time since September as Quinten Timber's stunning strike sea",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-16T22:00:54.356308+00:00",
@@ -7080,6 +7210,16 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Timber stunner sends Palace past Sunderland into Carabao Cup semis"
+    },
+    {
+      "desc": "Match report: Liverpool win at Burnley and advance to Subway Players Cup quarter-finals Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T23:00:56.555734+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1FsTHc1d2ZBNVdfRUR5NmF3R2hQcnNhNDJFSzhQdzJPOXIzbTFQaTJ5YThCOEZ2eElDZmxGbWhYS1ZSdlk5MjIxS1gyeTlkX2hlUzhSWkJvTGVoMEJKRUliaHVkYmJNMEpkemFZUTdkelJpRWdhQzBDckQzVERiSHd0M09UUE9VUWc?oc=5",
+      "published": "2026-12-16T21:31:05+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Match report: Liverpool win at Burnley and advance to Subway Players Cup quarter-finals - Liverpool FC"
     },
     {
       "desc": "CRYSTAL PALACE are rock bottom of the Premier League - but they are still cup kings. Quinten Timber’s first-half winner ",
@@ -7140,6 +7280,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Fury as Prem club’s lighting rigs keeps locals awake at light ‘with huge orange glow in sky that can be seen for miles"
+    },
+    {
+      "desc": "Track Order - Chelsea Store Official Chelsea Store",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T23:00:56.555876+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tZVAtOG1XSExLdm1Hc1hKNjBVbkdJLTVRSmJ1LVhMcG53MURxZTlXb0xXUGdQSVFyMXcyZ040QnJXd2YtbXRoTHY3SWNXYW1r?oc=5",
+      "published": "2026-12-16T20:55:33+00:00",
+      "publisher": "https://store.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Track Order - Chelsea Store - Official Chelsea Store"
     },
     {
       "desc": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks ",
@@ -8390,160 +8540,9 @@
       "publisher": "https://ticketing.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "- Liverpool FC"
-    },
-    {
-      "desc": "Premier League Match Round 14 Key Match Incidents Panel Outcomes Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-16T11:00:59.386352+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT1BYa3RKVURlaTFoSnV2NXpqczF0WUY3MVgxSjhmTDBDSHBrOHE1ajBhVS1TLWFQSk12Nk9iallCS0VVYXI2OEVqLWJSODdGNm02MjR5cG9yOWduVjhlWXBOa2hFcW9raDRhVjJzRVJ1QlZ4N1RMTHY0Sko2dlVqMzh4dDZlYXdPaVFxV3N0dE5kbHdJU2RKMVRLdl8xZEJYX1ZaM3RBSDItLWRid1NZ?oc=5",
-      "published": "2026-12-16T10:02:38+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Premier League Match Round 14 Key Match Incidents Panel Outcomes - Premier League"
-    },
-    {
-      "desc": "Festive Fixtures are here! Enjoy 40 matches in 16 days Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-16T14:00:52.927109+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmpWLWQ5MEVpMlVTN04yc0NCcXlJblFVRWpXdEQxYkRrTTAydDliQldlbDVzZEY3Vl9hWGlJZ1hPV0M4N3lrd0ZFajBUa0hwX3d3TVRCSkQwbkQzdFB5YWl3bFIwRDJBZzI1UWxUckFxeVZLOUpHY3VTenFqeXFhRm04NlhNOEtIQTBKZ3ktLURCMElGcHB3NnFaNE1WNnQ1?oc=5",
-      "published": "2026-12-16T10:02:38+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Festive Fixtures are here! Enjoy 40 matches in 16 days - Premier League"
-    },
-    {
-      "desc": "JURRIEN TIMBER has become the latest Arsenal star to tie his future to the Emirates Stadium. Timber, 25, has penned a ne",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-16T10:00:55.845041+00:00",
-      "link": "https://www.thesun.co.uk/sport/41408058/jurrien-timber-new-contract-arsenal-2031/",
-      "published": "2026-12-16T10:00:14+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Jurrien Timber becomes latest Arsenal star to agree new contract as £34million defender extends stay at Emirates"
-    },
-    {
-      "desc": "Jurrien Timber has committed to a new Arsenal contract until 2031.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-16T11:00:59.386379+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners",
-      "published": "2026-12-16T10:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "'We're not at our top yet' - Timber signs new Arsenal contract"
-    },
-    {
-      "desc": "BRITNEY DE VILLIERS has stunned lovestruck fans after stripping down to a bikini. The blonde model is the fiancée of Eng",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-16T10:00:55.845067+00:00",
-      "link": "https://www.thesun.co.uk/sport/41407325/morgan-gibbs-white-britney-de-villiers-bikini/",
-      "published": "2026-12-16T09:58:59+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "England Wag sizzles as she strips down to bikini with lovestruck fans branding her ‘sensational’"
-    },
-    {
-      "desc": "Kurt Okraku has brought unprecedented sponsorship to Ghana football – Oduro Sarfo Ghana Sports Online",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-16T11:00:59.386412+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRzBWbm1fdTBGZXNBQVRpSnVyaVgyVGI5RXQ0ZVRpb1RCZTVVMlpvUGYxZTJOaHNmakFZWkY1bV9ILTRkaU5kbGRtaWk3UWJGeXRxNElaZVVONG9pSGliMU9mc1FWZHV6RWJKcEo0RjBqVDdKSk9tQlNwUlhTdFA1YVFzaEFCckdnM2w3S3A5VEJLMm1uS240MldOYTllMTRvZXBLNHpVNFBORVhTelRv0gG3AUFVX3lxTE1NSFN6Y1puakptcGhQLWIzUGF5V21GcVFxUXFJWlM1QlJQX1Vzd2U0a0xtamdxajZWNjZabk5GYkVlVG9WSl9teGpHZ3kxSFBsRjdSY0VaQWprOWcySUpkcjk0b3ZBOC0za3hJRlVUUXBLRnVLRHkyUEh6cGNDODBQaUFTU2ItUnNDWk5nSGtpUzl1XzBaUTR2U3hUaFFLMzVwRHVZZ0JKUXRmamxDQ3R4U1o1RW5oQQ?oc=5",
-      "published": "2026-12-16T09:58:48+00:00",
-      "publisher": "https://ghanasportsonline.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Kurt Okraku has brought unprecedented sponsorship to Ghana football – Oduro Sarfo - Ghana Sports Online"
-    },
-    {
-      "desc": "Fulham 3-0 Wimbledon Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-16T13:00:54.656227+00:00",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fdUtHc09hUTFJVFdVUGF4bXhHeW1QRnFEWVBxcUl6TzBnY0VTV3hMYzdXS2w4ZVAzVnBILXp5dlZsTmxuZnN6Ym14RDhSYUw5Z0dYdmJQaEYyRFJoNXJhVTE0QjRPZFFVWXFNd1Q0WG9DdHM4?oc=5",
-      "published": "2026-12-16T09:53:37+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Fulham 3-0 Wimbledon - Premier League"
-    },
-    {
-      "desc": "Zepa: Proud and grateful Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-16T12:00:53.491311+00:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00Z1hTcWRuM2dVaUd6YmxBZ3BrOTFRSVVuV0sxOFBmUnRiMlAzWTBqbDA3Ylp0VFlaLTNUQVpZV2VlX0l6V2txN2d6Q2lvUTJ1WHh1d0sxQlYxNDVCQVVDbUJDSGExUUtST3ZCUm5qZlpaUEpUbkVzMg?oc=5",
-      "published": "2026-12-16T09:49:33+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Zepa: Proud and grateful - Premier League"
-    },
-    {
-      "desc": "Official Spurs Website Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-16T16:00:55.254574+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb1p2b3J0eW5Qc3IzM3ZKUlZXVDh1aV9BZktUZmgzR2JYdlVUMGd6UU1RMl9lb3hWWWV5R2Z0WFVYalYycGZPTk9ZXzhTLXNxSzd0blhUOXFsVTYxYzQ0c21NM2hoeUpCQVhSbG1TV3VfT2g2OG9fVS13NGNDZW5SaXNB?oc=5",
-      "published": "2026-12-16T09:45:39+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Official Spurs Website - Tottenham Hotspur"
-    },
-    {
-      "desc": "Chelsea vs Aston Villa preview: TV channel, kick-off time and how to watch | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-16T11:00:59.386444+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0FZdnJjMndjVHFwTU82UXZMNThRZmxJLU9kUXZWbDRHX1VIei1IOXJ2Z3p3THJsSFNzc2FESFZoQVRkcTJlb2pCWkJSUmVGU3dWUVgtWFE0a2hMbDVtLVJBREk1aUNpdEc2cDE2MmNNT0I1T2R3RDlUWkViVmdaWWQ3T0NjOThhM0J2TnNYSVZSTG5OLW5WenFvQlFOTHNLcUVVTlYwMmMzNk0wMzdOenFQOUc?oc=5",
-      "published": "2026-12-16T09:41:24+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea vs Aston Villa preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Goretzka looking forward to Villa Park return Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-16T11:00:59.386460+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT0tqMVFWTXQ5MElNY2NvTGljdnFiZTVaekFiZGtUbDRuRUdwUUNIQkRwNDRMektqYk5KWnVTSkRFS0pObzc3XzZQdkVPU2p0M1VnLWZvUnY5cV9sd2g5NGtrQjB6Z1U4X1hzTTh6VGJ3NW9MZjZrN1VLcXBsZ0ZXakZzYjcwbGo0djJ1X016cGw5THZUa2c?oc=5",
-      "published": "2026-12-16T09:31:29+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Goretzka looking forward to Villa Park return - Premier League"
-    },
-    {
-      "desc": "Romano: Endrick ‘has chosen Milan’ as agency send strong public message to Real Madrid SempreMilan",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-16T13:00:54.656310+00:00",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHSDNVZWt0NGFTQTNIZWhrTG4zLUZVZFZJUjY3QjFhb3hHYmZMcFVSVzRnZUU2cFhaQkRBOGIxRDA3TTRvSi1sRFczbHFvSWlid19XRHA5NU5KbXlTay1KX0dNSExDQ1M5Ti1ibE5FcWZwX25v0gF6QVVfeXFMT0d2aVpSWi1XMi02WW9STEI0aUM3SUZlOHdfQk5feVlPOXZyc1lkdkdSX1hIQWRDeVNRZk0xRzJIdGFWbU02WlZ6T2Y1d1JrX05zWmxJd2ZTMFl6bjA2VVFFQThfRmFZMzJpSXpFYmlxejFiRFhOMjE4UWc?oc=5",
-      "published": "2026-12-16T09:30:00+00:00",
-      "publisher": "https://sempremilan.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano: Endrick ‘has chosen Milan’ as agency send strong public message to Real Madrid - SempreMilan"
-    },
-    {
-      "desc": "Man Utd: Striker with five goals in last five games now ‘realistic’ option – Fabrizio Romano TEAMtalk",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-16T10:00:55.845107+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVWpWYXpYQmVoSE11aUltZUNoUy1FZ21XYjYwYlljcXVFM01VTEZFMklEVGFtQWVQOGJ4YWNBbWRHLVo1MVhrR0tUV2F3VlpzSkJaR1pwU1Q2Y3c0bGp3alZvX1JVNExlM2gzcEVXVjVxRXhPZ2VDSkM4WUl0Z3k4Wm9kbmtYck5icUhvbDQ1RGZYNGZ0dlcwNWNuSlUxbk5zbWMtMno1TEdnalE?oc=5",
-      "published": "2026-12-16T09:26:13+00:00",
-      "publisher": "https://www.teamtalk.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Man Utd: Striker with five goals in last five games now ‘realistic’ option – Fabrizio Romano - TEAMtalk"
-    },
-    {
-      "desc": "JACK GAUGHAN: Shock and scorn for the heinous Oli McBurnie, a crime of hiding his face beneath a Jamie O'Hara mask. Shoc",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-16T12:00:53.491359+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16371933/Oli-McBurnie-mask-stunt-referee-joke-worrying-trend-fun-police-JACK-GAUGHAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-16T09:23:54+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "The only person who failed to enjoy Oli McBurnie's mask stunt was the referee but the joke highlighted a worrying trend: the fun police are "
-    },
-    {
-      "desc": "Brentford marks start of 2026/27 Premier League season at Coast to Coast event in Atlanta Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-16T12:00:53.491373+00:00",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ3RweEM1Wk5LZzlsa0RtTWN6MGtyX0VOdjdMM2kyNEQ4YlM1QnQzeTFDcmd1OHE4dWY1WTNJZkhQYkZTR0tRTTY1TklVdXJaM2pkbERTeEQza1NSQUVWcFVuSVFGcW8yX2pfX19JS0RLMU5iMExOYzRnQ3ZyRlhTYzMwc0JoZ3U5YXZZS01lYUk2ZlNMUUtUT0xwRmlwc0FrOG5POU5VMFZzbV9kdldZZExhRUVGQVhMeHd3anp2cW9FVzhOaktPYnZ1aGVJalE?oc=5",
-      "published": "2026-12-16T09:19:27+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Brentford marks start of 2026/27 Premier League season at Coast to Coast event in Atlanta - Premier League"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41059532/cole-palmer-hasselbaink-england-tuchel-chelsea",
     "https://www.dailymail.com/sport/football/article-16301915/Mauricio-Pochettino-private-jet-Manchester-promise-Man-City-dominance-city-rivalry-bizarre-declaration-Country-Roads.html",
     "https://www.bbc.co.uk/sport/football/articles/c6174epxv1p4o",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcnFiRVZKajJlRlA3QU1pX2hFRUdNOUhQckVNNzhVc1BIVEpTUlU1WVpEaWFoS3B3NTlMOUExM1VTSk5xbzRrbXF3WHVIbTFIQUI5VHFEQlRaQjI1ZEtZYnhuWVNlUFRpLVBVdldacWpOQ0xkQWJnLW1Sd1FSZmlwWTVuUHNhc2RJd2pGOUxvYw",
@@ -8742,7 +8741,8 @@
     "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/report/559589",
     "https://www.bbc.co.uk/sport/football/articles/cqx2xz5475pdo",
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTk9sZFBPOExjdmdQYnExSlVuejRWMmwwRmI1b1hWLUF5R1dmM3RsZ0hTTmxpMHctSXlEd2U1V3p2RWJ6a0o3SkxyaS1SenRDek5TTEgxOUlpdldia294VThTQmlodUxnckl5ZlU3QVFORVVLRHplQ3NfdVJEeC04VEhOeklPeUtoMUR4azJTaWdiRlpWQnIyZTFzUHY2R1RTVkg4MnRTQjdSTWM1dUw0RU9vRWR3NWJWb0duQ184aHdqOXNVeTM5bVVtZkl0Q1JkVGRvYWVLT2VrQmRTT09OMQ",
-    "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo"
+    "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlRmd0pMemxzOXRaYjRrM0hLdUZIUFpkTi1QQ0V2Wi1ybV84enhYcVNaTjZXWThWN1pMazFlM29ROTJHS1JjeGRidHpxckNYZVRFOUZXeVFTcWZDcUtRSWdmX2E0UjJGcjR0Y0RXSmlDc3FoZy13MXpJUzdEQ3FWV2tNZnFhdldYUkhTcmg1ektXeENtRXZOX0ZXY2c0T3k1M2pKa1phMkk5QmdRS29nUHZ4Yw"
   ],
   "s_overflow": {},
   "schema_version": 4
