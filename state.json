@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 22,
+        "calls": 23,
         "errors": 0,
-        "requests": 22
+        "requests": 23
       }
     },
-    "calls": 22,
+    "calls": 23,
     "date": "2026-12-16",
     "errors": 0,
-    "input_tokens": 144638,
-    "output_tokens": 14383,
-    "requests": 22
+    "input_tokens": 150402,
+    "output_tokens": 14999,
+    "requests": 23
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2327,41 +2327,6 @@
       "telegram_message_id": 322,
       "title": "韦伯承认利物浦对桑德兰首球判罚失误",
       "updated_at": "2026-12-03T23:01:06.623963+00:00"
-    },
-    "47b59617d6f2": {
-      "article_title": "Joint-record six referee errors in last Premier League weekend",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "649026b3ad2f4f69",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 168
-        }
-      ],
-      "created_at": "2026-11-18T13:01:14.642661+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "6cac1b8fe0db1ad7",
-      "event_id": "47b59617d6f2",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-18T13:01:14.642661+00:00",
-          "origin": "created",
-          "title": "Joint-record six referee errors in last Premier League weekend",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c69q8jy924y4o"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/c69q8jy924y4o",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 168,
-      "title": "英超单轮出现六次裁判误判，追平历史纪录",
-      "updated_at": "2026-11-18T13:01:15.375823+00:00"
     },
     "48aef7dbd7f1": {
       "article_title": "‘I’m part of the club too, no? – Pochettino demands to be involved in Man Utd hiring sporting director after Wilcox axe",
@@ -6143,6 +6108,41 @@
       "title": "克里斯蒂安·埃里克森宣布退役，年仅34岁",
       "updated_at": "2026-12-09T15:01:00.921573+00:00"
     },
+    "deb3f3b3ea32": {
+      "article_title": "Newcastle United announce plan to build new stadium",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "cea82ce4583cadb7",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 427
+        }
+      ],
+      "created_at": "2026-12-16T13:01:02.544635+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "1b8fa837969175c2",
+      "event_id": "deb3f3b3ea32",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-16T13:01:02.544635+00:00",
+          "origin": "created",
+          "title": "Newcastle United announce plan to build new stadium",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 427,
+      "title": "纽卡斯尔联官方宣布计划离开圣詹姆斯公园，新建6.6万人球场",
+      "updated_at": "2026-12-16T13:01:03.803256+00:00"
+    },
     "e0afa45e31e2": {
       "article_title": "Bradford expect 'world class' Man City opposition",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-16",
-  "last_scan_at": "2026-12-16T12:00:53.489206+00:00",
+  "last_scan_at": "2026-12-16T13:00:54.652092+00:00",
   "last_summary_sent_at": "2026-12-15T22:01:22.326300+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,56 @@
   },
   "news_pool": [
     {
+      "desc": "Subject to planning approval and financing, the hope is to have the stadium ready by around 2033. After 134 years as New",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-16T13:00:54.655515+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16371335/Newcastle-build-1-3BN-stadium-Club-announce-plan-leave-St-James-Park-134-years.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-16T12:48:57+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Newcastle to build £1.3BILLION super stadium: Club announce plan to leave St James' Park for 66,000-seater arena by 2033 - waving goodbye to"
+    },
+    {
+      "desc": "LIVERPOOL host Bournemouth in the quarter-finals of the Carabao Cup tonight as Andoni Iraola prepares to face his old cl",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-16T13:00:54.655550+00:00",
+      "link": "https://www.thesun.co.uk/sport/41410133/liverpool-bournemouth-carabao-cup-tote-free-bets-odds-boost/",
+      "published": "2026-12-16T12:46:54+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Liverpool vs Bournemouth: Get £20 in free bets, plus 5/2 odds boost with Tote"
+    },
+    {
+      "desc": "Andy Peaks: Tamworth manager sacked after almost five years in charge BBC",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T13:00:54.655583+00:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mTUlRbVU1Qm5tbVhlYnVzeEJuMWJTY3Y3UTNyX1A5WTNoWm5xSW4tNHZSTzBoTjY2TnBHSjBrQnZvNmhZSmJ5c2luaUxIend0UFlYUFNCSW1jRmFFVnBPdldxZUhyTXEza1BN?oc=5",
+      "published": "2026-12-16T12:44:15+00:00",
+      "publisher": "http://news.bbc.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Andy Peaks: Tamworth manager sacked after almost five years in charge - BBC"
+    },
+    {
+      "desc": "THE fixtures come thick and fast during the festive period but Dream Team managers should endeavour to to broaden their ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-16T13:00:54.655611+00:00",
+      "link": "https://www.thesun.co.uk/sport/41396284/dan-burn-clearances-alysson-cameo-deep-dive-fantasy/",
+      "published": "2026-12-16T12:30:42+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Dan Burn’s record-equalling clearance splurge, Alysson’s efficient cameo and other things you probably missed"
+    },
+    {
+      "desc": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-16T13:00:54.655644+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T12:24:05+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Newcastle United announce plan to build new stadium"
+    },
+    {
       "desc": "NEWCASTLE UNITED have confirmed plans to leave St James’ Park for a spanking new £1.3BILLION stadium. The Magpies plan t",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-16T12:00:53.491036+00:00",
@@ -7050,6 +7100,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Newcastle plan to LEAVE St James’ Park for new £1.3BILLION stadium that would become second biggest in Premier League"
+    },
+    {
+      "desc": "Newcastle have announced plans to build a new stadium to replace St James' Park.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-16T13:00:54.655668+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13624403/newcastle-united-have-revealed-plans-to-explore-building-a-new-world-class-stadium-to-replace-st-james-park",
+      "published": "2026-12-16T12:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Newcastle to explore development of new 'world-class' stadium"
     },
     {
       "desc": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer",
@@ -7172,6 +7232,16 @@
       "title": "Ex-Man Utd star Zlatan Ibrahimovic shares bizarre video of his bum twitching during electroacupuncture treatment"
     },
     {
+      "desc": "Milan ready to spend €70-80m on Endrick. Agent: ‘If only they played him more’ شبكة تواصل الإخبارية",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T13:00:54.656087+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84MzhCLUFwVHZjWmxTVWt2RE9ONms3NURKR0NXbWZYYUNqQXNINjc5LUNTWEEwUE1BM3hyZUNCb2ozb3RnVVBlTUU0UHBHRlVrQkt3?oc=5",
+      "published": "2026-12-16T10:05:56+00:00",
+      "publisher": "https://twaslnews1.twaslnews.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Milan ready to spend €70-80m on Endrick. Agent: ‘If only they played him more’ - شبكة تواصل الإخبارية"
+    },
+    {
       "desc": "CRYSTAL PALACE and Sunderland have become accustomed to playing Europa League football in midweeks, but tonight they are",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-16T11:00:59.386332+00:00",
@@ -7232,6 +7302,16 @@
       "title": "Kurt Okraku has brought unprecedented sponsorship to Ghana football – Oduro Sarfo - Ghana Sports Online"
     },
     {
+      "desc": "Fulham 3-0 Wimbledon Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T13:00:54.656227+00:00",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fdUtHc09hUTFJVFdVUGF4bXhHeW1QRnFEWVBxcUl6TzBnY0VTV3hMYzdXS2w4ZVAzVnBILXp5dlZsTmxuZnN6Ym14RDhSYUw5Z0dYdmJQaEYyRFJoNXJhVTE0QjRPZFFVWXFNd1Q0WG9DdHM4?oc=5",
+      "published": "2026-12-16T09:53:37+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Fulham 3-0 Wimbledon - Premier League"
+    },
+    {
       "desc": "Zepa: Proud and grateful Premier League",
       "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-16T12:00:53.491311+00:00",
@@ -7260,6 +7340,16 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Goretzka looking forward to Villa Park return - Premier League"
+    },
+    {
+      "desc": "Romano: Endrick ‘has chosen Milan’ as agency send strong public message to Real Madrid SempreMilan",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T13:00:54.656310+00:00",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHSDNVZWt0NGFTQTNIZWhrTG4zLUZVZFZJUjY3QjFhb3hHYmZMcFVSVzRnZUU2cFhaQkRBOGIxRDA3TTRvSi1sRFczbHFvSWlid19XRHA5NU5KbXlTay1KX0dNSExDQ1M5Ti1ibE5FcWZwX25v0gF6QVVfeXFMT0d2aVpSWi1XMi02WW9STEI0aUM3SUZlOHdfQk5feVlPOXZyc1lkdkdSX1hIQWRDeVNRZk0xRzJIdGFWbU02WlZ6T2Y1d1JrX05zWmxJd2ZTMFl6bjA2VVFFQThfRmFZMzJpSXpFYmlxejFiRFhOMjE4UWc?oc=5",
+      "published": "2026-12-16T09:30:00+00:00",
+      "publisher": "https://sempremilan.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano: Endrick ‘has chosen Milan’ as agency send strong public message to Real Madrid - SempreMilan"
     },
     {
       "desc": "Man Utd: Striker with five goals in last five games now ‘realistic’ option – Fabrizio Romano TEAMtalk",
@@ -7350,6 +7440,16 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "U21s match report: Liverpool draw at Utrecht in RBL Cup - Liverpool FC"
+    },
+    {
+      "desc": "Football news live: Latest Arsenal, Chelsea, Spurs, Liverpool and Man Utd news The Sun",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-16T13:00:54.656428+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd3lQSXlzUWFlZTVyWThyNTlFd3VqTUdDRDlicHR3UXg2YTVKUXhDN1lvcHU5ZWdQNDZuWV9KbU1kM3RSRUtCU0RjZENtV0labEF4SkkzZ2R2QkRJVTI1dWZtX2xSM2F5Q3YtdU10RzY4aVdkSmxqcFdZdC1BRDVyZGxYRjZmeklHSHJCLS0yOHZwekJiN3VaWHl3WC1iN3pnN2ZqNTNXdjdwQ29DNjlfRm1QcXRXZExpMGRVVlI4VWY1Z25rakRNeg?oc=5",
+      "published": "2026-12-16T08:25:00+00:00",
+      "publisher": "https://www.thesun.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Football news live: Latest Arsenal, Chelsea, Spurs, Liverpool and Man Utd news - The Sun"
     },
     {
       "desc": "Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?",
@@ -8440,110 +8540,9 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "'Natural position': VAR audio for Gyokeres handball released"
-    },
-    {
-      "desc": "Speaking on Match Officials Mic'd Up, Howard Webb and Michael Owen reflect on the VAR audio from the incident between Ar",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-15T18:01:05.135974+00:00",
-      "link": "https://www.skysports.com/watch/video/13624103/match-officials-micd-up-listen-to-var-audio-from-viktor-gyokeres-handball-vs-manchester-city",
-      "published": "2026-12-15T17:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Listen in! VAR audio from Gyokeres controversial handball against Man City"
-    },
-    {
-      "desc": "Coach: Why teenage defender earned his chance in Blues first-team squad News & Star",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-15T22:00:48.785788+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeUtSR19EaHF0OS1hV1pBZ0ZRbDRPMXRLNmxvUjJwNkFPQnlZTnEzLTFQQlpDQ0tGODNrLVhJa0ZCQ2R2SHZSSjJKRmtjcWE1RkcwdG5nZFgxd0g3d1EwYTJmUUhqUHo5T1daeGpzU29IeGNVSjdwZWlsZE1ZQWZGRFN6VkVId3laRVhHSFp3anRtS0xwUVkwSUNnS2c?oc=5",
-      "published": "2026-12-15T17:00:00+00:00",
-      "publisher": "https://www.newsandstar.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Coach: Why teenage defender earned his chance in Blues first-team squad - News & Star"
-    },
-    {
-      "desc": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfi",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-15T18:01:05.135993+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T16:58:53+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Why Liverpool and Iraola must restore Anfield fear factor"
-    },
-    {
-      "desc": "VOTE: Who was the best player of Matchweek 15? Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-15T20:00:56.621358+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzlmd3ExZWJEek1CNkJXM3ZtbVlpNFpscnBGM0VRR2FnUGN6d0Q4cDhLRjE1dHFUSWVWT0NqOTRSUzdTdGdZcGhwd1RLaUJLWmxyUkpFRThUcXgtWVh2cmVzRzZXT0hoTnlVd0M4Q3k0R2lySWRnTmtjTVF0WFNzcHpWbzh1N2VBSVg4Wms0ZWU1Q3Nk?oc=5",
-      "published": "2026-12-15T16:52:05+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "VOTE: Who was the best player of Matchweek 15? - Premier League"
-    },
-    {
-      "desc": "Nine international call-ups for Wolves Academy Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-15T19:00:53.669521+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMlRKX0tzdXpDZS13ZGtTcE1WX0hMd0FmUE1BT0xpUXhaR01VUVpUQzVheE9oOGYwTllDMm53b0ZFVzNULXE2VEJ3bnRYUG05ajVzVjFGVnJnN2doX0IzX2RMMjY4Rkhrc01wRGF2RGtIMFF1S1NhYWotUldBdlJBSlpnS2ZqZjFqeUg0SVZhTVdvcnpmbHRF?oc=5",
-      "published": "2026-12-15T16:51:39+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Nine international call-ups for Wolves Academy - Premier League"
-    },
-    {
-      "desc": "David Ornstein Reveals Arsenal's Stance on Antonio Nusa Ahead of January Window roundtable.io",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-15T17:00:54.052479+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTk9sZFBPOExjdmdQYnExSlVuejRWMmwwRmI1b1hWLUF5R1dmM3RsZ0hTTmxpMHctSXlEd2U1V3p2RWJ6a0o3SkxyaS1SenRDek5TTEgxOUlpdldia294VThTQmlodUxnckl5ZlU3QVFORVVLRHplQ3NfdVJEeC04VEhOeklPeUtoMUR4azJTaWdiRlpWQnIyZTFzUHY2R1RTVkg4MnRTQjdSTWM1dUw0RU9vRWR3NWJWb0duQ184aHdqOXNVeTM5bVVtZkl0Q1JkVGRvYWVLT2VrQmRTT09OMQ?oc=5",
-      "published": "2026-12-15T16:42:39+00:00",
-      "publisher": "https://roundtable.io",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "David Ornstein Reveals Arsenal's Stance on Antonio Nusa Ahead of January Window - roundtable.io"
-    },
-    {
-      "desc": "Hull star Oli McBurnie has revealed how their bizarre celebration involving a mask of talkSPORT pundit Jamie O'Hara unfo",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-15T21:00:56.129244+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16369477/Jason-Cundy-mastermind-Hull-bizarre-Jamie-OHara-mask-celebration-hysterics-Spurs-defeat-tiger-costume.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-15T16:33:08+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Hull City leave talkSPORT stars Jamie O'Hara and Jason Cundy stunned with surprise mask celebration in win over Spurs - as Oli McBurnie reve"
-    },
-    {
-      "desc": "‘We know what threat they pose’ | Ho anticipating tough trip to Ipswich Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-15T17:00:54.052547+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRzlUZjl0LUJ0M3hJTHlrZHRwUGM4aWNOSUlJdFJJX0VJTkNjQzZrQkpTdUFpMXRFZnE1VmFiUXB6WUYzdEpGc0R5NzUtNjVPMmV0QkZMbjBUVEVQckZJaVdIY3kwbTFxaVVURGxLQmdLR0NuOHE0WG05dDd1X3FTSnRBUFJZb003dXdpamNZYVhGaC1tRjhLS1k3SjlfUUR1ZFY0RzlZbjgxcjJibDN4OU44WFNVeTk1RmhSZ1djNzJYT3dmVFEzVw?oc=5",
-      "published": "2026-12-15T16:30:00+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "‘We know what threat they pose’ | Ho anticipating tough trip to Ipswich - Tottenham Hotspur"
-    },
-    {
-      "desc": "Chelsea clash among four WSL January fixture updates Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-15T19:00:53.669593+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sekp1ZlNObEVzaS1vMXFlYjZObFB4Mk5VU0tNdXFEQnFpTlZ4c25ubHlXek9Ba1pGZ2pWeEtyRXRxYzBBajV6RWpyc2NHNnpOUVl0WV9HMUxEY2t3TXVYX0tsdDlzd25wRG5KazVkS1dJZEhFSlpKV0JR?oc=5",
-      "published": "2026-12-15T16:30:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Chelsea clash among four WSL January fixture updates - Manchester City FC"
-    },
-    {
-      "desc": "January WSL fixture details confirmed Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-15T17:00:54.052575+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3NPa2psYmhkaUF0cEFNelRzUXdsM0xHYXZWQlRGN1hGbXpGTEd3RndVOE9KNlNtTkFxeEpGSG9NVkdhWllYR3RSa01ZZkg1Rzg0Y3Z2VlhFd2ZrUERqZjVVVjdWOHAyUkdHckJ4d3F1U2c4S3pzVUJOU1k2ZTB5cjRYM3RmQQ?oc=5",
-      "published": "2026-12-15T16:24:06+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "January WSL fixture details confirmed - Arsenal.com"
     }
   ],
   "processed_urls": [
-    "https://www.bbc.co.uk/sport/football/articles/c69q8jy924y4o",
     "https://www.thesun.co.uk/sport/41059532/cole-palmer-hasselbaink-england-tuchel-chelsea",
     "https://www.dailymail.com/sport/football/article-16301915/Mauricio-Pochettino-private-jet-Manchester-promise-Man-City-dominance-city-rivalry-bizarre-declaration-Country-Roads.html",
     "https://www.bbc.co.uk/sport/football/articles/c6174epxv1p4o",
@@ -8742,7 +8741,8 @@
     "https://www.skysports.com/football/news/12040/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus",
     "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/report/559589",
     "https://www.bbc.co.uk/sport/football/articles/cqx2xz5475pdo",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTk9sZFBPOExjdmdQYnExSlVuejRWMmwwRmI1b1hWLUF5R1dmM3RsZ0hTTmxpMHctSXlEd2U1V3p2RWJ6a0o3SkxyaS1SenRDek5TTEgxOUlpdldia294VThTQmlodUxnckl5ZlU3QVFORVVLRHplQ3NfdVJEeC04VEhOeklPeUtoMUR4azJTaWdiRlpWQnIyZTFzUHY2R1RTVkg4MnRTQjdSTWM1dUw0RU9vRWR3NWJWb0duQ184aHdqOXNVeTM5bVVtZkl0Q1JkVGRvYWVLT2VrQmRTT09OMQ"
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTk9sZFBPOExjdmdQYnExSlVuejRWMmwwRmI1b1hWLUF5R1dmM3RsZ0hTTmxpMHctSXlEd2U1V3p2RWJ6a0o3SkxyaS1SenRDek5TTEgxOUlpdldia294VThTQmlodUxnckl5ZlU3QVFORVVLRHplQ3NfdVJEeC04VEhOeklPeUtoMUR4azJTaWdiRlpWQnIyZTFzUHY2R1RTVkg4MnRTQjdSTWM1dUw0RU9vRWR3NWJWb0duQ184aHdqOXNVeTM5bVVtZkl0Q1JkVGRvYWVLT2VrQmRTT09OMQ",
+    "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo"
   ],
   "s_overflow": {},
   "schema_version": 4
