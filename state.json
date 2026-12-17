@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 5,
+        "calls": 6,
         "errors": 0,
-        "requests": 5
+        "requests": 6
       }
     },
-    "calls": 5,
+    "calls": 6,
     "date": "2026-12-18",
     "errors": 0,
-    "input_tokens": 29967,
-    "output_tokens": 2716,
-    "requests": 5
+    "input_tokens": 35807,
+    "output_tokens": 3263,
+    "requests": 6
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2678,6 +2678,41 @@
       "title": "拉亚缺席训练，阿森纳战曼城门将告急",
       "updated_at": "2026-11-28T00:01:06.118178+00:00"
     },
+    "5c07ec19c37a": {
+      "article_title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "c4d8e35de757340f",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 432
+        }
+      ],
+      "created_at": "2026-12-17T20:00:49.731178+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "0f72fcd8b12aec4d",
+      "event_id": "5c07ec19c37a",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-17T20:00:49.731178+00:00",
+          "origin": "created",
+          "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 432,
+      "title": "热刺后卫乌多吉遭持枪威胁，两人被起诉",
+      "updated_at": "2026-12-17T20:00:50.383754+00:00"
+    },
     "5ce348280463": {
       "article_title": "Xabi Alonso confirms Chelsea team news for Leeds | News | Official Site - Chelsea Football Club",
       "attempts": 1,
@@ -5233,41 +5268,6 @@
       "title": "Jason Wilcox 被曼联解雇后指责拉特克利夫",
       "updated_at": "2026-12-01T18:01:06.557319+00:00"
     },
-    "c8596e7d9524": {
-      "article_title": "Ethan Williams departs for EFL club - Manchester United Website",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "648ba1aaac3d1be3",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 173
-        }
-      ],
-      "created_at": "2026-11-19T06:01:03.534860+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "07cc5fcf3715b690",
-      "event_id": "c8596e7d9524",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-19T06:01:03.534860+00:00",
-          "origin": "created",
-          "title": "Ethan Williams departs for EFL club - Manchester United Website",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcnFiRVZKajJlRlA3QU1pX2hFRUdNOUhQckVNNzhVc1BIVEpTUlU1WVpEaWFoS3B3NTlMOUExM1VTSk5xbzRrbXF3WHVIbTFIQUI5VHFEQlRaQjI1ZEtZYnhuWVNlUFRpLVBVdldacWpOQ0xkQWJnLW1Sd1FSZmlwWTVuUHNhc2RJd2pGOUxvYw"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcnFiRVZKajJlRlA3QU1pX2hFRUdNOUhQckVNNzhVc1BIVEpTUlU1WVpEaWFoS3B3NTlMOUExM1VTSk5xbzRrbXF3WHVIbTFIQUI5VHFEQlRaQjI1ZEtZYnhuWVNlUFRpLVBVdldacWpOQ0xkQWJnLW1Sd1FSZmlwWTVuUHNhc2RJd2pGOUxvYw",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 173,
-      "title": "曼联官方：伊森·威廉姆斯转会加盟EFL俱乐部",
-      "updated_at": "2026-11-19T06:01:04.379507+00:00"
-    },
     "c92363267ab4": {
       "article_title": "Mark Goldbridge in ‘generational breakdown’ during Man Utd’s 4-0 battering at Liverpool",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-17",
-  "last_scan_at": "2026-12-17T19:00:51.596038+00:00",
+  "last_scan_at": "2026-12-17T20:00:46.422693+00:00",
   "last_summary_sent_at": "2026-12-16T22:01:29.738640+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,26 @@
   },
   "news_pool": [
     {
+      "desc": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threaten",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-17T20:00:46.424611+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T19:24:16+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Two men charged as Spurs' Udogie allegedly threatened with gun"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-17T20:00:46.424633+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/12507208/football-latest-news-gossip",
+      "published": "2026-12-17T18:58:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Morocco fail with latest attempt to be crowned AFCON champions"
+    },
+    {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-17T19:00:51.597915+00:00",
@@ -7060,6 +7080,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Alan Shearer fears Mauricio Pochettino could be SACKED and hasn’t seen any sign Man Utd can avoid relegation"
+    },
+    {
+      "desc": "SCOTT McTOMINAY has been slapped with a ban by Italian footie chiefs after his shocking brawl with an opponent. The Scot",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-17T20:00:46.424667+00:00",
+      "link": "https://www.thesun.co.uk/sport/41428102/scott-mctominay-banned-brawl-scotland-suspension-napoli/",
+      "published": "2026-12-17T18:43:48+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Scott McTominay BANNED after wild brawl with opponent as Scotland star discovers length of suspension after crazy scenes"
     },
     {
       "desc": "FA Chair Debbie Hewitt leads push for FIFA accountability ahead of presidential election Sports Business Journal",
@@ -7090,6 +7120,16 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Fleetwood vs Everton team news LIVE!"
+    },
+    {
+      "desc": "Buy Original Programme Manchester United Store",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-17T20:00:46.424700+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSXh3OFFMek9kUDZBQ2sycWNBYnk3TlFyd05jUEhyLUJWd0Q5YUJiNi1ISDdobld0R3FwUS12UUFSdTVad09KeVdRQTgxQy1tS1M1eml3ZVl3TEpkLURIZ3NBeW5hMjNHYmxCbGY3eF8tLUp2WVAwREtRXzFOZ3ZEUnRDcElCNmRkTkUxZWMyMmRuYnFV?oc=5",
+      "published": "2026-12-17T18:29:13+00:00",
+      "publisher": "https://store.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Buy Original Programme - Manchester United Store"
     },
     {
       "desc": "CHELSEA boss Xabi Alonso had his press conference interrupted by his players cheering on darts stars at Ally Pally. The ",
@@ -8500,50 +8540,9 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Report: Tsunoda bags first goal as Palace Women cruise to victory - Premier League"
-    },
-    {
-      "desc": "Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-17T12:00:54.059458+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
-      "published": "2026-12-17T07:19:24+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "- Arsenal Direct"
-    },
-    {
-      "desc": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football ",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-17T08:01:10.516994+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T07:13:29+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Can Palmer salvage his season with Chelsea?"
-    },
-    {
-      "desc": "THE CHAMPIONS League could soon return to terrestrial television in a stunning broadcast change. Europe's elite club com",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-17T08:01:10.517030+00:00",
-      "link": "https://www.thesun.co.uk/sport/41418174/champions-league-broadcasting-rights-skydance-tnt-channel-5/",
-      "published": "2026-12-17T07:09:51+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Champions League could return to free-to-air TV next season in major broadcasting change with TNT outbid in £6bn deal"
-    },
-    {
-      "desc": "Bags & Wallets Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-17T10:00:50.490007+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnR4Z0lIREJCU0I3RmFtcGF5SFpDaGRvTFljX2hGWF80dFF5aFJOMGZxTDdMSlFpdklmQlFiVmxLMmVDUzU5dEhfV2VUOExEWXBqR0paVEM1VGxpOThGUG4wQ1hZTmt5OHpXbWVlR2Y3QUFTaWQ3cHJhS2xpcDVVWldBSjdGU3V1UmdaS0lXaEZLZ1lSWFd3UXNuOXh6cVBHLUtySTVSSHRCQTBPTkVkOWF3?oc=5",
-      "published": "2026-12-17T07:03:50+00:00",
-      "publisher": "https://shop.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Bags & Wallets - Tottenham Hotspur"
     }
   ],
   "processed_urls": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcnFiRVZKajJlRlA3QU1pX2hFRUdNOUhQckVNNzhVc1BIVEpTUlU1WVpEaWFoS3B3NTlMOUExM1VTSk5xbzRrbXF3WHVIbTFIQUI5VHFEQlRaQjI1ZEtZYnhuWVNlUFRpLVBVdldacWpOQ0xkQWJnLW1Sd1FSZmlwWTVuUHNhc2RJd2pGOUxvYw",
     "https://www.skysports.com/football/news/12040/13613208/mauricio-pochettino-begins-man-utd-tenure-with-testing-trip-to-liverpool-premier-league-talking-points",
     "https://www.thesun.co.uk/sport/41069105/man-utd-fans-fume-bryan-mbeumo-grand-theft-auto",
     "https://www.bbc.co.uk/sport/football/articles/cqy4jvdw7jdlo",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlRmd0pMemxzOXRaYjRrM0hLdUZIUFpkTi1QQ0V2Wi1ybV84enhYcVNaTjZXWThWN1pMazFlM29ROTJHS1JjeGRidHpxckNYZVRFOUZXeVFTcWZDcUtRSWdmX2E0UjJGcjR0Y0RXSmlDc3FoZy13MXpJUzdEQ3FWV2tNZnFhdldYUkhTcmg1ektXeENtRXZOX0ZXY2c0T3k1M2pKa1phMkk5QmdRS29nUHZ4Yw",
     "https://www.dailymail.com/sport/football/article-16375579/Scott-McTominary-red-card-Napoli-Fiorentina.html",
-    "https://www.thesun.co.uk/sport/41419223/man-utd-transfer-nico-schlotterbeck-dortmund-price-revealed"
+    "https://www.thesun.co.uk/sport/41419223/man-utd-transfer-nico-schlotterbeck-dortmund-price-revealed",
+    "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo"
   ],
   "s_overflow": {},
   "schema_version": 4
