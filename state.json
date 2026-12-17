@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 15,
+        "calls": 16,
         "errors": 0,
-        "requests": 15
+        "requests": 16
       }
     },
-    "calls": 15,
+    "calls": 16,
     "date": "2026-12-17",
     "errors": 0,
-    "input_tokens": 100839,
-    "output_tokens": 9533,
-    "requests": 15
+    "input_tokens": 107743,
+    "output_tokens": 10182,
+    "requests": 16
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -52,6 +52,41 @@
       "telegram_message_id": 189,
       "title": "奥斯梅恩愿听取曼联报价，转会传闻再起",
       "updated_at": "2026-11-21T00:00:57.607542+00:00"
+    },
+    "0247570344f8": {
+      "article_title": "Furious Scott McTominay is left bloodied in violent brawl with opponent: Napoli and Fiorentina players rush in to separate feuding stars bef",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "85b4de28f3d68ebd",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 430
+        }
+      ],
+      "created_at": "2026-12-17T05:00:59.252551+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "f118774f975c5192",
+      "event_id": "0247570344f8",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-17T05:00:59.252551+00:00",
+          "origin": "created",
+          "title": "Furious Scott McTominay is left bloodied in violent brawl with opponent: Napoli and Fiorentina players rush in to separate feuding stars bef",
+          "url": "https://www.dailymail.com/sport/football/article-16375579/Scott-McTominary-red-card-Napoli-Fiorentina.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16375579/Scott-McTominary-red-card-Napoli-Fiorentina.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 430,
+      "title": "麦克托米奈暴力冲突染红，那不勒斯佛罗伦萨全队混战",
+      "updated_at": "2026-12-17T05:01:00.515236+00:00"
     },
     "02a91ae87f0b": {
       "article_title": "Northampton sack boss Hogg after poor start",
@@ -3868,41 +3903,6 @@
       "title": "赫尔城2-0热刺升第六，热刺门将乌龙送礼",
       "updated_at": "2026-12-15T05:01:09.785404+00:00"
     },
-    "8cf58fbfb0ec": {
-      "article_title": "Mauricio Pochettino's Man United rallying cry: New boss promises fans it will be a 'SPECIAL' season - despite club sitting in drop zone - as",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "e9299261cb8b478a",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 170
-        }
-      ],
-      "created_at": "2026-11-18T20:00:58.410205+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "1f94b0a20b28e341",
-      "event_id": "8cf58fbfb0ec",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-18T20:00:58.410205+00:00",
-          "origin": "created",
-          "title": "Mauricio Pochettino's Man United rallying cry: New boss promises fans it will be a 'SPECIAL' season - despite club sitting in drop zone - as",
-          "url": "https://www.dailymail.com/sport/football/article-16301915/Mauricio-Pochettino-private-jet-Manchester-promise-Man-City-dominance-city-rivalry-bizarre-declaration-Country-Roads.html"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16301915/Mauricio-Pochettino-private-jet-Manchester-promise-Man-City-dominance-city-rivalry-bizarre-declaration-Country-Roads.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 170,
-      "title": "波切蒂诺向曼联球迷喊话：这将是特别赛季",
-      "updated_at": "2026-11-18T20:00:59.084357+00:00"
-    },
     "8d1cddc16c7a": {
       "article_title": "PSG's Doue to have surgery on ruptured ACL",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-17",
-  "last_scan_at": "2026-12-17T04:00:44.817109+00:00",
+  "last_scan_at": "2026-12-17T05:00:53.981748+00:00",
   "last_summary_sent_at": "2026-12-16T22:01:29.738640+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,16 @@
     "updated_at": "2026-12-16T22:01:29.723866+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-17T05:00:53.984208+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdHI2TmEyTC1RU2FjOXhzOTZfWGZDSktHRUxIbnlKZGxsTUxoRVhZdjBNWmJjdUVoaGl1OHBpUG9lUkJ5R0dNRV96VEoyY0RJRnV2T1gyMU84Q1k2ZlNvMk5SVE0zYmpwZURQaEFsM19jVTFuNHhMeFFFZUtqSHAxOGtqZEpEeEJfRU11UE9ncmVITTBWUTJlR2VzbWprX0ZGbm9hSWZZNENlMllqTzVmLUJsTGJrbDdhcFMzYXRETG9PQmtWWDBiWUN0R0V4TE9MQ1JUU2JZYS1MRGY2S3NkSk95SQ?oc=5",
+      "published": "2026-12-17T03:16:25+00:00",
+      "publisher": "https://tickets.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "- Manchester United"
+    },
     {
       "desc": "Man City News Today: Appeal Timetable, Semi-Final Draw and January Window (17 December) The False 9",
       "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7310,6 +7320,16 @@
       "publisher": "https://ticketing.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "- Liverpool FC"
+    },
+    {
+      "desc": "Exam success for United youngsters Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-17T05:00:53.984627+00:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rNkJUcFVFbEtDVkZCRllxTVlNUDluNVB1dWs5czBfLW5YTlJaenhZZ1luRnl4R1JqT3dRV2hGVERUUmRMUEctZ09UX1AtRW5uSnZPdmF5dWpxVGExb3lNc0o2WWNFVjIwRFAyWERkQlFualU?oc=5",
+      "published": "2026-12-16T22:10:31+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Exam success for United youngsters - Manchester United"
     },
     {
       "desc": "THE issue Manchester United have with squad planning is they do not know which league they will be in next season. Whene",
@@ -8520,30 +8540,9 @@
       "publisher": "https://www.footballtransfers.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Fabrizio Romano Transfer News: Barcelona and Man Utd swap deal, Endrick and Osimhen latest - FootballTransfers.com"
-    },
-    {
-      "desc": "LIVERPOOL host Bournemouth in the quarter-finals of the Carabao Cup tonight as Andoni Iraola prepares to face his old cl",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-16T13:00:54.655550+00:00",
-      "link": "https://www.thesun.co.uk/sport/41410133/liverpool-bournemouth-carabao-cup-tote-free-bets-odds-boost/",
-      "published": "2026-12-16T12:46:54+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Liverpool vs Bournemouth: Get £20 in free bets, plus 5/2 odds boost with Tote"
-    },
-    {
-      "desc": "Tamworth part company with Peaks after nearly five years Yahoo Sports",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-16T14:00:52.926633+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb1JfMzV2WDFXMi1rbUdnWkQ4cUM1VmpPTlRncDFuSUU3RE8xa3VNUEZvdE5JTmJUbjAwa1d4MDhXNWoxYzQ5V2toNlROQTh1enAwVjFyTWxLTGMtR0NIc29mTFk0YjNDaXlwVlNwaWdwUGNITEN2N05hWmhLN3pCYkhCdERkV3A0Mzd1WlgyU0RKbkRO?oc=5",
-      "published": "2026-12-16T12:45:19+00:00",
-      "publisher": "https://sports.yahoo.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Tamworth part company with Peaks after nearly five years - Yahoo Sports"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16301915/Mauricio-Pochettino-private-jet-Manchester-promise-Man-City-dominance-city-rivalry-bizarre-declaration-Country-Roads.html",
     "https://www.bbc.co.uk/sport/football/articles/c6174epxv1p4o",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcnFiRVZKajJlRlA3QU1pX2hFRUdNOUhQckVNNzhVc1BIVEpTUlU1WVpEaWFoS3B3NTlMOUExM1VTSk5xbzRrbXF3WHVIbTFIQUI5VHFEQlRaQjI1ZEtZYnhuWVNlUFRpLVBVdldacWpOQ0xkQWJnLW1Sd1FSZmlwWTVuUHNhc2RJd2pGOUxvYw",
     "https://www.skysports.com/football/news/12040/13613208/mauricio-pochettino-begins-man-utd-tenure-with-testing-trip-to-liverpool-premier-league-talking-points",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cqx2xz5475pdo",
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTk9sZFBPOExjdmdQYnExSlVuejRWMmwwRmI1b1hWLUF5R1dmM3RsZ0hTTmxpMHctSXlEd2U1V3p2RWJ6a0o3SkxyaS1SenRDek5TTEgxOUlpdldia294VThTQmlodUxnckl5ZlU3QVFORVVLRHplQ3NfdVJEeC04VEhOeklPeUtoMUR4azJTaWdiRlpWQnIyZTFzUHY2R1RTVkg4MnRTQjdSTWM1dUw0RU9vRWR3NWJWb0duQ184aHdqOXNVeTM5bVVtZkl0Q1JkVGRvYWVLT2VrQmRTT09OMQ",
     "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlRmd0pMemxzOXRaYjRrM0hLdUZIUFpkTi1QQ0V2Wi1ybV84enhYcVNaTjZXWThWN1pMazFlM29ROTJHS1JjeGRidHpxckNYZVRFOUZXeVFTcWZDcUtRSWdmX2E0UjJGcjR0Y0RXSmlDc3FoZy13MXpJUzdEQ3FWV2tNZnFhdldYUkhTcmg1ektXeENtRXZOX0ZXY2c0T3k1M2pKa1phMkk5QmdRS29nUHZ4Yw"
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlRmd0pMemxzOXRaYjRrM0hLdUZIUFpkTi1QQ0V2Wi1ybV84enhYcVNaTjZXWThWN1pMazFlM29ROTJHS1JjeGRidHpxckNYZVRFOUZXeVFTcWZDcUtRSWdmX2E0UjJGcjR0Y0RXSmlDc3FoZy13MXpJUzdEQ3FWV2tNZnFhdldYUkhTcmg1ektXeENtRXZOX0ZXY2c0T3k1M2pKa1phMkk5QmdRS29nUHZ4Yw",
+    "https://www.dailymail.com/sport/football/article-16375579/Scott-McTominary-red-card-Napoli-Fiorentina.html"
   ],
   "s_overflow": {},
   "schema_version": 4
