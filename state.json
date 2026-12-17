@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 7,
+        "calls": 8,
         "errors": 0,
-        "requests": 7
+        "requests": 8
       }
     },
-    "calls": 7,
+    "calls": 8,
     "date": "2026-12-18",
     "errors": 0,
-    "input_tokens": 41876,
-    "output_tokens": 3918,
-    "requests": 7
+    "input_tokens": 48327,
+    "output_tokens": 4572,
+    "requests": 8
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1207,41 +1207,6 @@
       "telegram_message_id": 318,
       "title": "裁判机构Pro Ref承认VAR漏判Gyokeres手球点球",
       "updated_at": "2026-12-03T12:01:05.568255+00:00"
-    },
-    "218f401af011": {
-      "article_title": "Man Utd fans fume ‘this is why we’re in relegation zone’ as Mbeumo stays up until after midnight playing GTA VI",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "40fd5f14de99da8e",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 175
-        }
-      ],
-      "created_at": "2026-11-19T12:00:59.470283+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "871134003126bdc0",
-      "event_id": "218f401af011",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-19T12:00:59.470283+00:00",
-          "origin": "created",
-          "title": "Man Utd fans fume ‘this is why we’re in relegation zone’ as Mbeumo stays up until after midnight playing GTA VI",
-          "url": "https://www.thesun.co.uk/sport/41069105/man-utd-fans-fume-bryan-mbeumo-grand-theft-auto"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41069105/man-utd-fans-fume-bryan-mbeumo-grand-theft-auto",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 175,
-      "title": "姆贝乌莫通宵打GTA6遭曼联球迷炮轰",
-      "updated_at": "2026-11-19T12:01:00.262319+00:00"
     },
     "29b8b96a642f": {
       "article_title": "Nottingham Forest 3 Chelsea 2: Alonso clinging on to his job as baffling XI and Fofana horror show blow up in his face",
@@ -2922,6 +2887,41 @@
       "telegram_message_id": 254,
       "title": "欧联杯球迷骚乱：马赛球迷冲入莱夫斯基索菲亚看台，贝西克塔斯比赛因政治标语被中止",
       "updated_at": "2026-11-27T00:00:59.388594+00:00"
+    },
+    "689daf724487": {
+      "article_title": "Terrifying moment man climbs floodlight and threatens to set himself on fire at Bayern Munich training ground in SIX-HOUR ordeal",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "2dcc3968b8b7d580",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 434
+        }
+      ],
+      "created_at": "2026-12-17T22:00:50.395721+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "28d4a9ed1e9a0607",
+      "event_id": "689daf724487",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-17T22:00:50.395721+00:00",
+          "origin": "created",
+          "title": "Terrifying moment man climbs floodlight and threatens to set himself on fire at Bayern Munich training ground in SIX-HOUR ordeal",
+          "url": "https://www.dailymail.com/sport/football/article-16378105/Police-high-alert-Bayern-Munich-training-ground-man-climbs-floodlight-threatens-set-fire-terrifying-ordeal.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16378105/Police-high-alert-Bayern-Munich-training-ground-man-climbs-floodlight-threatens-set-fire-terrifying-ordeal.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 434,
+      "title": "拜仁慕尼黑训练基地发生男子攀爬照明灯架并威胁自焚事件",
+      "updated_at": "2026-12-17T22:00:51.030225+00:00"
     },
     "69753a6bd32d": {
       "article_title": "Man Utd ratings: Dismal Maguire plays himself OUT of new contract vs Brentford but Lacey shows his talent",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-17",
-  "last_scan_at": "2026-12-17T21:00:55.779784+00:00",
+  "last_scan_at": "2026-12-17T22:00:47.006430+00:00",
   "last_summary_sent_at": "2026-12-16T22:01:29.738640+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,76 @@
   },
   "news_pool": [
     {
+      "desc": "Puma started providing the balls last season in a lucrative deal, but goalkeepers were instantly concerned about how the",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-17T22:00:47.009766+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16377739/premier-league-match-balls-investigated-puma.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-17T21:35:45+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Premier League match balls being INVESTIGATED by suppliers Puma after multiple pops during matches this season in major embarrassment after "
+    },
+    {
+      "desc": "RB Leipzig plan to keep Antonio Nusa in January, Marcel Schafer says Digg",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-17T22:00:47.009797+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9fY3J4MFNMZFE4dnh0bkxqaXBPbE9GbnEyU0M2azVDNnZJQVlRTEVBUUdVcmFzMDdjWm9hYnRZLVhPaUw0QURZ?oc=5",
+      "published": "2026-12-17T21:25:58+00:00",
+      "publisher": "https://digg.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "RB Leipzig plan to keep Antonio Nusa in January, Marcel Schafer says - Digg"
+    },
+    {
+      "desc": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus ar",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-17T22:00:47.009826+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T21:24:52+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Man Utd target defender Simakan - Friday's gossip"
+    },
+    {
+      "desc": "Ollie Watkins and his Al-Hilal team-mate Crysencio Summerville were involved in an embarrassing on-pitch bust-up on Thur",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-17T22:00:47.009860+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16378197/Ollie-WatkinsOllie-Watkins-fight-Crysencio-Summerville-Al-Hilal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-17T21:23:44+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Ollie Watkins clashes with team-mate Crysencio Summerville in furious on-pitch row after Al-Hilal's win as manager Simone Inzaghi is forced "
+    },
+    {
+      "desc": "RB Leipzig Director Gives Immediate Response to Arsenal and Antonio Nusa Agreement roundtable.io",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-17T22:00:47.009899+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPamlLRUFIeXFlYVpPTVBWWGFRdTlBMzZKSmNDOFhXVFlYMFhWYVUwdHdPR3pGQU4xbVhUUm9YZDNUX1RReGFsa0RNWTNVdVI2TGlJRlRfUEMtaHVDYnNxdWJydE41Zm56dWROTVVDekszenc5VGNyMTN4d25XRm1MR1JHWjRCWWc1b1RVbVlnODduZTZYR2lCU3p0TktGdzNQTW1EOVNyYnlHRGNndTZrQTFiYl9DRGdoQW90LThoeUVVdlg3ZUxFWFZWWmhHM2h2SzlsWF8xX1ozcVVwWXB3ODdZNFZvdw?oc=5",
+      "published": "2026-12-17T21:15:56+00:00",
+      "publisher": "https://roundtable.io",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "RB Leipzig Director Gives Immediate Response to Arsenal and Antonio Nusa Agreement - roundtable.io"
+    },
+    {
+      "desc": "MATTHIAS JAISSLE welcomed Newcastle’s controversial plan to leave their iconic St James’ Park — saying it is the Toon Ar",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-17T22:00:47.009925+00:00",
+      "link": "https://www.thesun.co.uk/sport/41428877/matthias-jaissle-joe-willock-newcastle/",
+      "published": "2026-12-17T21:01:50+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Matthias Jaissle backs £1.3bn St James’ Park exit and is ‘confident’ Joe Willock will snub Besiktas to stay at Newcastle"
+    },
+    {
+      "desc": "Leeds United And An 18-Year-Old: Should They Move Now? The 4th Official",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-17T22:00:47.009948+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1dnX2tnaHloZWtSNzJvalV3d2YxWkZadmVwMzJJMHBpbENPVng0OUZTcnk5OWxndVk2dnRpcGdLTF9KQmdtc1pfOGhrQVpuWWJkV0lxczZNWW0xanNldS10YVpJeE9hcHpsM1lNOFVnQTVCelduRTYyNE0xakJDTEptU0V4U2pqS0xJdzR0WkRXMDJQb281SVFINk40NzdnVGdIWDJyUnNDbkx6YU5TMVBYbGpGM0h2eWc?oc=5",
+      "published": "2026-12-17T21:00:00+00:00",
+      "publisher": "https://the4thofficial.net",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Leeds United And An 18-Year-Old: Should They Move Now? - The 4th Official"
+    },
+    {
       "desc": "RIO FERDINAND'S son Tate was named on the bench for Brighton for the first time ahead of their trip to Panathinaikos. Th",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-17T21:00:55.782420+00:00",
@@ -7060,6 +7130,16 @@
       "publisher": "https://www.teamtalk.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Man Utd facing huge decision as Fabrizio Romano reveals double striker offer - TEAMtalk"
+    },
+    {
+      "desc": "There were mounting concerns at Bayern Munich's training ground on Thursday when a masked man climbed a floodlight and t",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-17T22:00:47.010027+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16378105/Police-high-alert-Bayern-Munich-training-ground-man-climbs-floodlight-threatens-set-fire-terrifying-ordeal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-17T20:08:24+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Terrifying moment man climbs floodlight and threatens to set himself on fire at Bayern Munich training ground in SIX-HOUR ordeal"
     },
     {
       "desc": "Former footballer Paul Ince has been charged with assaulting a police officer and motoring offences.",
@@ -7242,6 +7322,16 @@
       "title": "Fleetwood vs Everton live stream FREE: How to watch Carabao Cup quarter-final without paying a penny"
     },
     {
+      "desc": "Levi Colwill and Timothee Chalamet discuss their shared love of Chelsea | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-17T22:00:47.010358+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMlh4dl9MeVRZWjQ1c1hYU1F5R0ZMdGV1cndkMVU1YkFPWHpBYzZ1MjlhMkl5Y1ZOZEowSS1NTkNlcWxBUzFSaGR3OUNLc2tyWFdNejA0WDJVLURnck1DTkx4bkV4aktFb3ZNV0Q3OTBacmhoaGxna3dZWVgxWW4zUm0zMWx1REVYREdEakM0djI1OUFZMDVqS0plXzREejBCMFJ3cDdUcFY4cGZQVllsal9kZw?oc=5",
+      "published": "2026-12-17T18:00:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Levi Colwill and Timothee Chalamet discuss their shared love of Chelsea | News | Official Site - Chelsea Football Club"
+    },
+    {
       "desc": "Report Endrick chance of joining Milan now ‘well under 50 per cent’ Yahoo Sports",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-17T18:38:02.641772+00:00",
@@ -7370,6 +7460,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Get 50/1 for a goal to be scored during Liverpool vs Tottenham in the Premier League | Paddy Power"
+    },
+    {
+      "desc": "Liverpool v Tottenham: TV channels, live commentary, watch highlights and more Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-17T22:00:47.010574+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaUZVeExTNFN5LVNQa25wTUVxNTJUbTRUNm0zSGdhZ0otWjlGa2xTVVdXVkxHYnZwUGg0aFNCdVdCQVQ4RmEtS0tyRllQbFJLSTVrLThpSm9WdW5lT0FsQzN2dXNQTF8xbllIZ3VWR0VydUN5SFJKUmZLWmQ4Q1UwNE43UjRHVmQ0NW1fLW1jVTF0VmVfb1VBcnBXZjVTZVVaWlBPMmNzR0lPelQ1?oc=5",
+      "published": "2026-12-17T16:51:54+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Liverpool v Tottenham: TV channels, live commentary, watch highlights and more - Liverpool FC"
     },
     {
       "desc": "GEORGINA RODRIGUEZ was hailed as 'the boss lady' after stunning in a Pokemon-themed outfit while on a private jet. The w",
@@ -8440,110 +8540,9 @@
       "publisher": "https://www.sportsmole.co.uk",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Real Madrid transfer news: Fabrizio Romano delivers clear Kylian Mbappe contract update for 2027 - Sports Mole"
-    },
-    {
-      "desc": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-17T09:01:00.326558+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T08:43:19+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "The evolution of Arsenal - what is the next step for Arteta?"
-    },
-    {
-      "desc": "Man City v Hull - 19 Dec 2026 Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-17T11:00:57.163962+00:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOeE9INXdxb2ZtbG5DQ0VGdWh1LU5JeVY4UTJ4QWZPM3BwdEg1TVd6VVF6QlFPcGo3MWxqTkgwaWc5TWhlS0pDM1RPRldtU3cxRjkyT2Z6RlRIQm9BLUkwVi1xRzZjVE13M0RtSVVSUHpGQQ?oc=5",
-      "published": "2026-12-17T08:36:31+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Man City v Hull - 19 Dec 2026 - Manchester City FC"
-    },
-    {
-      "desc": "The Scout's FPL Gameweek 16 transfer radar Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-17T13:36:08.858775+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNzBnMmJQUVlJRzlOZmlvUUpGSm9hVl9PSW9Mc3dlTm1LWkNoYnVzTlhqaWVZU1FCMktjWklYZ2l0emZTdmVYVWJ2TFNMcnVyQVBZWmlnTmhLaVdQRk1yWUVjUmpGLW8xV1k3cVcwWkV6QzlSSG9ybG96M01MOURZOFAzZEx0bHM5OTBUUGczYjk?oc=5",
-      "published": "2026-12-17T08:17:45+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "The Scout's FPL Gameweek 16 transfer radar - Premier League"
-    },
-    {
-      "desc": "Who’s got the best and worst fixtures in FPL over Festive Fixtures? Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-17T14:00:58.106116+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU2lsN0ltckpZZlVrTFZZNFlhcE5velN4d3RhSlhUNDNQdWtLRGNlTnVRSmcwVkk0REhkRzZQMXFnTG5BdlE5TFBHVmVYMkZPNmo1ckR2YmRTYnFrdHVOc2UtOFdQa2NSRUljRlZGQzZZbW5UbENKY1A2Wk1ZaEMyYURVWGxjMWdveHJpVFRVWVpWSVA0cTg5RzAyWlh0VFhxZ3pIZm9JRQ?oc=5",
-      "published": "2026-12-17T08:17:45+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Who’s got the best and worst fixtures in FPL over Festive Fixtures? - Premier League"
-    },
-    {
-      "desc": "Antonio Nusa to Man Utd update drops after Mauricio Pochettino’s public remarks TEAMtalk",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-17T09:01:00.326580+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZmxjMDdUZjM5bk9SZkU3VDQyUkw4THRmWDN3TGJsS1JjT1ZQRXRQckNUdGdDQzEzam85VEZHRzRnRTI0OC11RzBZYVNGajJfR0NPUUhyN0N5MEM2SmRndWZvR016U2RVWm4wQy1BWklrbXg5VFZGOWp5dnpXOUtxc0pPRzVYQ2dfV0dHY0p6WlpMVmZIVElFV1R3ZWNwRk1WNDBGWlBWTjY4RVRFaTl4bURUYWo?oc=5",
-      "published": "2026-12-17T08:17:31+00:00",
-      "publisher": "https://www.teamtalk.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Antonio Nusa to Man Utd update drops after Mauricio Pochettino’s public remarks - TEAMtalk"
-    },
-    {
-      "desc": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-17T09:01:00.326600+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T08:14:46+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Le Tissier dreaming of World Cup with England"
-    },
-    {
-      "desc": "Where to go for live coverage and highlights of Crystal Palace vs Sunderland Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-17T10:00:50.489725+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZndseGktbzBock4tbTBPb1JyWnZsemhLcXI2c2xrVV96d2FkYmVsTDNqSmdtQ3RialNrZ2lCM21tc0hZc3NoNTBTenREVFFXU0w2My1WQkdVNE84WnQzZTd2STlWVGJ5bXdoSk1MOXdzOTNWdWdZNEkwaUl1c00xWjdTWkh0RjZWUXR5MU5lMjU1WkFjcW1jRE40Z28zU01zZGdWTmk5M1FkMDJMU3N3LXJIMl9jWHMtajNWQ0ZTYw?oc=5",
-      "published": "2026-12-17T08:00:54+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Where to go for live coverage and highlights of Crystal Palace vs Sunderland - Premier League"
-    },
-    {
-      "desc": "LIVERPOOL host Tottenham in a tasty 5.30pm kick-off in the Premier League on Saturday. BOYLE Sports are offering new cus",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-17T09:01:00.326639+00:00",
-      "link": "https://www.thesun.co.uk/sport/41388833/boyle-sports-liverpool-tottenham-free-bets-boost/",
-      "published": "2026-12-17T08:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Liverpool vs Tottenham: Get £20 free bets + 50% Bet Builder boost | BOYLE Sports"
-    },
-    {
-      "desc": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tott",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-17T08:01:10.516909+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T07:59:07+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "The Spurs player who returned four months after brain surgery"
-    },
-    {
-      "desc": "A year on, Lammens is handling the pressure Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-17T13:36:08.858844+00:00",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85Z0JvMmE3N1FsVXNjbk1FazdpcHVjSExhTFhPRUhHUlNxSVgyLVA5TUZHeDZfcF90aEVmOTRybWsxalN6YjIxelU0bFZqdldndFJBZkpLVEgzdDhGS3dCelF5bktobnoyMVVHeklraUw2aWlhdldsNWJmV2R1Zw?oc=5",
-      "published": "2026-12-17T07:56:08+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "A year on, Lammens is handling the pressure - Manchester United"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41069105/man-utd-fans-fume-bryan-mbeumo-grand-theft-auto",
     "https://www.bbc.co.uk/sport/football/articles/cqy4jvdw7jdlo",
     "https://www.thesun.co.uk/sport/41075369/man-utd-mauricio-pochettino-training-session-drone",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcXZDS1VkajE3aEZRYnR2M2FpTWRMTTNhaGNRUTdiZnpIU2N2UVVMQzlPNXk3a3JmSTJQYlRlcl8tSmRMOFlPQ2tZaWpQN1pGdFFCeW9Nd2NXTDBkRGZQU1ZZY2x6eFZyUWp6bDlreXRWNHdDYk01QTdEdGZzWmlnb2NIcGxEMEZpeXFPa21maDNpMFNwODFtSmFzNklzWUlnRHY3Mnd3MmtnYkNDcDEzeEprMGg2T2VHRVRsOGln",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16375579/Scott-McTominary-red-card-Napoli-Fiorentina.html",
     "https://www.thesun.co.uk/sport/41419223/man-utd-transfer-nico-schlotterbeck-dortmund-price-revealed",
     "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo",
-    "https://www.skysports.com/football/news/12040/13625052/paul-ince-former-england-midfielder-charged-with-assaulting-police-officer-and-motoring-offences"
+    "https://www.skysports.com/football/news/12040/13625052/paul-ince-former-england-midfielder-charged-with-assaulting-police-officer-and-motoring-offences",
+    "https://www.dailymail.com/sport/football/article-16378105/Police-high-alert-Bayern-Munich-training-ground-man-climbs-floodlight-threatens-set-fire-terrifying-ordeal.html"
   ],
   "s_overflow": {},
   "schema_version": 4
