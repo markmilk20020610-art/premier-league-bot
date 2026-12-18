@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 15,
+        "calls": 16,
         "errors": 0,
-        "requests": 15
+        "requests": 16
       }
     },
-    "calls": 15,
+    "calls": 16,
     "date": "2026-12-18",
     "errors": 0,
-    "input_tokens": 93140,
-    "output_tokens": 9477,
-    "requests": 15
+    "input_tokens": 99410,
+    "output_tokens": 10092,
+    "requests": 16
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -682,41 +682,6 @@
       "telegram_message_id": 258,
       "title": "阿森纳女足解雇主帅蕾妮·斯莱格斯",
       "updated_at": "2026-11-27T18:01:06.269707+00:00"
-    },
-    "12cf7f52715e": {
-      "article_title": "Pochettino’s first Man Utd training session secretly filmed by drone and posted online in alarming security breach",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "027cd94f33b0d056",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 177
-        }
-      ],
-      "created_at": "2026-11-19T18:01:11.508837+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "2865ce47fa43ce20",
-      "event_id": "12cf7f52715e",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-19T18:01:11.508837+00:00",
-          "origin": "created",
-          "title": "Pochettino’s first Man Utd training session secretly filmed by drone and posted online in alarming security breach",
-          "url": "https://www.thesun.co.uk/sport/41075369/man-utd-mauricio-pochettino-training-session-drone"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41075369/man-utd-mauricio-pochettino-training-session-drone",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 177,
-      "title": "波切蒂诺曼联首训遭无人机偷拍并上传网络",
-      "updated_at": "2026-11-19T18:01:12.104502+00:00"
     },
     "13780b9098ee": {
       "article_title": "Attempted murder investigation launched after Europa League violence as former European Champions slapped with ban",
@@ -5233,6 +5198,41 @@
       "title": "沃特福德解雇迪奥尼西，18个月第六任主帅",
       "updated_at": "2026-11-22T13:00:57.162583+00:00"
     },
+    "c7eb6191a7f3": {
+      "article_title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "7d17dbe84bcdf8d0",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 437
+        }
+      ],
+      "created_at": "2026-12-18T04:00:51.206301+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "52832326158fbe70",
+      "event_id": "c7eb6191a7f3",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-18T04:00:51.206301+00:00",
+          "origin": "created",
+          "title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
+          "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 437,
+      "title": "埃弗顿4-0弗利特伍德晋级联赛杯四强，半决赛将战曼城",
+      "updated_at": "2026-12-18T04:00:52.428843+00:00"
+    },
     "c84a569e80ef": {
       "article_title": "Jason Wilcox blames Sir Jim Ratcliffe for Man Utd exit and believes INEOS chief killed certain transfers",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-18",
-  "last_scan_at": "2026-12-18T03:01:03.424631+00:00",
+  "last_scan_at": "2026-12-18T04:00:47.854271+00:00",
   "last_summary_sent_at": "2026-12-17T22:01:27.254216+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7060,6 +7060,16 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Hull City News Today: McBurnie Timeline, Belloumi Return and Man City Trip (18 December) - The False 9"
+    },
+    {
+      "desc": "Vote for your favourite Chelsea moment at Newcastle Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T04:00:47.856878+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjZmbVlCeXR2dVR0MHIwcWpYSHpXV1N0aVMweS03VDhDZ2RJUG1jVC0zcTAxSTh0SkpoTmxHVnh2VHp0UXpqMHBvSXV5Q1NCNVRHQ1hrUGF3UDZkcjJ4MmNLYjZhSFJNSVRtdTlCb0ZWY3Q0dUxZdWhsMElLb256eEZ3cmVsRHVSLUlkLTJaV3NxTms3eFd1V0hZQ24tQQ?oc=5",
+      "published": "2026-12-18T00:37:44+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Vote for your favourite Chelsea moment at Newcastle - Premier League"
     },
     {
       "desc": "Arsenal News Today: Arteta's Team Meeting, 102 Injuries and Saka's FPL Date (18 December) The False 9",
@@ -8530,20 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "EFL club make design change to new £100m stadium mid-construction as they prepare to leave home of 121 years"
-    },
-    {
-      "desc": "Rene Hake reveals he was interviewed for the recent vacancies with Heart of Midlothian and Aberdeen - and hopes inside k",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-17T12:00:54.058919+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq62pp835rr9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T10:51:38+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Hake hopes Hearts and Aberdeen interviews aid Pafos"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41075369/man-utd-mauricio-pochettino-training-session-drone",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcXZDS1VkajE3aEZRYnR2M2FpTWRMTTNhaGNRUTdiZnpIU2N2UVVMQzlPNXk3a3JmSTJQYlRlcl8tSmRMOFlPQ2tZaWpQN1pGdFFCeW9Nd2NXTDBkRGZQU1ZZY2x6eFZyUWp6bDlreXRWNHdDYk01QTdEdGZzWmlnb2NIcGxEMEZpeXFPa21maDNpMFNwODFtSmFzNklzWUlnRHY3Mnd3MmtnYkNDcDEzeEprMGg2T2VHRVRsOGln",
     "https://www.dailymail.com/sport/football/article-16306899/Mauricio-Pochettino-Man-United-training-session-LEAKED-blow-ahead-Liverpool-clash.html",
     "https://www.thesun.co.uk/sport/41076317/mauricio-pochettino-love-man-utd-champions-league-1999-ferguson",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo",
     "https://www.skysports.com/football/news/12040/13625052/paul-ince-former-england-midfielder-charged-with-assaulting-police-officer-and-motoring-offences",
     "https://www.dailymail.com/sport/football/article-16378105/Police-high-alert-Bayern-Munich-training-ground-man-climbs-floodlight-threatens-set-fire-terrifying-ordeal.html",
-    "https://www.skysports.com/football/news/12040/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four"
+    "https://www.skysports.com/football/news/12040/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
+    "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049"
   ],
   "s_overflow": {},
   "schema_version": 4
