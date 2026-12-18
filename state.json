@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 8,
+        "calls": 9,
         "errors": 0,
-        "requests": 8
+        "requests": 9
       }
     },
-    "calls": 8,
+    "calls": 9,
     "date": "2026-12-19",
     "errors": 0,
-    "input_tokens": 50617,
-    "output_tokens": 5720,
-    "requests": 8
+    "input_tokens": 56887,
+    "output_tokens": 6308,
+    "requests": 9
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -5023,41 +5023,6 @@
       "title": "科迪揭秘切尔西定位球教练如何击溃曼城",
       "updated_at": "2026-12-13T00:01:03.800013+00:00"
     },
-    "bf3d19ffdf72": {
-      "article_title": "Every word from Mikel Arteta's pre-Newcastle presser - Arsenal.com",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "b1ec26842b69c0e7",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 183
-        }
-      ],
-      "created_at": "2026-11-20T10:18:58.325250+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "2c340ac752c61486",
-      "event_id": "bf3d19ffdf72",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-20T10:18:58.325250+00:00",
-          "origin": "created",
-          "title": "Every word from Mikel Arteta's pre-Newcastle presser - Arsenal.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnREZkFxUU9xTmFaN0tLVVlLS3U3T0NNSmJVbnZPQ0hKRnhhUGdBZVg2bDZSZFdBbnJmZ3Z2NzB4WmNxOTVodjhURVRZaU11dHdodDYxaVVfZDdEZ1BkTXVERjYzZnhsZWJtaXJ4UmZKOF9UV2xWZnRaY0wzSnoxcTQ0ajdFYzVScVlhNGc0VlNwWGFqc3dNeA"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnREZkFxUU9xTmFaN0tLVVlLS3U3T0NNSmJVbnZPQ0hKRnhhUGdBZVg2bDZSZFdBbnJmZ3Z2NzB4WmNxOTVodjhURVRZaU11dHdodDYxaVVfZDdEZ1BkTXVERjYzZnhsZWJtaXJ4UmZKOF9UV2xWZnRaY0wzSnoxcTQ0ajdFYzVScVlhNGc0VlNwWGFqc3dNeA",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 183,
-      "title": "阿尔特塔赛前发布会全文发布，备战纽卡斯尔",
-      "updated_at": "2026-11-20T10:18:59.181854+00:00"
-    },
     "c1a032236cbe": {
       "article_title": "Nicky Butt launches blistering attack on ‘worst Man Utd team ever seen’ and brands club ‘disaster from top to bottom’",
       "attempts": 1,
@@ -6248,6 +6213,41 @@
       "title": "裁判小组裁定曼城应获补时点球",
       "updated_at": "2026-12-09T11:00:58.142546+00:00"
     },
+    "e3624813e5bf": {
+      "article_title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "52fddf80d13366e8",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 445
+        }
+      ],
+      "created_at": "2026-12-18T23:01:01.402751+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "bcebba83918ea7e0",
+      "event_id": "e3624813e5bf",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-18T23:01:01.402751+00:00",
+          "origin": "created",
+          "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 445,
+      "title": "普利茅斯主帅克莱弗利即将离任加盟罗森博格",
+      "updated_at": "2026-12-18T23:01:02.133554+00:00"
+    },
     "e36b25f7b8fb": {
       "article_title": "Declan Rice signs new long-term Arsenal contract - Arsenal.com",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-19",
-  "last_scan_at": "2026-12-18T22:30:33.143847+00:00",
+  "last_scan_at": "2026-12-18T23:00:58.102098+00:00",
   "last_summary_sent_at": "2026-12-18T22:01:18.312422+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,46 @@
     "updated_at": "2026-12-18T22:01:18.299958+00:00"
   },
   "news_pool": [
+    {
+      "desc": "LIVERPOOL star Ronald Araujo revealed his struggles with poverty and sleeping pills. The Uruguayan was earning just £10 ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-18T23:00:58.105590+00:00",
+      "link": "https://www.thesun.co.uk/sport/41441432/ronald-araujo-poverty-sleeping-pills-liverpool/",
+      "published": "2026-12-18T22:52:26+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Liverpool star Ronald Araujo reveals sleeping pill struggles and living in poverty on £10-a-week before Anfield revival"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-18T23:00:58.105622+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+      "published": "2026-12-18T22:34:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six"
+    },
+    {
+      "desc": "The Englishman, 30, traded Aston Villa for Al-Hilal in a £51million move in August and spoke of his excitement about the",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-18T23:00:58.105667+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16379375/ollie-watkins-saudi-arabia-premier-league.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-18T22:30:31+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Inside Ollie Watkins' Saudi Arabian nightmare: England star has clashed with his team-mate while his wife has sought sanctuary in the UK - w"
+    },
+    {
+      "desc": "MARCUS RASHFORD could soon be on the wrong side of Mauricio Pochettino’s whiteboard if he is not careful. Poch famously ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-18T23:00:58.105710+00:00",
+      "link": "https://www.thesun.co.uk/sport/41439888/marcus-rashford-mauricio-pochettino-man-utd-warning-nightclub/",
+      "published": "2026-12-18T22:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Marcus Rashford will soon be on wrong side of Pochettino if he’s not careful as ruthless Man Utd clearout looms"
+    },
     {
       "desc": "WHEN the Prince of Wales starts talking about football finance, it is worth listening. William is not only a lifelong As",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7180,6 +7220,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "'I come from a line of sporting greats but my role model is my mum': ANDRI GUDJOHNSEN on chasing Championship promotion with Blackburn Rover"
+    },
+    {
+      "desc": "Romano: Gabriel to Real Madrid not off, clubs still negotiating transfer fee AllFootball",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T23:00:58.106130+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRTdUN0wzcUptbkZoWUNJa3FEeG5RZVRrbHVxaHpKRUtONDl3blFPNWpEX3FjTFpHTWo2SENfcTd5c2lVVHVqRUVPSnc4dFUzUlM3NjV1TTFLQ083WmY4S0gtT29DanhQZ0J1UGtuQU5HcHNPd1d3T1oyMjZBY1Q0VUZra2ZvSmlEZlhPVVh1WEM3T0tyTy1ZLTZjWnRnbTlpRVE2eU1zYWMwTXNqOUU3bEw3bHVPLUJKMmRpZGNsRmRCUdIBxwFBVV95cUxNZEdiSE81aWVHWlBsX19SRGJ3ejR6LWxiZnhYY2R3YzR6UV8zcDBhUjVxLTVidEU3SWV5UFNTUkQ4T2hBZEpoNGRvMzBYQW1MZWpOaEh6Umc4MGNnam45ZHlKaHlvYXRGVDJERm1MWWpaQVEtbTN6S01wNldNSWpzRk8wUWxiTjdHT3VGWDNwSkZ6TkR2UnB3ejR3OUY5dmFXSENDcldwQ0tTV2J0c2kzOWRhTi1RZE05S2U2cDV1LUNpejJBS2dJ?oc=5",
+      "published": "2026-12-18T18:56:41+00:00",
+      "publisher": "https://m.allfootballapp.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano: Gabriel to Real Madrid not off, clubs still negotiating transfer fee - AllFootball"
     },
     {
       "desc": "Win prizes in FPL's new Festive Fixtures League Premier League",
@@ -8490,60 +8540,9 @@
       "publisher": "https://www.arsenal.com",
       "source": "https://rsshub.app/twitter/user/Arsenal",
       "title": "U18s preview: Fulham v Arsenal - Arsenal.com"
-    },
-    {
-      "desc": "U21s preview: Arsenal v Manchester City Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T10:00:47.676641+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXU1ZVE2eEZwUWEwOFRnblZCcmlKOGc2dkFPWHpmeGc5NnQxNE9YRXNVQWZpeEJpcUJDUlhIZ0pBOEdRSDhxSGtUNFV0eE1xamhKcjZVQU83eVdqaUloc0xKbTAxMHN2LVdRRzhiVlpqTzQ4UFNjcm9mcUVIV0VrMHQ1bXFGS0k?oc=5",
-      "published": "2026-12-18T08:46:58+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "U21s preview: Arsenal v Manchester City - Arsenal.com"
-    },
-    {
-      "desc": "7 of our best home wins against Manchester United Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T11:00:58.927018+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHZ6Q0lRRVZ2NnE2b2JzOWIxbkxDYW1nSTctQlhvY2d2YXdnamZWYk0zSXNCT2VFXzRUVVQ2bHlRQnBUU3RwQXBDU1Zrc3RtSGF3d0ZYTFdad2RrNENLTGo1OW15djNlQmt1Q3VkR2RJMVgySXE5di1UWkxFdDRDYmFhdl8wZi1PNU5qSGZIZ1otM3gwMDFrNl9R?oc=5",
-      "published": "2026-12-18T08:46:58+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "7 of our best home wins against Manchester United - Arsenal.com"
-    },
-    {
-      "desc": "Buy Manchester United x adidas Home Town Glory T-Shirt Grey Manchester United Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T14:00:55.042104+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSHU1Q2NENE1zY3lMQ0JiN3ZydFRmSDlkUHhsWGNxcHdOcG15Z3BYOXpfSFBkTWJmV2FlWGRZb2Jldi0yZ3pPeTB3VkdiUDI4bHJFQ1ZKOXRQd1d5X0J1ZURsLWw4RDJmTmtnajNHd0tsaC1HcWUtdU9LTzl6ZzkxRm5VeVpVS3huQnU0aHhBQXRtUnI5amVsSQ?oc=5",
-      "published": "2026-12-18T08:31:26+00:00",
-      "publisher": "https://store.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Buy Manchester United x adidas Home Town Glory T-Shirt Grey - Manchester United Store"
-    },
-    {
-      "desc": "EFL Cup: See the full semi-final draw Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T10:00:47.676679+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObktKZHl1VUdtanFNUnYwX1Zodm1WZmZCXzloeDFkdzl1dW01OXJEMHdzZUFockJJV2UxQ3ZYdWpXaDl2UXVnT0JlX2NnS1hzU1JOY0JKWTJtZ2JVOTRyNXdVODEyX0ctYnlmbllFcjlDY3o1UlBlMU85MzdfSGZnX1VpZTJLTnRVWkdHTWM1ODRoWC01aF9DWE1sOXhMb0V3bHoyQ0RkUzJESlpER1dn?oc=5",
-      "published": "2026-12-18T08:26:07+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "EFL Cup: See the full semi-final draw - Premier League"
-    },
-    {
-      "desc": "Fabrizio Romano: Everton Open Talks to Sign 6 ft 2 Striker, He Wants PL Move GiveMeSport",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T09:00:48.619466+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUUpoSVJ6ZVNHak5IVWotaUx2eWs5N08yazdWbEFvZ2VnbTZvQkNSaldJbnZVdjY1a1Fmek5pcHhsQl9wbnAxbl8yNFk4VVBfMXN3TEt1VG1MdVBSNi1Rd1lubWI0WC12MDJlN0NIRm1RbXlrWUFRMnRCVG10XzVfYVAwMmg2bWJUOEE?oc=5",
-      "published": "2026-12-18T08:25:55+00:00",
-      "publisher": "https://www.givemesport.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano: Everton Open Talks to Sign 6 ft 2 Striker, He Wants PL Move - GiveMeSport"
     }
   ],
   "processed_urls": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnREZkFxUU9xTmFaN0tLVVlLS3U3T0NNSmJVbnZPQ0hKRnhhUGdBZVg2bDZSZFdBbnJmZ3Z2NzB4WmNxOTVodjhURVRZaU11dHdodDYxaVVfZDdEZ1BkTXVERjYzZnhsZWJtaXJ4UmZKOF9UV2xWZnRaY0wzSnoxcTQ0ajdFYzVScVlhNGc0VlNwWGFqc3dNeA",
     "https://www.thesun.co.uk/sport/41082781/man-utd-calvin-bassey-fulham-pochettino-nigeria",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxObEl1OTNGbXhIZzdBS2owMjhUVkpnY1EtTFJfT3JVd3U5QmJ1Nkp4SzgxY1NJUzJ2WGhiWkt4dDdnUTRtR2FuQ2VhLWFrN0lvVGhlZUt1U2tNb0pldWFTZS1Gb0dLdFVORUxkeWYyeG5PT1ZxOVMybFViY2s4Q0JHUDFlRUtpS3NHakU0OXBIbnJzSGNq",
     "https://www.thesun.co.uk/sport/41087047/omar-berrada-glazers-man-utd-jim-ratcliffe-pochettino",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41433235/pochettino-rashford-nightclub-man-utd",
     "https://www.thesun.co.uk/sport/41434327/premier-league-investigates-deflated-balls-puma-nike-arsenal",
     "https://www.thesun.co.uk/sport/41435914/champions-league-marseille-europa-league-levski-sofia-hooligans",
-    "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o"
+    "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o",
+    "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo"
   ],
   "s_overflow": {},
   "schema_version": 4
