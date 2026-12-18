@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 26,
+        "calls": 27,
         "errors": 0,
-        "requests": 26
+        "requests": 27
       }
     },
-    "calls": 26,
+    "calls": 27,
     "date": "2026-12-18",
     "errors": 0,
-    "input_tokens": 158162,
-    "output_tokens": 16837,
-    "requests": 26
+    "input_tokens": 164449,
+    "output_tokens": 17467,
+    "requests": 27
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1663,41 +1663,6 @@
       "title": "曼城财务违规被判有罪，德布劳内称球迷会骂俱乐部是耻辱",
       "updated_at": "2026-11-24T03:01:11.782401+00:00"
     },
-    "3ca4534d8355": {
-      "article_title": "Mauricio Pochettino's first Man United training session is LEAKED ahead of Liverpool clash: Drone over Carrington captures 12 MINUTES of foo",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "c4730a5873f2eb9c",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 179
-        }
-      ],
-      "created_at": "2026-11-19T21:01:00.320303+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "078c77437bb66bf6",
-      "event_id": "3ca4534d8355",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-19T21:01:00.320303+00:00",
-          "origin": "created",
-          "title": "Mauricio Pochettino's first Man United training session is LEAKED ahead of Liverpool clash: Drone over Carrington captures 12 MINUTES of foo",
-          "url": "https://www.dailymail.com/sport/football/article-16306899/Mauricio-Pochettino-Man-United-training-session-LEAKED-blow-ahead-Liverpool-clash.html"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16306899/Mauricio-Pochettino-Man-United-training-session-LEAKED-blow-ahead-Liverpool-clash.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 179,
-      "title": "波切蒂诺曼联首训遭无人机偷拍泄露",
-      "updated_at": "2026-11-19T21:01:00.944681+00:00"
-    },
     "3cb7ee6ac1ed": {
       "article_title": "Bruno Fernandes caught ranting on Man Utd bench seconds after being subbed off in chaotic Sporting clash",
       "attempts": 1,
@@ -2922,6 +2887,41 @@
       "telegram_message_id": 434,
       "title": "拜仁慕尼黑训练基地发生男子攀爬照明灯架并威胁自焚事件",
       "updated_at": "2026-12-17T22:00:51.030225+00:00"
+    },
+    "68c2a623a8a4": {
+      "article_title": "Premier League match BALLS under investigation after series of deflations",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "1331ca10f3bfb994",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 440
+        }
+      ],
+      "created_at": "2026-12-18T14:00:59.134879+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "cfdf327e206a74c4",
+      "event_id": "68c2a623a8a4",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-18T14:00:59.134879+00:00",
+          "origin": "created",
+          "title": "Premier League match BALLS under investigation after series of deflations",
+          "url": "https://www.thesun.co.uk/sport/41434327/premier-league-investigates-deflated-balls-puma-nike-arsenal"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41434327/premier-league-investigates-deflated-balls-puma-nike-arsenal",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 440,
+      "title": "英超比赛用球被调查：多场比赛出现漏气",
+      "updated_at": "2026-12-18T14:00:59.800907+00:00"
     },
     "69753a6bd32d": {
       "article_title": "Man Utd ratings: Dismal Maguire plays himself OUT of new contract vs Brentford but Lacey shows his talent",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-18",
-  "last_scan_at": "2026-12-18T13:00:50.506497+00:00",
+  "last_scan_at": "2026-12-18T14:00:55.037522+00:00",
   "last_summary_sent_at": "2026-12-17T22:01:27.254216+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,26 @@
   },
   "news_pool": [
     {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-18T14:00:55.040858+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published": "2026-12-18T13:55:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Arsenal latest: Arteta confirms Odegaard contract talks"
+    },
+    {
+      "desc": "PREMIER LEAGUE match balls are under investigation following multiple instances of them popping during games this season",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-18T14:00:55.040908+00:00",
+      "link": "https://www.thesun.co.uk/sport/41434327/premier-league-investigates-deflated-balls-puma-nike-arsenal/",
+      "published": "2026-12-18T13:05:05+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Premier League match BALLS under investigation after series of deflations"
+    },
+    {
       "desc": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "first_seen": "2026-12-18T13:00:50.508907+00:00",
@@ -7050,6 +7070,36 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Arsenal to face PSG in Champions League play-off"
+    },
+    {
+      "desc": "When are the best times to use your Triple Captain chip in FPL? Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T14:00:55.040965+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSEpkT0hvd2pJNnZGbnpqbUkwM2hueXdQWVRrVHkxM0RHWEYyRWRCdWJWSzh3VTJKOVhvMzNfd0tFTGlyYjlTcy0xeGFUNV9MVUoyanBuS3hnYXZNakxUMk55NzRObm54VnBIQzlqVmdvN1F6dVRwY08wSDBWS0pGWFk4R2RzLUhOMTVrOEVtNFk5WkZBSWhSMkNhYTlDVDNrNTNvdENwbFNwdTNn?oc=5",
+      "published": "2026-12-18T12:39:36+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "When are the best times to use your Triple Captain chip in FPL? - Premier League"
+    },
+    {
+      "desc": "Women’s Champions League quarter-final draw revealed | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T14:00:55.041053+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOXEtSkVNX0NGOVJWNVFtZnFqUGYtWGNNalkwdmxoamdJaHpOYWZSdjhEVnBuTkMtMDFCRnVnbF9vdjhhUkZITjJOLUVKUUNrYjEzVXRBelFhel9fbTQxZjZSNHRxVHJ4X05mQ2w4aXdSS21LVVZPVUQwdnZ0NDNwcGJtMVkzVWdQVUZuZ2pRUzNramR4Zm9KUlBhdU5HQnk4SXc?oc=5",
+      "published": "2026-12-18T12:30:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Women’s Champions League quarter-final draw revealed | News | Official Site - Chelsea Football Club"
+    },
+    {
+      "desc": "Manchester City are not planning on making signings in January but players will be \"very happy\" to join despite potentia",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-18T14:00:55.041084+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T12:29:26+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Players will be happy to join Man City - Maresca"
     },
     {
       "desc": "CLUBS will once again have the chance to bolster their squads at the top of the calendar year with the January 2027 tran",
@@ -7202,6 +7252,26 @@
       "title": "Poch: Man Utd still more attractive than 90 per cent of clubs - even this season"
     },
     {
+      "desc": "Man Utd set to make huge decision as Fabrizio Romano reveals double striker offer for 'big talent' Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T14:00:55.041379+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3BZU0ZQY1RzYnhLRkF2TWtoNjNVckU1WnpIZ3lPQmZHbl9JSkw4dmc1bjdqbUd1WHRVRG95LXRib2tfY085R3lRcTBKZHhPNFNHc29MeFNBaS1LQTh4TDd4ZlRNeHgzSG96OExwaXFmNDE4ZXd5UzNOTjBvUXpjQ2VoN3ZoQjlOcTlfTWFCSS11QW40dFl4NEZteExyYUZFOEU0OGhTM2oxTFlfTkMw?oc=5",
+      "published": "2026-12-18T11:20:25+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Man Utd set to make huge decision as Fabrizio Romano reveals double striker offer for 'big talent' - Football365"
+    },
+    {
+      "desc": "Ronald Araujo fan Q&A: LFC love, idol, hidden talent and a painted-on moustache Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T14:00:55.041404+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUF9VOWVCWlZpRWs0Z1BFNmM2Tm1MNzNOWUNXVW9pd1JBdUc1VHVUWndtVjFlQzdZUV9LOXAzNVJxSDVvRUxkMmRMYVkyR1lydFk5Q1BGX2xLR2ZzakUzc0J4ek5LeWdiaWk1Wl92QzlRZFFaMzB2N0RRQ1ItUjZENzhUS0pVaVM2NExQeHN0anUxZ2J2Yll4Q0owb1drYU56?oc=5",
+      "published": "2026-12-18T11:09:12+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Ronald Araujo fan Q&A: LFC love, idol, hidden talent and a painted-on moustache - Liverpool FC"
+    },
+    {
       "desc": "Man Utd: Fabrizio Romano reveals final answer on Red Devils signing Nico Schlotterbeck in January Football365",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-18T12:00:52.404980+00:00",
@@ -7322,6 +7392,16 @@
       "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel"
     },
     {
+      "desc": "2025/26 draws to a close Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T14:00:55.041704+00:00",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BYy0xQjBIVDZScWRJTmJYc3NKWTdnNkNYTzl5YTEwVEVqVHdPd1RCTUhTXzNwRTk2UW1ISDlDTjRuSWNScG5jMmdMOEVYekdXYkExNEJwQm81VW9sUTF6d2ZET3ptVm1tX1JhTmRYMUpHLTg0cG5XaQ?oc=5",
+      "published": "2026-12-18T10:22:36+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "2025/26 draws to a close - Premier League"
+    },
+    {
       "desc": "Man Utd transfer news: Dortmund rule out Nico Schlotterbeck exit Dave.Sport",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-18T13:00:50.509392+00:00",
@@ -7420,6 +7500,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "The 28 Premier League stars who are one yellow card away from getting Christmas off – with one team at major risk"
+    },
+    {
+      "desc": "Fabrizio Romano provides overnight update on Liverpool signing Endrick Read Liverpool",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T14:00:55.041903+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOG90WFc2Q1M1SEt2TXZidkd2dElQM3poV2Z5b0NBaFVsa09aSHNhcnp5ekRwclpObWhucHlmd1hQanhVVm5FS2kxOHpoQ1U1UFVSSzRGcXJiQnRrbm44ZVFYakhiMGROLXA0ZUJuNzdxUGRJZFl6S00wdVlNT2xXRFNUdVNjWkg4YWZSUkxZSVFXejEtX1dLSXM5NFBla212LUtHcDI2N2xCczd6a1E?oc=5",
+      "published": "2026-12-18T09:21:05+00:00",
+      "publisher": "https://readliverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano provides overnight update on Liverpool signing Endrick - Read Liverpool"
     },
     {
       "desc": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favour",
@@ -7522,6 +7612,16 @@
       "title": "7 of our best home wins against Manchester United - Arsenal.com"
     },
     {
+      "desc": "Buy Manchester United x adidas Home Town Glory T-Shirt Grey Manchester United Store",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T14:00:55.042104+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSHU1Q2NENE1zY3lMQ0JiN3ZydFRmSDlkUHhsWGNxcHdOcG15Z3BYOXpfSFBkTWJmV2FlWGRZb2Jldi0yZ3pPeTB3VkdiUDI4bHJFQ1ZKOXRQd1d5X0J1ZURsLWw4RDJmTmtnajNHd0tsaC1HcWUtdU9LTzl6ZzkxRm5VeVpVS3huQnU0aHhBQXRtUnI5amVsSQ?oc=5",
+      "published": "2026-12-18T08:31:26+00:00",
+      "publisher": "https://store.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Buy Manchester United x adidas Home Town Glory T-Shirt Grey - Manchester United Store"
+    },
+    {
       "desc": "EFL Cup: See the full semi-final draw Premier League",
       "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-18T10:00:47.676679+00:00",
@@ -7600,6 +7700,16 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Scout Selection: Best Fantasy team for Gameweek 16 - Premier League"
+    },
+    {
+      "desc": "TikTok creator questions $848 Angel Tree donation drop-off on Markham Street KATV",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T14:00:55.042231+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVZjLXdCM1BPU0VFUHA1bEVxaVFITlpreDhzNXNoeFpyWlNFODdpRG5TSm9UTWVUZWVuaGhZSnV4cnBpYjRJM1FBeW9ZZGp6ZzJlM2ZqMkRWVFZkdGdFeVhnTlN0bWdQQXRuelN6WEdBaE0yU1lkSmpQajlHb0QzWW5OU1k1a0hkVkJPS0NoUXJkck12ODUyQTFRNWhLdHpkSnZybFJn?oc=5",
+      "published": "2026-12-18T07:56:18+00:00",
+      "publisher": "https://katv.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "TikTok creator questions $848 Angel Tree donation drop-off on Markham Street - KATV"
     },
     {
       "desc": "Stoke City U21 vs Blackburn Rovers U21 Match Preview & Report | 2026/2027 Premier League",
@@ -8430,120 +8540,9 @@
       "publisher": "https://t.co",
       "source": "https://www.thefa.com/rss",
       "title": "Burton Albion Football Club - Howl.Link"
-    },
-    {
-      "desc": "Levi Colwill x Timothee Chalamet | Video | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-17T18:38:02.641728+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2dtcVdRbjA0LUxTR3dNUkdwLTJ6VjQ4VjJHZElqQlczdlZkLVl0NDhrVWlZSnduNFJ1OVBRVmNTUlJUR0RhUjIzbUw4N3ByMWhPb1BUQXNaRXRERnViclN0LXJHS0tKZTVDYzZNREpySTJzbUxDSmJodE0yN2dqSWtqR2REenpY?oc=5",
-      "published": "2026-12-17T18:01:32+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Levi Colwill x Timothee Chalamet | Video | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "FLEETWOOD remain in the hunt for a Carabao Cup fairytale ending - but next up is Everton at home in a quarter-final clas",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-17T18:38:02.641749+00:00",
-      "link": "https://www.thesun.co.uk/sport/41415758/fleetwood-vs-everton-live-stream-free-watch-carabao-cup/",
-      "published": "2026-12-17T18:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Fleetwood vs Everton live stream FREE: How to watch Carabao Cup quarter-final without paying a penny"
-    },
-    {
-      "desc": "Levi Colwill and Timothee Chalamet discuss their shared love of Chelsea | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-17T22:00:47.010358+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMlh4dl9MeVRZWjQ1c1hYU1F5R0ZMdGV1cndkMVU1YkFPWHpBYzZ1MjlhMkl5Y1ZOZEowSS1NTkNlcWxBUzFSaGR3OUNLc2tyWFdNejA0WDJVLURnck1DTkx4bkV4aktFb3ZNV0Q3OTBacmhoaGxna3dZWVgxWW4zUm0zMWx1REVYREdEakM0djI1OUFZMDVqS0plXzREejBCMFJ3cDdUcFY4cGZQVllsal9kZw?oc=5",
-      "published": "2026-12-17T18:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Levi Colwill and Timothee Chalamet discuss their shared love of Chelsea | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Report Endrick chance of joining Milan now ‘well under 50 per cent’ Yahoo Sports",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-17T18:38:02.641772+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeEdQVmR6OG5PU2M4SjRycHBXcnVMSFlTQ1pHN0dtLWJIdkJPLU1KVXcwemJGQVZpTnNoSEllWl9ybkxmaTFyZ0x1WVJKNE82VkYzaWpiNmlVNDJLSEtzaUJNWTVoXzBKZmJYQzRnb1JLY2NHZHFENUVQOG02eU9SRHdNTG9yU2xDd3NVTzNIQnV3YXFZR1E?oc=5",
-      "published": "2026-12-17T17:56:00+00:00",
-      "publisher": "https://sports.yahoo.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Report Endrick chance of joining Milan now ‘well under 50 per cent’ - Yahoo Sports"
-    },
-    {
-      "desc": "Training gallery: Villa on the horizon Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-17T19:00:51.598078+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc1oyUl9BOFdCNlRXMVl6c3h2RkFJam5MYUY2eFVqcWdaWjZVUDlYSi1sWFZKZGdoR2otQmVLdXc3Umw0SFdFdm1kUTBvZkhITEJYRTV1WVlrY3U1bm5oSDlZLWhnM2hCRmxfWHlxcUlZN093NmFCczFDcEZOZUZUSVF4RWJYQQ?oc=5",
-      "published": "2026-12-17T17:55:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Training gallery: Villa on the horizon - Chelsea Football Club"
-    },
-    {
-      "desc": "Farke masterminds second-best Leeds record in PL history www.leedsunited.news",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-17T18:00:52.718442+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV3o3aUtaQ09aU0dLWklaUzhzTzVLUXZyYjhEX3lLYkJiT1NNS3FUVzBTVjRZRXpJVVk1QnF2aVp0ZW5Qa0Rtc0l6SjEyOE96TFhiZHNkTG5VYmVpWlpwSG44cTZkMGhvVm82YkxSSVFWWTkzNlhKWW5nMW83UlgtOVh5ZVV6eWVkaW1YYzhISml5NHhYN0hxRHdGVTJVOVI2Mk84bmw3Tk5GeXF2a01OelltQUxUbHM2MUUtLUZJa0JpZEdpS1JNcQ?oc=5",
-      "published": "2026-12-17T17:54:01+00:00",
-      "publisher": "https://www.leedsunited.news",
-      "source": "https://www.thefa.com/rss",
-      "title": "Farke masterminds second-best Leeds record in PL history - www.leedsunited.news"
-    },
-    {
-      "desc": "LUIS MUNOZ became the second-youngest player in Premier League 2 history last week. And Arsenal will have had to ask for",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-17T18:00:52.718464+00:00",
-      "link": "https://www.thesun.co.uk/sport/41426467/arsenal-files-zubimendi-player-relatives-england-call-ups/",
-      "published": "2026-12-17T17:44:16+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Arsenal files: Zubimendi on brink of return as two former stars’ relatives get England U15 call-ups"
-    },
-    {
-      "desc": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, wi",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-17T18:00:52.718495+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T17:35:39+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Sutton's predictions v Mr Blobby & The Wild Things"
-    },
-    {
-      "desc": "LEAGUE leaders Arsenal host relegation-threatened Manchester United in a tasty Premier League clash on Sunday. And brand",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-17T18:00:52.718510+00:00",
-      "link": "https://www.thesun.co.uk/sport/41424592/arsenal-man-utd-boost-paddy-power/",
-      "published": "2026-12-17T17:30:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Arsenal vs Man Utd: Get 50/1 for Gunners to win on Sunday with Paddy Power"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-17T18:00:52.718526+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
-      "published": "2026-12-17T17:25:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-17T18:00:52.718540+00:00",
-      "link": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "published": "2026-12-17T17:22:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Aston Villa latest: 'PL financial rules not fit for purpose,' says Prince of Wales"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16306899/Mauricio-Pochettino-Man-United-training-session-LEAKED-blow-ahead-Liverpool-clash.html",
     "https://www.thesun.co.uk/sport/41076317/mauricio-pochettino-love-man-utd-champions-league-1999-ferguson",
     "https://www.dailymail.com/sport/football/article-16306933/England-UEFA-Fine-Racism-Spain.html",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnREZkFxUU9xTmFaN0tLVVlLS3U3T0NNSmJVbnZPQ0hKRnhhUGdBZVg2bDZSZFdBbnJmZ3Z2NzB4WmNxOTVodjhURVRZaU11dHdodDYxaVVfZDdEZ1BkTXVERjYzZnhsZWJtaXJ4UmZKOF9UV2xWZnRaY0wzSnoxcTQ0ajdFYzVScVlhNGc0VlNwWGFqc3dNeA",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16378105/Police-high-alert-Bayern-Munich-training-ground-man-climbs-floodlight-threatens-set-fire-terrifying-ordeal.html",
     "https://www.skysports.com/football/news/12040/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
     "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
-    "https://www.thesun.co.uk/sport/41433235/pochettino-rashford-nightclub-man-utd"
+    "https://www.thesun.co.uk/sport/41433235/pochettino-rashford-nightclub-man-utd",
+    "https://www.thesun.co.uk/sport/41434327/premier-league-investigates-deflated-balls-puma-nike-arsenal"
   ],
   "s_overflow": {},
   "schema_version": 4
