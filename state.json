@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 2,
+        "calls": 3,
         "errors": 0,
-        "requests": 2
+        "requests": 3
       }
     },
-    "calls": 2,
+    "calls": 3,
     "date": "2026-12-19",
     "errors": 0,
-    "input_tokens": 12034,
-    "output_tokens": 1470,
-    "requests": 2
+    "input_tokens": 17745,
+    "output_tokens": 2295,
+    "requests": 3
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -6073,6 +6073,41 @@
       "title": "克里斯蒂安·埃里克森宣布退役，年仅34岁",
       "updated_at": "2026-12-09T15:01:00.921573+00:00"
     },
+    "dea06d568b93": {
+      "article_title": "Why Arsenal spent £850k to make Cushing head coach",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "c3238cdb17ea148b",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 442
+        }
+      ],
+      "created_at": "2026-12-18T18:00:58.302736+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "32691c0b1c735a24",
+      "event_id": "dea06d568b93",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-18T18:00:58.302736+00:00",
+          "origin": "created",
+          "title": "Why Arsenal spent £850k to make Cushing head coach",
+          "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 442,
+      "title": "阿森纳女足官宣尼克·库欣出任主帅，支付85万镑解约金",
+      "updated_at": "2026-12-18T18:01:03.406749+00:00"
+    },
     "deb3f3b3ea32": {
       "article_title": "Newcastle United announce plan to build new stadium",
       "attempts": 1,
@@ -6843,41 +6878,6 @@
       "title": "帕雷德斯赛后直播采访中突然晕厥",
       "updated_at": "2026-11-22T09:01:03.981742+00:00"
     },
-    "f84cd935fd09": {
-      "article_title": "'F*** the Pope and the IRA' chant lands England in hot water as fans are given suspended one-game stadium ban and FA fined",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "0870c1ea917a971f",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 182
-        }
-      ],
-      "created_at": "2026-11-20T09:01:09.855348+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "eb703065b75553e6",
-      "event_id": "f84cd935fd09",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-20T09:01:09.855348+00:00",
-          "origin": "created",
-          "title": "'F*** the Pope and the IRA' chant lands England in hot water as fans are given suspended one-game stadium ban and FA fined",
-          "url": "https://www.dailymail.com/sport/football/article-16306933/England-UEFA-Fine-Racism-Spain.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16306933/England-UEFA-Fine-Racism-Spain.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 182,
-      "title": "英格兰球迷反天主教口号致英足总遭欧足联罚款并缓期关闭球场",
-      "updated_at": "2026-11-20T09:01:10.478122+00:00"
-    },
     "f88d2f6190a4": {
       "article_title": "David Ornstein Reveals Arsenal's Stance on Antonio Nusa Ahead of January Window - roundtable.io",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-18",
-  "last_scan_at": "2026-12-18T17:01:05.825515+00:00",
+  "last_scan_at": "2026-12-18T18:00:51.239058+00:00",
   "last_summary_sent_at": "2026-12-17T22:01:27.254216+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,96 @@
   },
   "news_pool": [
     {
+      "desc": "SPEND a penny. Powder your nose. Take a leak. Even go see a man about a horse. There are plenty of phrases in the dictio",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-18T18:00:51.241604+00:00",
+      "link": "https://www.thesun.co.uk/sport/41435123/footballs-most-bizarre-red-cards-weeing-farting-mankini-invader/",
+      "published": "2026-12-18T17:46:19+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Football’s most bizarre red cards from weeing on the pitch to farting and rugby tackling mankini-clad invader"
+    },
+    {
+      "desc": "Man City January Transfers: Maresca Has No Plan, Haaland ‘Tired’ (18 December) The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T18:00:51.241630+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTVRNODlxLWVDcGxuTF9mUTRFVlFwN1NGZFptM3gwdVozYWVTSi1KUXFrdUU4Yk1OUTRlVkptUGdodFN6bExfYmF1RXdkZGY5ZmxtTkhQT2ZDZ2dtVlJGbnBIMWhTVmRud1Ria3p2cWdJY0psbG44UVBXZU5mekZEcjg3TlB6TkxpdEF3MTVkbENMYnlac3h6dVJyMzBKUQ?oc=5",
+      "published": "2026-12-18T17:42:34+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Man City January Transfers: Maresca Has No Plan, Haaland ‘Tired’ (18 December) - The False 9"
+    },
+    {
+      "desc": "'Strong Story' - Fabrizio Romano on Man Utd's Interest in Nico Schlotterbeck GiveMeSport",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T18:00:51.241650+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObllNRGJZRkN3QkRmNkdKSUREZUZyQUJvVThUT3RkeFllRUN6M284blpIUndHLVVpTzVjbjZiUWNZajJFSHo1blRqTk9PT0plRUV5OXRYcEJaVkdNUW8teHhCS2tMMk1JUEtmZUItRlNFcU9RUkRqVTVUbW9SRzV1Z252ZGg?oc=5",
+      "published": "2026-12-18T17:35:13+00:00",
+      "publisher": "https://www.givemesport.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "'Strong Story' - Fabrizio Romano on Man Utd's Interest in Nico Schlotterbeck - GiveMeSport"
+    },
+    {
+      "desc": "Mikel Arteta Passes Left-Wing Transfer Question to Arsenal Owners roundtable.io",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T18:00:51.241668+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX2JhRE1iUEwxTjBwdjBhb1lHdl9fZGtrd3ZqYmxvN3lWS0lvdEMzU2ZFOE8wM1d1N2duTUJVeHRzT0VyRUNZWXctVjNaUGdGQi1fNld3U3pMa0pOQ0MtejNyUkhDeG0wVWdYQW9GdzJnWkxMWFFEX3NhU3l1c2I5R2oxR1NZb2xabERDLTNTWXhFdEhVLU11MFZ1Z3hRcGpuNWE4anlLLVpEQnd6c0NXSHVHeUJIaHBzckxadlRmZUJSMnAxY0hKbA?oc=5",
+      "published": "2026-12-18T17:30:27+00:00",
+      "publisher": "https://roundtable.io",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Mikel Arteta Passes Left-Wing Transfer Question to Arsenal Owners - roundtable.io"
+    },
+    {
+      "desc": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"p",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-18T18:00:51.241688+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T17:19:03+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune"
+    },
+    {
+      "desc": "Nick Cushing appointed Arsenal Women head coach Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T18:00:51.241704+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRnpXNWl2c21pa3J4OFJ4dmRPN0RRaUxPQlFoMkFPcklMVmVVZzJjZEdxWWRLUzdlZHRMdVM2ZGxCdHc1eHZxdGRJbUlWZUUwUTkxM0p1UkFKNHdkQkJqaTUtcGoxMmJUNlFSRDJDOTdrbmNJVUN4RnN3TEdBOW8xaGloQ2NDZ29BbnBBMkpXbkZZbUk?oc=5",
+      "published": "2026-12-18T17:15:17+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Nick Cushing appointed Arsenal Women head coach - Arsenal.com"
+    },
+    {
+      "desc": "MANCHESTER UNITED have announced plans to subsidise tickets for their FA Cup third-round fixture at Chelsea next month. ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-18T18:00:51.241722+00:00",
+      "link": "https://www.thesun.co.uk/sport/41438288/man-utd-subsidise-chelsea-fa-cup-tickets/",
+      "published": "2026-12-18T17:13:09+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd subsidise tickets for FA Cup clash with Chelsea after Stamford Bridge chiefs ramped up prices"
+    },
+    {
+      "desc": "Ipswich Town head coach Gary O'Neil says he feels \"supported\" despite growing speculation over his future at the club.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-18T18:00:51.241742+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T17:02:26+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Ipswich boss O'Neil feels supported despite uncertainty over future"
+    },
+    {
+      "desc": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-18T18:00:51.241761+00:00",
+      "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T17:00:07+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Why Arsenal spent £850k to make Cushing head coach"
+    },
+    {
       "desc": "ARSENAL have announced the appointment of Nick Cushing as their head coach. Cushing, 42, arrives in north London from NW",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-18T17:01:05.829046+00:00",
@@ -7050,6 +7140,26 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Arsenal name title-winning boss as Slegers replacement in one of most expensive appointments in women’s football history"
+    },
+    {
+      "desc": "YOANE WISSA returns to the scene of the crime tomorrow — desperate to prove he is not Newcastle’s most expensive flop. T",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-18T18:00:51.241795+00:00",
+      "link": "https://www.thesun.co.uk/sport/41429346/yoane-wissa-brentford-return-newcastle-flop/",
+      "published": "2026-12-18T17:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Yoane Wissa set for hostile Brentford return as £55m forward looks to prove he is not Newcastle biggest transfer flop"
+    },
+    {
+      "desc": "Arsenal Women have appointed Nick Cushing as their new head coach on a deal until 2029.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-18T18:00:51.241811+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
+      "published": "2026-12-18T17:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Arsenal Women appoint Cushing"
     },
     {
       "desc": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hul",
@@ -7172,6 +7282,16 @@
       "title": "EFL club announce plans for 30,000-seater new stadium but their own fans say ‘it’s far too big’"
     },
     {
+      "desc": "The opposition lowdown: Tottenham Hotspur Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T18:00:51.242037+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1Y0YVo5Z3ZuUGFVNUFWVzh2WWJPNW1XanIwajZXWGEwMkpfNDdhYjF2eEQ0QnVBb0VMdkVCS2QyNGdUdXpKdnVjbF9uNnNpZDhQWFlHWjU0XzRDMFBzeWlsa21aX3I5WkNaVEdKMWZHc29IQkJHM3QzbGdOODBJZTRHSmJsaTc5cjZWMQ?oc=5",
+      "published": "2026-12-18T16:01:53+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "The opposition lowdown: Tottenham Hotspur - Liverpool FC"
+    },
+    {
       "desc": "Women’s Super League ticket news: Manchester City away | News | Official Site Chelsea Football Club",
       "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-18T17:01:05.829482+00:00",
@@ -7290,6 +7410,16 @@
       "publisher": "https://roundtable.io",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Real Madrid Have No Intention of Letting Kylian Mbappe Leave - roundtable.io"
+    },
+    {
+      "desc": "Every word of Mikel's pre-Manchester United press conference Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-18T18:00:51.242176+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDRraFQ2ajY5TnJKN1QyM0FCdHMtOTNQbk1wNEdKR0ZBWHFkTEtBVllSUjhBTWdmc3d1QVhYNG9ZTEVPcU51Yy01TUVJVWk1SE1ZWTAyX1J2Rzd2X0hIRnJmYnJMRGhITTJzMDE2TmdsZkd2R29WcGxwaGM3clBzdUIwbHFIUlpWN0lOc1RiSzN2U2Naby1JTGVEcXZuaGM1R3ZZ?oc=5",
+      "published": "2026-12-18T14:52:19+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Every word of Mikel's pre-Manchester United press conference - Arsenal.com"
     },
     {
       "desc": "MANCHESTER CITY should be awarded EXTRA points if they prove their innocence. That is the view of talkSPORT presenter Ad",
@@ -8410,140 +8540,9 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Man City News Today: Commission Report, Appeal Timing and Everton Cup Draw (18 December) - thefalse9.com"
-    },
-    {
-      "desc": "FPL Scout: The case for Fulham's new boys Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T07:01:07.810889+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPak50VWk3ak80RzhGZWhwM0dZSGtxOTVGa2p5YWFwVk5PMEZpRWt3aUp3ZXE1dlZRNk9TYU5zQ1FtOV9xWm5sZU5TSzZ3OThNSFRhYkMzaDZZYkFsdW5aRkNPT2ZQd1lSRTZQNDRUTXRjRE94cVRNdVgxaC1hNWZOUUlwY1VZa1dPcERHOUdR?oc=5",
-      "published": "2026-12-18T01:19:18+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "FPL Scout: The case for Fulham's new boys - Premier League"
-    },
-    {
-      "desc": "Hull City News Today: McBurnie Timeline, Belloumi Return and Man City Trip (18 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T01:00:46.880276+00:00",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83YXRHUjhQRXp0QkVYQVBxZjU0Si1uNmNzdXRjakc5QTRvclRKWmtweHltaG50cUNhMl9NOXJoTk00SldXQWJIUm0xUDZZWmFrOE44WTl0OS1JYWIwVThySnQwTllkRVFISHN6MXFpZXNUcXY2cUtubE5LcUE?oc=5",
-      "published": "2026-12-18T00:47:43+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Hull City News Today: McBurnie Timeline, Belloumi Return and Man City Trip (18 December) - The False 9"
-    },
-    {
-      "desc": "Vote for your favourite Chelsea moment at Newcastle Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T04:00:47.856878+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjZmbVlCeXR2dVR0MHIwcWpYSHpXV1N0aVMweS03VDhDZ2RJUG1jVC0zcTAxSTh0SkpoTmxHVnh2VHp0UXpqMHBvSXV5Q1NCNVRHQ1hrUGF3UDZkcjJ4MmNLYjZhSFJNSVRtdTlCb0ZWY3Q0dUxZdWhsMElLb256eEZ3cmVsRHVSLUlkLTJaV3NxTms3eFd1V0hZQ24tQQ?oc=5",
-      "published": "2026-12-18T00:37:44+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Vote for your favourite Chelsea moment at Newcastle - Premier League"
-    },
-    {
-      "desc": "Arsenal News Today: Arteta's Team Meeting, 102 Injuries and Saka's FPL Date (18 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T01:00:46.880315+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0d2RGSEJZbEQwc1pkXzVZODNoakpjNHdqQXBpTXl0RnJQaGF1cDRtY3Z5R1pYbXRUQzNCUzJGbTZ5QklLcy1yTnpjdEU3Zmlhei02cTFubnV1eVZuR3NoMEdxdi0tLXRhcVZGUVY3eWFrNnpCczFVUGZR?oc=5",
-      "published": "2026-12-18T00:30:24+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "Arsenal News Today: Arteta's Team Meeting, 102 Injuries and Saka's FPL Date (18 December) - The False 9"
-    },
-    {
-      "desc": "FORMER Arsenal ace Thierry Henry shows off his Gunners in a shoot for Men’s Health UK. The Arsenal legend, 49, also pump",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-18T01:00:46.880346+00:00",
-      "link": "https://www.thesun.co.uk/sport/41427809/thierry-henry-shredded-physique-workout-arsenal-mens-health/",
-      "published": "2026-12-18T00:01:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Arsenal legend Thierry Henry, 49, shows off shredded physique as he reveals gruelling workout routine"
-    },
-    {
-      "desc": "‘I want to leave,’ Endrick reveals desire to exit Madrid Punch Newspapers",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T01:00:46.880376+00:00",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlN3F3M21xbHY5VnN5TjBaT1VMVkFpRTRUMUt3WlZWOElLV3ppSGxyQUtNcEdxM1gtMGo3b1g4aTA2Z3VvMEVVaEYxbDUyRVJ3QVh3LWd0QXZQQl80UFJ0ajB5djd2RzJLRndhaFg3dHVCWHVjdFJZNVdZcXlTZWc?oc=5",
-      "published": "2026-12-18T00:00:00+00:00",
-      "publisher": "https://punchng.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "‘I want to leave,’ Endrick reveals desire to exit Madrid - Punch Newspapers"
-    },
-    {
-      "desc": "The top stories and transfer rumours from Friday's newspapers...",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-18T00:00:56.095874+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
-      "published": "2026-12-17T23:52:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role"
-    },
-    {
-      "desc": "From the museum: Beating Betis in the Benito Villamarin Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T07:01:07.810965+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb2JPUkdybDRFMEF5WjA3ZW0tLWRiaUJtNVRWcl9ObHgwbTZIamhXbkJoRHJfb3RjYzB1X3hNSGdDUDdPOVpXbG1BRUlsVE9wNU9sV0ZZVUVydEpMVVU2X1YzdDZXNktYVkNyT2N1czlIOHFCOVcxdE15SWdtU2tsMEswSzBFQjRzUWtRdDVVYUFLU29keVhERW9RejFTdC00RGc?oc=5",
-      "published": "2026-12-17T23:36:12+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "From the museum: Beating Betis in the Benito Villamarin - Premier League"
-    },
-    {
-      "desc": "Endrick Confirms Desire to Leave Real Madrid as Arsenal Monitor Situation roundtable.io",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T00:00:56.095936+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMWZsTXc3Z1ZPUGJEUWNTVVJ6RHVwalBMeXJSMjBGSHlfMEhUN0xKR2RaLUtXeGM4SlNxaklMdGQyOHhMYzdTUk12dGdtNExZNGtmS2xBUzdnSUVyUU1ZLVEzR0ZqSk1jVHZ3UXpTTkdVM29Vb2lNWHBQbVAyenF0ZnVZaExIYnNRTzlZRkxGMHAzMzBYM0tYaHVyMkVVZHZFSTNaNjRCTHNSbU5GSlJTd003QW5nQ0Juamx4VFpjTm1haVRTLTNWa1FnNGl6N2NrWXFWM2RxV1BUdw?oc=5",
-      "published": "2026-12-17T23:35:33+00:00",
-      "publisher": "https://roundtable.io",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Endrick Confirms Desire to Leave Real Madrid as Arsenal Monitor Situation - roundtable.io"
-    },
-    {
-      "desc": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie i",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-18T00:00:56.096035+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T23:14:55+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Vrancken's Hearts keep believing to secure landmark win"
-    },
-    {
-      "desc": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-18T00:00:56.096071+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T23:09:32+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Netflix wins US rights for 2030 & 2034 World Cups"
-    },
-    {
-      "desc": "My Account | Tickets - Man City Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T02:00:50.122824+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
-      "published": "2026-12-17T22:55:04+00:00",
-      "publisher": "https://tickets.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "My Account | Tickets - Man City - Manchester City FC"
-    },
-    {
-      "desc": "Burton Albion fined £24,000 for agent-rule breaches Dave.Sport",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T00:00:56.096104+00:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lTTROdjdCSVZ0NXRDMTlwSmVvNDBVVjZuNWNkMzJqbUdhS1QyaURPdDJjMFExaUlUVGdWb09DNzFGelFROUtHOXJ5U0Z6UVZnMHZhbk1mTWo3QjI1V055aUVFdUhPSWoydjJBMGJqb29YZw?oc=5",
-      "published": "2026-12-17T22:53:52+00:00",
-      "publisher": "https://dave.sport",
-      "source": "https://www.thefa.com/rss",
-      "title": "Burton Albion fined £24,000 for agent-rule breaches - Dave.Sport"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16306933/England-UEFA-Fine-Racism-Spain.html",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnREZkFxUU9xTmFaN0tLVVlLS3U3T0NNSmJVbnZPQ0hKRnhhUGdBZVg2bDZSZFdBbnJmZ3Z2NzB4WmNxOTVodjhURVRZaU11dHdodDYxaVVfZDdEZ1BkTXVERjYzZnhsZWJtaXJ4UmZKOF9UV2xWZnRaY0wzSnoxcTQ0ajdFYzVScVlhNGc0VlNwWGFqc3dNeA",
     "https://www.thesun.co.uk/sport/41082781/man-utd-calvin-bassey-fulham-pochettino-nigeria",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxObEl1OTNGbXhIZzdBS2owMjhUVkpnY1EtTFJfT3JVd3U5QmJ1Nkp4SzgxY1NJUzJ2WGhiWkt4dDdnUTRtR2FuQ2VhLWFrN0lvVGhlZUt1U2tNb0pldWFTZS1Gb0dLdFVORUxkeWYyeG5PT1ZxOVMybFViY2s4Q0JHUDFlRUtpS3NHakU0OXBIbnJzSGNq",
@@ -8742,7 +8741,8 @@
     "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
     "https://www.thesun.co.uk/sport/41433235/pochettino-rashford-nightclub-man-utd",
     "https://www.thesun.co.uk/sport/41434327/premier-league-investigates-deflated-balls-puma-nike-arsenal",
-    "https://www.thesun.co.uk/sport/41435914/champions-league-marseille-europa-league-levski-sofia-hooligans"
+    "https://www.thesun.co.uk/sport/41435914/champions-league-marseille-europa-league-levski-sofia-hooligans",
+    "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o"
   ],
   "s_overflow": {},
   "schema_version": 4
