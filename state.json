@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 6,
+        "calls": 7,
         "errors": 0,
-        "requests": 6
+        "requests": 7
       }
     },
-    "calls": 6,
+    "calls": 7,
     "date": "2026-12-20",
     "errors": 0,
-    "input_tokens": 36935,
-    "output_tokens": 3887,
-    "requests": 6
+    "input_tokens": 42335,
+    "output_tokens": 4338,
+    "requests": 7
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -297,6 +297,41 @@
       "telegram_message_id": 385,
       "title": "勒布里斯确认萨迪基与雷尼尔多伤情",
       "updated_at": "2026-12-11T08:01:28.712600+00:00"
+    },
+    "0a3f31381e10": {
+      "article_title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "7b1870607745433f",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 459
+        }
+      ],
+      "created_at": "2026-12-19T20:30:31.248176+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "679b59ecb7c2a243",
+      "event_id": "0a3f31381e10",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-19T20:30:31.248176+00:00",
+          "origin": "created",
+          "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 459,
+      "title": "加克波双响，利物浦2-1热刺升至第三",
+      "updated_at": "2026-12-19T20:30:31.972389+00:00"
     },
     "0aaddb1c3a4d": {
       "article_title": "Furious Man City release statement over ‘a number of decisions made by the officials’ during controversial Arsenal draw",
@@ -6388,41 +6423,6 @@
       "title": "利物浦4-2伯恩茅斯晋级联赛杯四强，阿劳霍与麦康奈尔首回合停赛",
       "updated_at": "2026-12-16T23:01:02.824803+00:00"
     },
-    "e9ea4d3cdde5": {
-      "article_title": "‘Distressed’ David Raya fights back tears as he is forced off against Newcastle in major Arsenal injury blow",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "3bcbe09f467a0069",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 198
-        }
-      ],
-      "created_at": "2026-11-21T21:00:55.511695+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "49669b0728b038f8",
-      "event_id": "e9ea4d3cdde5",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-21T21:00:55.511695+00:00",
-          "origin": "created",
-          "title": "‘Distressed’ David Raya fights back tears as he is forced off against Newcastle in major Arsenal injury blow",
-          "url": "https://www.thesun.co.uk/sport/41102444/david-raya-injured-newcastle-arsenal-joe-willock-osula"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41102444/david-raya-injured-newcastle-arsenal-joe-willock-osula",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 198,
-      "title": "阿森纳门将拉亚伤退，枪手2-2战平纽卡",
-      "updated_at": "2026-11-21T21:00:56.071571+00:00"
-    },
     "ea5fdd215837": {
       "article_title": "Rasmus Hojlund MOCKS Man City as ex-Man United star is caught telling fans there is 'one team in Manchester' after scoring for Napoli - desp",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-19",
-  "last_scan_at": "2026-12-19T20:01:02.477012+00:00",
+  "last_scan_at": "2026-12-19T20:30:28.810801+00:00",
   "last_summary_sent_at": "2026-12-18T22:01:18.312422+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,66 @@
   },
   "news_pool": [
     {
+      "desc": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly-contested fixture, to move up to third in the ",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-19T20:30:28.814475+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T20:17:15+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two"
+    },
+    {
+      "desc": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-19T20:30:28.814508+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T20:12:50+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Rotherham sack Bruce and put McClaren in interim charge"
+    },
+    {
+      "desc": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose'",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-19T20:30:28.814539+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T20:00:40+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Coventry earn late point to extend Bournemouth's winless run"
+    },
+    {
+      "desc": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stad",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-19T20:30:28.814565+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T20:00:34+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Barnes scores twice as Newcastle come back to thrash Brentford"
+    },
+    {
+      "desc": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Pre",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-19T20:30:28.814591+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T20:00:31+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham"
+    },
+    {
+      "desc": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in tw",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-19T20:30:28.814617+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T20:00:18+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal"
+    },
+    {
       "desc": "MANCHESTER UNITED deployed decoy security on Saturday to avoid a potential repeat of the protests that delayed their kic",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-19T20:01:02.479050+00:00",
@@ -7060,6 +7120,16 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Gakpo double sees Liverpool jump to third in PL table"
+    },
+    {
+      "desc": "Ronald Araujo suspended for Hull City v Liverpool Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T20:30:28.814675+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcFE3UENTVmdDN0tzQjhXY1RFS1NlVnd2bHI1VlVPUS1nSVo0RV9xc3F2d3U4elQzVzBtRnJ3aWgxRUUxVTNDdnp1cGQzN1lLRkU0MHBJMDRNTThwSkZsRHlnMm1tRFRYNVNpbFVJMTFEeWpLQU9ld1V2MEhUQjZQQmFFalJTYVloZGc?oc=5",
+      "published": "2026-12-19T19:33:00+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Ronald Araujo suspended for Hull City v Liverpool - Liverpool FC"
     },
     {
       "desc": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfi",
@@ -7120,6 +7190,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "‘Absolutely awful’ – Fans react to stomach-churning knee injury as AC Milan star left writhing on floor punching turf"
+    },
+    {
+      "desc": "Will Arsenal sign Antonio Nusa in January? Daily Cannon",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T20:30:28.814796+00:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IUVZETDNqbFM4YVp3emNpUllVbW1iYVlmWmxsWFI1eWo0RFZRLVFkOXlwR2cwbV9PWFpSWE1DV3ZsRjdIaEZtVFBaQnAwenFoM1JxSlAyc0JsZFV6cUNlQ3pXMWdZd3FkNHo1Zk02aw?oc=5",
+      "published": "2026-12-19T19:01:00+00:00",
+      "publisher": "https://dailycannon.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Will Arsenal sign Antonio Nusa in January? - Daily Cannon"
     },
     {
       "desc": "LIVERPOOL star Dominik Szoboszlai's wife has vowed to take legal action against a Hungarian television broadcaster. Bork",
@@ -7280,6 +7360,16 @@
       "publisher": "https://digg.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Brown’s winner holds up as Leafs spoil Hellebuyck’s shutout, not the Devils’ night - Digg"
+    },
+    {
+      "desc": "Vote: Liverpool's Carlsberg Player of the Match against Tottenham Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T20:30:28.815049+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHd4bG9iSl9Mb01Pa2hyS3c1T1pCblYwakM2NnBCYlZJUjZBcU1vT2dXSHZOSk5zeXZZYzBLZUZxSGlJVE9admNTamNZMk5OVV9lbFRiR3Q5b1lTZXRaTk1oNjRfWm9ETG9XMDExV0laRjJ2ZGNPc3kwSmhvV2Jqai1TRQ?oc=5",
+      "published": "2026-12-19T17:15:51+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Vote: Liverpool's Carlsberg Player of the Match against Tottenham - Liverpool FC"
     },
     {
       "desc": "Haaland brace sees off stubborn Hull Manchester City FC",
@@ -7460,6 +7550,16 @@
       "publisher": "https://www.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "Haaland tied 16th top scorer in Premier League history - Manchester City FC"
+    },
+    {
+      "desc": "Erling Haaland scores against his 26th different Premier League opponent, per City Xtra Digg",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T20:30:28.815338+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsLVNCQmRVOV9SNkFiaUtLQXZ4WUlhNG15VW1Ba0ZmZ0NLb3k2MDdLS2hMaGhLYVhDcXhlYnJPMzNvNW9iQU5N?oc=5",
+      "published": "2026-12-19T16:41:20+00:00",
+      "publisher": "https://digg.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Erling Haaland scores against his 26th different Premier League opponent, per City Xtra - Digg"
     },
     {
       "desc": "Oleksandr Zinchenko will continue his career in Belgium - which club the Ukrainian footballer has signed with Українські",
@@ -8440,110 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Liverpool vs Tottenham | Premier League predictions, preview and free bets"
-    },
-    {
-      "desc": "MANCHESTER CITY host in-form Hull on Saturday, looking to get back on track after just one win in their last eight Premi",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-19T07:01:12.961510+00:00",
-      "link": "https://www.thesun.co.uk/sport/41408507/man-city-hull-predictions-premier-league/",
-      "published": "2026-12-19T07:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man City vs Hull | Premier League predictions, preview and free bets"
-    },
-    {
-      "desc": "BRENTFORD welcome Newcastle to the Gtech Community Stadium with both sides in decent form. SunSport's betting experts ha",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-19T07:01:12.961528+00:00",
-      "link": "https://www.thesun.co.uk/sport/41411899/brentford-newcastle-predictions-tips/",
-      "published": "2026-12-19T07:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Brentford vs Newcastle | Premier League predictions, preview and free bets"
-    },
-    {
-      "desc": "Chelsea Size 5 26/27 Football - Black Official Chelsea Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T14:00:51.528123+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMmt4TFFGczVYVWkydzQ2bEd4eDJkU2oyckZMWlUyWHFlQkN5Z0hkUWswdGVKdC0yTkFJejZBZm5fVWxMU0xMYktuc0k5emdOc25NRmhQalBXeGZ6Q3g0NHlicHd5ZGU1VmZocEsyNWlpZlZoX2NmSHV2cVBKcjRtUzBzLUxQNEl4UE03enZOdmFEZjhzLTFLeF9Rb3JBOHRWeXE4OGlUdFhBM2d3elJvLTAzRTBjay04RVdoSUZ4X0lOUzliRTZxZTZvLWtjZExKdEdGTzFOSVhyNnA2YjJqQkhoZHkyTlVfaGJvMXE5bw?oc=5",
-      "published": "2026-12-19T06:51:54+00:00",
-      "publisher": "https://store.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea Size 5 26/27 Football - Black - Official Chelsea Store"
-    },
-    {
-      "desc": "Man City Talking Points: Cherki Call, Haaland & Kovacic Dave.Sport",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T06:58:06.128980+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd1VvdHVJcDhzWnQ0LTNnMnEyS19ibC1HR2VmRlZzbkdOeVhMUV9BZzVic2JsOF9KSFdNV0lvZWM4MEZQYVZqY0g5ZzB1OEJ2eFdJTnpsYUlfRF9jVDZ1LU55U2swVktfakFZZzgwT05sOVFlTkx1RlR4ZVNDZkxGS09qdUJvTVRC?oc=5",
-      "published": "2026-12-19T06:48:00+00:00",
-      "publisher": "https://dave.sport",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Man City Talking Points: Cherki Call, Haaland & Kovacic - Dave.Sport"
-    },
-    {
-      "desc": "Chelsea 2026 Home Kit Scarf - Blue Official Chelsea Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T14:00:51.528166+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOTlEdzNLSE9pNVZmX2lKbGdVSkdGSkZzTlF4a0ljOU5sQ211cUdjYzQwTG5MaS1CVUgtckhNakU5RFdlbjFUbU5LVTF4Ukpid29YYmtMQlMyaV90b1RDcmR3Z3ljWFdYaGtRdzNFQ3lfMDhPV1lXMmtNdGNFX2d5U1YtRjFla1gwN20ydUlydGRHd2tWVEl4Z0FuQTlPOGk0RWZvU3RqZnZyZXd2RkhXZ0JjV3lWaGZkaWJuRTFlWnJCaF9GZkp4cXgxQQ?oc=5",
-      "published": "2026-12-19T06:42:05+00:00",
-      "publisher": "https://store.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea 2026 Home Kit Scarf - Blue - Official Chelsea Store"
-    },
-    {
-      "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-19T06:58:06.129007+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T06:30:52+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Who am I? Plus today's other quizzes"
-    },
-    {
-      "desc": "Barcelona claim four-goal win over Sabah, Fabrizio Romano reports Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T08:00:51.571588+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GdTJVcDk5OTVhRFlxdzN6NkpDNUktQXJUWnYxQlMyUWhQdWFDRVN2dEstNzdvOVVxNktIMm1Yb3ZEYXRaXzNj?oc=5",
-      "published": "2026-12-19T06:27:37+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Barcelona claim four-goal win over Sabah, Fabrizio Romano reports - Digg"
-    },
-    {
-      "desc": "Fabrizio Romano said 'Here we go' eight days ago, but Roberto Martinez had other plans Nogomania",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T06:58:06.129027+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMjNKLU4tQ3RLSnlGNzU0N3NJVEVxZjY2U1R5bmQ1aUlHbEt5ZTIySGduejVWUnZNa3ZwOHZDaUlrU0ZxZGNSWTRHOTUtNDc2Ty1zdFp6UENTbjZfeUlQaVhtNjBVZFNORnN2VHZubEhPQUJHemxKWXdzdGt0VnlmYXhTYi1Ra3lhRmZsdGs3TndBejF2STVtX3R5a2w1Q0hxMGFad3V0czJiUUlTU3cxRjJ3Zw?oc=5",
-      "published": "2026-12-19T06:26:23+00:00",
-      "publisher": "https://en.nogomania.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano said 'Here we go' eight days ago, but Roberto Martinez had other plans - Nogomania"
-    },
-    {
-      "desc": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-19T06:58:06.129047+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T06:18:18+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "The people in football with a mission to save lives"
-    },
-    {
-      "desc": "INCREDIBLY just four positions and four points separate Man City and Hull going into their Premier League clash on Satur",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-19T06:58:06.129064+00:00",
-      "link": "https://www.thesun.co.uk/sport/41420385/man-city-hull-free-bets-buildabet/",
-      "published": "2026-12-19T06:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man City vs Hull: Get £60 in free bets, plus our 8/1 BuildABet tip | Sky Bet"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41102444/david-raya-injured-newcastle-arsenal-joe-willock-osula",
     "https://www.bbc.co.uk/sport/football/articles/ckx28w9ree9vo",
     "https://www.dailymail.com/sport/football/article-16311993/Cole-Palmer-frosty-exchange-Joao-Pedro-Chelsea-4-1-humiliation-Leeds.html",
     "https://www.bbc.co.uk/sport/football/articles/cwnv45818z59o",
@@ -8742,7 +8741,8 @@
     "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
     "https://www.thesun.co.uk/sport/41445894/brentford-1-newcastle-4-match-report-harvey-barnes",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2dwRTJGREg0NUhpMmtnNDlnc3k0RVBZQmVldUFQUzBWT3R1VzZSN1kyT0VGS0J4dDBZQ0tadGNraHU3VDhXMXhwaWMzd1RCOFpXalp3ckFWSGw3aEY0M0s5WXZybkpySFE4Q2hfSXM4aW9xWGlSUWZ0ZjdWNTRnVUxQMlRrZGJqQ3dmTkdCTDV5MEpC",
-    "https://www.thesun.co.uk/sport/41453728/man-city-2-hull-1-match-report-erling-haaland"
+    "https://www.thesun.co.uk/sport/41453728/man-city-2-hull-1-match-report-erling-haaland",
+    "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo"
   ],
   "s_overflow": {},
   "schema_version": 4
