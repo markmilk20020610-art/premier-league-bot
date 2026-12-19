@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 20,
+        "calls": 21,
         "errors": 0,
-        "requests": 20
+        "requests": 21
       }
     },
-    "calls": 20,
+    "calls": 21,
     "date": "2026-12-19",
     "errors": 0,
-    "input_tokens": 115940,
-    "output_tokens": 13590,
-    "requests": 20
+    "input_tokens": 122093,
+    "output_tokens": 14255,
+    "requests": 21
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1907,41 +1907,6 @@
       "telegram_message_id": 234,
       "title": "曼联怒斥韦伯力挺约罗红牌，将向英超讨说法",
       "updated_at": "2026-11-25T01:00:58.030466+00:00"
-    },
-    "42bf00faafdc": {
-      "article_title": "Omar Berrada hails ‘dedicated’ Glazers as he claims some Man Utd fan criticism has ‘crossed a line’",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "f35e8331a57a34c7",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 186
-        }
-      ],
-      "created_at": "2026-11-20T20:00:55.939608+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "00b2e32c4987e774",
-      "event_id": "42bf00faafdc",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-20T20:00:55.939608+00:00",
-          "origin": "created",
-          "title": "Omar Berrada hails ‘dedicated’ Glazers as he claims some Man Utd fan criticism has ‘crossed a line’",
-          "url": "https://www.thesun.co.uk/sport/41087047/omar-berrada-glazers-man-utd-jim-ratcliffe-pochettino"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41087047/omar-berrada-glazers-man-utd-jim-ratcliffe-pochettino",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 186,
-      "title": "曼联CEO贝拉达公开为格雷泽家族辩护，称部分球迷批评“越界”",
-      "updated_at": "2026-11-20T20:00:59.092118+00:00"
     },
     "441adcfc873e": {
       "article_title": "Classy Pochettino immediately consoles Ayden Heaven after Man Utd star’s horror miss against RB Leipzig",
@@ -5128,6 +5093,41 @@
       "title": "英足总公开解释撤销约罗红牌理由，职业裁判公司不满",
       "updated_at": "2026-11-27T01:01:06.907394+00:00"
     },
+    "c5b19c6b73ca": {
+      "article_title": "Man United cut FA Cup ticket prices for Chelsea clash - Punch Newspapers",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "5bf6bd58d2cde23f",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 448
+        }
+      ],
+      "created_at": "2026-12-19T09:01:07.199019+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "f65844efbd2c6181",
+      "event_id": "c5b19c6b73ca",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-19T09:01:07.199019+00:00",
+          "origin": "created",
+          "title": "Man United cut FA Cup ticket prices for Chelsea clash - Punch Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kVzdEUDRSd0xpZXNuZGpBeEJMY0dZSFlnRTJfR0FoMFAxdU93akphUzZzQ09Wc1JYMVBCdTZNTHliV2ZaUFZiZUVWazF6Z1liVUxXNHAtdG52cFdyVkpkLVJHd1VQV0VvTEpyVGpIUDM0OWxNc3dkZHFzTzAxNGs"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kVzdEUDRSd0xpZXNuZGpBeEJMY0dZSFlnRTJfR0FoMFAxdU93akphUzZzQ09Wc1JYMVBCdTZNTHliV2ZaUFZiZUVWazF6Z1liVUxXNHAtdG52cFdyVkpkLVJHd1VQV0VvTEpyVGpIUDM0OWxNc3dkZHFzTzAxNGs",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 448,
+      "title": "曼联下调足总杯对切尔西票价",
+      "updated_at": "2026-12-19T09:01:07.897386+00:00"
+    },
     "c65859f7a4dd": {
       "article_title": "Watford seek sixth manager in 18 months after sacking Dionisi",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-19",
-  "last_scan_at": "2026-12-19T08:00:51.568929+00:00",
+  "last_scan_at": "2026-12-19T09:01:02.676958+00:00",
   "last_summary_sent_at": "2026-12-18T22:01:18.312422+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,66 @@
     "updated_at": "2026-12-18T22:01:18.299958+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Man United cut FA Cup ticket prices for Chelsea clash Punch Newspapers",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T09:01:02.680167+00:00",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kVzdEUDRSd0xpZXNuZGpBeEJMY0dZSFlnRTJfR0FoMFAxdU93akphUzZzQ09Wc1JYMVBCdTZNTHliV2ZaUFZiZUVWazF6Z1liVUxXNHAtdG52cFdyVkpkLVJHd1VQV0VvTEpyVGpIUDM0OWxNc3dkZHFzTzAxNGs?oc=5",
+      "published": "2026-12-19T08:53:15+00:00",
+      "publisher": "https://punchng.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Man United cut FA Cup ticket prices for Chelsea clash - Punch Newspapers"
+    },
+    {
+      "desc": "LIVERPOOL entertain Tottenham in a pre-Christmas cracker at teatime TONIGHT. Brand new customers with Paddy Power can ge",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-19T09:01:02.680198+00:00",
+      "link": "https://www.thesun.co.uk/sport/41424257/liverpool-tottenham-goal-boost-paddy-power/",
+      "published": "2026-12-19T08:40:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Get 50/1 for a goal to be scored during Liverpool vs Tottenham in the Premier League | Paddy Power"
+    },
+    {
+      "desc": "MAURICIO POCHETTINO must be wondering why he hasn’t got his feet up sipping a cocktail in Miami or California, contempla",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-19T09:01:02.680221+00:00",
+      "link": "https://www.thesun.co.uk/sport/41436574/sunsport-picks-premier-league-arsenal-man-utd/",
+      "published": "2026-12-19T08:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Betting column: SunSport picks for Arsenal vs Man Utd and more in another huge PL weekend"
+    },
+    {
+      "desc": "BRENTFORD host Newcastle in the Premier League with both sides in decent form going into the early kick-off. New custome",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-19T09:01:02.680244+00:00",
+      "link": "https://www.thesun.co.uk/sport/41413186/brentford-newcastle-free-bets-talksport-bet/",
+      "published": "2026-12-19T08:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Brentford vs Newcastle: Bet £10+ on football and get up to £30 in free bets | talkSPORT BET"
+    },
+    {
+      "desc": "THE PREMIER LEAGUE weekend kicks off with an intriguing capital clash as two in-form sides in Brentford and Newcastle me",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-19T09:01:02.680265+00:00",
+      "link": "https://www.thesun.co.uk/sport/41436443/brentford-newcastle-betfred-goal-offer/",
+      "published": "2026-12-19T08:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Brentford vs Newcastle: Get EVENS on a goal to be scored in both halves | Betfred"
+    },
+    {
+      "desc": "Adam Pope shares Leeds United transfer prediction for January as 'concern' raised MOT Leeds News",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T09:01:02.680291+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbjd4c1NmSlZocEdFMmw5ZzNTOFZRU0RiLV9GT1JMYUN0RUd2V1N6YkNRZHBaVXZXOUNJREdOS3hxS2JUYlhnZWc1N21aQ3FnSVFLRW9QcG1Wd0VPQ2R2bmpfbjFUWXF5RnlGMHF6VXZsUXVtRlo0SXlSdC00c2xfUFFNd05NLXE1WmtudEtYNDlzeU9JUkxndTZ3R2NPTnA3azdwRXhvSk1JcmZWc2RaM01mVV8?oc=5",
+      "published": "2026-12-19T08:00:00+00:00",
+      "publisher": "https://motleedsnews.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Adam Pope shares Leeds United transfer prediction for January as 'concern' raised - MOT Leeds News"
+    },
     {
       "desc": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -7230,6 +7290,16 @@
       "publisher": "https://store.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Official Manchester United Store - Manchester United Store"
+    },
+    {
+      "desc": "Chelsea Full Zip Hoodie - Blue - Infant Official Chelsea Store",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T09:01:02.680629+00:00",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNTdTdTRvWGFPWDNGcUlpQmMzRUoxdzRPZ25SdklqaExaQ0F3SW1hVlkxdXg0REFtSmdVcFdacWRlczNtSUxNY2lqdGRSOU5ydnlDLS0wWktTZjFvdHRPVnQwTFhKeEc5OWJwSVhrMWdjOU1WUVJZWUZ5LTZNbllSdm5IV1lGXzNUdWx3d0M4UUZvNHdtWVc4S3Fia3A2dHVJaUFiaktacTRXMzQ5UVJVeHJrVHJ0M0V3WUpqVWdpbVBvdW55ei1STFpZOWMtUQ?oc=5",
+      "published": "2026-12-19T02:04:31+00:00",
+      "publisher": "https://store.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Chelsea Full Zip Hoodie - Blue - Infant - Official Chelsea Store"
     },
     {
       "desc": "Chelsea New Era Cuffed Beanie - Royal Blue Official Chelsea Store",
@@ -8470,80 +8540,9 @@
       "publisher": "https://www.newsbreak.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Liverpool: Romano reveals Van Dijk’s ‘first choice’ option as Barcelona decide on January deal - NewsBreak: Local News & Alerts"
-    },
-    {
-      "desc": "Ronald Araujo fan Q&A: LFC love, idol, hidden talent and a painted-on moustache Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T14:00:55.041404+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUF9VOWVCWlZpRWs0Z1BFNmM2Tm1MNzNOWUNXVW9pd1JBdUc1VHVUWndtVjFlQzdZUV9LOXAzNVJxSDVvRUxkMmRMYVkyR1lydFk5Q1BGX2xLR2ZzakUzc0J4ek5LeWdiaWk1Wl92QzlRZFFaMzB2N0RRQ1ItUjZENzhUS0pVaVM2NExQeHN0anUxZ2J2Yll4Q0owb1drYU56?oc=5",
-      "published": "2026-12-18T11:09:12+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Ronald Araujo fan Q&A: LFC love, idol, hidden talent and a painted-on moustache - Liverpool FC"
-    },
-    {
-      "desc": "Man Utd: Fabrizio Romano reveals final answer on Red Devils signing Nico Schlotterbeck in January Football365",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T12:00:52.404980+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbzlrdHFBUlFOTmstWEpNWEpJVFd2SUZFaTRnUjZIU3RSRmZIYmhoQTdvQzBsSlgyTUdURy1KUi1SeTd1Vkh4Y2pvc1V6MEEtN254M1VHbGlJd2h3Z0pCWkNlMWl3SW9uLTJWQlkyNHJmcE9KakNCQVJiZXhhQXEtQjhPbWhyU29JQzJsSlg3ZUZ0bGJfOE1iWXEwWkhlU25OMXlwTGY4QU5OaFl3a2c?oc=5",
-      "published": "2026-12-18T11:03:19+00:00",
-      "publisher": "https://www.football365.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Man Utd: Fabrizio Romano reveals final answer on Red Devils signing Nico Schlotterbeck in January - Football365"
-    },
-    {
-      "desc": "MILLIE BRIGHT has got engaged after her boyfriend proposed to her TWICE. The major life decision comes over a year after",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-18T12:00:52.404995+00:00",
-      "link": "https://www.thesun.co.uk/sport/41433189/millie-bright-engaged-tom-mitchell-two-proposals/",
-      "published": "2026-12-18T11:00:59+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Pregnant former England star Millie Bright engaged to new boyfriend after TWO proposals a year after split from fiance"
-    },
-    {
-      "desc": "Man City Premier League charges: Appeal process, punishment hearing and what happens now after guilty verdict Sky Sports",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T12:00:52.405011+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORkM3REItVlZKbms3eldjbGRtS3J3MXpNTzQzLV9pYXBwRk9ZN2Qzck9XQVhnWnQzallrWlNkWmk2eFpIQWczaDJlWHBWdEdnMjVRdFh5U0FhblNSQllYZzZjRndJMTljbVJ6c3dYUlI5Q280TVFuanFZRzJ5ZC1wZHVGMVlLVUtKTEN5NWV3YU1MUVh0Q2REVXpNeDVVU0kxQmk4SXgzdktES1BfQVk0Q2hHTTd0c3pFU3ViVV9fTFBsSFY1cEZBX1Q3Qy1taGtQYlltTVhZdHRhMHRtTlFqcFVaMkVVa0lCTTYxYg?oc=5",
-      "published": "2026-12-18T11:00:28+00:00",
-      "publisher": "https://www.skysports.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Man City Premier League charges: Appeal process, punishment hearing and what happens now after guilty verdict - Sky Sports"
-    },
-    {
-      "desc": "Alonso: When Rogers and Palmer connect 'good things happen' | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T18:49:04.062187+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjNadnNtc2dOWWlBUmxUWi14a0xXUkRWWW1oUnFiV0tyMDA4V05iYVNoS1U4RHdrcDhuLVhxMWtXQloxQzNnS0xHWDJuTkZwUExaM1hjRUJyWEpYY1llUVpPNklnMVVuakI0Q2VLZHMyaThRNGttZG4zazUxTTZIeEVaYjc5Rm5yMEJJczFMWEZwemlMakMyTTc2T1lSTG8?oc=5",
-      "published": "2026-12-18T11:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Alonso: When Rogers and Palmer connect 'good things happen' | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "GARY NEVILLE reckons Mauricio Pochettino will already have drawn up plans to axe \"ten or eleven\" Manchester United flops",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-18T11:00:58.926507+00:00",
-      "link": "https://www.thesun.co.uk/sport/41433079/gary-neville-mauricio-pochettino-man-utd-transfer-news/",
-      "published": "2026-12-18T10:54:53+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Gary Neville claims Pochettino will order ten or eleven Man Utd flops to leave after seeing his Tottenham ‘whiteboard’"
-    },
-    {
-      "desc": "Enzo Maresca says the appeal process relating to Manchester City's Premier League charges will not impact players wantin",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-18T12:00:52.405036+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window",
-      "published": "2026-12-18T10:50:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Maresca: Appeal process will not impact players wanting to join in January"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41087047/omar-berrada-glazers-man-utd-jim-ratcliffe-pochettino",
     "https://www.thesun.co.uk/sport/41088674/harry-kane-injury-bayern-munich-koln-england-olise",
     "https://www.skysports.com/football/news/12040/13614555/x-paper-talk",
     "https://www.dailymail.com/sport/football/article-16309683/Jack-Grealish-available-play-Everton-star-axed-month-missing-training-without-permission.html",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o",
     "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdnY4S3pUeTlWOGozY1NObGI3Z2xzRUFhME1fbEs0OEJzM1RPN0NHdGxYVFRoZnJSZ1pzdUVaRFB1SWQ5bmUxTlcxbGtIMjU2T1RsdVc2X0dzQmNpelNGT0JpV1FwTnhKVUtlWmN3eE03RkU4U2hsZVhJYlZmSnB4cWx4bk9lb25pU2RFWlBvSXdaYktoX3hrcUpLcnM",
-    "https://www.thesun.co.uk/sport/41441432/ronald-araujo-poverty-sleeping-pills-liverpool"
+    "https://www.thesun.co.uk/sport/41441432/ronald-araujo-poverty-sleeping-pills-liverpool",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kVzdEUDRSd0xpZXNuZGpBeEJMY0dZSFlnRTJfR0FoMFAxdU93akphUzZzQ09Wc1JYMVBCdTZNTHliV2ZaUFZiZUVWazF6Z1liVUxXNHAtdG52cFdyVkpkLVJHd1VQV0VvTEpyVGpIUDM0OWxNc3dkZHFzTzAxNGs"
   ],
   "s_overflow": {},
   "schema_version": 4
