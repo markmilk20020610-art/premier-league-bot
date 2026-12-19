@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 16,
+        "calls": 17,
         "errors": 0,
-        "requests": 16
+        "requests": 17
       }
     },
-    "calls": 16,
+    "calls": 17,
     "date": "2026-12-19",
     "errors": 0,
-    "input_tokens": 96802,
-    "output_tokens": 11281,
-    "requests": 16
+    "input_tokens": 101447,
+    "output_tokens": 11795,
+    "requests": 17
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2643,41 +2643,6 @@
       "title": "热刺后卫乌多吉遭持枪威胁，两人被起诉",
       "updated_at": "2026-12-17T20:00:50.383754+00:00"
     },
-    "5ce348280463": {
-      "article_title": "Xabi Alonso confirms Chelsea team news for Leeds | News | Official Site - Chelsea Football Club",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "11e57ad3329ff04e",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 185
-        }
-      ],
-      "created_at": "2026-11-20T15:01:00.741213+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "82e63ac538d1155a",
-      "event_id": "5ce348280463",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-20T15:01:00.741213+00:00",
-          "origin": "created",
-          "title": "Xabi Alonso confirms Chelsea team news for Leeds | News | Official Site - Chelsea Football Club",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObEl1OTNGbXhIZzdBS2owMjhUVkpnY1EtTFJfT3JVd3U5QmJ1Nkp4SzgxY1NJUzJ2WGhiWkt4dDdnUTRtR2FuQ2VhLWFrN0lvVGhlZUt1U2tNb0pldWFTZS1Gb0dLdFVORUxkeWYyeG5PT1ZxOVMybFViY2s4Q0JHUDFlRUtpS3NHakU0OXBIbnJzSGNq"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObEl1OTNGbXhIZzdBS2owMjhUVkpnY1EtTFJfT3JVd3U5QmJ1Nkp4SzgxY1NJUzJ2WGhiWkt4dDdnUTRtR2FuQ2VhLWFrN0lvVGhlZUt1U2tNb0pldWFTZS1Gb0dLdFVORUxkeWYyeG5PT1ZxOVMybFViY2s4Q0JHUDFlRUtpS3NHakU0OXBIbnJzSGNq",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 185,
-      "title": "切尔西主帅确认对阵利兹联球队新闻",
-      "updated_at": "2026-11-20T15:01:01.412917+00:00"
-    },
     "6089ceed126a": {
       "article_title": "Man Utd icon names dream January transfer to fix Mauricio Pochettino’s ‘leaky’ defence and highlights two key traits",
       "attempts": 1,
@@ -4217,6 +4182,41 @@
       "telegram_message_id": 236,
       "title": "贝林厄姆惊天凌空斩当选生涯最佳进球，皇马5-1逆转埃因霍温",
       "updated_at": "2026-11-25T02:00:51.663083+00:00"
+    },
+    "9840b3487ffb": {
+      "article_title": "Liverpool star Ronald Araujo reveals sleeping pill struggles and living in poverty on £10-a-week before Anfield revival",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "d0457532515ae038",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 447
+        }
+      ],
+      "created_at": "2026-12-19T06:00:53.786657+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "dbb23f75d92ff513",
+      "event_id": "9840b3487ffb",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-19T06:00:53.786657+00:00",
+          "origin": "created",
+          "title": "Liverpool star Ronald Araujo reveals sleeping pill struggles and living in poverty on £10-a-week before Anfield revival",
+          "url": "https://www.thesun.co.uk/sport/41441432/ronald-araujo-poverty-sleeping-pills-liverpool"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41441432/ronald-araujo-poverty-sleeping-pills-liverpool",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 447,
+      "title": "利物浦球星阿劳霍自曝贫困与安眠药挣扎",
+      "updated_at": "2026-12-19T06:00:54.483450+00:00"
     },
     "98b4e85eac2a": {
       "article_title": "Mourinho says 'we exploited Arsenal's DNA' as Jude praises Jose masterclass",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-19",
-  "last_scan_at": "2026-12-19T05:01:05.620324+00:00",
+  "last_scan_at": "2026-12-19T06:00:50.195091+00:00",
   "last_summary_sent_at": "2026-12-18T22:01:18.312422+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7070,6 +7070,16 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Maresca provides injury update ahead of Hull clash - Premier League"
+    },
+    {
+      "desc": "Chelsea New Era Cuffed Beanie - Royal Blue Official Chelsea Store",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T06:00:50.198696+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeXhHaTNFWktEWHh2QmxvN0duUnhxZGYxY1oyUkF4MHFra0s2dkNfa3o4a1lnU3FYcUxhaDF0NEVnR0lVN3ZYeUtYTm9lSlE2ZllHeGFzbnA4dzVscFF2S2xMa1c5dEVmdnZPMGt2NXdVNWJtbHdZd25PMC12bmdhWnZYSXFsNmxnUGlnM2FqNTNlYlFYMkMyU2x2MFl2c0lzenViQVp6djR2bVU5ak4xQzRkYXAxWlRZVkVMX25jUkpWNXpWMDM4OEViQjlGcEdtcDlyNVVaTW84LWtldjh1VS1zeEhldi1tVlpWSzNiZDMtTVZrc3IzSzVJQVM?oc=5",
+      "published": "2026-12-19T02:00:43+00:00",
+      "publisher": "https://store.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Chelsea New Era Cuffed Beanie - Royal Blue - Official Chelsea Store"
     },
     {
       "desc": "“It’ll Be A Great Signing” – Pennant Backs Arsenal To Make £108M Transfer Raid GoonerNews.com | Latest Arsenal News and ",
@@ -8530,20 +8540,9 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Arsenal legend Thierry Henry shows off his ripped physique and how his gruelling workout routine keeps him in incredible shape at 49, 12 yea"
-    },
-    {
-      "desc": "LFC and Kodansha to project iconic anime film onto Anfield on Saturday Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T13:00:50.509479+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeWNvSUFlNTA4VTRHakxkNUU1Q1NTVW5McnN0Y1NoUW0takJ2cUZlSTl5My0xOXFzY3hvRFR5dU5tQW9xN0Q4R2hsdEQxZ1czX3M4RFNORTREWWhOVUtONXcySzBobXBRaURDdUp3X1BsallLQXN2a2NmOTFfZ2ZhRmFuVnpfc1ZNcmZ0ZnJzVGppb2tab3BiVU0zWEE1ZzNGYmdYdnNn?oc=5",
-      "published": "2026-12-18T09:26:11+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "LFC and Kodansha to project iconic anime film onto Anfield on Saturday - Liverpool FC"
     }
   ],
   "processed_urls": [
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxObEl1OTNGbXhIZzdBS2owMjhUVkpnY1EtTFJfT3JVd3U5QmJ1Nkp4SzgxY1NJUzJ2WGhiWkt4dDdnUTRtR2FuQ2VhLWFrN0lvVGhlZUt1U2tNb0pldWFTZS1Gb0dLdFVORUxkeWYyeG5PT1ZxOVMybFViY2s4Q0JHUDFlRUtpS3NHakU0OXBIbnJzSGNq",
     "https://www.thesun.co.uk/sport/41087047/omar-berrada-glazers-man-utd-jim-ratcliffe-pochettino",
     "https://www.thesun.co.uk/sport/41088674/harry-kane-injury-bayern-munich-koln-england-olise",
     "https://www.skysports.com/football/news/12040/13614555/x-paper-talk",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41435914/champions-league-marseille-europa-league-levski-sofia-hooligans",
     "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o",
     "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdnY4S3pUeTlWOGozY1NObGI3Z2xzRUFhME1fbEs0OEJzM1RPN0NHdGxYVFRoZnJSZ1pzdUVaRFB1SWQ5bmUxTlcxbGtIMjU2T1RsdVc2X0dzQmNpelNGT0JpV1FwTnhKVUtlWmN3eE03RkU4U2hsZVhJYlZmSnB4cWx4bk9lb25pU2RFWlBvSXdaYktoX3hrcUpLcnM"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdnY4S3pUeTlWOGozY1NObGI3Z2xzRUFhME1fbEs0OEJzM1RPN0NHdGxYVFRoZnJSZ1pzdUVaRFB1SWQ5bmUxTlcxbGtIMjU2T1RsdVc2X0dzQmNpelNGT0JpV1FwTnhKVUtlWmN3eE03RkU4U2hsZVhJYlZmSnB4cWx4bk9lb25pU2RFWlBvSXdaYktoX3hrcUpLcnM",
+    "https://www.thesun.co.uk/sport/41441432/ronald-araujo-poverty-sleeping-pills-liverpool"
   ],
   "s_overflow": {},
   "schema_version": 4
