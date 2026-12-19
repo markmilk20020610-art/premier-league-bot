@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 28,
+        "calls": 1,
         "errors": 0,
-        "requests": 28
+        "requests": 1
       }
     },
-    "calls": 28,
-    "date": "2026-12-19",
+    "calls": 1,
+    "date": "2026-12-20",
     "errors": 0,
-    "input_tokens": 165353,
-    "output_tokens": 18194,
-    "requests": 28
+    "input_tokens": 6445,
+    "output_tokens": 733,
+    "requests": 1
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -5618,41 +5618,6 @@
       "title": "每日邮报独家：英格兰女足世界杯名单初探，凯莉位置不稳",
       "updated_at": "2026-12-05T21:14:21.559261+00:00"
     },
-    "d178e23cc4d8": {
-      "article_title": "Jack Grealish's Everton olive branch: Star IS available to return to first team after being axed for skipping training without permission in",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "58d7c5da4546ab6e",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 190
-        }
-      ],
-      "created_at": "2026-11-21T00:17:27.826741+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "db49faf9ec8d0df2",
-      "event_id": "d178e23cc4d8",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-21T00:17:27.826741+00:00",
-          "origin": "created",
-          "title": "Jack Grealish's Everton olive branch: Star IS available to return to first team after being axed for skipping training without permission in",
-          "url": "https://www.dailymail.com/sport/football/article-16309683/Jack-Grealish-available-play-Everton-star-axed-month-missing-training-without-permission.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16309683/Jack-Grealish-available-play-Everton-star-axed-month-missing-training-without-permission.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 190,
-      "title": "格拉利什获准回归埃弗顿一线队",
-      "updated_at": "2026-11-21T00:17:29.111211+00:00"
-    },
     "d1e1ea751809": {
       "article_title": "Barnet midfielder charged with rape",
       "attempts": 1,
@@ -5757,6 +5722,41 @@
       "telegram_message_id": 353,
       "title": "曼城958页裁决书曝光：9名高管被指8300万镑虚假赞助",
       "updated_at": "2026-12-07T01:00:13.910488+00:00"
+    },
+    "d432d4c22900": {
+      "article_title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "cc605c9df2021bb8",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 454
+        }
+      ],
+      "created_at": "2026-12-19T16:01:06.043931+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "6aea0d946a91880a",
+      "event_id": "d432d4c22900",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-19T16:01:06.043931+00:00",
+          "origin": "created",
+          "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
+          "url": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 454,
+      "title": "凯莱赫直红+巴恩斯双响，纽卡4-1逆转十人布伦特福德",
+      "updated_at": "2026-12-19T16:01:06.564166+00:00"
     },
     "d44dcf1edfae": {
       "article_title": "Xabi Alonso holds private talks with Palmer and Rogers over 5am hotel antics and makes decision on them facing Man City",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-19",
-  "last_scan_at": "2026-12-19T15:00:50.873084+00:00",
+  "last_scan_at": "2026-12-19T16:01:01.230138+00:00",
   "last_summary_sent_at": "2026-12-18T22:01:18.312422+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,56 @@
     "updated_at": "2026-12-18T22:01:18.299958+00:00"
   },
   "news_pool": [
+    {
+      "desc": "LUTON have been forced to redesign their new stadium in the middle of construction to prevent further time and cost esca",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-19T16:01:01.232256+00:00",
+      "link": "https://www.thesun.co.uk/sport/41447756/efl-luton-stadium-redesign-league-one-new-year/",
+      "published": "2026-12-19T15:57:26+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "EFL side forced to redesign new stadium MID-BUILD as costs soar and 25,000-seater plans a month behind schedule"
+    },
+    {
+      "desc": "HULL CITY star Lewis Coyle was left with blood streaming down his face after taking a blow from Enzo Fernandez. The Tige",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-19T16:01:01.232316+00:00",
+      "link": "https://www.thesun.co.uk/sport/41448949/lewis-coyle-blood-face-enzo-fernandez-man-city-hull/",
+      "published": "2026-12-19T15:31:31+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Lewis Coyle left with blood streaming down his face after whack from Enzo Fernandez’s arm in Man City vs Hull"
+    },
+    {
+      "desc": "Man United ready to make £59m move for Liverpool star Anfield Index",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T16:01:01.232347+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMDVYQ0dELWRzdE5GWHFEV3dwUVFUVmVsbHdqQ1otcDBPeVU1cHJiTU1ZT1FkMlVJZjBQYTN5MDhOTGgydXdWQXFueElpMmJ4d1ozRVVlYkpfODhkQi10ZHFjS1MtSy1KVnh4d0k3Ymo2ZGVLMzdwS0JNaWF1SDNPYVN4dlgzbHFJRGVsZDQ5eUpCSnM?oc=5",
+      "published": "2026-12-19T15:23:38+00:00",
+      "publisher": "https://anfieldindex.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Man United ready to make £59m move for Liverpool star - Anfield Index"
+    },
+    {
+      "desc": "Fabrizio Romano provides update on Nusa to Arsenal Arsenal Insider",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T16:01:01.232365+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV2N0S0tuRXhIUUVZSl9KRXRPcTl4YTM1R2R2TUtOeVZtUUtVWlVZUDRhdFZsTnFFbFJSMlI3eFhSM0dLY3pIVnpFZnRGbFBlWktHZTBQbDVqTlJjcDA4c0F1WTR5QWhGcnVTS2xDOFdCTDRzcW1SODlGR19nd3VxcVZaSTBuZlF1VzRrSndLSE96X19mT3NHYi1UMnV5S29kR09nNFFpMno1bTJGd0tLOUhrZkE1SVY4Ny16N3hwU0Izd29jemZMajRNbzlvZkd3bFE?oc=5",
+      "published": "2026-12-19T15:02:52+00:00",
+      "publisher": "https://www.arsenalinsider.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano provides update on Nusa to Arsenal - Arsenal Insider"
+    },
+    {
+      "desc": "Marco Palestra: Team spirit key to Chelsea success | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T16:01:01.232389+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdkVsRWMxcXlHTnJuZ2gybFo4b1JhTU9HcDhNdWpnYmc3Tl9SdFRFaHdReVlxc0VWNm1zeXdFcEhrNEJET3FOYklCVkhzWWVPVUdnS05aSW1SLW94akRZc09LMUtyd2plcUNmN19rRUxYc2VpSlhyUk8yMmtsbXA3dkh0MHNELTV2bEVRbldnVFBUMElLYWc?oc=5",
+      "published": "2026-12-19T15:00:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Marco Palestra: Team spirit key to Chelsea success | News | Official Site - Chelsea Football Club"
+    },
     {
       "desc": "Official Spurs Website Tottenham Hotspur",
       "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7072,6 +7122,16 @@
       "title": "Wissa Celebration Ban: Fifth Booking Rules Him Out of Man City (19 December) - The False 9"
     },
     {
+      "desc": "U21s match report: Giovanni Leoni plays 90 minutes as Liverpool edged out by Aston Villa Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T16:01:01.232428+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMk5oajBWV0xfR2doc05td1UzMFRvc3NOU2Q1WXlnblhOOWRiNmdTc19uRkFfNlYwdWw3Zi1fTHcwd3BGZGdCSGlJRmVycHdjU2NfWmkzQUJBcUQyV3U1SC04SmNDRXY3V25Halhad1VGbEVLLVZmcHhVblJmQUFKUnlrSV9DMU55eHh5QTZTZ0Z0YUdRdkpvRnhBYUtmYzctX0s0VzlDaGRrQ1RDMTBfbVBaaC0yZVdDcGhGVg?oc=5",
+      "published": "2026-12-19T14:49:28+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "U21s match report: Giovanni Leoni plays 90 minutes as Liverpool edged out by Aston Villa - Liverpool FC"
+    },
+    {
       "desc": "BOBBY MANZI AT THE GTECH COMMUNITY STADIUM: Harvey Barnes inspired an impressive Newcastle comeback against 10-man Brent",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-19T15:00:50.875033+00:00",
@@ -7080,6 +7140,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Harvey Barnes is now officially Newcastle's talisman: Red-hot winger strikes twice in 4-1 drubbing of 10-man Brentford - after Caoimhin Kell"
+    },
+    {
+      "desc": "Match report: Brighton 1-2 Chelsea | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T16:01:01.232454+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa1dBaXluLU1iRjZQb3dxX1pSc0xRVGpBcklHdWI2a1ExdHZGTmJfdDB4MlAxSFR3VWVLbFJRZFg3QldudHZwS0FaQWtXMWk5aGE0OVhnZWVibzRZY0dXTEJMX0lxdkhFdDdfaHBVbWs0VFpadE1jaUhWbGtCb3JQUlRrRm81ZVhQYTNWZkpxejF3dw?oc=5",
+      "published": "2026-12-19T14:40:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Match report: Brighton 1-2 Chelsea | News | Official Site - Chelsea Football Club"
     },
     {
       "desc": "NEWCASTLE star Yoane Wissa was left with egg on his face after wildly celebrating a goal against his former club Brentfo",
@@ -7160,6 +7230,26 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Millwall hit back to hold Charlton in South London derby"
+    },
+    {
+      "desc": "City v Hull: Kick-off time and TV information Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T16:01:01.232545+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbkZYdmxlNVB6bHNjMURQWE1jYXVuUUpTY25rX0MwSmxkR2ZJNVoyQkJobU9QRDVpMm55Tkt4aDIzeXRJTXg2NkRtQW5SMTBhZnVEalUzZkxEUENfaldwNGRyTWdTZzcwSkxNcjduOU9lbWVVUnFfdGlQdlhJUklpOTJwczk?oc=5",
+      "published": "2026-12-19T14:00:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "City v Hull: Kick-off time and TV information - Manchester City FC"
+    },
+    {
+      "desc": "U18s report: Fulham 4-2 Arsenal Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T16:01:01.232558+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tRldIMEx5MnVuYVZmTFpuMHlYTjhCR2psNER4cHREcFBGNHJBc2RQTTR4cm1pVlNVY1pBcS1SSnpzWExsSE1KeWJoWVVsVWY2S3QwVXVHeU91emhjbUp3Tm5RMkZBSUJmbURxTmdQbDJMNklfRjhsdWdPZnk?oc=5",
+      "published": "2026-12-19T13:36:03+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "U18s report: Fulham 4-2 Arsenal - Arsenal.com"
     },
     {
       "desc": "Romano Issues Encouraging Update on Arsenal's Chances of Signing Antonio Nusa in January GiveMeSport",
@@ -8450,100 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Football’s biggest on-pitch fights from England stars’ punch-up to worst foul in history"
-    },
-    {
-      "desc": "The best training snaps ahead of Manchester United Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T17:01:05.829353+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNG1BY1RzZ1lrdE14MVFwTkRBWFVWSDhFc2diS09teXVUNGdjQnVFWGZjMUhFS280V0IzM2UtS2Z2d3lJNXAyWVZfaUcwaXQ5dmd6ZFh0YmJVNm1iVEdRUTMwbnhneFlVN1hWaFJERUV1SkZwTDZfYmZ0Q1l0ZnJwMUVYYXduSmNkel83RHRNcjlqaGxIOTE4?oc=5",
-      "published": "2026-12-18T16:13:07+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "The best training snaps ahead of Manchester United - Arsenal.com"
-    },
-    {
-      "desc": "United to subsidise Chelsea away tickets Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T17:01:05.829377+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcTk0RllxOTJxajYtLWQ1Zzg1YllHbWJaaEN4UUJxMGpYR0RXYXhXS2prTFhqUWpIb1ZMMExmS3V3aUtGcmNmWm5NdGJzdDlWVDRPdmw4ckZ5ajdyUUdGYkF2cVZaclZGU1BPYTM1N3lJcm1TYmVZa3NLRE4zMzJhcFNrWjI?oc=5",
-      "published": "2026-12-18T16:10:18+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "United to subsidise Chelsea away tickets - Manchester United"
-    },
-    {
-      "desc": "HULL CITY are being probed by the Independent Football Regulator over a \"potential infringement\" of the Football Governa",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-18T17:01:05.829404+00:00",
-      "link": "https://www.thesun.co.uk/sport/41437755/hull-city-investigation-football-regulator-infringement-football-governance-act/",
-      "published": "2026-12-18T16:09:50+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Hull City under investigation by Football Regulator over possible ‘infringement’ of Football Governance Act"
-    },
-    {
-      "desc": "My Account | Tickets - Man City Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T19:00:49.454331+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
-      "published": "2026-12-18T16:06:00+00:00",
-      "publisher": "https://tickets.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "My Account | Tickets - Man City - Manchester City FC"
-    },
-    {
-      "desc": "THE Premier League's festive schedule is in full swing now and there are a whopping seven matches on Boxing Day. If you ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-18T17:01:05.829428+00:00",
-      "link": "https://www.thesun.co.uk/sport/41436280/tv-licence-rules-live-football-sky/",
-      "published": "2026-12-18T16:04:13+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Do I need a TV licence to watch live football? Now TV, Sky Go and BBC iPlayer rules explained"
-    },
-    {
-      "desc": "LEYTON ORIENT want to build a 30,000-seat stadium at Eton Manor. But some fans have aired concerns that a ground that bi",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-18T17:01:05.829453+00:00",
-      "link": "https://www.thesun.co.uk/sport/41436999/efl-leyton-orient-brisbane-road-eton-manor/",
-      "published": "2026-12-18T16:02:18+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "EFL club announce plans for 30,000-seater new stadium but their own fans say ‘it’s far too big’"
-    },
-    {
-      "desc": "The opposition lowdown: Tottenham Hotspur Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T18:00:51.242037+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1Y0YVo5Z3ZuUGFVNUFWVzh2WWJPNW1XanIwajZXWGEwMkpfNDdhYjF2eEQ0QnVBb0VMdkVCS2QyNGdUdXpKdnVjbF9uNnNpZDhQWFlHWjU0XzRDMFBzeWlsa21aX3I5WkNaVEdKMWZHc29IQkJHM3QzbGdOODBJZTRHSmJsaTc5cjZWMQ?oc=5",
-      "published": "2026-12-18T16:01:53+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "The opposition lowdown: Tottenham Hotspur - Liverpool FC"
-    },
-    {
-      "desc": "Women’s Super League ticket news: Manchester City away | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T17:01:05.829482+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXlrU3NHUFhGd00wd0xScm80WVV0aUJBcFZtblBHOVZDOE5pdThIMEpIUkFxNE1Da3BPVDRCRXEtRldBRHpfX0gtdG81SG9LclRiaWhhTXE5Vjhtd1R5MFVjcllhbVVWN0NIdTRISlhTaEI2d3B2aG9xSGhyQjdUd1VFcnJkczVaaUVjdDRsZzRyclUyTGJ2Z203M04tNzUzT3c0bg?oc=5",
-      "published": "2026-12-18T16:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Women’s Super League ticket news: Manchester City away | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Derby County head coach John Eustace says he wants openness and honesty around the latest takeover attempt at the club.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-18T17:01:05.829513+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck4gnglg4d82o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T15:53:47+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Eustace wants openness and honesty around Derby takeover"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16309683/Jack-Grealish-available-play-Everton-star-axed-month-missing-training-without-permission.html",
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdmZSenpIV185RlJPNmdQcVgzT2ZrNHh6N3licWJDWFhYV1Q5NXBPS0stMzR5RG9sQVo3dTA1cm9pQlZPd3VpSm82TF8tUE1yeTVXSWduWGNlWEJqN19JanAxenhGVXZ3eUtfdDg3T3pCNHVidTlHQm5RWVRVNnF5RkZ6TUpoaWpRaVl0SDBVR2Qxb2VKck5uWXZ2X2VJaU44Q1B2ZVVzalhSTG9rTTRBcGFRSkU1a21YTXEtZFVlVVFwQUx4akl1ZHo2bFB3MTJlS2FNTTlxNWI3MGdUY2NkaV9WYkF6ZVhTcm15ag",
     "https://www.thesun.co.uk/sport/41095418/moises-caicedo-injury-chelsea-clash-vs-leeds-updates",
     "https://www.thesun.co.uk/sport/41101407/luca-williams-barnett-tottenham-ipswich-match-report",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41441432/ronald-araujo-poverty-sleeping-pills-liverpool",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kVzdEUDRSd0xpZXNuZGpBeEJMY0dZSFlnRTJfR0FoMFAxdU93akphUzZzQ09Wc1JYMVBCdTZNTHliV2ZaUFZiZUVWazF6Z1liVUxXNHAtdG52cFdyVkpkLVJHd1VQV0VvTEpyVGpIUDM0OWxNc3dkZHFzTzAxNGs",
     "https://www.dailymail.com/sport/football/article-16381813/Former-Manchester-United-Antony-assaulting-girlfriend-UK-Brazilian.html",
-    "https://www.thesun.co.uk/sport/41446738/yoane-wissa-brentford-celebration-yellow-card-suspension"
+    "https://www.thesun.co.uk/sport/41446738/yoane-wissa-brentford-celebration-yellow-card-suspension",
+    "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596"
   ],
   "s_overflow": {},
   "schema_version": 4
