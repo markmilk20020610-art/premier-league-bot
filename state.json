@@ -2,57 +2,22 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 27,
+        "calls": 28,
         "errors": 0,
-        "requests": 27
+        "requests": 28
       }
     },
-    "calls": 27,
+    "calls": 28,
     "date": "2026-12-19",
     "errors": 0,
-    "input_tokens": 159439,
-    "output_tokens": 17512,
-    "requests": 27
+    "input_tokens": 165353,
+    "output_tokens": 18194,
+    "requests": 28
   },
   "circuit_breakers": {
     "deepseek": {}
   },
   "events": {
-    "020780867fea": {
-      "article_title": "Papers: Osimhen ready to listen to Man Utd offers",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "577db3465135698f",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 189
-        }
-      ],
-      "created_at": "2026-11-21T00:00:56.988376+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "11afe81969f2ea8f",
-      "event_id": "020780867fea",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-21T00:00:56.988376+00:00",
-          "origin": "created",
-          "title": "Papers: Osimhen ready to listen to Man Utd offers",
-          "url": "https://www.skysports.com/football/news/12040/13614555/x-paper-talk"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.skysports.com/football/news/12040/13614555/x-paper-talk",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 189,
-      "title": "奥斯梅恩愿听取曼联报价，转会传闻再起",
-      "updated_at": "2026-11-21T00:00:57.607542+00:00"
-    },
     "0247570344f8": {
       "article_title": "Furious Scott McTominay is left bloodied in violent brawl with opponent: Napoli and Fiorentina players rush in to separate feuding stars bef",
       "attempts": 1,
@@ -2747,6 +2712,41 @@
       "telegram_message_id": 254,
       "title": "欧联杯球迷骚乱：马赛球迷冲入莱夫斯基索菲亚看台，贝西克塔斯比赛因政治标语被中止",
       "updated_at": "2026-11-27T00:00:59.388594+00:00"
+    },
+    "687ef09642d4": {
+      "article_title": "Wissa’s wild celebration against old club Brentford backfires as he’s booked & now SUSPENDED after being booed by fans",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "56052b1ed016f52b",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 452
+        }
+      ],
+      "created_at": "2026-12-19T15:00:55.748575+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "63c96ceb9dfb3202",
+      "event_id": "687ef09642d4",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-19T15:00:55.748575+00:00",
+          "origin": "created",
+          "title": "Wissa’s wild celebration against old club Brentford backfires as he’s booked & now SUSPENDED after being booed by fans",
+          "url": "https://www.thesun.co.uk/sport/41446738/yoane-wissa-brentford-celebration-yellow-card-suspension"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41446738/yoane-wissa-brentford-celebration-yellow-card-suspension",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 452,
+      "title": "维萨对旧主疯狂庆祝反吃黄牌，累计五黄无缘战曼城",
+      "updated_at": "2026-12-19T15:00:56.440604+00:00"
     },
     "689daf724487": {
       "article_title": "Terrifying moment man climbs floodlight and threatens to set himself on fire at Bayern Munich training ground in SIX-HOUR ordeal",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-19",
-  "last_scan_at": "2026-12-19T14:00:51.523724+00:00",
+  "last_scan_at": "2026-12-19T15:00:50.873084+00:00",
   "last_summary_sent_at": "2026-12-18T22:01:18.312422+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,126 @@
     "updated_at": "2026-12-18T22:01:18.299958+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Official Spurs Website Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T15:00:50.874952+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQzhMd2x2YXVGMzFCTXU2T1Y4SERBbWxlTThIQXJGdTB5NjE0a2ZjcVdIYThPdXFrNU9ZV1JvQlVpbGJPaGcwNkJaQjhWbFVOUXltamVCSXVuaG9WMXpVQXM2MmhtcDAtN0FhTHlKWGpiMGdpLXNMQ1dZa1FtMVJua21B?oc=5",
+      "published": "2026-12-19T14:54:20+00:00",
+      "publisher": "https://www.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Official Spurs Website - Tottenham Hotspur"
+    },
+    {
+      "desc": "Welcome to Daily Mail Sport's coverage of Saturday's Premier League action, including Manchester City's clash with Hull ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-19T15:00:50.874974+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16379433/Manchester-City-vs-Hull-Premier-League-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-19T14:53:33+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Manchester City vs Hull - Premier League: Rayan Cherki handed rare start by Enzo Maresca after Newcastle win 4-1 at Brentford, plus updates "
+    },
+    {
+      "desc": "Wissa Celebration Ban: Fifth Booking Rules Him Out of Man City (19 December) The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T15:00:50.874991+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVTVrb1J1MENvQ3E1YnlENHp3ZGpGUmlzMWFJcllUc1VYWWF0bFpManFlQjdKT29rUjNxUEVjY2JTOXNDSGVxbVJfd1VvQmhDRk95UmRqR0QtNi1yT1NuOExiR3VmOGhDWXZWVjEyZTltVzdHTVExVFNlbkl6R2xva3dfU3VYTDcxYU5uZTBubzRyeHFXTHdsYnNlS2hndw?oc=5",
+      "published": "2026-12-19T14:53:26+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Wissa Celebration Ban: Fifth Booking Rules Him Out of Man City (19 December) - The False 9"
+    },
+    {
+      "desc": "BOBBY MANZI AT THE GTECH COMMUNITY STADIUM: Harvey Barnes inspired an impressive Newcastle comeback against 10-man Brent",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-19T15:00:50.875033+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16379425/Its-official-Harvey-Barnes-Newcastles-talisman-Red-hot-winger-strikes-twice-drubbing-10-man-Brentford-Caoimhin-Kellehers-red-card-calamity.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-19T14:44:54+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Harvey Barnes is now officially Newcastle's talisman: Red-hot winger strikes twice in 4-1 drubbing of 10-man Brentford - after Caoimhin Kell"
+    },
+    {
+      "desc": "NEWCASTLE star Yoane Wissa was left with egg on his face after wildly celebrating a goal against his former club Brentfo",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-19T15:00:50.875048+00:00",
+      "link": "https://www.thesun.co.uk/sport/41446738/yoane-wissa-brentford-celebration-yellow-card-suspension/",
+      "published": "2026-12-19T14:32:42+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Wissa’s wild celebration against old club Brentford backfires as he’s booked & now SUSPENDED after being booed by fans"
+    },
+    {
+      "desc": "BRENTFORD would be dangerous if they could keep 11 men on the pitch. But Newcastle were lethal after home goalkeeper Cao",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-19T15:00:50.875062+00:00",
+      "link": "https://www.thesun.co.uk/sport/41445894/brentford-1-newcastle-4-match-report-harvey-barnes/",
+      "published": "2026-12-19T14:27:58+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Brentford 1 Newcastle 4: Kelleher’s straight red sees Bees crumble after Barnes double as hosts miss chance to go second"
+    },
+    {
+      "desc": "Harvey Barnes’ double helped Newcastle to a 4-1 turnaround win at 10-man Brentford, who had led 1-0 before Caoimhin Kell",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-19T15:00:50.875075+00:00",
+      "link": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
+      "published": "2026-12-19T14:20:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red"
+    },
+    {
+      "desc": "MAURICIO POCHETTINO held double training sessions this week - but insisted his players were not on the Christmas naughty",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-19T15:00:50.875088+00:00",
+      "link": "https://www.thesun.co.uk/sport/41445508/mauricio-pochettino-man-utd-relegation-arsenal/",
+      "published": "2026-12-19T14:13:47+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Pochettino puts relegation-battlers through DOUBLE training sessions but insists flops not on Christmas naughty list"
+    },
+    {
+      "desc": "Arsenal Direct",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T15:00:50.875101+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
+      "published": "2026-12-19T14:11:56+00:00",
+      "publisher": "https://arsenaldirect.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "- Arsenal Direct"
+    },
+    {
+      "desc": "Man United Subsidise Away Tickets for Chelsea FA Cup Clash Real Broadcasting Network",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T15:00:50.875114+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQajYyS21NdFcxWnNuRmYxdmREcG1sdU5BVkw5MDBHMUFHb0RVcWNyZl9vYVB1OXZTR1JOR3ktZF9TdTV3dDR4cG0xTzhJNFlDcnJLanZSWU9SbGREeUtGSEdQaDAtSkpLenNaRkk5QVVBY0d0WVYzSFYycjV4aDZjMHJzMHozTU1JSVJfRlEzbkpLWU9McmZj?oc=5",
+      "published": "2026-12-19T14:05:25+00:00",
+      "publisher": "https://therealmediang.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Man United Subsidise Away Tickets for Chelsea FA Cup Clash - Real Broadcasting Network"
+    },
+    {
+      "desc": "Romano drops strong verdict on first Man Utd January signing FootballTransfers.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T15:00:50.875128+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeFI4My14V3V1WlFpSVQ0ZkZhbGhJN1Jod2JtMS01bGkxUjZtN3JCMDgyZTlqbHYza2p3VFJNZE9ibVU5Q2ZSVm8yWVpudEZ1SXdsd2plZmZ5QjBCNEUwdm53dFVacUN2NXd6UHpjbnp4UFB4RHdwODN0RUxNcTJsT2hlcHpsZzNWSnNibzcxVUp2cGhnSkJFY0VXR3h4WGc1ZnNCZVV0SEcweVdjWHpPT1F5aEdkZUNxUmsxYW5yeDItUjQ?oc=5",
+      "published": "2026-12-19T14:03:00+00:00",
+      "publisher": "https://www.footballtransfers.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano drops strong verdict on first Man Utd January signing - FootballTransfers.com"
+    },
+    {
+      "desc": "Ten-man Charlton clung on for a 1-1 draw at Millwall in what was a fiery south London derby in the Sky Bet Championship.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-19T15:00:50.875139+00:00",
+      "link": "https://www.skysports.com/football/millwall-vs-charlton-athletic/report/560755",
+      "published": "2026-12-19T14:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Millwall hit back to hold Charlton in South London derby"
+    },
     {
       "desc": "Romano Issues Encouraging Update on Arsenal's Chances of Signing Antonio Nusa in January GiveMeSport",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7152,6 +7272,16 @@
       "title": "Emirates Stadium, London - Manchester United"
     },
     {
+      "desc": "Inside Training: Watch us prepare for Man United Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T15:00:50.875295+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYnVtdmh0WHVsWnhqSkxWcGNFM2t5LWNzdjVrNWhKQzVXcXltcXh3eTR0a01ZTHFlV1RMbFFRdjBZRzZzVF9vNW91NHg3bDZNT2RBaFZ2blRQeXluYW4xZVJ2bUhmcE5iSHczVFdoQkRXOWZOcEhHZEViSWlBenUzallxckRHcnJMV2I5aGYxVDg2TDQ?oc=5",
+      "published": "2026-12-19T12:13:42+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Inside Training: Watch us prepare for Man United - Arsenal.com"
+    },
+    {
       "desc": "At the heart of this visceral rivalry stood Ferguson and Wenger. For a while a rivalry turned to hate. Ferguson admits i",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-19T12:00:51.562596+00:00",
@@ -7202,6 +7332,16 @@
       "title": "Birmingham vs West Ham team news LIVE!"
     },
     {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-19T15:00:50.875376+00:00",
+      "link": "https://www.skysports.com/football/middlesbrough-vs-portsmouth/live/560754",
+      "published": "2026-12-19T11:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Middlesbrough vs Portsmouth LIVE! & Championship highlights"
+    },
+    {
       "desc": "Chelsea Nike Home Stadium Shirt 2026-27 with G.Quenda 23 printing Official Chelsea Store",
       "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-19T13:01:08.168001+00:00",
@@ -7210,6 +7350,16 @@
       "publisher": "https://store.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Chelsea Nike Home Stadium Shirt 2026-27 with G.Quenda 23 printing - Official Chelsea Store"
+    },
+    {
+      "desc": "U21s team news: Giovanni Leoni starts against Aston Villa Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T15:00:50.875390+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaGwxdDdoVDVwbnJ3NXhfV2pjMFBJSUN3Ul9kQWxJMTZUN05DTEtpSnpoSkVEUVFHRW11TEZrR3lEZVdOam1YQlcxb1lmLU5JZnd5OFRfTnRZdjVmbzRRR0E5RWlqc0NrdVFMMndmU29OVV8xcmppSm9BU2d0NGltUHN6MlJoQnExMDJuOVNLbmZ6OGc?oc=5",
+      "published": "2026-12-19T11:02:23+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "U21s team news: Giovanni Leoni starts against Aston Villa - Liverpool FC"
     },
     {
       "desc": "",
@@ -7510,6 +7660,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Muller helps Vancouver Whitecaps win first MLS Cup"
+    },
+    {
+      "desc": "Deal getting closer: Manchester United forward could be Real Madrid player by next week CaughtOffside",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T15:00:50.875551+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdC0waVVyWEMtOWZ1VWdvTEdVQW9jSWlWb2VQX25tcW1PdUlYaTk3OWFZV1hfRzJkMkF3MVB2LTZOZjBPdmlocVBJQmpFY2hUVGItaFpWR2dzVEFiUGhtRXZ6MHRLdlNVWmlVaThwUFMtQU5UM21pZzB2UXh0WkhfTV85c3VQNldfVHRz0gGQAUFVX3lxTE1Rc2lZWGcyZHh4OU1Fb1p0bnFibFJwOU5Vb2xUeXp2MC1hbFYwVlFDZS13b1pmM2Q0WEZxd1pHVWJFalR5RkY0VXZON1pNVEJaLU44cFM3aXZMNDdUREMxQllQaWpQU0FYTE9lUzRkS1J1Wm9GQlU5VXZ0MkJ4dTRmSzZTdko3emZ5MXJuTGg0ag?oc=5",
+      "published": "2026-12-19T07:30:10+00:00",
+      "publisher": "https://www.caughtoffside.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Deal getting closer: Manchester United forward could be Real Madrid player by next week - CaughtOffside"
     },
     {
       "desc": "Liverpool Liverpool FC",
@@ -8380,170 +8540,9 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Eustace wants openness and honesty around Derby takeover"
-    },
-    {
-      "desc": "MIKEL ARTETA has revealed that Martin Odegaard is now in talks with Arsenal over a new contract - and he could sign befo",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-18T16:01:03.991151+00:00",
-      "link": "https://www.thesun.co.uk/sport/41437251/arsenal-close-martin-odegaard-new-contract-declan-rice/",
-      "published": "2026-12-18T15:51:43+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Arsenal close to tying key star down to new contract following Declan Rice deal"
-    },
-    {
-      "desc": "Former Belgium, Portugal and Everton boss Roberto Martinez is set to be hired as the new manager for the United States m",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-18T16:01:03.991193+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16380335/roberto-martinez-usmnt-coach-hire.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-18T15:49:58+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Ex-Belgium and Portugal boss Roberto Martinez to become USMNT's new coach after Mauricio Pochettino left for Manchester United"
-    },
-    {
-      "desc": "Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T22:30:33.146565+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZUlJfMzBidnhmaGtZRVdtNFZaQTZXcTlrQTBndFRwMDU2QjNLMy1VSWFpYzdQck1STVI5MHROd0RrM3FIa1Bod0c5anJCeHVqWmJJb1lrVk5fWktiMXdsWHNlcVpGT0U3NmltMDRtR291Vlc5alVrMXF3?oc=5",
-      "published": "2026-12-18T15:28:30+00:00",
-      "publisher": "https://theshed.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "- Chelsea Football Club"
-    },
-    {
-      "desc": "Silvia Tuya Vinas joins Pochettino's staff Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T22:00:50.562247+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSXhPRVI5VlJzb1NXY3B1azZrUVR1R1k5V1g4bXZJMWVHdlEweUFwVXQ4LS1xZTJDQTl1d19fNWw3Mk0zZ1RseC1ocHlfZUVUV3BSdlgtNk14dE9KRzh6UVpwbjJ2c0h2TzFsd2ZacWJpalFjN3Fhbm9fNTEwWjZVM1hzOXh4NklpZ3RWRUFUMk0?oc=5",
-      "published": "2026-12-18T15:20:58+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Silvia Tuya Vinas joins Pochettino's staff - Manchester United"
-    },
-    {
-      "desc": "BORUSSIA DORTMUND are set to modernise their legendary Signal Iduna Park after losing millions compared to their rivals.",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-18T16:01:03.991220+00:00",
-      "link": "https://www.thesun.co.uk/sport/41435497/champions-league-signal-iduna-park-borussia-dortmund/",
-      "published": "2026-12-18T15:17:41+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Former Champions League winners announce 81,365-seater stadium overhaul after ‘losing £84m-a-season compared to rivals’"
-    },
-    {
-      "desc": "FPL GW16 Captain Final Call: Haaland Holds, Calvert-Lewin at 75% (18 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T16:01:03.991247+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdmhRNWhpbkdRd2g5MFFQZUdON1hlVkdod1N3V1RjVDVqOXM2NTNVc0l2WXgwaTRtRTJNMEZQdGpCVHFpYmhEVmd6eHk0RGdsdnJ6am5IZlU0M1c2ZUZTTGhENjdYSDFWMmx3dzBkdUt3RFR3VXg0UjFlek5sNDE5c2NxQ2VUWm8?oc=5",
-      "published": "2026-12-18T15:16:41+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "FPL GW16 Captain Final Call: Haaland Holds, Calvert-Lewin at 75% (18 December) - The False 9"
-    },
-    {
-      "desc": "Internazionale v Liverpool: Champions League ticket details Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T17:01:05.829599+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVV2RFJWMXZTWDFDTlNSZWs3MEdsbTdGcGFsR0NCakZ4SWZ1VjVVb3IzUGhGMmRyVWxJWnVQQVdqdDhCbUQxZXJVTm9fWllrcEZjNHpuSXhwLXpsM09fVVdkQVZ2b053dEpXTjExdnUzZWhVbzFVbGVYLXZTdm1JLVlibXByMUtqLUhrWTdVV2NydE1OZWVqLWQ4ZmpRUFU?oc=5",
-      "published": "2026-12-18T15:11:15+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Internazionale v Liverpool: Champions League ticket details - Liverpool FC"
-    },
-    {
-      "desc": "MANCHESTER UNITED will have their lowest Christmas Day points tally since 1930 after their disastrous season plunged to ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-18T16:01:03.991270+00:00",
-      "link": "https://www.thesun.co.uk/sport/41436001/man-utd-lowest-christmas-points-tally/",
-      "published": "2026-12-18T15:10:32+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd to set lowest Christmas points tally in 96 YEARS even if Pochettino’s flops somehow beat Arsenal"
-    },
-    {
-      "desc": "Smith named Canada Women Player of the Year Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T16:01:03.991292+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS1VFY1AtTFFqa3hOOTFobG41enVaaGJRYTh0V2N2VmlaSnM5VXl3aWl4RV82RlJHVVdWMHRLRHlMcmNsT2tzQWRHa282U250M2xLWmtCSEYtS3BOOV9sdWtSV1QweUdqMkFtdzN4bEJzcGx3cWZMS09jYnpUUTlrR056UlgwY1dnT1RxVUtB?oc=5",
-      "published": "2026-12-18T15:06:54+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Smith named Canada Women Player of the Year - Arsenal.com"
-    },
-    {
-      "desc": "Endrick wants out of Real Madrid. The club reportedly has other ideas Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T16:01:03.991317+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93MEdsUTNYVEVBRXl1bm9PeU1jeWNXbllTSi1XS1BrVG02UnhvaERWQlB2dWtucWN6aW5jc0t6S2djTVBxa0Rj?oc=5",
-      "published": "2026-12-18T15:06:16+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Endrick wants out of Real Madrid. The club reportedly has other ideas - Digg"
-    },
-    {
-      "desc": "Andoni Iraola press conference | Tottenham analysis, midfield options, rotation and more Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T18:49:04.061535+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVlpsaUhaZTJieGRUOFYwMG91bVluWnFaV3ZYRVdIbnVXN19va202YkNfUUlvTjM5TFBmbVY2YmZ3aXZBbHFCTG9JSWpGRWlRV0hGMGV1dUE1SjE5Y3lMM1ptZVJVMUIwejlGTlU4UFFpZ0dGU1lqakVnMEh0TmpaMVhiNG9wQk5NLW4yR0FFU0hTcnZSLV9QNFNnMUJKbWlGdFVWMFNLVlBLRldHM3NCWkgxZjY4QmlPdEE?oc=5",
-      "published": "2026-12-18T15:02:10+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Andoni Iraola press conference | Tottenham analysis, midfield options, rotation and more - Liverpool FC"
-    },
-    {
-      "desc": "Arsenal would have an agreement with Antonio Nusa, but Leipzig demand £109m to sell him El Futbolero US",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T22:00:50.562298+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNajNieUQ2RWVETGNPLXJfZGlmdzdrMk5IRzJVSlNXWm9fbVlLaXQ2X1pzVmlxTGZ6cXp1bi1wU0t0Mi1keGx6dy13TmFRbktXWnBXcmFqZnFVdGRGaFNfRS1XTjlITnAtZzluSm1ST3h3aHBSTGg3emVseXZyTXRVbXc0d05GUXF3UnlkRnJ0WkZVbGVqQjYxaWs4ZEtJSnBBNzFBRVhJRlp2THY5Z2ZmUWNEa0dEWHVMdjNJOHhrTWZoa2pEUGFhMkktTDlkeC1RMHlkQ0V3Ml8?oc=5",
-      "published": "2026-12-18T15:00:03+00:00",
-      "publisher": "https://www.elfutbolero.us",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Arsenal would have an agreement with Antonio Nusa, but Leipzig demand £109m to sell him - El Futbolero US"
-    },
-    {
-      "desc": "FOOTBALL lovers can book unbeatable breaks to see some of the biggest games across the UK and Europe for this Christmas ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-18T15:01:06.847980+00:00",
-      "link": "https://www.thesun.co.uk/sport/40226584/travel-real-madrid-barcelona-bayern-munich-champions-league/",
-      "published": "2026-12-18T14:56:37+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Football breaks in UK and across Europe over Christmas and into 2027 to see Real Madrid and others live"
-    },
-    {
-      "desc": "Arsenal starter approves move to Bayern Munich with decision reached on January transfer TEAMtalk",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T22:00:50.562312+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1Noeng3RTVSYm5BaTYtX01iLU9sMHV3WmlFejdValBhS2VEVnZLcDZYM2o4bm5admJ4ZldUMEM1NDlHLXRWbmwxaFJRelFUMzZYWnltY3BwWTZfOVdPS2JTU0dZYk1xelc2b2ZaeEljeFY2THhSeHpWYVhrSE1pZ1BsdlBRTlhuT1V2QVA1djlGaGhVZ2d2SzVDbVYtY3pZZzZlNWFVZEw1Zw?oc=5",
-      "published": "2026-12-18T14:53:43+00:00",
-      "publisher": "https://www.teamtalk.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Arsenal starter approves move to Bayern Munich with decision reached on January transfer - TEAMtalk"
-    },
-    {
-      "desc": "Real Madrid Have No Intention of Letting Kylian Mbappe Leave roundtable.io",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T15:01:06.848019+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcU9DekNySk5zY3A2UDdQaEhFZVk1dDl5bmVBVk5NWkpmMktodHJ5SnRZZ245NzRqbmNuUVV1Wkoxc3R3SGxnUkFuRjRFQ2htTDItVVBMSWVTbHNxRWxZdm1qaEYyRkVUUl8yZmx2UG5HMlhSeHpXeUtMeThkM19JOGhJUGdnMXZlUmNSLTNuTzlXS2tfSWhScUk0V0cyQTFNSmlkLW5tSDNkVi1tQ09CSmNuX2RCYlJ1SFpKMGdn?oc=5",
-      "published": "2026-12-18T14:53:02+00:00",
-      "publisher": "https://roundtable.io",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Real Madrid Have No Intention of Letting Kylian Mbappe Leave - roundtable.io"
-    },
-    {
-      "desc": "Every word of Mikel's pre-Manchester United press conference Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T18:00:51.242176+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDRraFQ2ajY5TnJKN1QyM0FCdHMtOTNQbk1wNEdKR0ZBWHFkTEtBVllSUjhBTWdmc3d1QVhYNG9ZTEVPcU51Yy01TUVJVWk1SE1ZWTAyX1J2Rzd2X0hIRnJmYnJMRGhITTJzMDE2TmdsZkd2R29WcGxwaGM3clBzdUIwbHFIUlpWN0lOc1RiSzN2U2Naby1JTGVEcXZuaGM1R3ZZ?oc=5",
-      "published": "2026-12-18T14:52:19+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Every word of Mikel's pre-Manchester United press conference - Arsenal.com"
     }
   ],
   "processed_urls": [
-    "https://www.skysports.com/football/news/12040/13614555/x-paper-talk",
     "https://www.dailymail.com/sport/football/article-16309683/Jack-Grealish-available-play-Everton-star-axed-month-missing-training-without-permission.html",
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdmZSenpIV185RlJPNmdQcVgzT2ZrNHh6N3licWJDWFhYV1Q5NXBPS0stMzR5RG9sQVo3dTA1cm9pQlZPd3VpSm82TF8tUE1yeTVXSWduWGNlWEJqN19JanAxenhGVXZ3eUtfdDg3T3pCNHVidTlHQm5RWVRVNnF5RkZ6TUpoaWpRaVl0SDBVR2Qxb2VKck5uWXZ2X2VJaU44Q1B2ZVVzalhSTG9rTTRBcGFRSkU1a21YTXEtZFVlVVFwQUx4akl1ZHo2bFB3MTJlS2FNTTlxNWI3MGdUY2NkaV9WYkF6ZVhTcm15ag",
     "https://www.thesun.co.uk/sport/41095418/moises-caicedo-injury-chelsea-clash-vs-leeds-updates",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdnY4S3pUeTlWOGozY1NObGI3Z2xzRUFhME1fbEs0OEJzM1RPN0NHdGxYVFRoZnJSZ1pzdUVaRFB1SWQ5bmUxTlcxbGtIMjU2T1RsdVc2X0dzQmNpelNGT0JpV1FwTnhKVUtlWmN3eE03RkU4U2hsZVhJYlZmSnB4cWx4bk9lb25pU2RFWlBvSXdaYktoX3hrcUpLcnM",
     "https://www.thesun.co.uk/sport/41441432/ronald-araujo-poverty-sleeping-pills-liverpool",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kVzdEUDRSd0xpZXNuZGpBeEJMY0dZSFlnRTJfR0FoMFAxdU93akphUzZzQ09Wc1JYMVBCdTZNTHliV2ZaUFZiZUVWazF6Z1liVUxXNHAtdG52cFdyVkpkLVJHd1VQV0VvTEpyVGpIUDM0OWxNc3dkZHFzTzAxNGs",
-    "https://www.dailymail.com/sport/football/article-16381813/Former-Manchester-United-Antony-assaulting-girlfriend-UK-Brazilian.html"
+    "https://www.dailymail.com/sport/football/article-16381813/Former-Manchester-United-Antony-assaulting-girlfriend-UK-Brazilian.html",
+    "https://www.thesun.co.uk/sport/41446738/yoane-wissa-brentford-celebration-yellow-card-suspension"
   ],
   "s_overflow": {},
   "schema_version": 4
