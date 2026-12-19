@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2026-12-20",
     "errors": 0,
-    "input_tokens": 19634,
-    "output_tokens": 1959,
-    "requests": 3
+    "input_tokens": 25789,
+    "output_tokens": 2566,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -157,6 +157,41 @@
       "telegram_message_id": 245,
       "title": "曼联客场2-2葡萄牙体育，门将拉门斯两次低级失误葬送胜局",
       "updated_at": "2026-11-25T22:00:58.664304+00:00"
+    },
+    "080043f67733": {
+      "article_title": "Man City 2 Hull 1: Donnarumma’s blushes saved by Haaland double as keeper makes yet another shocking howler",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "8e119ba89abcf928",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 458
+        }
+      ],
+      "created_at": "2026-12-19T18:01:14.754781+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "1209dbb20296491f",
+      "event_id": "080043f67733",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-19T18:01:14.754781+00:00",
+          "origin": "created",
+          "title": "Man City 2 Hull 1: Donnarumma’s blushes saved by Haaland double as keeper makes yet another shocking howler",
+          "url": "https://www.thesun.co.uk/sport/41453728/man-city-2-hull-1-match-report-erling-haaland"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://www.thesun.co.uk/sport/41453728/man-city-2-hull-1-match-report-erling-haaland",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 458,
+      "title": "曼城2-1赫尔城：多纳鲁马低级失误，哈兰德双响救主",
+      "updated_at": "2026-12-19T18:01:15.505019+00:00"
     },
     "085dee943874": {
       "article_title": "Arsenal head coach Slegers leaves by mutual consent",
@@ -4078,41 +4113,6 @@
       "title": "曼联瞄准施洛特贝克补强防线，多特标价曝光",
       "updated_at": "2026-12-17T11:01:03.661739+00:00"
     },
-    "92d9c243555f": {
-      "article_title": "Tottenham 2 Ipswich 0: Luca Williams-Barnett steals show as he becomes Spurs’ third-youngest ever Prem scorer",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "2a45e92902845e35",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 197
-        }
-      ],
-      "created_at": "2026-11-21T19:00:55.254523+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "d4f0904c3d0ec903",
-      "event_id": "92d9c243555f",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-21T19:00:55.254523+00:00",
-          "origin": "created",
-          "title": "Tottenham 2 Ipswich 0: Luca Williams-Barnett steals show as he becomes Spurs’ third-youngest ever Prem scorer",
-          "url": "https://www.thesun.co.uk/sport/41101407/luca-williams-barnett-tottenham-ipswich-match-report"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41101407/luca-williams-barnett-tottenham-ipswich-match-report",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 197,
-      "title": "热刺17岁小将威廉姆斯-巴内特创队史第三年轻英超进球纪录",
-      "updated_at": "2026-11-21T19:00:55.988725+00:00"
-    },
     "975d55a8159b": {
       "article_title": "Glazers ‘likely to SELL Man Utd if Mauricio Pochettino can’t turn things around’, say pals",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-19",
-  "last_scan_at": "2026-12-19T17:35:27.926121+00:00",
+  "last_scan_at": "2026-12-19T18:01:11.453570+00:00",
   "last_summary_sent_at": "2026-12-18T22:01:18.312422+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,26 @@
     "updated_at": "2026-12-18T22:01:18.299958+00:00"
   },
   "news_pool": [
+    {
+      "desc": "APOLLONIA LLEWELLYN put on a busty display at a hot pilates class before heading off to watch her beloved Barnsley in ac",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-19T18:01:11.455662+00:00",
+      "link": "https://www.thesun.co.uk/sport/41448127/apollonia-llewellyn-busty-barnsley-hot-pilates-efl-playboy/",
+      "published": "2026-12-19T17:51:20+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Apollonia Llewellyn puts on busty display as she’s spotted in stands of EFL game after working up sweat at hot pilates"
+    },
+    {
+      "desc": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-19T18:01:11.455687+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T17:35:14+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Jaissle's improving Newcastle are Premier League's best away team"
+    },
     {
       "desc": "Arsenal to Test RB Leipzig's Resolve Over Antonio Nusa - Fabrizio Romano roundtable.io",
       "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -8520,30 +8540,9 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Chiesa seeking Liverpool exit - Saturday's gossip"
-    },
-    {
-      "desc": "Liverpool Explored Endrick Transfer as Real Madrid Blocked Move For Brazilian Star roundtable.io",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-18T22:00:50.561844+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYjRFRFJmdTh0bExIWUVXaTBWbkVMSWJISUZNMWdYQ1h3OXd5TEhmQWM1OE5SVXNTem9CWWh2UFlVQlhlbGdwVDlJZ0QtNkdMMUJPZGRGTVRLbjlQN1hHYlBMTGVWaFNXdzVZbl9tekEtU0twUnN0ZWVxdS0tOE1YdFlLQXRJR3VMUUF1R2hzdGV5Q1d6c1drQlQxRlB3ZktTQTg3MXlNVU9QRFhZai1qeU42VXZZWmdBNk9YMTJYLS1LX21OYUFSWXowaU9kNjZRdjNvTlhQRXp5eGIyX04ycS1SaGc5Q2c5?oc=5",
-      "published": "2026-12-18T20:33:31+00:00",
-      "publisher": "https://roundtable.io",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Liverpool Explored Endrick Transfer as Real Madrid Blocked Move For Brazilian Star - roundtable.io"
-    },
-    {
-      "desc": "BOBBY MANZI: Clubs must also secure the regulator's approval before taking out a loan against the stadium and it is beli",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-18T22:30:33.146082+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16380443/Hull-City-investigated-football-regulator-potential-breach-rules-using-stadium-security-secure-loan.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-18T19:37:48+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Hull City investigated by football regulator over potential breach of rules over using their stadium as security to secure a loan"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41101407/luca-williams-barnett-tottenham-ipswich-match-report",
     "https://www.thesun.co.uk/sport/41102444/david-raya-injured-newcastle-arsenal-joe-willock-osula",
     "https://www.bbc.co.uk/sport/football/articles/ckx28w9ree9vo",
     "https://www.dailymail.com/sport/football/article-16311993/Cole-Palmer-frosty-exchange-Joao-Pedro-Chelsea-4-1-humiliation-Leeds.html",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41446738/yoane-wissa-brentford-celebration-yellow-card-suspension",
     "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
     "https://www.thesun.co.uk/sport/41445894/brentford-1-newcastle-4-match-report-harvey-barnes",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2dwRTJGREg0NUhpMmtnNDlnc3k0RVBZQmVldUFQUzBWT3R1VzZSN1kyT0VGS0J4dDBZQ0tadGNraHU3VDhXMXhwaWMzd1RCOFpXalp3ckFWSGw3aEY0M0s5WXZybkpySFE4Q2hfSXM4aW9xWGlSUWZ0ZjdWNTRnVUxQMlRrZGJqQ3dmTkdCTDV5MEpC"
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2dwRTJGREg0NUhpMmtnNDlnc3k0RVBZQmVldUFQUzBWT3R1VzZSN1kyT0VGS0J4dDBZQ0tadGNraHU3VDhXMXhwaWMzd1RCOFpXalp3ckFWSGw3aEY0M0s5WXZybkpySFE4Q2hfSXM4aW9xWGlSUWZ0ZjdWNTRnVUxQMlRrZGJqQ3dmTkdCTDV5MEpC",
+    "https://www.thesun.co.uk/sport/41453728/man-city-2-hull-1-match-report-erling-haaland"
   ],
   "s_overflow": {},
   "schema_version": 4
