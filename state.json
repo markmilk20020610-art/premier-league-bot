@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 8,
+        "calls": 9,
         "errors": 0,
-        "requests": 8
+        "requests": 9
       }
     },
-    "calls": 8,
+    "calls": 9,
     "date": "2026-12-20",
     "errors": 0,
-    "input_tokens": 47979,
-    "output_tokens": 5042,
-    "requests": 8
+    "input_tokens": 53888,
+    "output_tokens": 5666,
+    "requests": 9
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3027,41 +3027,6 @@
       "telegram_message_id": 394,
       "title": "邮报专栏：阿森纳较上赛季退步，已非欧洲顶级球队",
       "updated_at": "2026-12-12T11:00:56.644214+00:00"
-    },
-    "6c757262de97": {
-      "article_title": "Frustrated Cole Palmer shares frosty exchange with Joao Pedro after upsetting Chelsea staff member before walking off down the tunnel after",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "698032ec4042a22e",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 201
-        }
-      ],
-      "created_at": "2026-11-22T00:01:13.685809+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "7dc4513be34a74b2",
-      "event_id": "6c757262de97",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-22T00:01:13.685809+00:00",
-          "origin": "created",
-          "title": "Frustrated Cole Palmer shares frosty exchange with Joao Pedro after upsetting Chelsea staff member before walking off down the tunnel after",
-          "url": "https://www.dailymail.com/sport/football/article-16311993/Cole-Palmer-frosty-exchange-Joao-Pedro-Chelsea-4-1-humiliation-Leeds.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16311993/Cole-Palmer-frosty-exchange-Joao-Pedro-Chelsea-4-1-humiliation-Leeds.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 201,
-      "title": "帕尔默赛后与若昂·佩德罗冷脸交流，切尔西工作人员被激怒",
-      "updated_at": "2026-11-22T00:01:14.418697+00:00"
     },
     "6c95500ab912": {
       "article_title": "Chelsea duo Cole Palmer and Morgan Rogers 'kicked out of £15,000-a-night Mayfair hotel by POLICE at 5am - after party with 12 women and four",
@@ -6983,6 +6948,41 @@
       "title": "曼城958页财务违规判决细节曝光",
       "updated_at": "2026-12-06T18:54:48.351150+00:00"
     },
+    "f95802d2c3f3": {
+      "article_title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "75d4d8c5e6adbf40",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 461
+        }
+      ],
+      "created_at": "2026-12-19T22:00:54.930793+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "aa89d79b90980eb2",
+      "event_id": "f95802d2c3f3",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-19T22:00:54.930793+00:00",
+          "origin": "created",
+          "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 461,
+      "title": "利兹联3-0十人富勒姆，卡尔弗特-勒温双响升至第五",
+      "updated_at": "2026-12-19T22:00:55.655557+00:00"
+    },
     "fb357cb6a5d6": {
       "article_title": "Man City demand explanations over FIVE key calls vs Arsenal with club frustrated they didn’t get Man Utd treatment",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-19",
-  "last_scan_at": "2026-12-19T21:00:51.744596+00:00",
+  "last_scan_at": "2026-12-19T22:00:51.668930+00:00",
   "last_summary_sent_at": "2026-12-18T22:01:18.312422+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,16 @@
   },
   "news_pool": [
     {
+      "desc": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-19T22:00:51.671445+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T21:58:13+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality"
+    },
+    {
       "desc": "STEVE McCLAREN has taken over as interim Rotherham boss after Alex Bruce was sacked. Ex-England manager McClaren is head",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-19T21:00:51.749319+00:00",
@@ -7052,6 +7062,26 @@
       "title": "Man Utd legend’s son SACKED by EFL side as former England boss Steve McClaren takes charge"
     },
     {
+      "desc": "Andoni Iraola press conference: 'Deserved' win over Spurs, Gakpo impact, Szoboszlai and more Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T22:00:51.671513+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc052ZXcwVkVDMXd5aW1MMUVjWWREdnQxb2pza1BQNmZfRG9tOS1BVjhoSzBIcGRrVWdYVVNRb0NPcS1VLVhHVXl4WEhvMHZVUDBsSERlOU5NVEgybFZKS3Vzb2c3SDdMYm50U1ZpaVpkR25ZeVA3M3VzWGFjY2ZvcE5BOWpaZ0l0ZlhCNEctV3JmTlpyZE51Smo0RQ?oc=5",
+      "published": "2026-12-19T20:49:07+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Andoni Iraola press conference: 'Deserved' win over Spurs, Gakpo impact, Szoboszlai and more - Liverpool FC"
+    },
+    {
+      "desc": "Nottingham Forest edge past Fenerbahce to reach Europa League last 16 Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T22:00:51.671534+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTS1YT3otQXpQeXNaMG9qZ1pQdUhZb0E1NVZxNHoxaU5ORlNXZ3Y4NmVIUi1TRDkxWGlqRTRMVktfNUNvNzgxa0J5d2VxektDdG9rM19aVEN1V0hWQzNuVGp6QUw4T0VST1pJNkVCbWMxdzNJakc5REk3T2YtSl9FdEFrMEsweGhaNEFubXdtYUV0WmltdmtMWXVDZnd5TzVZeFlVVXdlcXdsZk1TTHYtN2VR?oc=5",
+      "published": "2026-12-19T20:45:58+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Nottingham Forest edge past Fenerbahce to reach Europa League last 16 - Premier League"
+    },
+    {
       "desc": "Donnarumma Error: Fifth Costly Mistake Leaves Maresca ‘Shaking’ (19 December) The False 9",
       "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-19T21:00:51.749387+00:00",
@@ -7060,6 +7090,26 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Donnarumma Error: Fifth Costly Mistake Leaves Maresca ‘Shaking’ (19 December) - The False 9"
+    },
+    {
+      "desc": "Revealed: Liverpool's Carlsberg Player of the Match against Tottenham Hotspur Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T22:00:51.671567+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdWNvZlRpRWtza180TkdZNVU4WU5EcWRDVDEwUHl3aXVoaWo1V1NJdEJfcEdjdDJSUkRFZmRrbnlKb0hfZjFTUDNFbVBRUElhd0EzRjVrSW56RG5VZkRpd0N2dWpNeHB5WFZyNko5b1FCTFRUelRxZkVidjlMRl9fdXBka1pJVjBVQnR0eTBRMjlfRjJiQm03YlVhUnVvQ056cXVTMUNya0RBZUZY?oc=5",
+      "published": "2026-12-19T20:41:34+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Revealed: Liverpool's Carlsberg Player of the Match against Tottenham Hotspur - Liverpool FC"
+    },
+    {
+      "desc": "Everton Fan Crowned Fantasy Premier League Champion Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T22:00:51.671601+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUjRnUHpRcngzZTlQM0V0UHhtcTNLTXRRRzRHMTBvRVFaWlVib2lUSFVtdnJvVjEySHpVNTV2T0pUTU5EbnlwYzZjdlRxMzRNLV9UamdLbFNYeFFWQWFfd0FpMW9NNFIwQXgzRk5PcGxHaGlxaUJqX2tPclNTSmFLcWlBanRabXFYQ3hfUUlGTXF2LXpWQklrTndQVUZlZw?oc=5",
+      "published": "2026-12-19T20:21:37+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Everton Fan Crowned Fantasy Premier League Champion - Premier League"
     },
     {
       "desc": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly-contested fixture, to move up to third in the ",
@@ -7160,6 +7210,16 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "Ronald Araujo suspended for Hull City v Liverpool - Liverpool FC"
+    },
+    {
+      "desc": "Liverpool Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T22:00:51.671734+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU0NJOGl5RHNPQ1ZqTGZBYkEwNjJEekQ3YmpqY2phWWZtSjBHd1JUdnZ6eVNSd2JtRVE1b2FBU2Mxdlpvc1dwaGNfYjRmMXkyd01KVEd3cGxNb0ZhU09nTm9KWDlvRm1xQ0k5THdfRlA4YVNXZVdEdG4yaVg1cmxDSHJCOUZTWGo5M2RQMzdDN0lZYmpDNVRRSHZRTjRCRGFZVF8wR2JB?oc=5",
+      "published": "2026-12-19T19:29:18+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Liverpool - Liverpool FC"
     },
     {
       "desc": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfi",
@@ -7690,6 +7750,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "EFL side forced to redesign new stadium MID-BUILD as costs soar and 25,000-seater plans a month behind schedule"
+    },
+    {
+      "desc": "Gallery: Chelsea's Champions League return Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-19T22:00:51.672259+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNnc0b1BKOWdXSmtxMkpWZ1luV1lEdzhnbXFScTRZeC1LekdKamg3dlh4M2RyZktXd2d3cmhESVhnY29La1pCYzZjV01uYlFVTTUxeEQzSnE5SExZRGh4WWVHTHVEOWZtenNza3lhSmVPbUpHc0ZXLUM0Qy1aampBR3ZzMGtJUG1MVnZMNWZiVQ?oc=5",
+      "published": "2026-12-19T15:49:19+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Gallery: Chelsea's Champions League return - Premier League"
     },
     {
       "desc": "HULL CITY star Lewis Coyle was left with blood streaming down his face after taking a blow from Enzo Fernandez. The Tige",
@@ -8470,80 +8540,9 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Foundation Fantasy Premier League competition returns for 2026/27 - Premier League"
-    },
-    {
-      "desc": "Premier League ticket news: Newcastle United at home Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T10:00:50.664276+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEwtaXlOeFlhaW9lSUxmT3JFam5DdkFlLU5DRWpROFVDUU9pYmZ4d2FhbEstTFlmSExmSzJnVjlGb3pRcndKbk1KU3lva2VlX3h3N2w2RE5PQ0dHN3R4NXE2TnRJcXVBSzJTOVJRR2JIWUdpWndlanVjZ2VxdmVOeHlCcWMyekQ0anI0dV9NX3hHZXMyRnRLOXhqa2VkQQ?oc=5",
-      "published": "2026-12-19T08:04:05+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Premier League ticket news: Newcastle United at home - Premier League"
-    },
-    {
-      "desc": "MAURICIO POCHETTINO must be wondering why he hasn’t got his feet up sipping a cocktail in Miami or California, contempla",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-19T09:01:02.680221+00:00",
-      "link": "https://www.thesun.co.uk/sport/41436574/sunsport-picks-premier-league-arsenal-man-utd/",
-      "published": "2026-12-19T08:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Betting column: SunSport picks for Arsenal vs Man Utd and more in another huge PL weekend"
-    },
-    {
-      "desc": "BRENTFORD host Newcastle in the Premier League with both sides in decent form going into the early kick-off. New custome",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-19T09:01:02.680244+00:00",
-      "link": "https://www.thesun.co.uk/sport/41413186/brentford-newcastle-free-bets-talksport-bet/",
-      "published": "2026-12-19T08:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Brentford vs Newcastle: Bet £10+ on football and get up to £30 in free bets | talkSPORT BET"
-    },
-    {
-      "desc": "THE PREMIER LEAGUE weekend kicks off with an intriguing capital clash as two in-form sides in Brentford and Newcastle me",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-19T09:01:02.680265+00:00",
-      "link": "https://www.thesun.co.uk/sport/41436443/brentford-newcastle-betfred-goal-offer/",
-      "published": "2026-12-19T08:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Brentford vs Newcastle: Get EVENS on a goal to be scored in both halves | Betfred"
-    },
-    {
-      "desc": "Adam Pope shares Leeds United transfer prediction for January as 'concern' raised MOT Leeds News",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T09:01:02.680291+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbjd4c1NmSlZocEdFMmw5ZzNTOFZRU0RiLV9GT1JMYUN0RUd2V1N6YkNRZHBaVXZXOUNJREdOS3hxS2JUYlhnZWc1N21aQ3FnSVFLRW9QcG1Wd0VPQ2R2bmpfbjFUWXF5RnlGMHF6VXZsUXVtRlo0SXlSdC00c2xfUFFNd05NLXE1WmtudEtYNDlzeU9JUkxndTZ3R2NPTnA3azdwRXhvSk1JcmZWc2RaM01mVV8?oc=5",
-      "published": "2026-12-19T08:00:00+00:00",
-      "publisher": "https://motleedsnews.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Adam Pope shares Leeds United transfer prediction for January as 'concern' raised - MOT Leeds News"
-    },
-    {
-      "desc": "Alonso on why Romeo Lavia makes his team better and will keep improving | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T10:00:50.664417+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdU9wR1hvaDhPYTAyekh6U0VWa1FoMmZTbHNhQXFEZWhIdktGelh6MHlEUkZGb2IyMmhJLWFMWERLX3JSQXhLRzE4NFF4MmpNYUhuQm5zZERrZnpXWllLTVFJVmdFTnJESnlNM3VtREtJWWRFeE91RWNkOEZHUHVHdzNCNFA4OWJuQ1pCZUJTN0IzQXg5SjlnM2c5MjZXY3NjRFhkQVdxR1lQOXZ1VEZOUDEwbw?oc=5",
-      "published": "2026-12-19T08:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Alonso on why Romeo Lavia makes his team better and will keep improving | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-19T08:00:51.571461+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T07:39:44+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Fernandez v Cherki - Man City's revolving door at number 10"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16311993/Cole-Palmer-frosty-exchange-Joao-Pedro-Chelsea-4-1-humiliation-Leeds.html",
     "https://www.bbc.co.uk/sport/football/articles/cwnv45818z59o",
     "https://www.thesun.co.uk/sport/41105481/bruno-fernandes-pauses-man-utd-contract-talks-future",
     "https://www.bbc.co.uk/sport/football/articles/cyvz6r4g1jqo",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2dwRTJGREg0NUhpMmtnNDlnc3k0RVBZQmVldUFQUzBWT3R1VzZSN1kyT0VGS0J4dDBZQ0tadGNraHU3VDhXMXhwaWMzd1RCOFpXalp3ckFWSGw3aEY0M0s5WXZybkpySFE4Q2hfSXM4aW9xWGlSUWZ0ZjdWNTRnVUxQMlRrZGJqQ3dmTkdCTDV5MEpC",
     "https://www.thesun.co.uk/sport/41453728/man-city-2-hull-1-match-report-erling-haaland",
     "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo",
-    "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o"
+    "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o",
+    "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o"
   ],
   "s_overflow": {},
   "schema_version": 4
