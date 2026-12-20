@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 2,
+        "calls": 3,
         "errors": 0,
-        "requests": 2
+        "requests": 3
       }
     },
-    "calls": 2,
+    "calls": 3,
     "date": "2026-12-21",
     "errors": 0,
-    "input_tokens": 11639,
-    "output_tokens": 1511,
-    "requests": 2
+    "input_tokens": 17151,
+    "output_tokens": 2253,
+    "requests": 3
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1557,6 +1557,41 @@
       "telegram_message_id": 324,
       "title": "奥哈拉直播失控向坎迪扔蛋糕",
       "updated_at": "2026-12-04T12:01:05.944333+00:00"
+    },
+    "383a6de745cd": {
+      "article_title": "Under-fire Ipswich boss Gary O'Neil serenaded with 'sacked in the morning' chants from his OWN fans as rampant Brighton continue to show no",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "64ae2e69c981f53c",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 471
+        }
+      ],
+      "created_at": "2026-12-20T18:00:59.446031+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "cd265e3b10fcddbd",
+      "event_id": "383a6de745cd",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-20T18:00:59.446031+00:00",
+          "origin": "created",
+          "title": "Under-fire Ipswich boss Gary O'Neil serenaded with 'sacked in the morning' chants from his OWN fans as rampant Brighton continue to show no",
+          "url": "https://www.dailymail.com/sport/football/article-16379465/Ipswich-boss-Gary-ONeil-serenaded-sacked-morning-chants-fans-rampant-Brighton-run-riot-climb-third.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16379465/Ipswich-boss-Gary-ONeil-serenaded-sacked-morning-chants-fans-rampant-Brighton-run-riot-climb-third.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 471,
+      "title": "伊普斯维奇主帅奥尼尔遭自家球迷“明早下课”歌声，0-4惨败布莱顿",
+      "updated_at": "2026-12-20T18:01:00.023547+00:00"
     },
     "38b6e362c364": {
       "article_title": "‘No one wanted to know me’ – Dominic Calvert-Lewin admits being left on football scrapheap sparked wicked Leeds form",
@@ -4007,41 +4042,6 @@
       "telegram_message_id": 423,
       "title": "赫尔城2-0热刺升第六，热刺门将乌龙送礼",
       "updated_at": "2026-12-15T05:01:09.785404+00:00"
-    },
-    "8d1cddc16c7a": {
-      "article_title": "PSG's Doue to have surgery on ruptured ACL",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "707788240780ccde",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 209
-        }
-      ],
-      "created_at": "2026-11-22T16:00:59.492787+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "34d8371c86996df2",
-      "event_id": "8d1cddc16c7a",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-22T16:00:59.492787+00:00",
-          "origin": "created",
-          "title": "PSG's Doue to have surgery on ruptured ACL",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw0k6x0764ero"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cw0k6x0764ero",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 209,
-      "title": "巴黎圣日耳曼前锋杜埃右膝前十字韧带断裂将接受手术",
-      "updated_at": "2026-11-22T16:01:00.090329+00:00"
     },
     "8e48ef81a25a": {
       "article_title": "Fifa confirms internal data stolen in cyber attack",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-20",
-  "last_scan_at": "2026-12-20T17:00:54.763351+00:00",
+  "last_scan_at": "2026-12-20T18:00:55.335644+00:00",
   "last_summary_sent_at": "2026-12-19T22:01:36.503575+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,156 @@
     "updated_at": "2026-12-19T22:01:36.487794+00:00"
   },
   "news_pool": [
+    {
+      "desc": "IAN WRIGHT and Roy Keane got into a heated debate over Manchester United's controversial penalty against Arsenal. The Gu",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T18:00:55.338940+00:00",
+      "link": "https://www.thesun.co.uk/sport/41462914/roy-keane-ian-wright-heated-tv-row-penalty/",
+      "published": "2026-12-20T17:59:57+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Roy Keane & Ian Wright in heated row live on TV over controversial Gabriel penalty in Arsenal vs Man Utd"
+    },
+    {
+      "desc": "Ipswich manager Gary O'Neil came under more pressure as his side's run of Premier League matches without a win was exten",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-20T18:00:55.339000+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16379465/Ipswich-boss-Gary-ONeil-serenaded-sacked-morning-chants-fans-rampant-Brighton-run-riot-climb-third.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-20T17:56:37+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Under-fire Ipswich boss Gary O'Neil serenaded with 'sacked in the morning' chants from his OWN fans as rampant Brighton continue to show no "
+    },
+    {
+      "desc": "Official Spurs Website Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T18:00:55.339056+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTlRVOHNhSjBmR3JhMFFCaURFU2NkdU5kVTVXcWdraWdPc1EwQmlJWWN0NEpQNzJEekg2ZzBHaUxMQnZrU29QbU1FT2l4SEZVd2pYbnpBcDVYME9ieFZhVEJDWGJVZms0bjJKWV81Zm9aUkZkMzhGTVkzNzlsM3BjTnFR?oc=5",
+      "published": "2026-12-20T17:55:25+00:00",
+      "publisher": "https://www.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Official Spurs Website - Tottenham Hotspur"
+    },
+    {
+      "desc": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-20T18:00:55.339084+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T17:50:14+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Moyes questions desire as Everton's season continues to drift"
+    },
+    {
+      "desc": "CONNIE GRACE left fans stunned after wearing a tiny mini dress during a night out with friends. The influencer, 24, date",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T18:00:55.339109+00:00",
+      "link": "https://www.thesun.co.uk/sport/41462321/connie-grace-cole-palmer-ex-stunning-mini-dress-instagram/",
+      "published": "2026-12-20T17:50:12+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Cole Palmer’s ex stuns on night out in tiny mini dress with drink in hand while Chelsea ace in doghouse with current Wag"
+    },
+    {
+      "desc": "MANCHESTER UNITED fans reckon Sir Jim Ratcliffe is lining up Arsenal legend Arsene Wenger for a shock role at Old Traffo",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T18:00:55.339132+00:00",
+      "link": "https://www.thesun.co.uk/sport/41462655/man-utd-fans-reckon-wenger-is-being-lined-up/",
+      "published": "2026-12-20T17:49:15+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd fans reckon Arsenal icon Wenger is being lined up for Old Trafford role after seeing who he sat with at Emirates"
+    },
+    {
+      "desc": "Bruno Fernandes silences the Emirates with his second goal of the game in Arsenal vs Manchester United.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-20T18:00:55.339150+00:00",
+      "link": "https://www.skysports.com/watch/video/13626229/goal-b-fernandes-52-arsenal-3-2-manchester-utd",
+      "published": "2026-12-20T17:47:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Bruno silences the Emirates with his second goal of the game"
+    },
+    {
+      "desc": "JAMES SHARPE AT THE CITY GROUND: How empty must it feel to be an Everton supporter these days. What is it, beyond habit ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-20T18:00:55.339184+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16379469/Nottingham-Forest-Everton-Premier-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-20T17:32:44+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Everton were so easy to play through in 2-1 defeat, their fans have little to get excited about every week, while Dan Ndoye is no longer Not"
+    },
+    {
+      "desc": "SIMON BIRD: Another lead squandered at the death. More points thrown away injury time. A team who could be climbing away",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-20T18:00:55.339216+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16379471/Crystal-Palace-squandering-leads-relegation-rivals-hope-Kevin-Danso-rescues-gasp-point-Sunderland.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-20T17:25:44+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Crystal Palace squander 2-0 lead at Sunderland as they concede their 13th goal in the last 15 minutes of a game this season to give down-and"
+    },
+    {
+      "desc": "IPSWICH fans serenaded their own boss Gary O'Neil with chants of \"getting sacked in the morning\" after their 4-0 defeat ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T18:00:55.339238+00:00",
+      "link": "https://www.thesun.co.uk/sport/41462594/premier-league-gary-oneil-sacked-morning-chants-ipswich-brighton/",
+      "published": "2026-12-20T17:20:11+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Premier League boss brutally serenaded with ‘sacked in the morning’ chants after breaking unwanted record"
+    },
+    {
+      "desc": "ARSENAL fans can watch the Premier League champions take on their challengers from the best seats in The Emirates. The G",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T18:00:55.339258+00:00",
+      "link": "https://www.thesun.co.uk/sport/39227637/arsenal-premier-league-champions-ticket-hotel-deal/",
+      "published": "2026-12-20T17:19:08+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Arsenal tickets and hospitality to top Premier League and Champions League games at The Emirates"
+    },
+    {
+      "desc": "MANCHESTER UNITED fans can still watch the Red Devils under new manager Mauricio Pochettino at Old Trafford this season.",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T18:00:55.339279+00:00",
+      "link": "https://www.thesun.co.uk/sport/39220790/man-united-premier-league-ticket-hotel-packages-old-trafford/",
+      "published": "2026-12-20T17:18:54+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd tickets and hotels with hospitality upgrades for Champions League and Premier League games at Old Trafford"
+    },
+    {
+      "desc": "FORMER Manchester United boss Louis van Gaal was spotted in the stands for the club's visit to the Emirates. The Red Dev",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T18:00:55.339299+00:00",
+      "link": "https://www.thesun.co.uk/sport/41462570/louis-van-gaal-man-utd-spotted-arsenal-match/",
+      "published": "2026-12-20T17:18:20+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Sacked Man Utd manager spotted in Emirates stands for Arsenal clash as Red Devils face being BOTTOM at Christmas"
+    },
+    {
+      "desc": "SIR JIM RATCLIFFE looked fuming after watching Manchester United go behind early on at Arsenal. The United chief, 74, wa",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T18:00:55.339319+00:00",
+      "link": "https://www.thesun.co.uk/sport/41462639/sir-jim-ratcliffe-angry-arsenal-goal-tzolis-harry-maguire/",
+      "published": "2026-12-20T17:10:06+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Sir Jim Ratcliffe seen seething at Emirates while watching Arsenal take early lead after Harry Maguire gaffe for Man Utd"
+    },
+    {
+      "desc": "BBC SPORT star Gabby Logan revealed her legendary dad Terry Yorath was left in tears when she told him she had booked Wa",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T18:00:55.339340+00:00",
+      "link": "https://www.thesun.co.uk/sport/41462160/gabby-logan-dad-terry-yorath-death-leeds-wales/",
+      "published": "2026-12-20T17:01:30+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "BBC Sport icon Gabby Logan reveals touching gesture that left her dad in tears just hours before his tragic death"
+    },
     {
       "desc": "Christos Tzolis fires Arsenal in front early against Manchester United.",
       "feed_origin": "https://www.skysports.com/rss/12040",
@@ -7302,6 +7452,16 @@
       "title": "New Premier League rule used for the FIRST TIME to overturn red card after ref howler… as player SCORES minutes later"
     },
     {
+      "desc": "Report: Charlton Athletic 0-3 Arsenal Women Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T18:00:55.339620+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcHd0WGQyOFV3cVZ4QjUyWHJjd1NBMWljVE1GbXVZTTJkeHBhYWE5aHlMZ3ktUDNwaUlrMkRFRGZHbkpBT0x5OVY4WEtoUHJXSlU1R1duX2UtdDVJaFgxVTF3Q0dzWnFXZjFjLVpMdHQ5dTQwV3lqeDBRcnJwNkxBQ2NvZVk0Z3pQa2l6Tg?oc=5",
+      "published": "2026-12-20T14:58:55+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Report: Charlton Athletic 0-3 Arsenal Women - Arsenal.com"
+    },
+    {
       "desc": "Man Utd January transfer window plans revealed as Ornstein confirms budget FootballTransfers.com",
       "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-20T15:01:10.803737+00:00",
@@ -7450,6 +7610,26 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Fowler fires in Manchester City's fourth!"
+    },
+    {
+      "desc": "UEFA Conference League: How do Palace secure qualification & what happens next? Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T18:00:55.339811+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ1V5NFg2NVBQNUNrdEIwSHFBdF9pQ2dKQTRYMEtONXVXSkhVSnRYUDdjXzZuX1RzenlfRDdsTTluSWR6a2hNRXlQc1lOQjBBZ0s1UmNGVVdTcVhVLVYxNXpkSnpQZTRVWFBMY3dDbUpBUHUwYTBfenVPMkpVcEdKa18wS25vYUNMMktGUDJlX2xncGlET1hyQVg1MzNlckxQdmZVd3d5MGN3MWd3bGJ1bXpOaDlsNm9ISkdPNzBR?oc=5",
+      "published": "2026-12-20T13:49:15+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "UEFA Conference League: How do Palace secure qualification & what happens next? - Premier League"
+    },
+    {
+      "desc": "AC Milan Chief Seeks to Cool Tensions Over Real Madrid, Endrick Transfer Feud Sports Illustrated",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T18:00:55.339835+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZWtHTFpkMXQ0R19zUEk0WEFuY09WOGRjc3hfVlFzSExVRXc4Ti1lcmFFT1A4UkYyRGZZUExwemhSWEtIcHFDSE1fbWt4UHNRcEViamI2MG5OaWZBcnVERjAxczc2RXpVVGlxQi0wLUxDOEFqOTJvc1pnelI1TXpzVkxuS0k5dkdsQ2VqdEZrUGRFRUl3bE9aUkVYMjBBUXZraWlTWG9OakNIek1vdDdR?oc=5",
+      "published": "2026-12-20T13:45:00+00:00",
+      "publisher": "https://www.si.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "AC Milan Chief Seeks to Cool Tensions Over Real Madrid, Endrick Transfer Feud - Sports Illustrated"
     },
     {
       "desc": "City sign off 2026 with clinical Everton victory Manchester City FC",
@@ -7650,6 +7830,16 @@
       "publisher": "https://store.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Chelsea WSL Nike Home Stadium Shirt 2026-27 - Womens with Potter 32 printing - Official Chelsea Store"
+    },
+    {
+      "desc": "MW16 VAR decisions explained: Why Man City's goal went to Haaland Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T18:00:55.340053+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM2VESzhfa3J5VlBLbkU0elEtWXZiakhrWVh4MUF0cVowWjVDYzdnV1VTY3B4ZWVLaGVvMkZkSXR1WENUWVFWcDRyekRyN0NzbHpSZ0JxRVZoeE5DanFoUkVEa0FNMDhHRE1xQWJ0NGp4b1Y1OHpsTE54cHNhV0R3dUhyU3ladnhDRGc?oc=5",
+      "published": "2026-12-20T11:00:45+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "MW16 VAR decisions explained: Why Man City's goal went to Haaland - Premier League"
     },
     {
       "desc": "",
@@ -8350,200 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Day in the life of Mikel Arteta as Arsenal boss shares unique daily routine from 5.30am ginger tea to tactical meetings"
-    },
-    {
-      "desc": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years a",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-19T23:01:03.373840+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T22:30:48+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Pochettino was once his 'protection', now Arteta is the benchmark"
-    },
-    {
-      "desc": "REGIS LE BRIS claims big-money buy Malick Fofana will come good — despite admitting the winger is struggling to adapt to",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-19T23:01:03.373867+00:00",
-      "link": "https://www.thesun.co.uk/sport/41430581/regis-le-bris-malick-fofana/",
-      "published": "2026-12-19T22:30:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Regis Le Bris backs struggling £25.7m Malick Fofana to come good as Sunderland boss plots January striker raid"
-    },
-    {
-      "desc": "Match report: Cody Gakpo scores twice as Liverpool beat Tottenham Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T23:25:38.768336+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUXEzMXlOTWltcU9NV2wyT0h1MGRjaC01NGVfSkprRFZ5YW5fXzNTV1RnMHZwc3ByVDA4MWN5cnZtQzdGYU5DbUttck1TLVo3dUljTVZrc3hITDlramhuRnV2TEQ5bUdxb3BFMFlzcXFLcHFVSFhEdHpKeHdKbnhvSlJJbmk2eFFQZFp0NUhaZ25xSnBHNjVv?oc=5",
-      "published": "2026-12-19T22:14:02+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Match report: Cody Gakpo scores twice as Liverpool beat Tottenham - Liverpool FC"
-    },
-    {
-      "desc": "A BRITAIN’S Got Talent finalist has told how she was terrified after stripping to her undies before being asked for sex ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-19T23:01:03.373893+00:00",
-      "link": "https://www.thesun.co.uk/sport/41457971/francine-lewis-undressed-david-sullivan-mansion/",
-      "published": "2026-12-19T22:06:29+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "That creep David Sullivan got me to strip to my undies at his mansion and wanted sex, says BGT finalist Francine Lewis"
-    },
-    {
-      "desc": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-19T22:00:51.671445+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T21:58:13+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality"
-    },
-    {
-      "desc": "Liverpool 2-1 Tottenham Hotspur: Watch free highlights Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T05:00:53.096348+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTlZhS2NhVnl5X09wTUwzelFJYWJIbXdXTW5VR1hzYzgyWTBmNHN5SkpleWNUV1FHSjZSWERaWjFMTTdQbDB1OXpKRHczV1ZCZWJRc092TmZ1MjZVaWMwWkJ1T3Y0VThCWS1GZEVuU2NkUjltemVCek9GVzRCNzJRSG91bW1CTllJZXc?oc=5",
-      "published": "2026-12-19T21:34:47+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Liverpool 2-1 Tottenham Hotspur: Watch free highlights - Liverpool FC"
-    },
-    {
-      "desc": "Two goals here, one in either half, settled a thrilling contest that was a perfect advert for the Premier League at a ti",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-19T23:01:03.373953+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16379449/Cody-Gakpo-Liverpool-match-winners-2-1-win-Tottenham.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-19T21:30:32+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Cody Gakpo leaves Spurs ruing what could have been with brace in Liverpool's 2-1 win as Reds demonstrate the star quality Roberto De Zerbi's"
-    },
-    {
-      "desc": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T23:25:38.768415+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUZaa2E4RE5ReWo0aVJBTU81WEFEd3R2Qk82X1BzSmRrOWgtc3ZRUGd0RHJBdXZabXdZc0hXZ2JZZkZiX0MtOHh6ejNwV3E0U0tOUHNkNG11TDFucENRcElsZi1kdTItQVg3QTNmakFSQ0JHMTFCQkhyVjlUQXRJUWtTajZHVHNhQ2pheTlwcHo0TzNPMDRHU1J0VnZoQQ?oc=5",
-      "published": "2026-12-19T21:05:42+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "Spurs suffered a second Premier League defeat in a week at Anfield as they fell to a 2-1 defeat courtesy of a Cody Gakpo",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-19T23:01:03.373989+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16382689/Tottenham-penalty-Liverpool-Roberto-Zerbi.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-19T21:05:14+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Roberto De Zerbi fumes after Tottenham denied 'clear' penalty in defeat by Liverpool: Sarcastic Spurs boss says club 'will wait for the excu"
-    },
-    {
-      "desc": "STEVE McCLAREN has taken over as interim Rotherham boss after Alex Bruce was sacked. Ex-England manager McClaren is head",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-19T21:00:51.749319+00:00",
-      "link": "https://www.thesun.co.uk/sport/41457787/alex-bruce-sacked-rotherham-steve-mcclaren-league-two-efl/",
-      "published": "2026-12-19T20:51:04+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd legend’s son SACKED by EFL side as former England boss Steve McClaren takes charge"
-    },
-    {
-      "desc": "Andoni Iraola press conference: 'Deserved' win over Spurs, Gakpo impact, Szoboszlai and more Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T22:00:51.671513+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc052ZXcwVkVDMXd5aW1MMUVjWWREdnQxb2pza1BQNmZfRG9tOS1BVjhoSzBIcGRrVWdYVVNRb0NPcS1VLVhHVXl4WEhvMHZVUDBsSERlOU5NVEgybFZKS3Vzb2c3SDdMYm50U1ZpaVpkR25ZeVA3M3VzWGFjY2ZvcE5BOWpaZ0l0ZlhCNEctV3JmTlpyZE51Smo0RQ?oc=5",
-      "published": "2026-12-19T20:49:07+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Andoni Iraola press conference: 'Deserved' win over Spurs, Gakpo impact, Szoboszlai and more - Liverpool FC"
-    },
-    {
-      "desc": "Nottingham Forest edge past Fenerbahce to reach Europa League last 16 Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T22:00:51.671534+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTS1YT3otQXpQeXNaMG9qZ1pQdUhZb0E1NVZxNHoxaU5ORlNXZ3Y4NmVIUi1TRDkxWGlqRTRMVktfNUNvNzgxa0J5d2VxektDdG9rM19aVEN1V0hWQzNuVGp6QUw4T0VST1pJNkVCbWMxdzNJakc5REk3T2YtSl9FdEFrMEsweGhaNEFubXdtYUV0WmltdmtMWXVDZnd5TzVZeFlVVXdlcXdsZk1TTHYtN2VR?oc=5",
-      "published": "2026-12-19T20:45:58+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Nottingham Forest edge past Fenerbahce to reach Europa League last 16 - Premier League"
-    },
-    {
-      "desc": "Donnarumma Error: Fifth Costly Mistake Leaves Maresca ‘Shaking’ (19 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T21:00:51.749387+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOHlOU1phbVFPMGlFUWtpaE5xMldoZ2J4TmdQdTRPMVNDVUNpbTFITzlZWHFXVUpUWlZkV1JkQ1N0VU1WTUZJTHU3SkNPZWZocnU5aDh3azFOY0VTMmFLZVkwci1RMzRncDlTcHBSWTFGOEJEc1RSTE9hQW80NE1ScG0xb1hiV3FSbmQ0YkJULXU2di1tYWwtZGxXMUh5WG8?oc=5",
-      "published": "2026-12-19T20:42:47+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Donnarumma Error: Fifth Costly Mistake Leaves Maresca ‘Shaking’ (19 December) - The False 9"
-    },
-    {
-      "desc": "TOM COLLOMOSSE AT ELLAND ROAD: This win over 10-man Fulham, achieved thanks to second-half goals from Dominic Calvert-Le",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-19T23:01:03.374090+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16379427/Leeds-3-0-Fulham-Premier-League-2026-27-Result.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-19T20:41:45+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Dominic Calvert-Lewin is in the form of his life and now Leeds are dreaming of the Champions League, writes TOM COLLOMOSSE... so can they re"
-    },
-    {
-      "desc": "Revealed: Liverpool's Carlsberg Player of the Match against Tottenham Hotspur Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T22:00:51.671567+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdWNvZlRpRWtza180TkdZNVU4WU5EcWRDVDEwUHl3aXVoaWo1V1NJdEJfcEdjdDJSUkRFZmRrbnlKb0hfZjFTUDNFbVBRUElhd0EzRjVrSW56RG5VZkRpd0N2dWpNeHB5WFZyNko5b1FCTFRUelRxZkVidjlMRl9fdXBka1pJVjBVQnR0eTBRMjlfRjJiQm03YlVhUnVvQ056cXVTMUNya0RBZUZY?oc=5",
-      "published": "2026-12-19T20:41:34+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Revealed: Liverpool's Carlsberg Player of the Match against Tottenham Hotspur - Liverpool FC"
-    },
-    {
-      "desc": "Everton Fan Crowned Fantasy Premier League Champion Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T22:00:51.671601+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUjRnUHpRcngzZTlQM0V0UHhtcTNLTXRRRzRHMTBvRVFaWlVib2lUSFVtdnJvVjEySHpVNTV2T0pUTU5EbnlwYzZjdlRxMzRNLV9UamdLbFNYeFFWQWFfd0FpMW9NNFIwQXgzRk5PcGxHaGlxaUJqX2tPclNTSmFLcWlBanRabXFYQ3hfUUlGTXF2LXpWQklrTndQVUZlZw?oc=5",
-      "published": "2026-12-19T20:21:37+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Everton Fan Crowned Fantasy Premier League Champion - Premier League"
-    },
-    {
-      "desc": "Cody Gakpo: A very important win for us - we're going in the right direction Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T00:00:52.195401+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnc2M0p1THo1U1hWeDRkU09vTHhjdXN1WE8tZUdocHNReldEb1l4eHA1ZUNaQXBLZUgwT0hXLWVDQk9lb0lYcTFOc2ZVc3d5SkJkcFY4TFhQS1N6NnpNeWhVOFFpVzFlVkozaktseTdKRl9hTjFQTi1WbDVjOWE4eFJ3WHR5Y1VyaFVEWmpB?oc=5",
-      "published": "2026-12-19T20:19:06+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Cody Gakpo: A very important win for us - we're going in the right direction - Liverpool FC"
-    },
-    {
-      "desc": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly-contested fixture, to move up to third in the ",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-19T20:30:28.814475+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T20:17:15+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two"
-    },
-    {
-      "desc": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-19T20:30:28.814508+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T20:12:50+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Rotherham sack Bruce and put McClaren in interim charge"
     }
   ],
   "processed_urls": [
-    "https://www.bbc.co.uk/sport/football/articles/cw0k6x0764ero",
     "https://www.thesun.co.uk/sport/41108515/liverpool-fans-taunt-mauricio-pochettino-man-utd-debut",
     "https://www.dailymail.com/sport/football/article-16295031/Liverpool-4-0-Man-United-PLAYER-RATINGS-Premier-League.html",
     "https://www.thesun.co.uk/sport/41109813/mark-goldbridge-meltdown-liverpool-man-utd-mauricio-pochettino",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16382689/Tottenham-penalty-Liverpool-Roberto-Zerbi.html",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnc2M0p1THo1U1hWeDRkU09vTHhjdXN1WE8tZUdocHNReldEb1l4eHA1ZUNaQXBLZUgwT0hXLWVDQk9lb0lYcTFOc2ZVc3d5SkJkcFY4TFhQS1N6NnpNeWhVOFFpVzFlVkozaktseTdKRl9hTjFQTi1WbDVjOWE4eFJ3WHR5Y1VyaFVEWmpB",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHhLa1M4dkJFcWFHYmdNdkxVN2ZRNG5fRmd2YnR0Yng2clJSVGt1VjRORGtmLUN6UWh3Qko4YTVxdGhhN2I2SXNoTmI4Y05uOWZJQUd3b2hPcnVJbUlhbFE2dEtmTGdkVWVtTjUzZlpKdkJ0TjNyd0p0ZVVmcXBQcC1YdlF6SGVPb3ZuVkpnNkktM3It",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjhWTHJsdXdla2JyaUNSM3hrV0hSa2FhUXpKaHhhRnlrd0UxaVBqSDYwdG1vMU8yVEtEc2dqb0xvZ3NCS1Y3LWFBWm9PRHgyNFVKTUp2bUNna2w5S2NZY3hLS3hpc1otNWZRVDV5aFh0Tk9Ib0YtTUpxeHUtdzRFWU16c3R5NXdhMWVv"
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjhWTHJsdXdla2JyaUNSM3hrV0hSa2FhUXpKaHhhRnlrd0UxaVBqSDYwdG1vMU8yVEtEc2dqb0xvZ3NCS1Y3LWFBWm9PRHgyNFVKTUp2bUNna2w5S2NZY3hLS3hpc1otNWZRVDV5aFh0Tk9Ib0YtTUpxeHUtdzRFWU16c3R5NXdhMWVv",
+    "https://www.dailymail.com/sport/football/article-16379465/Ipswich-boss-Gary-ONeil-serenaded-sacked-morning-chants-fans-rampant-Brighton-run-riot-climb-third.html"
   ],
   "s_overflow": {},
   "schema_version": 4
