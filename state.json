@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 7,
+        "calls": 8,
         "errors": 0,
-        "requests": 7
+        "requests": 8
       }
     },
-    "calls": 7,
+    "calls": 8,
     "date": "2026-12-21",
     "errors": 0,
-    "input_tokens": 39984,
-    "output_tokens": 4601,
-    "requests": 7
+    "input_tokens": 46052,
+    "output_tokens": 5275,
+    "requests": 8
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2222,6 +2222,41 @@
       "telegram_message_id": 322,
       "title": "韦伯承认利物浦对桑德兰首球判罚失误",
       "updated_at": "2026-12-03T23:01:06.623963+00:00"
+    },
+    "47c252e0ed46": {
+      "article_title": "Gary O’Neil, 43, SACKED by Ipswich just hours after 4-0 mauling at Brighton left them 19th in Premier League table",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "48ac83e48ecf104d",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 474
+        }
+      ],
+      "created_at": "2026-12-20T21:58:47.050148+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "a380d05646ac3e21",
+      "event_id": "47c252e0ed46",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-20T21:58:47.050148+00:00",
+          "origin": "created",
+          "title": "Gary O’Neil, 43, SACKED by Ipswich just hours after 4-0 mauling at Brighton left them 19th in Premier League table",
+          "url": "https://www.thesun.co.uk/sport/41464102/gary-oneil-sacked-ipswich-brighton-defeat"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41464102/gary-oneil-sacked-ipswich-brighton-defeat",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 474,
+      "title": "伊普斯维奇解雇主帅加里·奥尼尔，多名候选人进入视野",
+      "updated_at": "2026-12-20T21:58:47.581342+00:00"
     },
     "47f3225b51bf": {
       "article_title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
@@ -5303,41 +5338,6 @@
       "title": "伊普斯维奇解雇主帅加里·奥尼尔，执教仅六个月",
       "updated_at": "2026-12-20T20:00:57.820084+00:00"
     },
-    "c92363267ab4": {
-      "article_title": "Mark Goldbridge in ‘generational breakdown’ during Man Utd’s 4-0 battering at Liverpool",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "c5396c3373eddf44",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 212
-        }
-      ],
-      "created_at": "2026-11-22T21:01:04.939253+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "7346ddccb1c0bd3a",
-      "event_id": "c92363267ab4",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-22T21:01:04.939253+00:00",
-          "origin": "created",
-          "title": "Mark Goldbridge in ‘generational breakdown’ during Man Utd’s 4-0 battering at Liverpool",
-          "url": "https://www.thesun.co.uk/sport/41109813/mark-goldbridge-meltdown-liverpool-man-utd-mauricio-pochettino"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41109813/mark-goldbridge-meltdown-liverpool-man-utd-mauricio-pochettino",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 212,
-      "title": "曼联0-4惨败利物浦，名嘴Goldbridge直播崩溃",
-      "updated_at": "2026-11-22T21:01:05.549523+00:00"
-    },
     "c99d4fd0ed04": {
       "article_title": "The 20 errors made by Premier League refs this season: After furore over Viktor Gyokeres 'handball' that enraged Man City, here are the ones",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-20",
-  "last_scan_at": "2026-12-20T21:01:08.583022+00:00",
+  "last_scan_at": "2026-12-20T21:58:43.480837+00:00",
   "last_summary_sent_at": "2026-12-19T22:01:36.503575+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,66 @@
   },
   "news_pool": [
     {
+      "desc": "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T21:58:43.484289+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTEpzTTAxY19Db2VpOXlFYm5NUGxTWVRpcGdaYXlzWW13ZlJ3UFNZcnhIMkZyQ2JwS2UzaHRMVWlZY3ZQbTViUFpWdUtYbGxvUUFxY3Q1N0ttZFNfWVFEMTlQaXRPWjZ6cnYtdDlqOWRyX1hFX1J0RUo4WGdjejhDWW5jQnZSdjVKNEdLSXlMS0xzYjIxZFRCLW5hdFQ1M1VPV0c0a2dlbUtmQmE3YVh3?oc=5",
+      "published": "2026-12-20T21:45:21+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job - The New York Times"
+    },
+    {
+      "desc": "Glasner provides latest on Delap's fitness Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T21:58:43.484322+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTnJETW5qM3lpR3RRX0tQS1RzM1NYekhhMzh2ZmdDZHJyLWVuR2NHT29CNFlidWxyQl8zM1UxbEFaNEJsUkc5T3EtQ290UFVjMGczc0R5ZVVzUld3TVpyTDNxTDRUWUhDRkxhRlZxMEVJUHl4NVdiV0pxTUpIRkdZMS03ZDY5ZFNtUnBBMFNKNU4?oc=5",
+      "published": "2026-12-20T21:42:23+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Glasner provides latest on Delap's fitness - Premier League"
+    },
+    {
+      "desc": "ROY KEANE blasted Bruno Fernandes for claiming Manchester United’s defeat at Arsenal was “something to build on”. Keane ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T21:58:43.484430+00:00",
+      "link": "https://www.thesun.co.uk/sport/41464742/frustrated-roy-keane-slams-bruno-fernandes/",
+      "published": "2026-12-20T21:30:27+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘Frustrated’ Roy Keane slams Bruno Fernandes live on Sky Sports for Man Utd captain’s bizarre claim after Arsenal loss"
+    },
+    {
+      "desc": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-20T21:58:43.484462+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T21:30:14+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack"
+    },
+    {
+      "desc": "CONFIDENT Bruno Fernandes has slammed scary stats suggesting little can save Man Utd from Premier League relegation. The",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T21:58:43.484489+00:00",
+      "link": "https://www.thesun.co.uk/sport/41463723/fernandes-vows-man-utd-avoid-relegation/",
+      "published": "2026-12-20T21:18:17+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘It won’t happen to us’ – Fernandes vows Man Utd will NOT get relegated despite horror stats suggesting they’re doomed"
+    },
+    {
+      "desc": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even th",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-20T21:58:43.484520+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T21:04:39+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary"
+    },
+    {
       "desc": "United's 3-2 defeat at Arsenal on Sunday means the country's biggest football club will be in last place in the top flig",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-20T21:01:08.585526+00:00",
@@ -7050,6 +7110,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Mauricio Pochettino admits being BOTTOM at Christmas is a 'disaster' but he and captain Bruno Fernandes insist relegation won't happen to Ma"
+    },
+    {
+      "desc": "Fabrizio Romano Transfer News: Man Utd January plans confirmed as De Bruyne deal accelerates FootballTransfers.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T21:58:43.484549+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbXdfcWlaNTJLbzdNa1BQSXdZUkw0NzdBRGRad0FENk5LclJsNlExTUdDZy03WXlEa2RYakUzUW5jRGx3S210YllSdjVncnlGeGpnazMxd0FnV2NwTTNRX1FFT0EySEZsYTA4aEw3a0ZYdDZIYVZyeHBEV1E1dksxekpmb3NSdlkxTWRiYm42M2dNSEdvUDVIS0h4WUJZVTc2dWpXMGZRMVZaeVdwaVhYRExfb2V0RjBWQkxHREJHREI2bmlDWWpvQl9tYnByNTh1MkFLdWZUd3pTdEEyQUt1cVhKZkNpQW9KdDNmNms1WTZaZFd0SHJnbg?oc=5",
+      "published": "2026-12-20T20:52:00+00:00",
+      "publisher": "https://www.footballtransfers.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano Transfer News: Man Utd January plans confirmed as De Bruyne deal accelerates - FootballTransfers.com"
     },
     {
       "desc": "BRAZILIAN striker Arthur Sales is in intensive care after being rushed to hospital for emergency surgery following a ser",
@@ -7090,6 +7160,26 @@
       "publisher": "https://digg.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "Ipswich part company with Gary O’Neil after 4-0 Brighton hammering - Digg"
+    },
+    {
+      "desc": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T21:58:43.484727+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUZaa2E4RE5ReWo0aVJBTU81WEFEd3R2Qk82X1BzSmRrOWgtc3ZRUGd0RHJBdXZabXdZc0hXZ2JZZkZiX0MtOHh6ejNwV3E0U0tOUHNkNG11TDFucENRcElsZi1kdTItQVg3QTNmakFSQ0JHMTFCQkhyVjlUQXRJUWtTajZHVHNhQ2pheTlwcHo0TzNPMDRHU1J0VnZoQQ?oc=5",
+      "published": "2026-12-20T20:29:49+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool - Liverpool FC"
+    },
+    {
+      "desc": "Pochettino: We'll win games playing like that Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T21:58:43.484751+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRnZwVGVoUGNBQjJWSlNHTTdHQW43Z0s1SUdyajZ6Y1NHejktaG9RcG1kbVNpYU5FTjhUU1AwX1ZvY1l0NzZLSFdieEVCMVcxQWJORXpsT3Q5M21IU28wVVBEdlRHTkttU1NMNXh3cngtcXZhUW1mQWVHamIxMHZjSlhDb1hPZzNzNnVR?oc=5",
+      "published": "2026-12-20T20:25:04+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Pochettino: We'll win games playing like that - Manchester United"
     },
     {
       "desc": "DAVID MOYES told Thierno Barry to stop falling over and start acting like a 6ft 4in centre-forward as he laid into his o",
@@ -7332,6 +7422,16 @@
       "title": "Top at Christmas - are McInnes' Rangers finally the real deal?"
     },
     {
+      "desc": "Report: Arsenal 3-2 Manchester United Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T21:58:43.485213+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWXplbk1yMExiZGF5ckhoeDlfeUlrNXRqZ0FDRVRUaFpHU2pwYzNaUW1LM2RBbUNIc3Vtal9qWXJUYm9WRGp4TFZ4Z1JERXJ0YmtOWjFsdWU5V3g1LUFIYXlSbWUzT1BYczlRa29PVGtMNTZTcldwZWt2WEw1bTJhRlhpZmE?oc=5",
+      "published": "2026-12-20T18:41:35+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Report: Arsenal 3-2 Manchester United - Arsenal.com"
+    },
+    {
       "desc": "FREE TO WATCH: Highlights from the Premier League match between Arsenal and Manchester United.",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-20T18:49:17.473596+00:00",
@@ -7542,6 +7642,16 @@
       "title": "Fabrizio Romano reveals the truth behind Rio Ngumoha’s potential Liverpool exit - Yahoo Sports"
     },
     {
+      "desc": "My Account | Tickets - Man City Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T21:58:43.485446+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
+      "published": "2026-12-20T17:49:46+00:00",
+      "publisher": "https://tickets.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "My Account | Tickets - Man City - Manchester City FC"
+    },
+    {
       "desc": "MANCHESTER UNITED fans reckon Sir Jim Ratcliffe is lining up Arsenal legend Arsene Wenger for a shock role at Old Traffo",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-20T18:00:55.339132+00:00",
@@ -7670,6 +7780,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "BBC Sport icon Gabby Logan reveals touching gesture that left her dad in tears just hours before his tragic death"
+    },
+    {
+      "desc": "Chelsea’s best moments against Aston Villa at Stamford Bridge | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T21:58:43.485555+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdDFkTFlYekExQVpmRG9RSXJxY3p5c0NzZWk5YkNaMzlyVXdtNjRhbnFBS0JEa2tkQThnZG5JN2hOaENGdE5xRWI3aGRlWW1jQklKVW05aThGQnEwZzNEU0hkWjBfTThOZFVCdFZKXzNkZWdVR21FTFA1SU1pb1R2UnVidFprYTQtZnpPMlhaLTNzQ0ljMzVncUl3Rm1GWE5sVXRr?oc=5",
+      "published": "2026-12-20T17:00:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Chelsea’s best moments against Aston Villa at Stamford Bridge | News | Official Site - Chelsea Football Club"
     },
     {
       "desc": "Christos Tzolis fires Arsenal in front early against Manchester United.",
@@ -8420,130 +8540,9 @@
       "publisher": "https://www.footballtransfers.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Chelsea stance on €107m double January transfer revealed - www.footballtransfers.com"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-20T11:00:53.616243+00:00",
-      "link": "https://www.skysports.com/football/aberdeen-vs-celtic/live/558441",
-      "published": "2026-12-20T10:44:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "McGregor missing for Celtic, Nisbet on bench for Aberdeen LIVE!"
-    },
-    {
-      "desc": "Golden Boot Race: Haaland Five Clear as Calvert-Lewin Moves Second (20 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T11:00:53.616276+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOam5xd0dXNjBIbTlpQ21QQmFPaTc2X21ackJwZ1BfbzZxb3FrSTBvb1ZwcW9fYnpRa251UW51bEl4R2RrUXBCRzI4S2FVV0JTNzJ6Qm0xbzNvUzJ0T1VpV1RXcUNCX0FpT2xpaEFwbldELVJtdzV0eUprQXl1blZueXpJQks5YXdrbXhhcGxIeXdxVEUxX2s1TFZaOTB5WFRydEE?oc=5",
-      "published": "2026-12-20T10:42:17+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Golden Boot Race: Haaland Five Clear as Calvert-Lewin Moves Second (20 December) - The False 9"
-    },
-    {
-      "desc": "Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T15:01:10.804091+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fUUJFT2llMkFiS0RvUHZDTmd5LXBjbUJ5VURFRk1GYlZuNkVELXFsNTB3TTluclZpMnBrVllieXNZSkNzYXZCVjI5QTdNOUU?oc=5",
-      "published": "2026-12-20T10:31:36+00:00",
-      "publisher": "https://theshed.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "- Chelsea Football Club"
-    },
-    {
-      "desc": "MGW NOMINATED FOR PREMIER LEAGUE PLAYER OF THE MONTH Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T16:00:47.620057+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMlIzU0xycjREOXhLVFV4UEhUVGJiR1ZDdmdGamU4VGlxQ2FFQU5qbG15R0I0UVNXTndkWlNTdjNmU2xXV1I5bnp5WXc3NzlyNy1OMW5uVFRmS1VqU01renYtX3M5N1FNa3B2YVdJeVJjelFEN2JkcVFwQ0JvQ0RjVXRoNFRxXzR6bzVJbWdGdjVrRHIxdV81YUR4QjRDZ3M?oc=5",
-      "published": "2026-12-20T10:28:42+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "MGW NOMINATED FOR PREMIER LEAGUE PLAYER OF THE MONTH - Premier League"
-    },
-    {
-      "desc": "ZEYNEP MESTAN is making history in Turkish football. The 22-year-old was appointed the head coach of Turgutluspor in Sep",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T11:00:53.616301+00:00",
-      "link": "https://www.thesun.co.uk/sport/41459450/trailblazing-female-manager-football-wins-first-match-history/",
-      "published": "2026-12-20T10:03:56+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Meet trailblazing female manager, 22, who won first match despite fan backlash and only discovered football aged 13"
-    },
-    {
-      "desc": "Previous - Liverpool FC Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T12:00:49.980017+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVURQWUo4WHl1bFVSclZtVGxSWnF4VEZlVHdpVFZ3bVRyUGg2anJ5bmFFMzk1ZEgwNnZhOS1iNkg0NWxYOFlNNEpfdTI4NEVOeU5hYTVGTl9VUTN3SUJhbUU2VV9mM2d3b2JPSGJZdk1tS01XLXFYZ1RKM3dTQXg0LVlkaUhsUVdSSms1R0x1UldzOC10NFlYZU41bTZCSW5BNUhpN0d3?oc=5",
-      "published": "2026-12-20T10:03:19+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Previous - Liverpool FC - Liverpool FC"
-    },
-    {
-      "desc": "“Affected the entire technical side” – Romano confirms Milan’s January plans have changed SempreMilan",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T11:00:53.616329+00:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UbTV0TEJhRjBBY2JBeUhUVUxzNFpZQnRSc3NLSW5Jb19OOWpSNjdDZDhLT2pMVVdYUVpGUkNyQndDQlFodDYtVEFfRVBPc2RDQjdkQlNnWWgwdVBpR3NTNnJ3VHpkZkJlc3JjWUt3THA2TThNX1HSAXtBVV95cUxQRU5NbGZ0bFppVnFFNDVrOGJXMzREQmVKNTV3Zl94S19wdlQwdkVDWGhCRnBVaWpTckdUUmRyWFFQZGg4MXNjXzg2UUlVUGNhdnliUzUxU0dSdXhNTXFvNkxEY05HTlYyOUN3THFXdnJUSS1Oc2JVZVFEYkk?oc=5",
-      "published": "2026-12-20T10:00:00+00:00",
-      "publisher": "https://sempremilan.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "“Affected the entire technical side” – Romano confirms Milan’s January plans have changed - SempreMilan"
-    },
-    {
-      "desc": "Which players are suspended or close to a ban in Premier League matches? Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T12:00:49.980032+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQjJFQWtMNU9GVU84Zk5jT25NRm5wM0hSZ3MwdFFvUktEdjJBM0txWUgtRkV1UkR4SEthSXhYT0FJbGZnZE5oY29sTmtDc25HbHZXdHBJZVgySXZXclhJUE5KeDVCNC1tWExpeXJaZjg3SDNkeUdJMml3Wk45X1BMOE1QN1gyY2UzTmVxVTR6cjN3Yk1kR1c4bnZmSkxNZG1XN09xeQ?oc=5",
-      "published": "2026-12-20T09:49:22+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Which players are suspended or close to a ban in Premier League matches? - Premier League"
-    },
-    {
-      "desc": "Buy Manchester United x adidas Kids Graphic Hoodie Red Manchester United Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T14:37:02.316390+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWHRieDF3WmFjdUN0al95bGlQaURqWnhyWl9ZS0Y5VWtQVDIzWmZ2V1FudWRfazVqbi1IdnZOd1c1T19va2hOcFBTVzRuOHk2clZEMWsxR1hYZTBJTTJuREVDejJmcGd2VEViXzVoaDI2VkZUcVNaLW5RZnZqVGxieVNndUJJWVZES0FLRG9qM09vdw?oc=5",
-      "published": "2026-12-20T09:38:49+00:00",
-      "publisher": "https://store.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Buy Manchester United x adidas Kids Graphic Hoodie Red - Manchester United Store"
-    },
-    {
-      "desc": "Isaac Badu signs professional contract | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T16:00:47.620115+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTTJhWUF2TUFsWVBYS2d4blBsMTJXamxwQTRHSVQ2bElraUdLLWFsOGlCclp0UXpucXg2Z2FJTS1xQUxxaTNlTlBiWklROXlSRl95c2ZrWUdzd0NybUQyRDVobUdzMjJwODA2ai0tNGxsNkJrOGo1NUJRdzJ1RFFRZlNZWlU3bkU?oc=5",
-      "published": "2026-12-20T09:20:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Isaac Badu signs professional contract | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Arsenal Direct",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T12:00:49.980044+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
-      "published": "2026-12-20T09:19:07+00:00",
-      "publisher": "https://arsenaldirect.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "- Arsenal Direct"
-    },
-    {
-      "desc": "Bayern Munich Could Revisit Kai Havertz Move in 2027 if Arsenal Sell gadget.qoo10.co.id",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T12:00:49.980057+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN1FvalJ4Y2wyZlNnT0xPNi1lVnhGQ2ZPUXBpQ25LdWhNR3REYkNGMHBLZE5UM1RSWTg2RkZzekV1S1pEX1A1UmN4MDNzajJsNjRoNy1XQjl2UDNicEZZUnBSbzBNWEVpSWdoT0ZhZ0pteG16ME55S2RXSnRNVUJYTVVKdnRYdw?oc=5",
-      "published": "2026-12-20T09:16:50+00:00",
-      "publisher": "https://gadget.qoo10.co.id",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Bayern Munich Could Revisit Kai Havertz Move in 2027 if Arsenal Sell - gadget.qoo10.co.id"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41109813/mark-goldbridge-meltdown-liverpool-man-utd-mauricio-pochettino",
     "https://www.thesun.co.uk/sport/41110217/man-utd-worst-defence-europe-crystal-palace",
     "https://www.dailymail.com/sport/football/article-16313467/Gary-Neville-Man-Uniteds-Matthijs-Ligt.html",
     "https://www.bbc.co.uk/sport/football/videos/c933g77knz00o",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjhWTHJsdXdla2JyaUNSM3hrV0hSa2FhUXpKaHhhRnlrd0UxaVBqSDYwdG1vMU8yVEtEc2dqb0xvZ3NCS1Y3LWFBWm9PRHgyNFVKTUp2bUNna2w5S2NZY3hLS3hpc1otNWZRVDV5aFh0Tk9Ib0YtTUpxeHUtdzRFWU16c3R5NXdhMWVv",
     "https://www.dailymail.com/sport/football/article-16379465/Ipswich-boss-Gary-ONeil-serenaded-sacked-morning-chants-fans-rampant-Brighton-run-riot-climb-third.html",
     "https://www.thesun.co.uk/sport/41462655/man-utd-fans-reckon-wenger-is-being-lined-up",
-    "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo"
+    "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo",
+    "https://www.thesun.co.uk/sport/41464102/gary-oneil-sacked-ipswich-brighton-defeat"
   ],
   "s_overflow": {},
   "schema_version": 4
