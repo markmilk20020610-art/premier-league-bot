@@ -3,7 +3,7 @@
   "circuit_breakers": {},
   "events": {},
   "focus": {
-    "last_tick_at": "2026-12-20T15:14:21Z",
+    "last_tick_at": "2026-12-20T15:29:54Z",
     "matches": {
       "epl-20261031-bournemouth-leeds": {
         "appointment_seen_at": "2026-10-31T14:14:00Z",
@@ -275,29 +275,36 @@
         "referee_pushed": true
       },
       "epl-20261220-arsenal-manutd": {
-        "appointment_seen_at": "",
-        "appointment_seen_lead_minutes": null,
+        "appointment_seen_at": "2026-12-20T15:21:53Z",
+        "appointment_seen_lead_minutes": 68,
         "competitor": {
           "all_sources": [
+            "dongqiudi",
             "hupu",
             "zhibo8"
           ],
-          "competitor_source": "zhibo8",
-          "competitor_title": "DO：拉什福德将首发出战阿森纳！时隔3个月再次英超首发",
-          "competitor_url": "https://news.zhibo8.com/zuqiu/2026-12-20/6b27e6997de35native.htm",
-          "competitors_seen_at": "2026-12-20T14:31:16Z",
-          "evidence_count": 5,
-          "note": "最早由 直播吧 于 2026-12-20T14:31:16Z 发布（共 5 条匹配）",
+          "competitor_source": "dongqiudi",
+          "competitor_title": "阿森纳vs曼联：因卡皮耶、孔萨首发，拉什福德、达洛特出战",
+          "competitor_url": "https://www.dongqiudi.com/article/6771522",
+          "competitors_seen_at": "2026-12-20T13:38:06Z",
+          "evidence_count": 8,
+          "note": "最早由 懂球帝 于 2026-12-20T13:38:06Z 发布（共 8 条匹配）",
           "time_corrected": 0
         },
-        "competitor_at": "2026-12-20T15:14:21Z",
-        "first_seen": {},
-        "lineup_pushed": {},
+        "competitor_at": "2026-12-20T15:28:53Z",
+        "first_seen": {
+          "Arsenal": "2026-12-20T15:21:53Z",
+          "Man Utd": "2026-12-20T15:21:53Z"
+        },
+        "lineup_pushed": {
+          "Arsenal": "ed7d087e7dd8e647",
+          "Man Utd": "ec4ea0bea8488af2"
+        },
         "official_published_at": {},
-        "referee_pushed": false
+        "referee_pushed": true
       }
     },
-    "ticks": 8992
+    "ticks": 9022
   },
   "last_morning_report_date": "",
   "last_scan_at": "",
