@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 1,
+        "calls": 2,
         "errors": 0,
-        "requests": 1
+        "requests": 2
       }
     },
-    "calls": 1,
+    "calls": 2,
     "date": "2026-12-21",
     "errors": 0,
-    "input_tokens": 6007,
-    "output_tokens": 622,
-    "requests": 1
+    "input_tokens": 11639,
+    "output_tokens": 1511,
+    "requests": 2
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2397,6 +2397,41 @@
       "telegram_message_id": 231,
       "title": "裁判主管韦伯力挺约罗红牌流程，尽管曼联上诉成功",
       "updated_at": "2026-11-24T17:01:01.568299+00:00"
+    },
+    "54360b4a8214": {
+      "article_title": "Arsenal vs Man Utd Confirmed Lineups: Rashford Starts, Cunha on the Bench - The False 9",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "9414fd077a32a986",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 470
+        }
+      ],
+      "created_at": "2026-12-20T17:00:59.511932+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "c406a4a9de00dc09",
+      "event_id": "54360b4a8214",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-20T17:00:59.511932+00:00",
+          "origin": "created",
+          "title": "Arsenal vs Man Utd Confirmed Lineups: Rashford Starts, Cunha on the Bench - The False 9",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjhWTHJsdXdla2JyaUNSM3hrV0hSa2FhUXpKaHhhRnlrd0UxaVBqSDYwdG1vMU8yVEtEc2dqb0xvZ3NCS1Y3LWFBWm9PRHgyNFVKTUp2bUNna2w5S2NZY3hLS3hpc1otNWZRVDV5aFh0Tk9Ib0YtTUpxeHUtdzRFWU16c3R5NXdhMWVv"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjhWTHJsdXdla2JyaUNSM3hrV0hSa2FhUXpKaHhhRnlrd0UxaVBqSDYwdG1vMU8yVEtEc2dqb0xvZ3NCS1Y3LWFBWm9PRHgyNFVKTUp2bUNna2w5S2NZY3hLS3hpc1otNWZRVDV5aFh0Tk9Ib0YtTUpxeHUtdzRFWU16c3R5NXdhMWVv",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 470,
+      "title": "阿森纳vs曼联首发确认：拉什福德先发，齐尔克泽替补",
+      "updated_at": "2026-12-20T17:01:00.249543+00:00"
     },
     "546ed2140264": {
       "article_title": "Emery signs new Villa deal until 2031",
@@ -4918,41 +4953,6 @@
       "title": "罗瑟汉姆联解雇主帅亚历克斯·布鲁斯，史蒂夫·麦克拉伦出任临时主帅",
       "updated_at": "2026-12-19T21:00:56.026215+00:00"
     },
-    "baf19b6044ee": {
-      "article_title": "Liverpool vs Manchester United - Premier League: Mauricio Pochettino takes charge of the Red Devils for the very first time as the rivals go",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "3855c9db81eee4a8",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 205
-        }
-      ],
-      "created_at": "2026-11-22T14:00:59.784435+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "d5d1c235222da293",
-      "event_id": "baf19b6044ee",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-22T14:00:59.784435+00:00",
-          "origin": "created",
-          "title": "Liverpool vs Manchester United - Premier League: Mauricio Pochettino takes charge of the Red Devils for the very first time as the rivals go",
-          "url": "https://www.dailymail.com/sport/football/article-16308805/Liverpool-vs-Manchester-United-Premier-League-Mauricio-Pochettino-takes-charge-Red-Devils-time-rivals-head-head-Anfield.html"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16308805/Liverpool-vs-Manchester-United-Premier-League-Mauricio-Pochettino-takes-charge-Red-Devils-time-rivals-head-head-Anfield.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 205,
-      "title": "波切蒂诺首次执教曼联出战利物浦",
-      "updated_at": "2026-11-22T14:01:00.701187+00:00"
-    },
     "bb237c84b7a0": {
       "article_title": "Arsenal thrash Bournemouth to go six points clear",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-20",
-  "last_scan_at": "2026-12-20T16:00:47.616609+00:00",
+  "last_scan_at": "2026-12-20T17:00:54.763351+00:00",
   "last_summary_sent_at": "2026-12-19T22:01:36.503575+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,66 @@
   },
   "news_pool": [
     {
+      "desc": "Christos Tzolis fires Arsenal in front early against Manchester United.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-20T17:00:54.766745+00:00",
+      "link": "https://www.skysports.com/watch/video/13626198/goal-c-tzolis-7-arsenal-1-0-manchester-utd",
+      "published": "2026-12-20T16:43:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "'What a BEAUTY!' - Tzolis fires Arsenal in front early against Man Utd"
+    },
+    {
+      "desc": "FREE TO WATCH: Highlights from Nottingham Forest's match against Everton in the Premier League.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-20T17:00:54.766774+00:00",
+      "link": "https://www.skysports.com/watch/video/13626180/nottingham-forest-2-1-everton-premier-league-highlights",
+      "published": "2026-12-20T16:19:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Forest survive nervy finish to secure win against Everton"
+    },
+    {
+      "desc": "FREE TO WATCH: Highlights from Sunderland's match against Crystal Palace in the Premier League.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-20T17:00:54.766798+00:00",
+      "link": "https://www.skysports.com/watch/video/13626177/sunderland-2-2-crystal-palace-premier-league-highlights",
+      "published": "2026-12-20T16:16:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Late SCENES! Last-gasp equaliser earns Sunderland point vs Palace"
+    },
+    {
+      "desc": "GARY NEVILLE would splash £100million on Harry Kane or Declan Rice to rescue Manchester United's season – three years af",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T17:00:54.766843+00:00",
+      "link": "https://www.thesun.co.uk/sport/41461610/gary-neville-names-100m-superstars-man-utd-need/",
+      "published": "2026-12-20T16:00:12+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Gary Neville names TWO £100m superstars Man Utd should sign in transfer shake-up… and they were both Ten Hag targets"
+    },
+    {
+      "desc": "Brighton increased the pressure on Ipswich manager Gary O'Neil with a comprehensive 4-0 victory at the Amex Stadium.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-20T17:00:54.766864+00:00",
+      "link": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
+      "published": "2026-12-20T16:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Brighton thrash Ipswich to increase pressure on O'Neil"
+    },
+    {
+      "desc": "Kevin Danso headed in a last-gasp equaliser for Sunderland as Crystal Palace failed to hold on to another 2-0 lead.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-20T17:00:54.766886+00:00",
+      "link": "https://www.skysports.com/football/sunderland-vs-crystal-palace/report/559603",
+      "published": "2026-12-20T16:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Sunderland snatch late point as Palace sacrifice another lead"
+    },
+    {
       "desc": "FOREST'S Dan Ndoye and Liam Delap both scored to seal a 2-1 win over Everton on David Moyes' 500th Premier League game a",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-20T16:00:47.619267+00:00",
@@ -7050,6 +7110,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Nottingham Forest 2 Everton 1: Ndoye and Delap on target as Toffees’ horror form sees them slide towards relegation zone"
+    },
+    {
+      "desc": "Sunderland's Kevin Danso scored a last-minute equaliser against Crystal Palace.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-20T17:00:54.766928+00:00",
+      "link": "https://www.skysports.com/watch/video/13626152/goal-k-danso-905-sunderland-2-2-crystal-palace",
+      "published": "2026-12-20T15:59:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "That ROAR! Sunderland net last-gasp equaliser vs Palace"
     },
     {
       "desc": "SUNDERLAND missed a chance for vital three points to pile the pressure on Manchester United. Dario Osorio struck twice i",
@@ -7162,6 +7232,16 @@
       "title": "[Dec 20] City cut the gap, Arteta backs league standard, Odegaard on his injuries, and more - Buttondown"
     },
     {
+      "desc": "Melissa on crosses, passion and Cushing Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T17:00:54.767087+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOamN3VzF0Y01mbzlNXzlpeWZJNmdUcjd1UW43WG9wV1AyMlN2c1YyV2hCLUJfRVc0SkxMdUQwekFmZzZ4QmRITFEyM0JCU25wekhyeUszZTRrdU04cFNPOUJFeWVSZVRIWTZDdldlTHBOOWQxdl9pMXdWd2VVUkJsU2tydE1sS28?oc=5",
+      "published": "2026-12-20T15:23:03+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Melissa on crosses, passion and Cushing - Arsenal.com"
+    },
+    {
       "desc": "Nordi Mukiele pulls one back for Sunderland in their Premier League clash with Crystal Palace.",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-20T16:00:47.619491+00:00",
@@ -7180,6 +7260,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "‘That’s the transfer budget up in smoke’ joke fans after EFL team’s bus left badly damaged… by PHEASANT"
+    },
+    {
+      "desc": "Line-ups confirmed: Arsenal v United Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T17:00:54.767132+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPejJ0Umt2VG83WnlHWmFqMVVfY2dRcDlHdTRfWTZSZE5pV1U2MGcyN1p5Y2dJRDZZNk0yT2IybUk3M1hXUFJYMGNDc2xhcndGVVdnUjR5WTNKLTBNR0ZoTzFnOEpOME9ZMWs0cXVtanladXVSdnpOWkstLTlUcVEyenFSc3M?oc=5",
+      "published": "2026-12-20T15:16:58+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Line-ups confirmed: Arsenal v United - Manchester United"
     },
     {
       "desc": "David Ornstein: Man United will be ‘opportunistic’ in January window NBC Sports",
@@ -7252,6 +7342,16 @@
       "title": "Manchester United make shock injury call ahead of Arsenal clash - now.arsenal"
     },
     {
+      "desc": "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since Mar",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-20T17:00:54.767349+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T14:34:02+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "'Disappointing and embarrassing' - what now for Bristol City?"
+    },
+    {
       "desc": "David Ornstein delivers major update on Arsenal top January transfer target now.arsenal",
       "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-20T14:37:02.315949+00:00",
@@ -7282,6 +7382,16 @@
       "title": "Arsenal vs Man Utd build-up LIVE on Sky!"
     },
     {
+      "desc": "Gallery: City produce five-star show to see off Everton Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T17:00:54.767411+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUUI2amJBdXh5cnNSanNvNmQ2TEZEVDZheE5ncUNweXhDWWV0b0wyX0ktM0VJLThkdjhsYURSd0RhaGV3dG1wWXhWenV5b3ozRmZlR1hvYzhiR2lxT2NaVXNwMW5jeUlBamx5WWRmVUFocWNTWHlraXM0ZjhlcV85X0xIa1NYZzNTMldnNzEyRmtvRnplRUE?oc=5",
+      "published": "2026-12-20T14:30:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Gallery: City produce five-star show to see off Everton - Manchester City FC"
+    },
+    {
       "desc": "PETER CROUCH might have enjoyed himself a little bit too much on Friday. The former Premier League star joined Kasabian ",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-20T14:37:02.316005+00:00",
@@ -7300,6 +7410,26 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Forgotten Arsenal star and Premier League champion, 30, joins Royal Antwerp on free transfer after six months unemployed"
+    },
+    {
+      "desc": "Buy 20% Off Manchester United Store",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T17:00:54.767470+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4VkdjSDdjejYxUnozZkU3Q0E2cnVOMElPWU1Rd0tkTXR0M0k0WEFjcHBZalRTQ1kwWlRrbmFVd0JHbmdTVFZDeGFjV1JJcmRublBHSmdfeGt2NklHdEU5eF9n?oc=5",
+      "published": "2026-12-20T14:05:21+00:00",
+      "publisher": "https://store.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Buy 20% Off - Manchester United Store"
+    },
+    {
+      "desc": "Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T17:00:54.767492+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HRktVZ0dQVGRlWEhfWjc1ekhRVS1sQ1ZYbEFreFh2NjVsVDZJTzRYd2VjbldTVDRyU080MUdJdzJORlRES1FxUUZ6UXhqYWc?oc=5",
+      "published": "2026-12-20T13:58:05+00:00",
+      "publisher": "https://tickets.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "- Manchester City FC"
     },
     {
       "desc": "MAURICIO POCHETTINO has officially added Silvia Tuya Vinas to his Manchester United coaching staff. In a historic move, ",
@@ -7340,6 +7470,16 @@
       "publisher": "https://soccer.realgm.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Gianluigi Donnarumma's Latest Error Revives City James Trafford Debate - RealGM"
+    },
+    {
+      "desc": "Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T17:00:54.767603+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43RGFYMnIxYVNsN0FtWHY5VHRoNUFXLXJaMFVzVzdZQTh6NlZwZlFNNXY2R1o0cGlJQkp6bWxwODZpWWlZdkg4d1oyV3Azc1RXbUtmVg?oc=5",
+      "published": "2026-12-20T13:21:09+00:00",
+      "publisher": "https://tickets.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "- Manchester United"
     },
     {
       "desc": "MANCHESTER UNITED icon Javier Hernandez shared a bizarre video of his five favourite conspiracy theories, one of which i",
@@ -8400,150 +8540,9 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Rotherham sack Bruce and put McClaren in interim charge"
-    },
-    {
-      "desc": "James Maddison and Roberto De Zerbi were left frustrated by the decision not to award Tottenham a penalty moments before",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-19T21:00:51.749496+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
-      "published": "2026-12-19T20:09:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "De Zerbi: 'We will wait for the excuse' after Spurs denied penalty"
-    },
-    {
-      "desc": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose'",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-19T20:30:28.814539+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T20:00:40+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Coventry earn late point to extend Bournemouth's winless run"
-    },
-    {
-      "desc": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stad",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-19T20:30:28.814565+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T20:00:34+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Barnes scores twice as Newcastle come back to thrash Brentford"
-    },
-    {
-      "desc": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Pre",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-19T20:30:28.814591+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T20:00:31+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham"
-    },
-    {
-      "desc": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in tw",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-19T20:30:28.814617+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T20:00:18+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal"
-    },
-    {
-      "desc": "MANCHESTER UNITED deployed decoy security on Saturday to avoid a potential repeat of the protests that delayed their kic",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-19T20:01:02.479050+00:00",
-      "link": "https://www.thesun.co.uk/sport/41457247/man-utd-decoy-security-stockport-station-arsenal-travel/",
-      "published": "2026-12-19T19:52:33+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd deploy DECOY security at station to throw militant fans off ahead of Arsenal as supporters plot secret protest"
-    },
-    {
-      "desc": "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-19T20:01:02.479069+00:00",
-      "link": "https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
-      "published": "2026-12-19T19:39:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Gakpo double sees Liverpool jump to third in PL table"
-    },
-    {
-      "desc": "Ronald Araujo suspended for Hull City v Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T20:30:28.814675+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcFE3UENTVmdDN0tzQjhXY1RFS1NlVnd2bHI1VlVPUS1nSVo0RV9xc3F2d3U4elQzVzBtRnJ3aWgxRUUxVTNDdnp1cGQzN1lLRkU0MHBJMDRNTThwSkZsRHlnMm1tRFRYNVNpbFVJMTFEeWpLQU9ld1V2MEhUQjZQQmFFalJTYVloZGc?oc=5",
-      "published": "2026-12-19T19:33:00+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Ronald Araujo suspended for Hull City v Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T22:00:51.671734+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU0NJOGl5RHNPQ1ZqTGZBYkEwNjJEekQ3YmpqY2phWWZtSjBHd1JUdnZ6eVNSd2JtRVE1b2FBU2Mxdlpvc1dwaGNfYjRmMXkyd01KVEd3cGxNb0ZhU09nTm9KWDlvRm1xQ0k5THdfRlA4YVNXZVdEdG4yaVg1cmxDSHJCOUZTWGo5M2RQMzdDN0lZYmpDNVRRSHZRTjRCRGFZVF8wR2JB?oc=5",
-      "published": "2026-12-19T19:29:18+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfi",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-19T20:01:02.479093+00:00",
-      "link": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
-      "published": "2026-12-19T19:25:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third"
-    },
-    {
-      "desc": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-19T20:01:02.479111+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T19:24:58+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs"
-    },
-    {
-      "desc": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from ",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-19T20:01:02.479128+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T19:24:12+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Clement celebrates Norwich win on call with team"
-    },
-    {
-      "desc": "THIS was evidence of why Liverpool refused to sell Cody Gakpo to Spurs this summer. Tottenham felt they genuinely had a ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-19T20:01:02.479143+00:00",
-      "link": "https://www.thesun.co.uk/sport/41456535/liverpool-tottenham-cody-gakpo-james-maddison/",
-      "published": "2026-12-19T19:23:34+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Liverpool 2 Tottenham 1: Gakpo scores twice including late winner on return to starting XI as Reds move up to third"
-    },
-    {
-      "desc": "MW16 VAR decisions explained: Why Man City's goal went to Haaland Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T02:10:47.246189+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM2VESzhfa3J5VlBLbkU0elEtWXZiakhrWVh4MUF0cVowWjVDYzdnV1VTY3B4ZWVLaGVvMkZkSXR1WENUWVFWcDRyekRyN0NzbHpSZ0JxRVZoeE5DanFoUkVEa0FNMDhHRE1xQWJ0NGp4b1Y1OHpsTE54cHNhV0R3dUhyU3ladnhDRGc?oc=5",
-      "published": "2026-12-19T19:16:40+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "MW16 VAR decisions explained: Why Man City's goal went to Haaland - Premier League"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16308805/Liverpool-vs-Manchester-United-Premier-League-Mauricio-Pochettino-takes-charge-Red-Devils-time-rivals-head-head-Anfield.html",
     "https://www.bbc.co.uk/sport/football/articles/cw0k6x0764ero",
     "https://www.thesun.co.uk/sport/41108515/liverpool-fans-taunt-mauricio-pochettino-man-utd-debut",
     "https://www.dailymail.com/sport/football/article-16295031/Liverpool-4-0-Man-United-PLAYER-RATINGS-Premier-League.html",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o",
     "https://www.dailymail.com/sport/football/article-16382689/Tottenham-penalty-Liverpool-Roberto-Zerbi.html",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnc2M0p1THo1U1hWeDRkU09vTHhjdXN1WE8tZUdocHNReldEb1l4eHA1ZUNaQXBLZUgwT0hXLWVDQk9lb0lYcTFOc2ZVc3d5SkJkcFY4TFhQS1N6NnpNeWhVOFFpVzFlVkozaktseTdKRl9hTjFQTi1WbDVjOWE4eFJ3WHR5Y1VyaFVEWmpB",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHhLa1M4dkJFcWFHYmdNdkxVN2ZRNG5fRmd2YnR0Yng2clJSVGt1VjRORGtmLUN6UWh3Qko4YTVxdGhhN2I2SXNoTmI4Y05uOWZJQUd3b2hPcnVJbUlhbFE2dEtmTGdkVWVtTjUzZlpKdkJ0TjNyd0p0ZVVmcXBQcC1YdlF6SGVPb3ZuVkpnNkktM3It"
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHhLa1M4dkJFcWFHYmdNdkxVN2ZRNG5fRmd2YnR0Yng2clJSVGt1VjRORGtmLUN6UWh3Qko4YTVxdGhhN2I2SXNoTmI4Y05uOWZJQUd3b2hPcnVJbUlhbFE2dEtmTGdkVWVtTjUzZlpKdkJ0TjNyd0p0ZVVmcXBQcC1YdlF6SGVPb3ZuVkpnNkktM3It",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjhWTHJsdXdla2JyaUNSM3hrV0hSa2FhUXpKaHhhRnlrd0UxaVBqSDYwdG1vMU8yVEtEc2dqb0xvZ3NCS1Y3LWFBWm9PRHgyNFVKTUp2bUNna2w5S2NZY3hLS3hpc1otNWZRVDV5aFh0Tk9Ib0YtTUpxeHUtdzRFWU16c3R5NXdhMWVv"
   ],
   "s_overflow": {},
   "schema_version": 4
