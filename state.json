@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2026-12-21",
     "errors": 0,
-    "input_tokens": 17151,
-    "output_tokens": 2253,
-    "requests": 3
+    "input_tokens": 22832,
+    "output_tokens": 2848,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1382,41 +1382,6 @@
       "telegram_message_id": 220,
       "title": "罗西基被布拉格斯巴达解雇体育总监职务",
       "updated_at": "2026-11-23T17:01:15.169554+00:00"
-    },
-    "2f2f1ca90bd8": {
-      "article_title": "Liverpool fans in brutal six-word chant at Mauricio Pochettino just 14 minutes into disastrous Man Utd debut",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "d3fb78ebd9e1077a",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 210
-        }
-      ],
-      "created_at": "2026-11-22T17:01:04.767642+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "a63db8f216549bd2",
-      "event_id": "2f2f1ca90bd8",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-22T17:01:04.767642+00:00",
-          "origin": "created",
-          "title": "Liverpool fans in brutal six-word chant at Mauricio Pochettino just 14 minutes into disastrous Man Utd debut",
-          "url": "https://www.thesun.co.uk/sport/41108515/liverpool-fans-taunt-mauricio-pochettino-man-utd-debut"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41108515/liverpool-fans-taunt-mauricio-pochettino-man-utd-debut",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 210,
-      "title": "利物浦球迷开场14分钟高唱嘲讽波切蒂诺，曼联新帅首秀噩梦开局",
-      "updated_at": "2026-11-22T17:01:05.554056+00:00"
     },
     "30bdaccc7165": {
       "article_title": "Man Utd WILL get relegated predicts Premier League supercomputer but there’s a silver lining for Pochettino’s flops",
@@ -3377,6 +3342,41 @@
       "telegram_message_id": 358,
       "title": "贝索斯财团获批收购利物浦少数股权，交易金额达20亿英镑",
       "updated_at": "2026-12-07T12:01:02.606997+00:00"
+    },
+    "78b0cb3799c3": {
+      "article_title": "Man Utd fans reckon Arsenal icon Wenger is being lined up for Old Trafford role after seeing who he sat with at Emirates",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "954df45699786d71",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 472
+        }
+      ],
+      "created_at": "2026-12-20T18:49:21.805508+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "62c6afd7d561f0d1",
+      "event_id": "78b0cb3799c3",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-20T18:49:21.805508+00:00",
+          "origin": "created",
+          "title": "Man Utd fans reckon Arsenal icon Wenger is being lined up for Old Trafford role after seeing who he sat with at Emirates",
+          "url": "https://www.thesun.co.uk/sport/41462655/man-utd-fans-reckon-wenger-is-being-lined-up"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41462655/man-utd-fans-reckon-wenger-is-being-lined-up",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 472,
+      "title": "曼联球迷猜测温格将获老特拉福德角色",
+      "updated_at": "2026-12-20T18:49:22.455857+00:00"
     },
     "78c838a8a4f2": {
       "article_title": "🚨 Liverpool rival Man Utd for £66m star, Pochettino eyes €50m defender, Arsenal pursue Brazilian wonderkid & more - the Daily Briefing | Sub",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-20",
-  "last_scan_at": "2026-12-20T18:00:55.335644+00:00",
+  "last_scan_at": "2026-12-20T18:49:17.470740+00:00",
   "last_summary_sent_at": "2026-12-19T22:01:36.503575+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,146 @@
     "updated_at": "2026-12-19T22:01:36.487794+00:00"
   },
   "news_pool": [
+    {
+      "desc": "ARSENAL pipped Man Utd in a tense 3-2 win at the Emirates condemning the Red Devils to a Christmas at rock bottom of the",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T18:49:17.473509+00:00",
+      "link": "https://www.thesun.co.uk/sport/41462920/arsenal-player-ratings-ben-white-3-2-man-utd/",
+      "published": "2026-12-20T18:47:49+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Arsenal player ratings: Ben White playmaker extraordinaire but Noni Madueke struggles in tense Man Utd win"
+    },
+    {
+      "desc": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership ti",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-20T18:49:17.473549+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T18:43:07+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Top at Christmas - are McInnes' Rangers finally the real deal?"
+    },
+    {
+      "desc": "FREE TO WATCH: Highlights from the Premier League match between Arsenal and Manchester United.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-20T18:49:17.473596+00:00",
+      "link": "https://www.skysports.com/watch/video/13626255/arsenal-3-2-manchester-united-premier-league-highlights",
+      "published": "2026-12-20T18:37:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Arsenal hold on for victory despite relentless Man Utd pressure"
+    },
+    {
+      "desc": "Arsenal left Manchester United bottom of the table at Christmas for the first time since 1936 with a 3-2 win at the Emir",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-20T18:49:17.473631+00:00",
+      "link": "https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594",
+      "published": "2026-12-20T18:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Arsenal edge thriller to leave Man Utd bottom at Christmas"
+    },
+    {
+      "desc": "MANCHESTER UNITED put up a spirited performance against Premier League table toppers Arsenal - but ultimately came up sh",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T18:49:17.473652+00:00",
+      "link": "https://www.thesun.co.uk/sport/41463139/man-utd-player-ratings-fernandes-fights-arsenal-defeat/",
+      "published": "2026-12-20T18:29:24+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd player ratings: Fernandes shows fight needed in relegation battle as Mount hooked at half-time in Arsenal defeat"
+    },
+    {
+      "desc": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-20T18:49:17.473677+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T18:28:51+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings"
+    },
+    {
+      "desc": "XABI ALONSO'S stunning wife Nagore Aranburu wowed fans as she slipped into a daring lingerie-inspired mini-dress for a f",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T18:49:17.473699+00:00",
+      "link": "https://www.thesun.co.uk/sport/41462354/chelsea-boss-xabi-alonsos-daring-wag-nagore-stuns/",
+      "published": "2026-12-20T18:28:02+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Chelsea boss Xabi Alonso’s daring Wag Nagore stuns in lingerie-inspired mini dress as fans say ‘magnifique’"
+    },
+    {
+      "desc": "BOTTOM on Christmas Day. Manchester United fans never thought they’d say that. Yet now Mauricio Pochettino must become o",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T18:49:17.473719+00:00",
+      "link": "https://www.thesun.co.uk/sport/41463088/arsenal-man-utd-bruno-fernandes-havertz-bottom-christmas/",
+      "published": "2026-12-20T18:24:23+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Arsenal 3 Man Utd 2: Visitors BOTTOM at Christmas as Gunners squeak win despite valiant United comeback"
+    },
+    {
+      "desc": "RIO FERDINAND sensationally slammed Man Utd in an X-rated rant after conceding their second goal against Arsenal. Christ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T18:49:17.473739+00:00",
+      "link": "https://www.thesun.co.uk/sport/41463054/rio-ferdinand-rants-man-utd-flops/",
+      "published": "2026-12-20T18:23:46+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘Defend like it matters!’ – Rio Ferdinand in X-rated rant at Man Utd flops after being pulled apart by Arsenal"
+    },
+    {
+      "desc": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are deter",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-20T18:49:17.473763+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T18:12:52+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Spurs make WSL strides as Man Utd seek forward power"
+    },
+    {
+      "desc": "Celtic were without captain Callum McGregor on Sunday, but teenager Joel van der Berg made sure his absent was not notic",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-20T18:49:17.473785+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60rrwznr0wzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T18:08:06+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Teenager Van den Berg gives Celtic glimpse of life without McGregor"
+    },
+    {
+      "desc": "\"Today was as strong a performance as I've seen from them but we're not even halfway through the season.\"",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-20T18:49:17.473849+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13626222/rangers-are-the-team-to-beat-in-scottish-premiership-title-race-says-chris-sutton",
+      "published": "2026-12-20T18:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Sutton: Rangers the team to beat in title race"
+    },
+    {
+      "desc": "David Ornstein delivers major Man Utd transfer budget update ahead of January window CaughtOffside",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T18:49:17.473874+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUGQzVzVZQ2JraEdvSVRTLWdNbmJsM3FmQ0RLb2ZOS2VUMENtd2FKV1hlOHZQUDdJY3ZyTEp5RnZvM2tRRm5lcUM1NDJ2bXlwUkU3ZVprZV80YWpnc05Nd0hpYzkwUnpWV1E5VWJHTGprX0ZEeEZ6eFlfNXdQWS1tZ3oxNnltbGdkVzV5UVNmdk1UeGpJQUlEWHJ4OTU0OGlBQjcwMWhvTnNUcFlXcWctcmJTdWE1X2JkTUJKcXJOaTBNdkUw0gHKAUFVX3lxTE1kd3NEaVB1TXN6VjFuSHVjeS1tUG43Y2FXUWU1bTJ1Tk5qak5NTWRHUFRrSHZKVzc3b0RreUxjNGh4RnZDRlVPcHJucmRvYW9EUGU5QkVYZVV1WFc1OTdENmRGb1g5MlU5dWUwXzBCcTZOTzFYNy1VdGhXckttcEVNRnBUVWFKd1hUQ0tyTFFnWlo1OTItbTdZaDNibDJLR0YtSVNFcGRVNWNPQ1o4WWE0Q2pjQUlxVmRxNDQya3ZVWnpxUWdxZjBlUmc?oc=5",
+      "published": "2026-12-20T18:00:00+00:00",
+      "publisher": "https://www.caughtoffside.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "David Ornstein delivers major Man Utd transfer budget update ahead of January window - CaughtOffside"
+    },
+    {
+      "desc": "Bad blood, infighting and ruthless politics: How Football Australia killed its golden goose SMH.com.au",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T18:49:17.473898+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX3g1cGRhVVhCY1ducU5jYi1jQjVwWENtT0Y5cXhOeDBudWtqLXJzd3NUa3B1c3V1UGs5eUhxRFZkS1o3SFBXY3g0U0tfYmtGdGtKLUhCb0N6TXI1QnZ2Tm5qOUlvMFhGdmh5Z0RhU0FFUkpldl8zVmJIODAxc2RIeTBxMU9RZXVSc2ZLWVVNdkR2aFVpMHB3T2VaQnZ5OGVFWFZjMjc3WGQ5aXlSX2xMWTFBWTJHeUlNOHVqbC1BVkZPbzJnV2JsdEdSVzdEc05tSFJoX0p4VlZVVDIxOVVz?oc=5",
+      "published": "2026-12-20T18:00:00+00:00",
+      "publisher": "https://www.smh.com.au",
+      "source": "https://www.thefa.com/rss",
+      "title": "Bad blood, infighting and ruthless politics: How Football Australia killed its golden goose - SMH.com.au"
+    },
     {
       "desc": "IAN WRIGHT and Roy Keane got into a heated debate over Manchester United's controversial penalty against Arsenal. The Gu",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7090,6 +7230,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Cole Palmer’s ex stuns on night out in tiny mini dress with drink in hand while Chelsea ace in doghouse with current Wag"
+    },
+    {
+      "desc": "Fabrizio Romano reveals the truth behind Rio Ngumoha’s potential Liverpool exit Yahoo Sports",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T18:49:17.474035+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX054ckNNclRzYUVqNTNIUmlGcC1nOU4wNzFvRGJaUW02WGwwa2pSaElCckhzblNMT3pNSWtuN3hfT29YOHlpVnptLTlockpVYWl0ek9iM2dUMlYxNVM3S2lkZXM0Q0N1cG5kUkF6OWpsRVM5ZVlNdUZlM2N0VE9yNWdKWVNUc2R1MGJvSy1nYmtHbmZyQUhn?oc=5",
+      "published": "2026-12-20T17:50:00+00:00",
+      "publisher": "https://sports.yahoo.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano reveals the truth behind Rio Ngumoha’s potential Liverpool exit - Yahoo Sports"
     },
     {
       "desc": "MANCHESTER UNITED fans reckon Sir Jim Ratcliffe is lining up Arsenal legend Arsene Wenger for a shock role at Old Traffo",
@@ -7202,6 +7352,16 @@
       "title": "'What a BEAUTY!' - Tzolis fires Arsenal in front early against Man Utd"
     },
     {
+      "desc": "David Ornstein tips Man Utd to make two ‘big’ signings and spend over £50m TEAMtalk",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T18:49:17.474139+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcGtJNGM0M0FRYW9Oa2tWalh3M3hhX1g0bGZ2VlFCbkNseVdKOEtubmdpSDlycW1NQkR0STFxQWJkVGYzQm1GdTBmdTVNUmpyaHQwb1Y5LXZMR014aTc4eEtqOE1FSFhUMzF6VWdNZjl6Q2J4bno0UDFkVlNsdGxaWGhEUHVsalRzYkFUXzN0ZDdweHVMRnlVZ1ZJSG54Q3MyQTlJWDRWMHdjRHFGcW5pX2llYURmbjRIdFE?oc=5",
+      "published": "2026-12-20T16:31:05+00:00",
+      "publisher": "https://www.teamtalk.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "David Ornstein tips Man Utd to make two ‘big’ signings and spend over £50m - TEAMtalk"
+    },
+    {
       "desc": "FREE TO WATCH: Highlights from Nottingham Forest's match against Everton in the Premier League.",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-20T17:00:54.766774+00:00",
@@ -7270,6 +7430,16 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "That ROAR! Sunderland net last-gasp equaliser vs Palace"
+    },
+    {
+      "desc": "Chloe looking forward to 2027 after strong finish Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T18:49:17.474224+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbzd2UmdmeklTeVNKQkstTkh1Wlhlajh6TDJINEVXLWtualBEWHZSNkF6ZWZDVWp6Z3dOQmZJRUppUUsyM0ZndTJlX0tZV2xILTJBVlY3LWpYTloxVFRPc0xoZjhDYy1VQ0I4bWJvUll0OFI2OENDREFwdURmQ0VKYzZ2SzdlZXdZYlU2R0pndE5tdVVKMXZ3?oc=5",
+      "published": "2026-12-20T15:58:19+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Chloe looking forward to 2027 after strong finish - Arsenal.com"
     },
     {
       "desc": "SUNDERLAND missed a chance for vital three points to pile the pressure on Manchester United. Dario Osorio struck twice i",
@@ -7350,6 +7520,16 @@
       "publisher": "https://www.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Arsenal FC / Manchester United - Premier League - Emirates Stadium, London - Manchester United"
+    },
+    {
+      "desc": "Premier League ticket news: Liverpool away Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T18:49:17.474289+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQkVCS2ItOWJVMDJyclFYT3FfRFN1Ykd0b2h4V2NTZGtMYmYybFdUZ09GMnJaU0gyQ25sZFV5NkNreHhsUGJGQUV5ZE5pTmkxQWdNZUJsbEg0SUpCR2V0MUdnQ0pnOHFCY1F1T29YY3hmTEJwMDhpbGZKTWUtMjVpejJENEtDN05oWmZvbHBwZXc?oc=5",
+      "published": "2026-12-20T15:34:01+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Premier League ticket news: Liverpool away - Premier League"
     },
     {
       "desc": "ARSENAL and Manchester United could soon be jostling for the seat at the head of the all-time Premier League table. The ",
@@ -7490,6 +7670,16 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "'Meant the world to me' - Andy Robertson sends thanks for Anfield reception - Liverpool FC"
+    },
+    {
+      "desc": "Why Dan Ndoye’s goal was disallowed for Forest vs Everton despite him being onside Nottingham Forest News",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T18:49:17.474437+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUlTblZ0NExnSE9oRmtqUDdYU2VuSHNTazBGQmN2dHRvMHhhOGFPYnVlRWI5S3hOQnlWclhqamczT1hBU3p4RTM5WEZ5MENIcFVNNmU0REtfUGFBbTFfWHgwbzRfdlBzeUEtYnM1QnZJVHJmMnY0OC1ZMG1fb2R1VHNtQUVrQTJQU21hUms3NWdpa3kwQlBkbWtYZ0xOZnc2b0RpZ3JGclNhX1d2VTJRNloxWQ?oc=5",
+      "published": "2026-12-20T14:37:17+00:00",
+      "publisher": "https://www.nottinghamforest.news",
+      "source": "https://www.thefa.com/rss",
+      "title": "Why Dan Ndoye’s goal was disallowed for Forest vs Everton despite him being onside - Nottingham Forest News"
     },
     {
       "desc": "Manchester United make shock injury call ahead of Arsenal clash now.arsenal",
@@ -7722,6 +7912,16 @@
       "title": "Enzo Maresca offers sarcastic response to reporter who questions whether Gianluigi Donnarumma should stay in Man City's starting XI after go"
     },
     {
+      "desc": "Spurs suffered a second Premier League defeat in a week at Anfield as they fell to a 2-1 defeat courtesy of a Cody Gakpo",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-20T18:49:17.474642+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16382689/Tottenham-penalty-Liverpool-Roberto-Zerbi.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-20T12:35:48+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Roberto De Zerbi fumes after Tottenham denied 'clear' penalty in defeat by Liverpool: Sarcastic Spurs boss says club 'will wait for the excu"
+    },
+    {
       "desc": "TOTTENHAM ace Richarlison is facing Christmas in the doghouse after a Brazilian model and influencer accused him of stal",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-20T13:00:52.933848+00:00",
@@ -7840,6 +8040,16 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "MW16 VAR decisions explained: Why Man City's goal went to Haaland - Premier League"
+    },
+    {
+      "desc": "Chelsea stance on €107m double January transfer revealed www.footballtransfers.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T18:49:17.474715+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQmYyU3QwZEM2b2ZzZ1c2cXF4UTZ6dktlR2I4V19QZDF5dXRHUU9CSl83bnpxem53alBzUm9zOVRpcEJNTHduaVBhZ1llYTlJTlg5bUdWdVNwSmRRdHhYMWI4elRPV2FOVmVoS29Lc0V6bzFnUUVDaEtqZG9EeThNX0NodG5DdFgwMlhROUsydGZEUEhpbGd4N3libHc3TVJoNnhrYlVCOGxld3hXWVdSVV9PWlhHOG84M1Jtc1JBTlA4VVVncUE?oc=5",
+      "published": "2026-12-20T11:00:00+00:00",
+      "publisher": "https://www.footballtransfers.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Chelsea stance on €107m double January transfer revealed - www.footballtransfers.com"
     },
     {
       "desc": "",
@@ -8330,220 +8540,9 @@
       "publisher": "https://www.thesun.co.uk",
       "source": "https://www.thefa.com/rss",
       "title": "Football news live: Latest Arsenal, Chelsea, Spurs, Liverpool and Man Utd news - The Sun"
-    },
-    {
-      "desc": "FA CUP CAN GIVE BOOST AT KEY TIME… The League Paper",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T10:00:48.313222+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObmUzcjZxazFlZWtOUS04anVRclVmazNOb01GdnJqbU9vZjZ0WW5vdkxtT3dSa2MtaHBnc0JhQXBJUjZObzBjMkdrNmZsUG1BN2NpOFFMNDNsR1BKN2FoU2p5RHhkTzNxWmlKeExjd1lxNy11T2todXloMHlUNWxDUVU4d2xGRHRjblFlZ21LbGpxVEZCcDZ5VGpxaXVaYndwVDV6QjFKRDRaa3BBNVo0eXJVNA?oc=5",
-      "published": "2026-12-20T05:26:01+00:00",
-      "publisher": "https://www.theleaguepaper.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "FA CUP CAN GIVE BOOST AT KEY TIME… - The League Paper"
-    },
-    {
-      "desc": "Manchester City have backed themselves into a corner with Donnarumma after Trafford sale The New York Times",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T06:00:52.463872+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWkpKLU42QnR6bjhVVnVRNFZJQmhKblo2TzZ3TmttMFRIOUlWb2MtWXJ5eEF3OWdxSndhT3dVem05dGR6SXVMYThKcDVnS0p1RGFlVm5VQWFndl9URjlKV3p5cWJoZ2MxenZBdjdiekRvVk1jRUgwS3Z4SzNlY0xwd19oRFhiM3BPNjFkVWln?oc=5",
-      "published": "2026-12-20T05:07:02+00:00",
-      "publisher": "https://www.nytimes.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Manchester City have backed themselves into a corner with Donnarumma after Trafford sale - The New York Times"
-    },
-    {
-      "desc": "Chelsea WSL Nike Home Stadium Shirt 2026-27 - Womens with James 10 printing Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T09:01:06.837516+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPUU5KX2xZZnJMSzFZeGhJT2dFZ0sxY3d5SkRHMHpXcHZRWDlfZmtLWXlkek5YOWRSMnh3Tmc1dDR6MVJkRzdnZktOd0pTNXVCMHFoWXhfSEM0SUN3Qjc2eXExemxpeFF0WFhKYVVJUTJONzc1dmh4aHI2V3p1MkRVRFhUb1RYUnZSZWhLOE9KNC05bngyOXN1aDRtelNPbGNpaW05WW9zRUU4OV9JbnhuTno5NWZxc0pTZjZNQXc4djIwMncwdWp2c2tNbWdrUkRsaWdNLTdFUTBlZlFDWFlwVVZhUFNPd3hKUXZ6MnFjWExrSUxtN3hFdkNrVW51bE5PVi1TdEtUa0VEZ3A1VXVIY1BHLUZHMjczYkxTcXdqRFBkemRm?oc=5",
-      "published": "2026-12-20T05:06:00+00:00",
-      "publisher": "https://austore.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea WSL Nike Home Stadium Shirt 2026-27 - Womens with James 10 printing - Chelsea Football Club"
-    },
-    {
-      "desc": "Stat: Mbeumo among Premier League's fastest players Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T09:01:06.837551+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdVgxaXZadzRWcThaQXFJcjZGMzBFS2V0NGllTXlleTg5dWlRZDVHN25yNWtJRWV6RU1NY3pFbGJadWExc25uNkp5MUZ0T0ltcmVRQlM0Q19tek00SHFuSkhQNV9wOVo5eGZseUFzcmlKb3BBdFhmVkpTOThEZGxVWEt6eDZyTGowT1JWVzhWMmxxRXd3cFNFaU5fYw?oc=5",
-      "published": "2026-12-20T04:30:19+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Stat: Mbeumo among Premier League's fastest players - Premier League"
-    },
-    {
-      "desc": "Man Utd news LIVE: Latest updates from Old Trafford The Sun",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T06:00:52.463908+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXJLOFdXaS1OTnNESWlBRldVek10SXQ4OUN1SG56akRPdURyZlVNM3ExcW93OVg5UFFYZGxkaTRPeVVLYk5mTjRRRF9XSFZCbHJEQy1iOUR1dVJkSFpYZ1NQdFhqUHh1NHlJSVJVdHJ4ZHoxNUJfLUFROGpMakJ5MjlSQmkzTFp3WE1CUXBETWJSUGNGUU04SERtZk5MXzZHemFsalcybUx4VXlBMEk3RWNrZlF3SEZEY21naU1TdzE?oc=5",
-      "published": "2026-12-20T03:37:29+00:00",
-      "publisher": "https://www.thesun.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Man Utd news LIVE: Latest updates from Old Trafford - The Sun"
-    },
-    {
-      "desc": "Man Utd transfer news LIVE: Upamecano update, Sancho and Grealish LATEST, Solskjaer future EXCLUSIVE The Sun",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T09:01:06.837588+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU2JacUFCNlM1aEZvbzhHdjJ3V2pHVndGbGluNlpHdTR1WVRZT0pCTk1TdDM0R2JrVmpfVFhsdk1fNGNkVkJqdkdxMDk0N3JmUWt6S1ZaeUM1MWZvR3REQU5zZHc1TTdjdm95QnJXQ2pmaWNucnZiQzFjLUxyWVh3Sm1Nay01ZTA1NU9QbU9FT19vZ2hDRVRKcUhWWk1CQkY1d3k3OWxiczRNRWNac0hzTG45Yk9rMWx2NlFmNXB3?oc=5",
-      "published": "2026-12-20T02:28:48+00:00",
-      "publisher": "https://www.thesun.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Man Utd transfer news LIVE: Upamecano update, Sancho and Grealish LATEST, Solskjaer future EXCLUSIVE - The Sun"
-    },
-    {
-      "desc": "Vote Harry for PFA Premier League Player of the Month! Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T05:00:53.095905+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXBfdGctVkY4SXZyQzU0VEZrVlpnTlh5T1pNWXBBZ1g0ZUU0djNXNG5VM2VtSms4ei1mMklQRFpNODhFdUpMRHM5TlRucTlINThISmRWR0Z1Y3pBZ3J0aUJCZ3BCMFRWNGZ1Q1F0ZHJHRDd5b25fU2RKYjFzMkVZRVE4OXFlZmx5YzJUYi1kaU1nbG9LV0xLdzdDM1lreGF3?oc=5",
-      "published": "2026-12-20T02:18:59+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Vote Harry for PFA Premier League Player of the Month! - Premier League"
-    },
-    {
-      "desc": "Trevoh Chalobah: We have to look at ourselves Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T07:00:55.265841+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdFBHOFVnaFBHejR3RlRHNXd1ZnVrOENSSE9lVGhTclViRTh3em9xcksxaS1QZ1BSR2FiY01iZ1ZHWS1rWkxDT0g3QldnYkk4VXZFcWlpVXhaR0NwNFpPa09jSTFrYkpfMDBKX1I0OVNvY3NsZWRiaFJ2d292YmV1T3BQRHk4UmNaYkl3UEhnVDdMbW1n?oc=5",
-      "published": "2026-12-20T02:14:42+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Trevoh Chalobah: We have to look at ourselves - Premier League"
-    },
-    {
-      "desc": "ISAAN KHAN: Two assists and zero goals in 11 Premier League appearances do not exactly speak of a roaring success. Yet A",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-20T09:01:06.837651+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16377531/arsenal-christos-tzolis-agent-chaos.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-20T02:00:46+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Arsenal never planned to rely on Christos Tzolis but missing out on Vinicius Jr forced their hand. He's thrilled and infuriated fans in equa"
-    },
-    {
-      "desc": "Liverpool 2–1 Tottenham: Gakpo Delivers as Reds Claim Anfield Victory - Anfield Index",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T04:00:50.586739+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSlNVZW9oanRhWmJ0Wnp2dXExOUdCY3J2ellQck5jWjRMSlVMdUI4d0pFdDFkWGdMSFowRlJvSlJSaWZfX1lITjRYM2RLcEljQmNDUjJfTjBVa25CRzQxZG02MnFDeEdzWklmNEpOelVoSmt5VTFMU09tNDN3TWFtMUtHOEp0aUl0eXBYdERzcmVZbEpYRGhPS2RNb1VvVmNJclRvUDBuRTk?oc=5",
-      "published": "2026-12-20T01:47:07+00:00",
-      "publisher": "https://anfieldindex.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Liverpool 2–1 Tottenham: Gakpo Delivers as Reds Claim Anfield Victory - - Anfield Index"
-    },
-    {
-      "desc": "Man City News Today: Haaland Double, Donnarumma Error and Appeal Hearing (20 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T02:10:47.245492+00:00",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QQmw5Z0FsUVJkLUJSUm9NY2Ftc2dEQnJvT20wY2tjSHhPWkFrdXFTaWs0WUQyeHRnRUtiMGFOLUItSlphbTlBV1ZuR015SlFLOXVvc1gtUlhxT3BEcWh3cnRlZnBLZm9TVEd3aV9rNDRic0twNW1aMDJqSQ?oc=5",
-      "published": "2026-12-20T01:27:15+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Man City News Today: Haaland Double, Donnarumma Error and Appeal Hearing (20 December) - The False 9"
-    },
-    {
-      "desc": "Kyreece Moore Queens Park Rangers U21 Midfielder, Profile & Stats Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T04:00:50.586829+00:00",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50Tk1wZmdWbFpCRl9RV0xMaV9QZTNQZFBjd1Ftekt6dEsxUWxwSGE3ZU9yOS1UUGs4cHhzLVRTcWIyeGEwQUNzcEVmWDBWcnFZUWVfZ0pTaXoxampKQldET1RYZzVOcWRoaFJrNGxjamV5enBrdFhR?oc=5",
-      "published": "2026-12-20T00:30:23+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Kyreece Moore Queens Park Rangers U21 Midfielder, Profile & Stats - Premier League"
-    },
-    {
-      "desc": "Match preview: Arsenal (A) Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T08:00:51.976937+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMF9RdWZqUXJCWXBGUzUwY2dTOVhVUXczVldIS1dMUXZJZy02dERnSFZuUXpkTkpycUV4ZTAzUVN6ZkdlcHE4N1piYXNubmRTNm4zdmN6QUg2SmlTbGdHTmk0Zi1LNkJBM0NvS0EtcHg4TWdFZXRobEc1U1Vid0pSZ0ZsWlpCcVdqSVpKckVaaE1ZZTk0SmZWNEN3?oc=5",
-      "published": "2026-12-20T00:11:11+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Match preview: Arsenal (A) - Manchester United"
-    },
-    {
-      "desc": "Spurs Women's Gold Piping Pullover Hoodie I Spurs Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T07:00:55.265945+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUg3NEIxWTZsUWxGWVVSV0ZVWDJQV2VMMTF2YTVUbkVGbmFuR2QyNWxBdjc1NUsxZ0Y0b05IaG1Xam44TEZxRGdiQ1dJWGN3LUxNaFVHZjNvS1lZd3RoZFRjby1tZGVIaThVWFVHT3VwRVBQNzRZMEZqVXVUNDJsSll2ZGNBWFVDb2J2cUVlMEFlc2J3bDZ6ZGIxdXM0N2s?oc=5",
-      "published": "2026-12-19T23:57:46+00:00",
-      "publisher": "https://shop.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Spurs Women's Gold Piping Pullover Hoodie I Spurs - Tottenham Hotspur"
-    },
-    {
-      "desc": "Premier League Title Race: City Cut Arsenal Lead to Three The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T01:00:48.848302+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaWg2eTltRGhXYWh0VXpYeG9EOTZrdXlMTTNSeHZpa05uQm1Zd2czeEliQ094U2p0SS1EMTZMa3ZwLU5FZkNuRXk3SldZVTh3aG9CblRvQmNVWjRWMi02eDk0a2FfWUFLTGtpOG1OenluN0tYTUVoOVNpSWpFVmk2SXphTzFFS0piSjY2X2RsOUE2dXBpQmsxS1Q4Qk9CM2ZaYlE?oc=5",
-      "published": "2026-12-19T23:48:38+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "Premier League Title Race: City Cut Arsenal Lead to Three - The False 9"
-    },
-    {
-      "desc": "Highlights: Leeds 3-0 Fulham Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T01:00:48.848323+00:00",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZU0gtbEFnSHUyV01PSlZleDl2YnNMQTUxOERhWE9tTWEtZVgxVFlmbFNOMHUyeUpzTlh6TmliS1UwVFhLMVZLNzByX3ZSWHFVSlRzUVZxUTR1b0JHYkI4c3VWTm9FYjdvVDFpSkpaQUtvS3lnUjlyVmhCcEVoQQ?oc=5",
-      "published": "2026-12-19T23:36:24+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Highlights: Leeds 3-0 Fulham - Premier League"
-    },
-    {
-      "desc": "The accusations against Antony (pictured), now playing for LaLiga side Real Betis, involve incidents which allegedly occ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-20T06:00:52.464158+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16381813/Former-Manchester-United-Antony-assaulting-girlfriend-UK-Brazilian.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-19T23:27:55+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Former Man United star Antony charged with assault after 'kicking, biting and headbutting' ex-girlfriend in Manchester hotel room"
-    },
-    {
-      "desc": "Forget Nusa: Sky Sports Journalist Urges Arsenal to Sign Barnes Instead Yardbarker",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T02:00:54.062408+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY0Jfb3Fsd2g1WWFlS1plWkNiMFZTS2lGTkdnX0tpQXJ1cVI4bGtEalJGYnhBQkJ2a1FVdm5rZnBpWVNELWlJOTZLSjhvd2RqUmxXaWE3dE1hcTd5MWw1NVNka3ZrRjgyUm5qbkg0ZnlfaUhXQUZ1cW92bnZOMlJtTUF2NEYxaThiOU9QNXJ4S3c4UzlvYk50UzgtQlhhTDRVQjhWc1ZONms3SnpaOG1vQ0tYZjduTkliWnZrc1N1cTVrb0tPaTJMN1VvOA?oc=5",
-      "published": "2026-12-19T23:23:47+00:00",
-      "publisher": "https://www.yardbarker.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Forget Nusa: Sky Sports Journalist Urges Arsenal to Sign Barnes Instead - Yardbarker"
-    },
-    {
-      "desc": "ISAAN KHAN: The toll of chasing Premier League titles is a heavy one, as the intensive schedule of Mikel Arteta suggests",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-19T23:01:03.373713+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16382169/Waking-5-30am-no-alarm-writing-journal-entries-outdoor-fire-annoying-family-falling-asleep-watching-films-Mikel-Arteta-opens-secrets-seven-years-charge-Arsenal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-19T23:00:52+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Waking up at 5:30am with no alarm, writing journal entries by the fire, overcoming 'fear' and seizing control: Mikel Arteta opens up on the "
-    },
-    {
-      "desc": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and pe",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-19T23:01:03.373779+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T22:40:02+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Spurs crying out for a goalscorer - and a penalty"
-    },
-    {
-      "desc": "MIKEL ARTETA will mark seven years as Arsenal manager on Sunday but he is always looking to evolve and improve. And for ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-19T23:01:03.373808+00:00",
-      "link": "https://www.thesun.co.uk/sport/41458242/mikel-arteta-arsenal-daily-routine-training-london-colney/",
-      "published": "2026-12-19T22:31:40+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Day in the life of Mikel Arteta as Arsenal boss shares unique daily routine from 5.30am ginger tea to tactical meetings"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41108515/liverpool-fans-taunt-mauricio-pochettino-man-utd-debut",
     "https://www.dailymail.com/sport/football/article-16295031/Liverpool-4-0-Man-United-PLAYER-RATINGS-Premier-League.html",
     "https://www.thesun.co.uk/sport/41109813/mark-goldbridge-meltdown-liverpool-man-utd-mauricio-pochettino",
     "https://www.thesun.co.uk/sport/41110217/man-utd-worst-defence-europe-crystal-palace",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnc2M0p1THo1U1hWeDRkU09vTHhjdXN1WE8tZUdocHNReldEb1l4eHA1ZUNaQXBLZUgwT0hXLWVDQk9lb0lYcTFOc2ZVc3d5SkJkcFY4TFhQS1N6NnpNeWhVOFFpVzFlVkozaktseTdKRl9hTjFQTi1WbDVjOWE4eFJ3WHR5Y1VyaFVEWmpB",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHhLa1M4dkJFcWFHYmdNdkxVN2ZRNG5fRmd2YnR0Yng2clJSVGt1VjRORGtmLUN6UWh3Qko4YTVxdGhhN2I2SXNoTmI4Y05uOWZJQUd3b2hPcnVJbUlhbFE2dEtmTGdkVWVtTjUzZlpKdkJ0TjNyd0p0ZVVmcXBQcC1YdlF6SGVPb3ZuVkpnNkktM3It",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjhWTHJsdXdla2JyaUNSM3hrV0hSa2FhUXpKaHhhRnlrd0UxaVBqSDYwdG1vMU8yVEtEc2dqb0xvZ3NCS1Y3LWFBWm9PRHgyNFVKTUp2bUNna2w5S2NZY3hLS3hpc1otNWZRVDV5aFh0Tk9Ib0YtTUpxeHUtdzRFWU16c3R5NXdhMWVv",
-    "https://www.dailymail.com/sport/football/article-16379465/Ipswich-boss-Gary-ONeil-serenaded-sacked-morning-chants-fans-rampant-Brighton-run-riot-climb-third.html"
+    "https://www.dailymail.com/sport/football/article-16379465/Ipswich-boss-Gary-ONeil-serenaded-sacked-morning-chants-fans-rampant-Brighton-run-riot-climb-third.html",
+    "https://www.thesun.co.uk/sport/41462655/man-utd-fans-reckon-wenger-is-being-lined-up"
   ],
   "s_overflow": {},
   "schema_version": 4
