@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 5,
+        "calls": 6,
         "errors": 0,
-        "requests": 5
+        "requests": 6
       }
     },
-    "calls": 5,
+    "calls": 6,
     "date": "2026-12-21",
     "errors": 0,
-    "input_tokens": 28653,
-    "output_tokens": 3330,
-    "requests": 5
+    "input_tokens": 34419,
+    "output_tokens": 4027,
+    "requests": 6
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3763,41 +3763,6 @@
       "title": "阿森纳16岁新星道曼被伦敦对手问价，或外租英冠练级",
       "updated_at": "2026-12-02T09:01:11.477255+00:00"
     },
-    "83c7a7dd340e": {
-      "article_title": "Liverpool 4-0 Man United PLAYER RATINGS: Who looked 'like a rabbit in headlights'? Who is 'playing 100 times better' than last season? And w",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "3ada98912ee2e15b",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 211
-        }
-      ],
-      "created_at": "2026-11-22T20:00:56.673183+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "da1d41e50faa6f6a",
-      "event_id": "83c7a7dd340e",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-22T20:00:56.673183+00:00",
-          "origin": "created",
-          "title": "Liverpool 4-0 Man United PLAYER RATINGS: Who looked 'like a rabbit in headlights'? Who is 'playing 100 times better' than last season? And w",
-          "url": "https://www.dailymail.com/sport/football/article-16295031/Liverpool-4-0-Man-United-PLAYER-RATINGS-Premier-League.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16295031/Liverpool-4-0-Man-United-PLAYER-RATINGS-Premier-League.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 211,
-      "title": "利物浦4-0曼联，波切蒂诺执教首秀惨败，约罗7分钟直红",
-      "updated_at": "2026-11-22T20:00:57.301094+00:00"
-    },
     "84defce162d9": {
       "article_title": "Premier League releases full written reasons of Man City charges guilty verdict judgement - Sky Sports",
       "attempts": 1,
@@ -5302,6 +5267,41 @@
       "telegram_message_id": 301,
       "title": "Jason Wilcox 被曼联解雇后指责拉特克利夫",
       "updated_at": "2026-12-01T18:01:06.557319+00:00"
+    },
+    "c91054ee3bc7": {
+      "article_title": "Ipswich sack manager O'Neil after just six months",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "e0122d8fadcfb263",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 473
+        }
+      ],
+      "created_at": "2026-12-20T20:00:57.227127+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "3c7feb84f3b94b28",
+      "event_id": "c91054ee3bc7",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-20T20:00:57.227127+00:00",
+          "origin": "created",
+          "title": "Ipswich sack manager O'Neil after just six months",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 473,
+      "title": "伊普斯维奇解雇主帅加里·奥尼尔，执教仅六个月",
+      "updated_at": "2026-12-20T20:00:57.820084+00:00"
     },
     "c92363267ab4": {
       "article_title": "Mark Goldbridge in ‘generational breakdown’ during Man Utd’s 4-0 battering at Liverpool",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-20",
-  "last_scan_at": "2026-12-20T19:01:00.433950+00:00",
+  "last_scan_at": "2026-12-20T20:00:53.214882+00:00",
   "last_summary_sent_at": "2026-12-19T22:01:36.503575+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,106 @@
   },
   "news_pool": [
     {
+      "desc": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Prem",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-20T20:00:53.217358+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T20:00:02+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Ipswich sack manager O'Neil after just six months"
+    },
+    {
+      "desc": "IPSWICH have parted ways with boss Gary O'Neil following a harrowing run of form. The Tractor Boys suffered a heartbreak",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T20:00:53.217383+00:00",
+      "link": "https://www.thesun.co.uk/sport/41464102/gary-oneil-sacked-ipswich-brighton-defeat/",
+      "published": "2026-12-20T19:56:29+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Gary O’Neil, 43, SACKED by Ipswich just hours after 4-0 mauling at Brighton left them 19th in Premier League table"
+    },
+    {
+      "desc": "Gary O’Neil sacked by Ipswich Town The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T20:00:53.217432+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMVZYWjRzMld4UXZCdjgyeWFreUxmWGFKcUpRdzBzLTdhVlhTMFk3Mnp4SnVQZmFyWXNYNVR0dFNwTXRObE94YnNtR3lWR08xRzFCUC1QSmE0M0wzS29fNTR2clU3WmYwU1BkN1FYRnZkeWF0UVNXNlRyT25KMERtenZDR21ZbF8zeVZqVng3Zw?oc=5",
+      "published": "2026-12-20T19:51:05+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Gary O’Neil sacked by Ipswich Town - The New York Times"
+    },
+    {
+      "desc": "Fabrizio Romano: Liverpool have held talks over move for midfielder Yahoo Sports",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T20:00:53.217451+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWldjcEkzWGlyM3JXNW9FVHhRU1RkeHBWdEtHazAtNVhuXzk5TG1ENkpvdV9LbDQwenNya1pNUlVUeG83RlpMeFo1Q2QxVnFHU0EyUDNkMk8yM2IwYTN0aGlDWFlFdU1iNER5U3JRQzBwVlBqempHUVRqd1JfQ1BNRlY2bjJwc2hTa3F4LTdxWTRYdFpmMjh3?oc=5",
+      "published": "2026-12-20T19:50:00+00:00",
+      "publisher": "https://sports.yahoo.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano: Liverpool have held talks over move for midfielder - Yahoo Sports"
+    },
+    {
+      "desc": "Frustrated Fernandes proud of team’s efforts Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T20:00:53.217500+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX010V05wM3BnekwwV0w3cW91RG82VXdIVERudENIUjRGLTB4TEsxNTFPZms2Mndzenk4TWloMUY5MGlER2REWGoxdHFqMk0zSE1fVlRqSVlBRmlBSnVES0tuX0l0czdacXNTUHd5NGwycTE2aTBYNXdfWGVNUlRLUjlRV1piTGdLc3FPU0FoZGdxTW5pMVFqNGd5RVhCMUVLNEFZbkN1OXBjdw?oc=5",
+      "published": "2026-12-20T19:29:19+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Frustrated Fernandes proud of team’s efforts - Manchester United"
+    },
+    {
+      "desc": "ARSENAL held on for a nervy 3-2 win over basement boys Manchester United on Sunday afternoon. Mikel Arteta's men were ma",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-20T20:00:53.217539+00:00",
+      "link": "https://www.thesun.co.uk/sport/41463637/arsenal-man-utd-things-learned-bruno-guimaraes/",
+      "published": "2026-12-20T19:22:58+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Three things we learned from Arsenal’s win over Man Utd including Bruno living up to promise & worrying defensive trend"
+    },
+    {
+      "desc": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and lo",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-20T20:00:53.217557+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T19:13:16+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Another collapse and a worrying injury - Palace rue latest costly finale"
+    },
+    {
+      "desc": "David Ornstein reveals Manchester United January budget plan Foot-Africa.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T20:00:53.217573+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVzY3alI0Q0FyRGRrcGNpdGNtNnBIcW4tWjIyUWtmekR3cjZlNDBua2lZXzVJa1FCLWZFaFJaRHRkcW52T0h0MndlQ0dPZnBYaUFTbVE3S3MxM2U0cF9wWFQ0VEdPMFdPaUdzdWxoQ1F2MzM4ekFyNFdoVjBGRm5GbVVwTXY1VUtBM19hbDRTeW81aDZjcEZVTzI3YTdlYXdQXzlR?oc=5",
+      "published": "2026-12-20T19:12:29+00:00",
+      "publisher": "https://foot-africa.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "David Ornstein reveals Manchester United January budget plan - Foot-Africa.com"
+    },
+    {
+      "desc": "Arsenal Player Ratings vs Man Utd: White 9 in 3-2 Win The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T20:00:53.217590+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb3lVMGJhMDBBUlhfQ25pLWpLejFUQlJnTUViQXhMM2tBeXB4a29wS0ViNDdHTFY1Q2FpRjdha3dUZVQxSGZOT0lQSFhTMllYaFFKX2QzdmhQTVBySjEtbml5Vng1Q3U4ZHFaTEFCZ2E5ZDZ2Y0ZxX2gtVWtoajNZM2Y2T3ZCQjdZS3c?oc=5",
+      "published": "2026-12-20T19:11:23+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Arsenal Player Ratings vs Man Utd: White 9 in 3-2 Win - The False 9"
+    },
+    {
+      "desc": "Bruno Fernandes has insisted Manchester United will not be relegated this season despite the club sitting at the bottom ",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-20T20:00:53.217604+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13626270/bruno-fernandes-insists-relegation-wont-happen-to-man-utd-despite-club-being-bottom-of-table-at-christmas",
+      "published": "2026-12-20T19:03:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Fernandes says relegation 'won't happen' to Man Utd"
+    },
+    {
       "desc": "MANCHESTER UNITED will spend Christmas rock bottom of the Premier League despite giving leaders Arsenal an almighty frig",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-20T19:01:00.439571+00:00",
@@ -7052,6 +7152,16 @@
       "title": "Three things we learned from Man Utd’s Arsenal loss including Bruno Fernandes a one-man army & Maguire’s point to prove"
     },
     {
+      "desc": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance o",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-20T20:00:53.217640+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T18:53:52+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Man Utd bottom of the table at Christmas - what does history tell us?"
+    },
+    {
       "desc": "ARSENAL pipped Man Utd in a tense 3-2 win at the Emirates condemning the Red Devils to a Christmas at rock bottom of the",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-20T18:49:17.473509+00:00",
@@ -7060,6 +7170,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Arsenal player ratings: Ben White playmaker extraordinaire but Noni Madueke struggles in tense Man Utd win"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-20T20:00:53.217667+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "published": "2026-12-20T18:45:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Palace latest: Frank says Sunderland draw tough to take - 'We must learn'"
     },
     {
       "desc": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership ti",
@@ -7202,6 +7322,16 @@
       "title": "Roy Keane & Ian Wright in heated row live on TV over controversial Gabriel penalty in Arsenal vs Man Utd"
     },
     {
+      "desc": "Liverpool make fresh approach to sign Real Madrid star Endrick on January loan Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T20:00:53.217853+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXc3UGtESUs4MHhsQ0tHZHYxbkhmOG5wUWwxX2p1OFBBeGpsbmk2aEQ0VFVmZVZNQ1lPVlVyR2s2MElqX0Q4MGNuMmVYRjNQcUk1NVZmVE8wZXp0SFRHRkV4M3dMT2N5WTV6am1yNjZvV3kzUzhlNm9Wa1VaVWJaaDZHVGxtSVA1M2xreUktTEI2Y2hDeTlGYjhhd3hReFJWYm5rbEpQc2QtZEN2QmZUMQ?oc=5",
+      "published": "2026-12-20T17:59:42+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Liverpool make fresh approach to sign Real Madrid star Endrick on January loan - Liverpool FC"
+    },
+    {
       "desc": "Ipswich manager Gary O'Neil came under more pressure as his side's run of Premier League matches without a win was exten",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-20T18:00:55.339000+00:00",
@@ -7220,6 +7350,16 @@
       "publisher": "https://www.tottenhamhotspur.com",
       "source": "https://rsshub.app/twitter/user/SpursOfficial",
       "title": "Official Spurs Website - Tottenham Hotspur"
+    },
+    {
+      "desc": "Football news live: Latest Arsenal, Chelsea, Spurs, Liverpool and Man Utd news The Sun",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T20:00:53.217881+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmZreXVFelhrTy1MVzM5dFhlbklCakp1RHNiZW8tNkZQR2FHNkd4VW5Jdl9hRy1zczVlSWY3SjNuWWdvWmdlQ3FSUHlKTDFnaERFNEJLa19WdXJ2M3E1OHN3Q0xWQThqTEZYZUY0bE53MnUxZk9DUnlLYTZTV2g4TE9aR1U3ZURrX25iNTBRVEhjMDYtU0FfWWtmWFJmVE1xZDdPSldKTG5mUnBXZGNxRUkyemRXLVdMRmJpc203R180Z20xVUlSNQ?oc=5",
+      "published": "2026-12-20T17:52:48+00:00",
+      "publisher": "https://www.thesun.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Football news live: Latest Arsenal, Chelsea, Spurs, Liverpool and Man Utd news - The Sun"
     },
     {
       "desc": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
@@ -7272,6 +7412,26 @@
       "title": "Bruno silences the Emirates with his second goal of the game"
     },
     {
+      "desc": "Chelsea Brxlz Stadium Official Chelsea Store",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T20:00:53.217924+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlhwMFpQZTQ5bHVXX1BvcFdwNkhwMUxZc0JGUUM3cEQ0b1p1STQzTVlhSWlRUnZuR0ZLQ3NBNnprZnkxU1FGT0xRTmd0blNENWNteWctbndvOEtRNmlLTGU2RWdTQzFrM2xtRE1UVm4tVE9oa1RmeFAxVmxRRDlvd2F5STZtUm5Rb3hKeGlhSXFVREJoMEM4SlRua29pT2hoT2E1anlmZy1MaW4weWFRWDk5V2tadWQ4aE02UA?oc=5",
+      "published": "2026-12-20T17:45:14+00:00",
+      "publisher": "https://store.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Chelsea Brxlz Stadium - Official Chelsea Store"
+    },
+    {
+      "desc": "Romano: Club Brugge star Forbs among Endrick alternatives Milan are evaluating SempreMilan",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T20:00:53.217940+00:00",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OZ3hGZm9KSjZmcktlanJCQ2lFYzc1M1NtZUpPOVRFaFNSblVPZThzMTZzZi0yT3h1MnF3QnE3d0FPdUgxVGNjd0RaMkVXOFAweXh4Nlc5c2otdkZJNl83UUZ4WGtnV0JkQ2dlSk45UDlwTy12WnBn0gF8QVVfeXFMTmZZUnZJQ0M1S1VRem94QjJQSVY0LWxlUkhLWVhYZHFKbEUzdUZ5QzVkQ2IwXzZDLUNYa1hpVWRhM2tPV05wWExLbGdObkJ6eTV6NXFhSmVlZkJrNVVtelVybjNrRG5IdkJvRXRCLXBEYWNUY3BNdzZPc3Nhcg?oc=5",
+      "published": "2026-12-20T17:40:00+00:00",
+      "publisher": "https://sempremilan.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano: Club Brugge star Forbs among Endrick alternatives Milan are evaluating - SempreMilan"
+    },
+    {
       "desc": "JAMES SHARPE AT THE CITY GROUND: How empty must it feel to be an Everton supporter these days. What is it, beyond habit ",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-20T18:00:55.339184+00:00",
@@ -7290,6 +7450,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Crystal Palace squander 2-0 lead at Sunderland as they concede their 13th goal in the last 15 minutes of a game this season to give down-and"
+    },
+    {
+      "desc": "UEFA Youth League report: Chelsea 1-1 Barcelona Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T20:00:53.217976+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTWlxZE0xUkxidVJ1X3dtd1Q2dlVoVDFjQkpSQWtHMXQ5ZVRxRE1pTjFVRzBGa3BRZUlzYVVQRnNhMGc1Q3k1cjZCS29WNnlXY2V1Mm10MTRodWc1YmRjZDU2T1BsV2NmdXJ4Y2ZmbmIzMk5iYy1kc3lYVjRUVkZJaHJDeVFKTnI0UWVBbktjenFYbjg2MmVN?oc=5",
+      "published": "2026-12-20T17:22:13+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "UEFA Youth League report: Chelsea 1-1 Barcelona - Premier League"
     },
     {
       "desc": "IPSWICH fans serenaded their own boss Gary O'Neil with chants of \"getting sacked in the morning\" after their 4-0 defeat ",
@@ -7702,6 +7872,16 @@
       "title": "'Meant the world to me' - Andy Robertson sends thanks for Anfield reception - Liverpool FC"
     },
     {
+      "desc": "More than £50 million! Manchester United could increase their January transfer budget Dailysports",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T20:00:53.218185+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSk9jSUtMTlVNeWs5cUEtSUxJc0pLTnYzRzJXTjRQeUZYQjc3ZVVKX29qWmFnazFBNUF2YzhsdnZiOVp3Y09wZk9YVVVUdGNLUV8ydlFoN0ZVbTd5Qm40WktxbmVnUE5saEZCTGxuZVBZZjJFNHkzT0pxZy0zbmwyRUZUeTBuRV81cU44SzNUeFRxNXpYdmJSV3pYMm1yVXM2RXFqTUFNVDFCWjMyTlpKbXd2dw?oc=5",
+      "published": "2026-12-20T14:51:47+00:00",
+      "publisher": "https://dailysports.net",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "More than £50 million! Manchester United could increase their January transfer budget - Dailysports"
+    },
+    {
       "desc": "Why Dan Ndoye’s goal was disallowed for Forest vs Everton despite him being onside Nottingham Forest News",
       "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-20T18:49:17.474437+00:00",
@@ -7800,6 +7980,16 @@
       "publisher": "https://store.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Buy 20% Off - Manchester United Store"
+    },
+    {
+      "desc": "Moises Caicedo's message to Chelsea fans ahead of final home game of 2026 | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T20:00:53.218276+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONG9nS2Q0VlZseDlsSVYzVklFei1SUXc3cGE5cndKNGFlWC1uTDZxd2dieHQ1MkM1b3N5OWRqcmJhd25OOEFBR1pFMGgxeWxhOHlDUmtvQXduYm00SW43NTh5QlIyZW1NNjRVNTVkQ3laTUN5V1lQSkxJSWM5WjdjYW5pYkNiSkdGN0FhdEh0ajZyWnNkcDJZWWVoMjdMc0VaN28xTGo0NngzcGY5Y1dycjZwUnY?oc=5",
+      "published": "2026-12-20T14:00:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Moises Caicedo's message to Chelsea fans ahead of final home game of 2026 | News | Official Site - Chelsea Football Club"
     },
     {
       "desc": "Manchester City FC",
@@ -8350,200 +8540,9 @@
       "publisher": "https://www.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Alonso on adapting to face unique Villa challenge | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Newcastle v City: Kick-off time and TV information Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T11:00:53.616615+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ3VOU1Y4MjlwWlpGXzAwOVhoTWNLbGswZWJoWXFUSWZpUjg2dWxqZXV6S3BoLUhJZXBCaDA1UlAtdHEzcExhTng5ekxPaHdlcmN0dFFqSnVoekZ2U2ZWNDJuUGJPV1hnNTFwYmNtTGZsY1dnVzJVVFp0VXVvcVhGZ0dQSDdON3EwUGdv?oc=5",
-      "published": "2026-12-20T08:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Newcastle v City: Kick-off time and TV information - Manchester City FC"
-    },
-    {
-      "desc": "Raya: “We expect a very difficult game” Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T12:00:49.980254+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb3dHZ1FYT3RSZVZ5a01TNGVRNGx5TDQ2T1NWdmdvZVhXSFJjSE14ZUdybVBfakZBeW9IWDRtS0paUVJHamNTeXBIV3U5WThzUmV2MndFbktBX3VqdDhuc1BhQVVNQjlBSU5DanRsX2lWVldobUh4ZThvUGRGMXlMV3BSd0M?oc=5",
-      "published": "2026-12-20T07:57:19+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Raya: “We expect a very difficult game” - Arsenal.com"
-    },
-    {
-      "desc": "Preview: Arsenal v Manchester United Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T08:00:51.976571+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcldkTVBROXMtdG9hblY0NFplcUVua1V1MER5RGxjR0VGN0pOZVV2VXVzT3JGVXpNR2txdmhhemVQRDJVVnFkMUVZMTB2b0FfQ3d6UHdIYm5MRXVmT3FodHlKVjh5VFRtTEk3TGNoNEV5dTNwQVI1aTFTSi1qMl9VTGlIUQ?oc=5",
-      "published": "2026-12-20T07:52:19+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Preview: Arsenal v Manchester United - Arsenal.com"
-    },
-    {
-      "desc": "Inside Training: Watch us prepare for Man United Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T08:12:43.626594+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYnVtdmh0WHVsWnhqSkxWcGNFM2t5LWNzdjVrNWhKQzVXcXltcXh3eTR0a01ZTHFlV1RMbFFRdjBZRzZzVF9vNW91NHg3bDZNT2RBaFZ2blRQeXluYW4xZVJ2bUhmcE5iSHczVFdoQkRXOWZOcEhHZEViSWlBenUzallxckRHcnJMV2I5aGYxVDg2TDQ?oc=5",
-      "published": "2026-12-20T07:52:19+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Inside Training: Watch us prepare for Man United - Arsenal.com"
-    },
-    {
-      "desc": "Preview: Charlton Athletic v Arsenal Women Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T10:00:48.312931+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMl9jMDBaQlVHbTlod1lOY2FCeHdnamFkYkZxU29CdTlaVGNFYzZ2eE5KZUE4YTFFZ0R6LXNDTzdaYjJlaVBJZnBiV3JoZERsWFpwaXlSZWVVSTJ5UjZyeXdCY3d6QzhOMnNGUDZaQ0VXMWFibFppSDNWQk0xS3ZLd3I4YkluTEFqX3gw?oc=5",
-      "published": "2026-12-20T07:52:19+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Preview: Charlton Athletic v Arsenal Women - Arsenal.com"
-    },
-    {
-      "desc": "U18s report: Fulham 4-2 Arsenal Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T10:00:48.312954+00:00",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tRldIMEx5MnVuYVZmTFpuMHlYTjhCR2psNER4cHREcFBGNHJBc2RQTTR4cm1pVlNVY1pBcS1SSnpzWExsSE1KeWJoWVVsVWY2S3QwVXVHeU91emhjbUp3Tm5RMkZBSUJmbURxTmdQbDJMNklfRjhsdWdPZnk?oc=5",
-      "published": "2026-12-20T07:52:19+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "U18s report: Fulham 4-2 Arsenal - Arsenal.com"
-    },
-    {
-      "desc": "BBC FOOTBALL reporter Marc Webber left the Final Score team in stitches after delivering a Christmal carol-inspired matc",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T08:00:51.976627+00:00",
-      "link": "https://www.thesun.co.uk/sport/41459203/bbc-football-reporter-sings-christmas-match-report/",
-      "published": "2026-12-20T07:51:06+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "BBC Sport reporter breaks into song live on Final Score as he delivers ANOTHER Christmas-themed match report"
-    },
-    {
-      "desc": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at wh",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-20T11:00:53.616762+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T07:45:20+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga"
-    },
-    {
-      "desc": "Scott Kerr’s Bridlington Town all set for Tonbridge Angels in FA Trophy quest The Non-League Football Paper",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T15:01:10.804274+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNXhtY0lYb3laNjBUMFNQSXd4T191VTJoVDdkeHJjd0RwbU1RcW4xSnZ0ZVVpa2RVNnY0NFExY1hnNWZxcU91OHFCbWNZcW9tNVY2ekV1MEhXQlBBazNtWG44QmJiazBoSjBPOVMyaFA1QldwR19hclNFMDVYeHFwS2p3ODhvX0VWVGQ1THhIUmpEODlEN2xrWkVRV2JTY3c2VTZOZjRYTi1KTzk1U0VGZ0pQaE5CSXNt?oc=5",
-      "published": "2026-12-20T07:38:20+00:00",
-      "publisher": "https://www.thenonleaguefootballpaper.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Scott Kerr’s Bridlington Town all set for Tonbridge Angels in FA Trophy quest - The Non-League Football Paper"
-    },
-    {
-      "desc": "Gakpo double sees Reds to victory at Anfield Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T08:00:51.976652+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHhLa1M4dkJFcWFHYmdNdkxVN2ZRNG5fRmd2YnR0Yng2clJSVGt1VjRORGtmLUN6UWh3Qko4YTVxdGhhN2I2SXNoTmI4Y05uOWZJQUd3b2hPcnVJbUlhbFE2dEtmTGdkVWVtTjUzZlpKdkJ0TjNyd0p0ZVVmcXBQcC1YdlF6SGVPb3ZuVkpnNkktM3It?oc=5",
-      "published": "2026-12-20T07:21:04+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Gakpo double sees Reds to victory at Anfield - Premier League"
-    },
-    {
-      "desc": "The Villa Christmas Countdown Day 19 Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T08:00:51.976674+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY1I1bGw3cngzcW9HM0RHVk9jYTktYWNQNWVNV3dac2VFcjcyX1djeWZSSjRJOE5FRV9jVnFydUtTTXZKZUNxdUZMYUc1RmFlSzRYdFk3UHJwWVFjallmNnV2d05rSUxJMGZua3NLZjVxN3dHSmxYNG5RWUlTdFpNVlUxaFVtaGhqaGc?oc=5",
-      "published": "2026-12-20T07:21:00+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "The Villa Christmas Countdown Day 19 - Premier League"
-    },
-    {
-      "desc": "Blues looking to continue fine Monday night record Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T08:00:51.976696+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQy1MeEJQc3QwUTVSY2hHU1BhUi1yLV9RVWtxOFNLRUlESmVHNnpqbTE3ajZ3elRPQjRuLXBwUnBBNU9Jd0E3emFYcmlXU2FibXQ2ell6cGp4MVIwQkp1YW5sT3ZKd3REVnpzYjdNaFZwOXVwOVEzYlktbVI1UW8xeDJLQ3AzMUpvMjkyUzdUNTdQVnIwLWphNmxsQ0w?oc=5",
-      "published": "2026-12-20T07:20:55+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Blues looking to continue fine Monday night record - Premier League"
-    },
-    {
-      "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-20T11:00:53.616895+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T07:02:56+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Who am I? Plus today's other quizzes"
-    },
-    {
-      "desc": "Chelsea duo at risk of suspension vs Aston Villa with Xabi Alonso stance revealed Football London",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T08:00:51.976719+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOakpVOWhtRFVxY1BoYWlhNkt6ckd3b0pjaUx1cFpkcmtXVE1KS3FtSXhqNDBPSklhT3h5NEIzN1Y3OVp4emNBSUJWS1Q5cEdZclA2TzVEWHhjVmRWS0FkS3l4bjhSMm4wLUhkd0NVZ2hNN3VpMDVWRW1WRGl5ejB6N0RsZldpZDNMRmh3?oc=5",
-      "published": "2026-12-20T07:02:30+00:00",
-      "publisher": "https://www.football.london",
-      "source": "https://www.thefa.com/rss",
-      "title": "Chelsea duo at risk of suspension vs Aston Villa with Xabi Alonso stance revealed - Football London"
-    },
-    {
-      "desc": "The first of the Solanke misses came inside a minute, the chance to take a grip on the contest poked wide with only Alis",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-20T09:01:06.837350+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16379453/Tottenham-desperation-goals-Dominic-Solankes-struggles-Roberto-Zerbi.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-20T07:00:56+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Tottenham's need for goals is getting more desperate by the game: Spurs must act in the transfer market as Dominic Solanke struggles and £60"
-    },
-    {
-      "desc": "LEADERS Arsenal welcome old foes and joint-bottom Manchester United to the Emirates on Sunday - a full 23 POINTS ahead o",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T08:00:51.976741+00:00",
-      "link": "https://www.thesun.co.uk/sport/41410840/arsenal-man-utd-predictions-free-bets/",
-      "published": "2026-12-20T07:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Arsenal vs Man Utd | Premier League predictions, preview and free bets for Super Sunday showdown"
-    },
-    {
-      "desc": "Kerr’s Brid all set for Angels in Trophy quest The Non-League Football Paper",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T11:00:53.616985+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZzBDQ1hKRHBOTEtqaWF3bEdMc3BmTWh5YVV1MEpmdS1PUy1LQVVfTXpnRXlxMHQ0SkFyaUk4NkVuclJVcmJ0Nll6VnBRVGR2cWNvSDN5clBsVGo4MDdXVUZIUVNwMndpV2E1UlV1U01rd01IODFtWUVHVG5SWDlhNFFiNnpDQ1l1SXd0MUlMRmppeTFBUGNLVm45czRjUmhtY3hLblNaS0RWZGxVSFhHcFgxYkpiOXJLdFJSRUkySjJDUQ?oc=5",
-      "published": "2026-12-20T06:58:14+00:00",
-      "publisher": "https://www.thenonleaguefootballpaper.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Kerr’s Brid all set for Angels in Trophy quest - The Non-League Football Paper"
-    },
-    {
-      "desc": "Arsenal vs Man Utd Referee: Jarred Gillett's Record The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T07:00:55.265730+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbWo5c2lNaVRlcDB3bE1PcWtMYXMzZGFpc0ROclJTelJwR0ZCU25palRRNENLdGN0dmFyMEtkNlBUX1V3UHV2MDRnRXBURTN5dDAwRll1dnU5RFhkVzNqRDE3SEFsTUtsZ0pLQkxpUzU4N0g5NkJudTZZbzBmaW1sS2k3XzRQUHExcGFqUy1QZ0JJbmtVUC1XUld2RnJydw?oc=5",
-      "published": "2026-12-20T06:49:04+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "Arsenal vs Man Utd Referee: Jarred Gillett's Record - The False 9"
-    },
-    {
-      "desc": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in ",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-20T07:00:55.265759+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T06:37:35+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Man Utd's January signings need 'mentality for a relegation battle'"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16295031/Liverpool-4-0-Man-United-PLAYER-RATINGS-Premier-League.html",
     "https://www.thesun.co.uk/sport/41109813/mark-goldbridge-meltdown-liverpool-man-utd-mauricio-pochettino",
     "https://www.thesun.co.uk/sport/41110217/man-utd-worst-defence-europe-crystal-palace",
     "https://www.dailymail.com/sport/football/article-16313467/Gary-Neville-Man-Uniteds-Matthijs-Ligt.html",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHhLa1M4dkJFcWFHYmdNdkxVN2ZRNG5fRmd2YnR0Yng2clJSVGt1VjRORGtmLUN6UWh3Qko4YTVxdGhhN2I2SXNoTmI4Y05uOWZJQUd3b2hPcnVJbUlhbFE2dEtmTGdkVWVtTjUzZlpKdkJ0TjNyd0p0ZVVmcXBQcC1YdlF6SGVPb3ZuVkpnNkktM3It",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjhWTHJsdXdla2JyaUNSM3hrV0hSa2FhUXpKaHhhRnlrd0UxaVBqSDYwdG1vMU8yVEtEc2dqb0xvZ3NCS1Y3LWFBWm9PRHgyNFVKTUp2bUNna2w5S2NZY3hLS3hpc1otNWZRVDV5aFh0Tk9Ib0YtTUpxeHUtdzRFWU16c3R5NXdhMWVv",
     "https://www.dailymail.com/sport/football/article-16379465/Ipswich-boss-Gary-ONeil-serenaded-sacked-morning-chants-fans-rampant-Brighton-run-riot-climb-third.html",
-    "https://www.thesun.co.uk/sport/41462655/man-utd-fans-reckon-wenger-is-being-lined-up"
+    "https://www.thesun.co.uk/sport/41462655/man-utd-fans-reckon-wenger-is-being-lined-up",
+    "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo"
   ],
   "s_overflow": {},
   "schema_version": 4
