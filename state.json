@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 16,
+        "calls": 17,
         "errors": 0,
-        "requests": 16
+        "requests": 17
       }
     },
-    "calls": 16,
+    "calls": 17,
     "date": "2026-12-20",
     "errors": 0,
-    "input_tokens": 99553,
-    "output_tokens": 10538,
-    "requests": 16
+    "input_tokens": 104274,
+    "output_tokens": 11413,
+    "requests": 17
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -4813,41 +4813,6 @@
       "title": "波切蒂诺要求B费改善对裁判的态度",
       "updated_at": "2026-12-04T17:01:05.971906+00:00"
     },
-    "b4f24608f6d7": {
-      "article_title": "Bruno Fernandes reveals why he has paused Man Utd contract talks in incredibly open interview about his future",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "6ac0438d83381383",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 203
-        }
-      ],
-      "created_at": "2026-11-22T11:01:00.142069+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "dc08580bcf72b907",
-      "event_id": "b4f24608f6d7",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-22T11:01:00.142069+00:00",
-          "origin": "created",
-          "title": "Bruno Fernandes reveals why he has paused Man Utd contract talks in incredibly open interview about his future",
-          "url": "https://www.thesun.co.uk/sport/41105481/bruno-fernandes-pauses-man-utd-contract-talks-future"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41105481/bruno-fernandes-pauses-man-utd-contract-talks-future",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 203,
-      "title": "B费暂停与曼联续约谈判：称现在不是合适时机",
-      "updated_at": "2026-11-22T11:01:00.831825+00:00"
-    },
     "b64d99cb8081": {
       "article_title": "Liverpool 0 Leeds 0: Reds rue missed chances against high-flying Whites",
       "attempts": 1,
@@ -6913,6 +6878,41 @@
       "title": "名记Ornstein曝阿森纳对安东尼奥·努萨的冬窗立场",
       "updated_at": "2026-12-15T17:00:59.535862+00:00"
     },
+    "f8e340b9a561": {
+      "article_title": "Cody Gakpo: A very important win for us - we're going in the right direction - Liverpool FC",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "c9fa7989560e9ba0",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 464
+        }
+      ],
+      "created_at": "2026-12-20T04:00:58.595135+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "04d0781a6719304c",
+      "event_id": "f8e340b9a561",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-20T04:00:58.595135+00:00",
+          "origin": "created",
+          "title": "Cody Gakpo: A very important win for us - we're going in the right direction - Liverpool FC",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnc2M0p1THo1U1hWeDRkU09vTHhjdXN1WE8tZUdocHNReldEb1l4eHA1ZUNaQXBLZUgwT0hXLWVDQk9lb0lYcTFOc2ZVc3d5SkJkcFY4TFhQS1N6NnpNeWhVOFFpVzFlVkozaktseTdKRl9hTjFQTi1WbDVjOWE4eFJ3WHR5Y1VyaFVEWmpB"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnc2M0p1THo1U1hWeDRkU09vTHhjdXN1WE8tZUdocHNReldEb1l4eHA1ZUNaQXBLZUgwT0hXLWVDQk9lb0lYcTFOc2ZVc3d5SkJkcFY4TFhQS1N6NnpNeWhVOFFpVzFlVkozaktseTdKRl9hTjFQTi1WbDVjOWE4eFJ3WHR5Y1VyaFVEWmpB",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 464,
+      "title": "利物浦2-1热刺 加克波制胜球助红军安菲尔德取胜",
+      "updated_at": "2026-12-20T04:00:59.659852+00:00"
+    },
     "f90480edd919": {
       "article_title": "The detail behind the deception in Man City 'sham' deals - over 958 pages",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-20",
-  "last_scan_at": "2026-12-20T03:01:02.766874+00:00",
+  "last_scan_at": "2026-12-20T04:00:50.583311+00:00",
   "last_summary_sent_at": "2026-12-19T22:01:36.503575+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,16 @@
   },
   "news_pool": [
     {
+      "desc": "Liverpool 2–1 Tottenham: Gakpo Delivers as Reds Claim Anfield Victory - Anfield Index",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T04:00:50.586739+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSlNVZW9oanRhWmJ0Wnp2dXExOUdCY3J2ellQck5jWjRMSlVMdUI4d0pFdDFkWGdMSFowRlJvSlJSaWZfX1lITjRYM2RLcEljQmNDUjJfTjBVa25CRzQxZG02MnFDeEdzWklmNEpOelVoSmt5VTFMU09tNDN3TWFtMUtHOEp0aUl0eXBYdERzcmVZbEpYRGhPS2RNb1VvVmNJclRvUDBuRTk?oc=5",
+      "published": "2026-12-20T01:47:07+00:00",
+      "publisher": "https://anfieldindex.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Liverpool 2–1 Tottenham: Gakpo Delivers as Reds Claim Anfield Victory - - Anfield Index"
+    },
+    {
       "desc": "Man City News Today: Haaland Double, Donnarumma Error and Appeal Hearing (20 December) The False 9",
       "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-20T02:10:47.245492+00:00",
@@ -7050,6 +7060,16 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Man City News Today: Haaland Double, Donnarumma Error and Appeal Hearing (20 December) - The False 9"
+    },
+    {
+      "desc": "Kyreece Moore Queens Park Rangers U21 Midfielder, Profile & Stats Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-20T04:00:50.586829+00:00",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50Tk1wZmdWbFpCRl9RV0xMaV9QZTNQZFBjd1Ftekt6dEsxUWxwSGE3ZU9yOS1UUGs4cHhzLVRTcWIyeGEwQUNzcEVmWDBWcnFZUWVfZ0pTaXoxampKQldET1RYZzVOcWRoaFJrNGxjamV5enBrdFhR?oc=5",
+      "published": "2026-12-20T00:30:23+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Kyreece Moore Queens Park Rangers U21 Midfielder, Profile & Stats - Premier League"
     },
     {
       "desc": "Premier League Title Race: City Cut Arsenal Lead to Three The False 9",
@@ -8520,30 +8540,9 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Former Manchester United star Antony charged with assaulting girlfriend in the UK by Brazilian prosecutors"
-    },
-    {
-      "desc": "Tottenham Hotspur U18 v Chelsea U18 | Match | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-19T11:00:52.306983+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixwRBVV95cUxQWF90V041UGMtQWh5VGw4SlFRTmlwY0FGWThydUxvWmhJRTE1SWROakFJWFlNcDR2bVFLNVY2SkUxWDlNUTN5UnZWNUVpWW5raWlISm9SUDVCT3Q4Y2RDdnlKM3FVSVhXdmdJZHFvNDFvM2JrY1dPbFV3aW1DQVdKeTBocXY3aFF2X1ZDVnd5czVNZExxMHZONFBQQmtSVmF1WUZEMWhKRU9PTHJZd2lHVmw1WEZoQk1hSG9FSzRUMFA1MHNNRGV6Vk1Hdm93VWRfdFBEajdWWGdqS1FrZWRGX2tkUFludXBhNVdLeW5xNHctRV9xc3JWX20xV1YyWFZORlpWRHhsYkpCbnNqckhuekZ2cmwySUdVaEs5RVlLLWl0eWliRWlSbTMxMWZ1WjdTMllnekl0X0R3MGJfaXNaSnVGLV9vLWo4cG1XMEE2N1d5dFVseFFhd2tOSGMyM0ZkVzRUSVNKbThwT0xKWUl4a0xfVFBfb3E0LVhCUVM1TGxMeVFYTThHX0lRdTZlSW9GSTZJNjI4OUs4aFVPWFk2Q1AyeHJ0VjR3Y3BreGdXZ3VCUDQ3XzZFSzM5QzByUE53MmlfejlUMm5Hbml4M3ZMeXFPMnRjLW1mYm1MWEZmUHVKeTZHdEJpLVdiYVhDQzd1WjRsN3YyZGh3SHI0TFlLUjliRndJNEhJUDh4c2lNUXZRdnV4N19LTTBPNXlPbXBDenFWajhEV3hraWpFeFM3OTMzRjBxV003aUxrYVRIcFBMM3hzTkY4?oc=5",
-      "published": "2026-12-19T10:50:36+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Tottenham Hotspur U18 v Chelsea U18 | Match | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "MANCHESTER UNITED’S players do not have the mentality to stay up. People can point at the ownership, the board, the mana",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-19T11:00:52.307016+00:00",
-      "link": "https://www.thesun.co.uk/sport/41442903/man-utd-relegation-mauricio-pochettino-troy-deeney-arsenal/",
-      "published": "2026-12-19T10:42:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd’s players don’t have the mentality to stay up and Poch doesn’t seem to understand quite how bad the situation is"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41105481/bruno-fernandes-pauses-man-utd-contract-talks-future",
     "https://www.bbc.co.uk/sport/football/articles/cyvz6r4g1jqo",
     "https://www.dailymail.com/sport/football/article-16308805/Liverpool-vs-Manchester-United-Premier-League-Mauricio-Pochettino-takes-charge-Red-Devils-time-rivals-head-head-Anfield.html",
     "https://www.bbc.co.uk/sport/football/articles/cw0k6x0764ero",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo",
     "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o",
     "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o",
-    "https://www.dailymail.com/sport/football/article-16382689/Tottenham-penalty-Liverpool-Roberto-Zerbi.html"
+    "https://www.dailymail.com/sport/football/article-16382689/Tottenham-penalty-Liverpool-Roberto-Zerbi.html",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnc2M0p1THo1U1hWeDRkU09vTHhjdXN1WE8tZUdocHNReldEb1l4eHA1ZUNaQXBLZUgwT0hXLWVDQk9lb0lYcTFOc2ZVc3d5SkJkcFY4TFhQS1N6NnpNeWhVOFFpVzFlVkozaktseTdKRl9hTjFQTi1WbDVjOWE4eFJ3WHR5Y1VyaFVEWmpB"
   ],
   "s_overflow": {},
   "schema_version": 4
