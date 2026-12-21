@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2026-12-22",
     "errors": 0,
-    "input_tokens": 17535,
-    "output_tokens": 2238,
-    "requests": 3
+    "input_tokens": 23909,
+    "output_tokens": 2748,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -402,6 +402,41 @@
       "telegram_message_id": 383,
       "title": "德泽尔比回应乌多吉清空社媒：有话直说，我门开着",
       "updated_at": "2026-12-10T19:01:08.261761+00:00"
+    },
+    "0babab16cc24": {
+      "article_title": "Ian Ure dead at 87: Man Utd and Arsenal icon who broke world transfer record TWICE dies as touching tributes are paid",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "3d598afddd88fa44",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 482
+        }
+      ],
+      "created_at": "2026-12-21T18:01:00.025649+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "f483ff55709e3cfa",
+      "event_id": "0babab16cc24",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-21T18:01:00.025649+00:00",
+          "origin": "created",
+          "title": "Ian Ure dead at 87: Man Utd and Arsenal icon who broke world transfer record TWICE dies as touching tributes are paid",
+          "url": "https://www.thesun.co.uk/sport/41473282/ian-ure-dead-man-utd-arsenal-icon"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://www.thesun.co.uk/sport/41473282/ian-ure-dead-man-utd-arsenal-icon",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 482,
+      "title": "曼联与阿森纳名宿伊恩·尤尔逝世，享年87岁",
+      "updated_at": "2026-12-21T18:01:00.692144+00:00"
     },
     "0cee4c20dc3b": {
       "article_title": "Man City will take action and demand 'full explanation' as boss Enzo Maresca hits out after side are denied 'blatant' last-minute penalty ag",
@@ -1382,41 +1417,6 @@
       "telegram_message_id": 256,
       "title": "托马斯·弗兰克执教水晶宫首胜，伯恩茅斯十连胜逆转，布莱顿大胜",
       "updated_at": "2026-11-27T06:00:55.797505+00:00"
-    },
-    "2f0944034e8d": {
-      "article_title": "Ex-Arsenal ace Tomas Rosicky among two ex-Premier League stars sacked by Europa League side after woeful run of results",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "52aa91ce641da7f7",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 220
-        }
-      ],
-      "created_at": "2026-11-23T17:01:14.323802+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "ce3194630c9f84eb",
-      "event_id": "2f0944034e8d",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-23T17:01:14.323802+00:00",
-          "origin": "created",
-          "title": "Ex-Arsenal ace Tomas Rosicky among two ex-Premier League stars sacked by Europa League side after woeful run of results",
-          "url": "https://www.thesun.co.uk/sport/41118564/arsenal-tomas-rosicky-brian-priske-sacked-sparta-prague"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41118564/arsenal-tomas-rosicky-brian-priske-sacked-sparta-prague",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 220,
-      "title": "罗西基被布拉格斯巴达解雇体育总监职务",
-      "updated_at": "2026-11-23T17:01:15.169554+00:00"
     },
     "30bdaccc7165": {
       "article_title": "Man Utd WILL get relegated predicts Premier League supercomputer but there’s a silver lining for Pochettino’s flops",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-21",
-  "last_scan_at": "2026-12-21T17:00:58.762708+00:00",
+  "last_scan_at": "2026-12-21T18:00:57.254656+00:00",
   "last_summary_sent_at": "2026-12-20T22:01:49.015644+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,76 @@
     "updated_at": "2026-12-20T22:01:48.992562+00:00"
   },
   "news_pool": [
+    {
+      "desc": "BURNLEY have been hit with a transfer embargo by the EFL after failing to file their accounts to Companies House on time",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T18:00:57.258073+00:00",
+      "link": "https://www.thesun.co.uk/sport/41473755/burnley-transfer-embargo-championship-companies-house/",
+      "published": "2026-12-21T17:53:18+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Burnley hit by transfer embargo in major blow to Championship survival hopes after just two wins all season"
+    },
+    {
+      "desc": "PREMIER LEAGUE cult hero David Bentley appeared to be thrown out of Ally Pally by security at the World Darts Championsh",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T18:00:57.258184+00:00",
+      "link": "https://www.thesun.co.uk/sport/41472863/david-bentley-thrown-out-of-ally-pally/",
+      "published": "2026-12-21T17:27:39+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Premier League cult hero, 42, thrown out of Ally Pally by security at World Championship… but all is not what it seems"
+    },
+    {
+      "desc": "At present, the club's full-year wage bill comes in at around £302million, with the most recent financial results showin",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-21T18:00:57.258245+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16386149/Manchester-United-NO-relegation-clauses-drop-Championship.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-21T17:16:01+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Manchester United stars have NO relegation clauses in event of drop to Championship - with Red Devils' current wage bill at £302MILLION"
+    },
+    {
+      "desc": "Frank must be sick of the sight of the fourth official raising his board. Palace have now dropped seven points from winn",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-21T18:00:57.258281+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16385309/crystal-palace-thomas-frank-lead-collapse.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-21T17:13:06+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Why Crystal Palace can't hold onto a lead: WILL PICKWORTH reveals the repeated stoppage-time mistakes that have cost Thomas Frank SEVEN poin"
+    },
+    {
+      "desc": "MANCHESTER UNITED have paid an emotional tribute to cult hero Ian Ure following his death at the age of 87. The Scot hea",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T18:00:57.258307+00:00",
+      "link": "https://www.thesun.co.uk/sport/41473282/ian-ure-dead-man-utd-arsenal-icon/",
+      "published": "2026-12-21T17:05:18+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Ian Ure dead at 87: Man Utd and Arsenal icon who broke world transfer record TWICE dies as touching tributes are paid"
+    },
+    {
+      "desc": "There were two moments of real attacking quality from Man United against Arsenal at the Emirates on Sunday. They both in",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-21T18:00:57.258337+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16385055/Rashford-Keane-Pochettino-Manchester-United-Holt.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-21T17:00:49+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Roy Keane is wrong - this is why Mauricio Pochettino must make Marcus Rashford his main man to rescue Man United from relegation, writes OLI"
+    },
+    {
+      "desc": "The fact O'Neil was facing the sack after just 181 days in charge was one of football's worst kept secrets even before I",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-21T18:00:57.258368+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16385817/gary-oneil-ipswich-town-manager.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-21T17:00:24+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Inside the miserable final days of Gary O'Neil at Ipswich Town - as club forced to cancel night out at Ally Pally and shelve plans to bring "
+    },
     {
       "desc": "IPSWICH TOWN have slashed the price of their official 2027 calendar in an awkward gaffe following the sacking of Gary O'",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7070,6 +7140,16 @@
       "publisher": "https://www.arsenal.com",
       "source": "https://rsshub.app/twitter/user/Arsenal",
       "title": "The best moments from Arteta's first seven years - Arsenal.com"
+    },
+    {
+      "desc": "United saddened by passing of Ian Ure Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T18:00:57.258433+00:00",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yTWFLSVJtWUJRclY5Umk0Y21zVnF3OFl3R1Q1SUZ2alg0Nmctd2tkWGJuV0VRZ2x4S3FMMFJwOXMzbTlIV3pfSnpmZ2w2SERyUllfOWZKNGxUNER4Yk1nOEtfLXdjQVZsbVRrbXpnYXQxUk5FdWFv?oc=5",
+      "published": "2026-12-21T16:03:56+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "United saddened by passing of Ian Ure - Manchester United"
     },
     {
       "desc": "BEN WHITE should not have any problems making his New Year’s resolutions. The Arsenal defender is in fine form right now",
@@ -7152,6 +7232,16 @@
       "title": "Indian football chief 'fully supports' British players wanting call-up"
     },
     {
+      "desc": "Watch U18s highlights: Liverpool 4-0 Newcastle United Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T18:00:57.258649+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSmpGS2VqVHR6dHpENFp2UG1BSUJTV0VOYzVfLXEzU3JZd3FiTUZibmkwU0tUM1pVSXFPSEkxcXFRSHpTYVNveGFDNHNWUXpsd0IwSmZDZ3dEMXpXODdIc3l1c2dSY255STdycGE1VGxET2x4UDRhSi1DVTg0NUdEYk0tMmVsb0F4T1VIbjBB?oc=5",
+      "published": "2026-12-21T15:03:33+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Watch U18s highlights: Liverpool 4-0 Newcastle United - Liverpool FC"
+    },
+    {
       "desc": "Watch: A Haaland goal against every Premier League opponent Manchester City FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-21T15:01:04.882543+00:00",
@@ -7170,6 +7260,16 @@
       "publisher": "https://tickets.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "My Account | Tickets - Man City - Manchester City FC"
+    },
+    {
+      "desc": "Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T18:00:57.258756+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HRktVZ0dQVGRlWEhfWjc1ekhRVS1sQ1ZYbEFreFh2NjVsVDZJTzRYd2VjbldTVDRyU080MUdJdzJORlRES1FxUUZ6UXhqYWc?oc=5",
+      "published": "2026-12-21T14:58:07+00:00",
+      "publisher": "https://tickets.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "- Manchester City FC"
     },
     {
       "desc": "Liverpool: GAME OVER as winger has ‘decided to leave’ Anfield – Fabrizio Romano Football365",
@@ -7350,6 +7450,16 @@
       "publisher": "https://www.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Veerle Buurman signs new Chelsea contract! | News | Official Site - Chelsea Football Club"
+    },
+    {
+      "desc": "Veerle Buurman explains why she 'needed to stay' at Chelsea after signing new contract | News | Official Site Chelsea Fo",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T18:00:57.259104+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHhzSFRMeF9iN3BIWTRpZ1Z4MzVNcnBlMGQyOFVOVWFMU1ZYS2NpT1QtcTBfU09CZVNWR3lQVmRTWVZRNVhZVzFHM1JhenIwb2ViZWdrTDdHbmREMS13MEY0REx4N2wtdno3dHlNWnozTHZDZ2UyYjZ2aGl1SXpQTWRjLWtFd09jWXloTGNDWUhSaERzaFg4bDI2Y3JJcldqSUJlS1ZR?oc=5",
+      "published": "2026-12-21T13:30:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Veerle Buurman explains why she 'needed to stay' at Chelsea after signing new contract | News | Official Site - Chelsea Football Club"
     },
     {
       "desc": "Foden to Bayern: TEAMtalk Says Kompany Approves, No Fee or Bid Reported The False 9",
@@ -7700,6 +7810,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Tottenham agree to sell Richarlison to Trabzonspor"
+    },
+    {
+      "desc": "Digital Gift Card FAQs | Liverpool FC Official Store Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T18:00:57.259391+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpODFUaDhuR2hQUVJaaGxLdVpNVlV3WmlqVUJYLUtuR0t0MGdWQURxWlVBUXgtemxxcmhjN0RXSkNoS0EyUDh3a291aGVyQUlNVXJpWjZKNWgyekdvMnpWY2ZIQ0RTb1dodXhwcUY0UzNhNGJCRmEyUFhrd1RrQQ?oc=5",
+      "published": "2026-12-21T10:29:57+00:00",
+      "publisher": "https://store.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Digital Gift Card FAQs | Liverpool FC Official Store - Liverpool FC"
     },
     {
       "desc": "Tevez, who played on both sides, scored four while Messi bagged a hat-trick. Giggs also scored a beautiful chip and set ",
@@ -8420,130 +8540,9 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Bayern confident of Ngumoha deal - Monday's gossip"
-    },
-    {
-      "desc": "Every word from Arteta's post-Man United press conference Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T00:00:53.927902+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa2NpNnFGbFk1R3lQMUM2Smh5ejlyS09rUVZiOUNBZ21uNFhFTk1pTFkzbXU4dndJc0loUnlQbW1aOW9zdl9Vdno1M3hzemhXSXRSS0FiRVBpSkhzUEd6VjYtSlBsOUUweHpoY1lvYVNWd3JCNDlzRTI0SzNiemJEUkl0ZmtBbzBXM3FWVzViOWk3a0NqUW1VRmllemdEaUk?oc=5",
-      "published": "2026-12-20T20:45:05+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Every word from Arteta's post-Man United press conference - Arsenal.com"
-    },
-    {
-      "desc": "OLIVER HOLT AT THE EMIRATES: An abridged and incomplete version of A Christmas Carol played out at The Emirates on Sunda",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-20T21:01:08.585637+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16379475/Arsenal-Man-United-report-Premier-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-20T20:35:04+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Arsenal made impoverished Man United look semi-competent with two gifts but the fallen kings weren't good enough to take advantage... they'r"
-    },
-    {
-      "desc": "Everton Sign Johnson As McNeil Departs Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T04:00:54.479995+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQzdaQjZXQUt5emlfYnVSbUtFb2ltVGRvQ0Jfdnh5bnhGQ242WVVMZDBialpYWEtCbXpYNFZNM2E0TTRaeUdPNnZTV2hGeWZRZ0NwcmZZTWRfV0pFWW50N0V0LW1DdF9KMkZnWDNvaWVkQ0tBS2hKZXBzWVBpRGc1b0N6VUgxT3owUVZGaw?oc=5",
-      "published": "2026-12-20T20:35:02+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Everton Sign Johnson As McNeil Departs - Premier League"
-    },
-    {
-      "desc": "Ipswich part company with Gary O’Neil after 4-0 Brighton hammering Digg",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T21:01:08.585658+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11QjIyWm45TGxfYVhSaGwxckhfN1JWLUZqZExFZkZDYmZZRjFHZHdZdF9jMmRZMko5Z0VtcVRXOGhuLTFqdXRz?oc=5",
-      "published": "2026-12-20T20:30:57+00:00",
-      "publisher": "https://digg.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Ipswich part company with Gary O’Neil after 4-0 Brighton hammering - Digg"
-    },
-    {
-      "desc": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T21:58:43.484727+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUZaa2E4RE5ReWo0aVJBTU81WEFEd3R2Qk82X1BzSmRrOWgtc3ZRUGd0RHJBdXZabXdZc0hXZ2JZZkZiX0MtOHh6ejNwV3E0U0tOUHNkNG11TDFucENRcElsZi1kdTItQVg3QTNmakFSQ0JHMTFCQkhyVjlUQXRJUWtTajZHVHNhQ2pheTlwcHo0TzNPMDRHU1J0VnZoQQ?oc=5",
-      "published": "2026-12-20T20:29:49+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "Pochettino: We'll win games playing like that Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T21:58:43.484751+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRnZwVGVoUGNBQjJWSlNHTTdHQW43Z0s1SUdyajZ6Y1NHejktaG9RcG1kbVNpYU5FTjhUU1AwX1ZvY1l0NzZLSFdieEVCMVcxQWJORXpsT3Q5M21IU28wVVBEdlRHTkttU1NMNXh3cngtcXZhUW1mQWVHamIxMHZjSlhDb1hPZzNzNnVR?oc=5",
-      "published": "2026-12-20T20:25:04+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Pochettino: We'll win games playing like that - Manchester United"
-    },
-    {
-      "desc": "DAVID MOYES told Thierno Barry to stop falling over and start acting like a 6ft 4in centre-forward as he laid into his o",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T21:01:08.585678+00:00",
-      "link": "https://www.thesun.co.uk/sport/41464093/stop-falling-over-and-act-6ft-4-says-moyes/",
-      "published": "2026-12-20T20:18:38+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "‘Stop falling over and act like a 6ft 4in striker!’ – Everton boss David Moyes in savage rant at OWN PLAYER after defeat"
-    },
-    {
-      "desc": "MANCHESTER UNITED star Bryan Mbeumo could be set for an injury lay-off after the winger was seen limping after their 3-2",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T21:01:08.585711+00:00",
-      "link": "https://www.thesun.co.uk/sport/41464114/man-utd-injury-blow-bryan-mbeumo-limping-arsenal-defeat/",
-      "published": "2026-12-20T20:14:42+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd fear massive injury blow as Bryan Mbeumo spotted LIMPING through Emirates after being subbed in Arsenal loss"
-    },
-    {
-      "desc": "Roy Keane and Micah Richards had a heated debate about Marcus Rashford following the Manchester United player’s performa",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-20T21:01:08.585727+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13626292/marcus-rashford-debate-every-word-of-roy-keane-and-micah-richards-heated-exchange-about-the-man-utd-player",
-      "published": "2026-12-20T20:10:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Rashford debate: EVERY word of Keane and Richards' heated exchange"
-    },
-    {
-      "desc": "Pochettino: We fought from the beginning Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T21:01:08.585744+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVdVblI3aFU2NkxHLU5nRHg4SVZ6NEpFenJCdkw2WDlYaEpMM0pPR1BjMzFmVUs3aWx3dElnTWFhQlZQNzhrOW5KVlNVUkVCak1qQW9xdW5Rb1RfUlM3UVljRGRWNVBTV1d1VmU5c09XT3JkQ3doSXg0V0hRajdFSXNyNG52SUthYk1LRGtvMWkydVQxMGVXR1JfTXZKRGZ4SnhB?oc=5",
-      "published": "2026-12-20T20:09:21+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Pochettino: We fought from the beginning - Manchester United"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-20T21:01:08.585779+00:00",
-      "link": "https://www.skysports.com/football/live-blog/12040/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "published": "2026-12-20T20:09:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Ipswich latest: Keane says Ipswich 'lost trust' in O'Neil"
-    },
-    {
-      "desc": "Ticketing Account - Tickets - Liverpool FC Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T23:00:54.389125+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FR2xESk1GeVdyRWxnbTJDcFZxcUowREJXQzJkN1JRSVdleDJwd3M3LWNTVFFTd3YtNUxVeXRzR2R5TERISFJrT0d6UWFxcE1URjdyeTVkVQ?oc=5",
-      "published": "2026-12-20T20:03:24+00:00",
-      "publisher": "https://ticketing.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Ticketing Account - Tickets - Liverpool FC - Liverpool FC"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41118564/arsenal-tomas-rosicky-brian-priske-sacked-sparta-prague",
     "https://www.skysports.com/football/news/12040/13615438/david-raya-injury-arsenal-goalkeeper-avoids-surgery-and-blow-is-not-as-bad-as-first-feared-says-mikel-arteta",
     "https://www.thesun.co.uk/sport/41121126/man-utd-news-mauricio-pochettino-relegation",
     "https://www.thesun.co.uk/sport/41121753/mauricio-pochettino-man-utd-january-transfer-window",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o",
     "https://www.thesun.co.uk/sport/41468429/roy-keane-micah-richards-sky-sports-ipswich-next-manager",
     "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo",
-    "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo"
+    "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo",
+    "https://www.thesun.co.uk/sport/41473282/ian-ure-dead-man-utd-arsenal-icon"
   ],
   "s_overflow": {},
   "schema_version": 4
