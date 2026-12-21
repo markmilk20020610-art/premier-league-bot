@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 16,
+        "calls": 17,
         "errors": 0,
-        "requests": 16
+        "requests": 17
       }
     },
-    "calls": 16,
+    "calls": 17,
     "date": "2026-12-21",
     "errors": 0,
-    "input_tokens": 101467,
-    "output_tokens": 10211,
-    "requests": 16
+    "input_tokens": 107249,
+    "output_tokens": 10979,
+    "requests": 17
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2748,41 +2748,6 @@
       "title": "曼城财务违规上诉今日开庭",
       "updated_at": "2026-12-14T11:00:56.939089+00:00"
     },
-    "65c0a0cb8a8d": {
-      "article_title": "Gary Neville tears into Man United's Matthijs de Ligt for 'unforgivable' defending that led to Leny Yoro's red card - and claims duo played",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "fa242e0544504116",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 215
-        }
-      ],
-      "created_at": "2026-11-23T02:00:59.320893+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "3710e118948719ac",
-      "event_id": "65c0a0cb8a8d",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-23T02:00:59.320893+00:00",
-          "origin": "created",
-          "title": "Gary Neville tears into Man United's Matthijs de Ligt for 'unforgivable' defending that led to Leny Yoro's red card - and claims duo played",
-          "url": "https://www.dailymail.com/sport/football/article-16313467/Gary-Neville-Man-Uniteds-Matthijs-Ligt.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16313467/Gary-Neville-Man-Uniteds-Matthijs-Ligt.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 215,
-      "title": "利物浦4-0十人曼联，波切蒂诺首秀惨败，内维尔怒批德利赫特防守",
-      "updated_at": "2026-11-23T02:00:59.858267+00:00"
-    },
     "6709f14f0a5a": {
       "article_title": "Europa Fight League! Marseille hooligans descend on Levski Sofia end after 'Nazi salute' - while Besiktas match is SUSPENDED due to pro-Pale",
       "attempts": 1,
@@ -4182,6 +4147,41 @@
       "telegram_message_id": 431,
       "title": "曼联瞄准施洛特贝克补强防线，多特标价曝光",
       "updated_at": "2026-12-17T11:01:03.661739+00:00"
+    },
+    "95de50571a86": {
+      "article_title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "bfdc9a4b4951bd05",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 477
+        }
+      ],
+      "created_at": "2026-12-21T05:00:58.037222+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "b0d05f57a588dc5e",
+      "event_id": "95de50571a86",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-21T05:00:58.037222+00:00",
+          "origin": "created",
+          "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 477,
+      "title": "曼联圣诞垫底，波切蒂诺称“灾难”但坚信保级",
+      "updated_at": "2026-12-21T05:00:58.827129+00:00"
     },
     "975d55a8159b": {
       "article_title": "Glazers ‘likely to SELL Man Utd if Mauricio Pochettino can’t turn things around’, say pals",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-21",
-  "last_scan_at": "2026-12-21T04:00:54.476403+00:00",
+  "last_scan_at": "2026-12-21T05:00:52.748245+00:00",
   "last_summary_sent_at": "2026-12-20T22:01:49.015644+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7060,6 +7060,16 @@
       "publisher": "https://www.allfootballapp.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Fabrizio Romano: Man United have around £50m to spend in January, with Joshua Zirkzee's sale key - AllFootball"
+    },
+    {
+      "desc": "Liverpool Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T05:00:52.750732+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV1RxaDFxV0gtNXhrWkZCY2d6dkRSc0tLMnlHMzdteFpLNmdSVWpwaEFyX2Zjek85elRvNWo1UmZvdTFTUHQ0UEN5VlYxenNvazh4Q3ZVX3F3VTZfQTdrNXdSU3VXcEdxX2RUOHhhcE84OVpqXzRiSEdOcXVzdzVxY3dsYjExR0ttV0E?oc=5",
+      "published": "2026-12-21T02:54:16+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Liverpool - Liverpool FC"
     },
     {
       "desc": "Italy’s U17s keep collecting trophies with World Cup win, reports say Digg",
@@ -8530,20 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Shocking moment dancing Peter Crouch FALLS OFF stage during Kasabian gig hours after downing beer at Ally Pally darts"
-    },
-    {
-      "desc": "EX-ARSENAL and Manchester City star Oleksandr Zinchenko has joined Royal Antwerp after six months without a club. Zinche",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T14:37:02.316022+00:00",
-      "link": "https://www.thesun.co.uk/sport/41460426/arsenal-royal-antwerp-man-city-oleksandr-zinchenko/",
-      "published": "2026-12-20T14:12:59+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Forgotten Arsenal star and Premier League champion, 30, joins Royal Antwerp on free transfer after six months unemployed"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16313467/Gary-Neville-Man-Uniteds-Matthijs-Ligt.html",
     "https://www.bbc.co.uk/sport/football/videos/c933g77knz00o",
     "https://www.thesun.co.uk/sport/41110978/chelsea-emmanuel-emegha-robbed",
     "https://www.dailymail.com/sport/football/article-16314883/man-united-pochettino-liverpool-carrington-training.html",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41462655/man-utd-fans-reckon-wenger-is-being-lined-up",
     "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo",
     "https://www.thesun.co.uk/sport/41464102/gary-oneil-sacked-ipswich-brighton-defeat",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rUmRNTGdlSU9Tb0o5Vk9IaHE3LW9GaXpjNWZZN3h3VGl5M0trcVBxRjlsbXJBaVZMVlRSTG1sQURKSXlESHg0NXNsMElpZTN6UFVHbzczakw"
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rUmRNTGdlSU9Tb0o5Vk9IaHE3LW9GaXpjNWZZN3h3VGl5M0trcVBxRjlsbXJBaVZMVlRSTG1sQURKSXlESHg0NXNsMElpZTN6UFVHbzczakw",
+    "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po"
   ],
   "s_overflow": {},
   "schema_version": 4
