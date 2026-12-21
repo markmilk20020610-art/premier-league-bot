@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 15,
+        "calls": 16,
         "errors": 0,
-        "requests": 15
+        "requests": 16
       }
     },
-    "calls": 15,
+    "calls": 16,
     "date": "2026-12-21",
     "errors": 0,
-    "input_tokens": 95098,
-    "output_tokens": 9686,
-    "requests": 15
+    "input_tokens": 101467,
+    "output_tokens": 10211,
+    "requests": 16
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3903,41 +3903,6 @@
       "title": "斯特林危险驾驶及持有笑气被判缓刑，免于入狱",
       "updated_at": "2026-11-25T14:01:01.201572+00:00"
     },
-    "89a31871d9bf": {
-      "article_title": "Man Utd have worst defence in EUROPE with even more goals conceded than Prem basement boys Crystal Palace",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "00eb85b4e7d312ed",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 213
-        }
-      ],
-      "created_at": "2026-11-22T22:00:56.835333+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "ad8c252d63748f05",
-      "event_id": "89a31871d9bf",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-22T22:00:56.835333+00:00",
-          "origin": "created",
-          "title": "Man Utd have worst defence in EUROPE with even more goals conceded than Prem basement boys Crystal Palace",
-          "url": "https://www.thesun.co.uk/sport/41110217/man-utd-worst-defence-europe-crystal-palace"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41110217/man-utd-worst-defence-europe-crystal-palace",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 213,
-      "title": "曼联被曝成欧洲防守最差球队，丢球数超水晶宫",
-      "updated_at": "2026-11-22T22:00:57.582206+00:00"
-    },
     "8b196c67ddeb": {
       "article_title": "Poch: Man Utd 'good enough' to stay up despite dropping joint-bottom",
       "attempts": 1,
@@ -4462,6 +4427,41 @@
       "telegram_message_id": 271,
       "title": "曼联主场0-4惨败布伦特福德，创89年耻辱纪录",
       "updated_at": "2026-11-28T20:21:22.794972+00:00"
+    },
+    "9f39353ddb06": {
+      "article_title": "Joint statement from Premier League, FA, EFL and WSL - Premier League",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "818398cc778ef46f",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 476
+        }
+      ],
+      "created_at": "2026-12-21T04:00:57.634513+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "9e1c453306c053c8",
+      "event_id": "9f39353ddb06",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-21T04:00:57.634513+00:00",
+          "origin": "created",
+          "title": "Joint statement from Premier League, FA, EFL and WSL - Premier League",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rUmRNTGdlSU9Tb0o5Vk9IaHE3LW9GaXpjNWZZN3h3VGl5M0trcVBxRjlsbXJBaVZMVlRSTG1sQURKSXlESHg0NXNsMElpZTN6UFVHbzczakw"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rUmRNTGdlSU9Tb0o5Vk9IaHE3LW9GaXpjNWZZN3h3VGl5M0trcVBxRjlsbXJBaVZMVlRSTG1sQURKSXlESHg0NXNsMElpZTN6UFVHbzczakw",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 476,
+      "title": "英超、英足总、EFL与WSL发布联合声明",
+      "updated_at": "2026-12-21T04:00:58.945161+00:00"
     },
     "a1bb4c61f3bf": {
       "article_title": "West Ham star Tomas Soucek left covered in blood after horror collision with Scott Parker still winless as Hammers boss",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-21",
-  "last_scan_at": "2026-12-21T03:01:03.841065+00:00",
+  "last_scan_at": "2026-12-21T04:00:54.476403+00:00",
   "last_summary_sent_at": "2026-12-20T22:01:49.015644+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,26 @@
   },
   "news_pool": [
     {
+      "desc": "Misc Rumor RealGM",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T04:00:54.479224+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zdzBDTDU0aDJ5aC03VlVTaEdHTW1aNlNDVVhKWFdpTk81OHZHZ05YTjQ4R1NTaWdGYW1BbDEwUENrMzM3UUhiWnlXV0VTRU5VUWhtNzZraFJHdFZpMDktdkJMSHVHMFIz?oc=5",
+      "published": "2026-12-21T03:49:03+00:00",
+      "publisher": "https://soccer.realgm.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Misc Rumor - RealGM"
+    },
+    {
+      "desc": "Fabrizio Romano: Man United have around £50m to spend in January, with Joshua Zirkzee's sale key AllFootball",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T04:00:54.479261+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLU5CcURZOTBnYlFJdU85N3ZMVnB2QXY0VVROUXB2QzRxdUhMN2VrSzNhVXV0ZkJGT0N6RWJpU1FnTHhrRm9mNy1lT3ZoZEtmdlhhT3VCc2ZxS3VId0tnV19nUVB4Q1BUNThmTmZrNUNVOVRETlZ6cEw0azlMZWItS2ZsT2hHTkxqanVaZ00yaw?oc=5",
+      "published": "2026-12-21T03:39:20+00:00",
+      "publisher": "https://www.allfootballapp.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano: Man United have around £50m to spend in January, with Joshua Zirkzee's sale key - AllFootball"
+    },
+    {
       "desc": "Italy’s U17s keep collecting trophies with World Cup win, reports say Digg",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-21T03:01:03.843711+00:00",
@@ -7060,6 +7080,16 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Man City News Today: Haaland Double, Donnarumma Error and Appeal Hearing (21 December) - The False 9"
+    },
+    {
+      "desc": "Joint statement from Premier League, FA, EFL and WSL Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T04:00:54.479327+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rUmRNTGdlSU9Tb0o5Vk9IaHE3LW9GaXpjNWZZN3h3VGl5M0trcVBxRjlsbXJBaVZMVlRSTG1sQURKSXlESHg0NXNsMElpZTN6UFVHbzczakw?oc=5",
+      "published": "2026-12-21T00:50:44+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Joint statement from Premier League, FA, EFL and WSL - Premier League"
     },
     {
       "desc": "Hugo Lloris is hanging up the gloves at 39, Romano reports Digg",
@@ -7120,6 +7150,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Match of the Day"
+    },
+    {
+      "desc": "Carrick: We're making it difficult for ourselves Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T04:00:54.479566+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYndwbGJDazhHeURlWFFZMGZPZC1rOUZ0UUtLVkF2RW5rbkJoSl9OeklDLVM4UXRod1RwNWpUTF9OenVzeG1ZOE8wMFFIQXFzanhpR0E0YVpZa0ZENUppMFNRZzY5cGxJMlM1U05QbmpaTnEtbVhnZDdaT3E4STJmdFFJaw?oc=5",
+      "published": "2026-12-20T22:46:08+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Carrick: We're making it difficult for ourselves - Manchester United"
     },
     {
       "desc": "The top stories and transfer rumours from Monday's newspapers...",
@@ -7330,6 +7370,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Arsenal made impoverished Man United look semi-competent with two gifts but the fallen kings weren't good enough to take advantage... they'r"
+    },
+    {
+      "desc": "Everton Sign Johnson As McNeil Departs Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T04:00:54.479995+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQzdaQjZXQUt5emlfYnVSbUtFb2ltVGRvQ0Jfdnh5bnhGQ242WVVMZDBialpYWEtCbXpYNFZNM2E0TTRaeUdPNnZTV2hGeWZRZ0NwcmZZTWRfV0pFWW50N0V0LW1DdF9KMkZnWDNvaWVkQ0tBS2hKZXBzWVBpRGc1b0N6VUgxT3owUVZGaw?oc=5",
+      "published": "2026-12-20T20:35:02+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Everton Sign Johnson As McNeil Departs - Premier League"
     },
     {
       "desc": "Ipswich part company with Gary O’Neil after 4-0 Brighton hammering Digg",
@@ -8490,60 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Forgotten Arsenal star and Premier League champion, 30, joins Royal Antwerp on free transfer after six months unemployed"
-    },
-    {
-      "desc": "Buy 20% Off Manchester United Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T17:00:54.767470+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4VkdjSDdjejYxUnozZkU3Q0E2cnVOMElPWU1Rd0tkTXR0M0k0WEFjcHBZalRTQ1kwWlRrbmFVd0JHbmdTVFZDeGFjV1JJcmRublBHSmdfeGt2NklHdEU5eF9n?oc=5",
-      "published": "2026-12-20T14:05:21+00:00",
-      "publisher": "https://store.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Buy 20% Off - Manchester United Store"
-    },
-    {
-      "desc": "Moises Caicedo's message to Chelsea fans ahead of final home game of 2026 | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T20:00:53.218276+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONG9nS2Q0VlZseDlsSVYzVklFei1SUXc3cGE5cndKNGFlWC1uTDZxd2dieHQ1MkM1b3N5OWRqcmJhd25OOEFBR1pFMGgxeWxhOHlDUmtvQXduYm00SW43NTh5QlIyZW1NNjRVNTVkQ3laTUN5V1lQSkxJSWM5WjdjYW5pYkNiSkdGN0FhdEh0ajZyWnNkcDJZWWVoMjdMc0VaN28xTGo0NngzcGY5Y1dycjZwUnY?oc=5",
-      "published": "2026-12-20T14:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Moises Caicedo's message to Chelsea fans ahead of final home game of 2026 | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T17:00:54.767492+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HRktVZ0dQVGRlWEhfWjc1ekhRVS1sQ1ZYbEFreFh2NjVsVDZJTzRYd2VjbldTVDRyU080MUdJdzJORlRES1FxUUZ6UXhqYWc?oc=5",
-      "published": "2026-12-20T13:58:05+00:00",
-      "publisher": "https://tickets.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "- Manchester City FC"
-    },
-    {
-      "desc": "MAURICIO POCHETTINO has officially added Silvia Tuya Vinas to his Manchester United coaching staff. In a historic move, ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T14:00:52.035634+00:00",
-      "link": "https://www.thesun.co.uk/sport/41460258/man-utd-appoint-first-female-coach-old-trafford/",
-      "published": "2026-12-20T13:54:37+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd appoint first ever female coach as Mauricio Pochettino’s trusted ally makes history at Old Trafford"
-    },
-    {
-      "desc": "Mary Fowler finds the bottom corner to give Manchester City a 4-1 lead over Everton.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-20T14:00:52.035664+00:00",
-      "link": "https://www.skysports.com/watch/video/13626071/mary-fowler-fires-in-manchester-citys-fourth",
-      "published": "2026-12-20T13:53:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Fowler fires in Manchester City's fourth!"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41110217/man-utd-worst-defence-europe-crystal-palace",
     "https://www.dailymail.com/sport/football/article-16313467/Gary-Neville-Man-Uniteds-Matthijs-Ligt.html",
     "https://www.bbc.co.uk/sport/football/videos/c933g77knz00o",
     "https://www.thesun.co.uk/sport/41110978/chelsea-emmanuel-emegha-robbed",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16379465/Ipswich-boss-Gary-ONeil-serenaded-sacked-morning-chants-fans-rampant-Brighton-run-riot-climb-third.html",
     "https://www.thesun.co.uk/sport/41462655/man-utd-fans-reckon-wenger-is-being-lined-up",
     "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo",
-    "https://www.thesun.co.uk/sport/41464102/gary-oneil-sacked-ipswich-brighton-defeat"
+    "https://www.thesun.co.uk/sport/41464102/gary-oneil-sacked-ipswich-brighton-defeat",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rUmRNTGdlSU9Tb0o5Vk9IaHE3LW9GaXpjNWZZN3h3VGl5M0trcVBxRjlsbXJBaVZMVlRSTG1sQURKSXlESHg0NXNsMElpZTN6UFVHbzczakw"
   ],
   "s_overflow": {},
   "schema_version": 4
