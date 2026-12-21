@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 24,
+        "calls": 25,
         "errors": 0,
-        "requests": 24
+        "requests": 25
       }
     },
-    "calls": 24,
+    "calls": 25,
     "date": "2026-12-21",
     "errors": 0,
-    "input_tokens": 140038,
-    "output_tokens": 16561,
-    "requests": 24
+    "input_tokens": 146847,
+    "output_tokens": 17178,
+    "requests": 25
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -612,6 +612,41 @@
       "telegram_message_id": 241,
       "title": "哈兰德赛后采访坦言球队状态令人担忧",
       "updated_at": "2026-11-25T10:29:53.678293+00:00"
+    },
+    "120e736cfb4d": {
+      "article_title": "‘Call him’ – Sky Sports pundit tips Man Utd legend Roy Keane for stunning return to management",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "fdcef71ae177a83f",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 479
+        }
+      ],
+      "created_at": "2026-12-21T12:01:11.165259+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "86f3b34ed93c9fab",
+      "event_id": "120e736cfb4d",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-21T12:01:11.165259+00:00",
+          "origin": "created",
+          "title": "‘Call him’ – Sky Sports pundit tips Man Utd legend Roy Keane for stunning return to management",
+          "url": "https://www.thesun.co.uk/sport/41468429/roy-keane-micah-richards-sky-sports-ipswich-next-manager"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41468429/roy-keane-micah-richards-sky-sports-ipswich-next-manager",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 479,
+      "title": "名嘴理查兹建议基恩重返伊普斯维奇执教",
+      "updated_at": "2026-12-21T12:01:11.878274+00:00"
     },
     "121e057eafff": {
       "article_title": "Premier League cult icon, 46, lands shock job as boss of Belgian strugglers OH Leuven after Champions League interim gig",
@@ -2467,41 +2502,6 @@
       "telegram_message_id": 381,
       "title": "埃梅里与阿斯顿维拉续约至2031年",
       "updated_at": "2026-12-10T12:01:07.272971+00:00"
-    },
-    "54d9d210364b": {
-      "article_title": "Chelsea star Emmanuel Emegha reveals he was ROBBED after scoring first Premier League goal in Leeds loss",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "2ea0713fdd30b701",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 217
-        }
-      ],
-      "created_at": "2026-11-23T04:00:56.089972+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "0c776a297c403a2f",
-      "event_id": "54d9d210364b",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-23T04:00:56.089972+00:00",
-          "origin": "created",
-          "title": "Chelsea star Emmanuel Emegha reveals he was ROBBED after scoring first Premier League goal in Leeds loss",
-          "url": "https://www.thesun.co.uk/sport/41110978/chelsea-emmanuel-emegha-robbed"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41110978/chelsea-emmanuel-emegha-robbed",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 217,
-      "title": "切尔西前锋埃梅加自曝进球后遭抢劫",
-      "updated_at": "2026-11-23T04:00:56.656578+00:00"
     },
     "573cf19e4160": {
       "article_title": "Man United are a mess, a team locked in a spiral of self-harm in a tunnel without a light - and may have even got WORSE under Mauricio Poche",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-21",
-  "last_scan_at": "2026-12-21T11:00:51.075055+00:00",
+  "last_scan_at": "2026-12-21T12:01:06.544577+00:00",
   "last_summary_sent_at": "2026-12-20T22:01:49.015644+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,106 @@
     "updated_at": "2026-12-20T22:01:48.992562+00:00"
   },
   "news_pool": [
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-21T12:01:06.547990+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
+      "published": "2026-12-21T11:48:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "#AskKaveh: Your questions answered on Man Utd & City, Arsenal and more!"
+    },
+    {
+      "desc": "MICAH RICHARDS has put Roy Keane forward for a return to management - at former club Ipswich. The Tractor Boys are on th",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T12:01:06.548023+00:00",
+      "link": "https://www.thesun.co.uk/sport/41468429/roy-keane-micah-richards-sky-sports-ipswich-next-manager/",
+      "published": "2026-12-21T11:40:36+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘Call him’ – Sky Sports pundit tips Man Utd legend Roy Keane for stunning return to management"
+    },
+    {
+      "desc": "GARY NEVILLE has urged Mikel Arteta to model his Arsenal team on Jose Mourinho’s famous Chelsea side. The Gunners are si",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T12:01:06.548052+00:00",
+      "link": "https://www.thesun.co.uk/sport/41467891/arsenal-must-copy-jose-mourinho-chelsea-gary-neville/",
+      "published": "2026-12-21T11:39:46+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Forget Fergie’s Man Utd or Klopp’s Liverpool… Arsenal must be more like Mourinho’s Chelsea, claims Gary Neville"
+    },
+    {
+      "desc": "Leicester City U21 v Chelsea U21 | Match | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T12:01:06.548095+00:00",
+      "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxQVmZ3UzRLR2tXSGhsc29KMDhaTFhVUDhyNnFINFZaUUlhOG44WTVzQTY0MzVOZUpBd0J4S2dOdDRVZGVEc0M2QnJ2MTNNdUZBOUJtQjRXd1EtYzYzejFReUM5VzQ1cDBOeXg4djl5NnBIRmJxc3JMdnNtNjItaDc3WjNtTlVsNm1TUTM2cV8tX3M1NXNmcjNXU2MwLUFJeDV4TmI5OXdGeXRoazJnN09nQmtOMGw4TEJnZWtSOXJrUXlKODV0TWZrcno2MHRraVZfWnR4dVcxRm5ZbzRXY2U4SjJUQ3dxLWo1QndiOXd2V3B5RnV4S1BMMXpjR1IzRlFDN0VEdW1Yb2doaUpTTEJLWGluZWlVc19nUXJrZVI1OXVBd3JpM09KRDZNaV8tNlQxeGZsejdfcWoxZ0I5a0szcElhTkRBRDlULWJZOWFhN0JXVVU4Nlh0Uk1oNEZ2dVVNWDhtOHV1RU16U2x0SmxnTHFseVB3TkVLZFlnUjVnWEFwc0wyLUhqX3NqYm9qSFVIZTVuNi1HQzRhVHdzeHhLOWNpd0hkYlM0Ri1vbHBVblE3UXJrRlB3WEJrbTJXLWFqTmNpY0dyQjIxcUxILVNRYmxtc0VqbFpQQVZudmhxMk1td3RDMlNUWmg5UXQtV2hIVHF1UWdFd3hiWHlfdzBKeFd4UFIyVmxueGx3RXEyWldZWWFKZW4ybjBvZDRhX1Fxd3Q1cUpFTmhrR21CODZ1WUdJN0pKeVhVd2syenY4WXJpXzVFQTJpQWVFbFFVcm8?oc=5",
+      "published": "2026-12-21T11:30:08+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Leicester City U21 v Chelsea U21 | Match | Official Site - Chelsea Football Club"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-21T12:01:06.548118+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published": "2026-12-21T11:21:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha"
+    },
+    {
+      "desc": "Man Utd news LIVE: Latest updates from Old Trafford The Sun",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T12:01:06.548144+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOclVHZi10MjVaeS1LLVQ0M1FZdnZIMTJJeHFpNEx2S3ptOEd2SldhMFh1bzdNYnpkMU1GNjNONmJtUjV5VzFJTHUyMndEVFpSMThCSEpPNUZfUlBQV01fOGxCQ0tndURjQklyOW9NWHd3UVpwRFFiQUZFdU1kNGNlYmV5M1p4aDEtTG9kLVdXYjlKUFM3d2NFUXJCakxTS2plZ3dMamJRWGRXSWQwX2s5X0FiZnRYdWFBaVpfM0FtMmY?oc=5",
+      "published": "2026-12-21T11:19:48+00:00",
+      "publisher": "https://www.thesun.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Man Utd news LIVE: Latest updates from Old Trafford - The Sun"
+    },
+    {
+      "desc": "MANCHESTER UNITED will be bottom of the Premier League table on Christmas Day. So much has been written about the plight",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T12:01:06.548168+00:00",
+      "link": "https://www.thesun.co.uk/sport/41466850/bruno-fernandes-manchester-united-fantasy-midfielder-points-form/",
+      "published": "2026-12-21T11:05:51+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Bruno Fernandes: Bottom of the league and Dream Team’s best midfielder"
+    },
+    {
+      "desc": "‘Contacts have already taken place’: Fabrizio Romano drops exciting Liverpool transfer update CaughtOffside",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T12:01:06.548197+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVhjOS1XMm1YYWtLMGtIb0VRQ3QyM2hnbkg0R1hkY0hTX3FBcVFVcjdFNlBXR0d2WDZhbEhOdUl1akJrY3RSN2tmenFKZUZJdkFnMzZCVjM1TV9sX3hqenU5WUF2a29hTWE0QWx4dXFPNkhscVpYOFB0NkRFaGF4LVMybVgxS2o0bnNZSUFpdnVpUlZpMnJlc2tVNmJIREZ3eFE4eGhCcGlOd9IBrwFBVV95cUxOY3ZPSmtfeWZneXM3UTQ5QXhtV2t3Nkp3Vjg0ZllVbXlTdW5uMnlQQm9UODUzVDlxakJlSHdSYVlEcmNwUUZMTTJUS0RNN0VxZ0JPTkNZdXVoRXVUZmVnS3R2RTM2VU5SeWFrZ000cGxUS25pZWhlOG5iTU1aUHd0RHFxSGViRzBBQVI4YjRDcGk3a21pMjU3RlpadVFreWFXeDNWZnBQVlpPZmFmYUU4?oc=5",
+      "published": "2026-12-21T11:03:49+00:00",
+      "publisher": "https://www.caughtoffside.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "‘Contacts have already taken place’: Fabrizio Romano drops exciting Liverpool transfer update - CaughtOffside"
+    },
+    {
+      "desc": "Dates and kick-off time confirmed for City’s FA Youth Cup tie with Barnet Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T12:01:06.548224+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS3BucGtJM0ZXeDVWQTRoWW4wUzF5ckdyZDh2dTJFRUVmaHdLRC1FeXVXYlh4eXQ2RHE4ZGJFS29ZcEpqT1ZmeU5LZk8tdTVlelNPMjYwU3VhRDFVNHFoWnlGRkk4WG1mQ3NZRFpfalI4YmZGX3g3ZVk5djVvTGxrNWNxRVRsLWlzNENmMThfU2Jpc3FJQjVQUFFB?oc=5",
+      "published": "2026-12-21T11:00:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Dates and kick-off time confirmed for City’s FA Youth Cup tie with Barnet - Manchester City FC"
+    },
+    {
+      "desc": "Burton boss Gary Bowyer explains why winning at the seaside fair in Blackpool helped set his side up for victory.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-21T12:01:06.548255+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T10:56:58+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Winning bears & Donkey Derbies - how Burton warmed up for Blackpool win"
+    },
     {
       "desc": "TOTTENHAM have agreed a deal with Mo Salah’s Turkish side for the sale of Richarlison. Trabzonspor have had an offer of ",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7350,6 +7450,16 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Kian Stanford Preston North End U21 Midfielder, Profile & Stats - Premier League"
+    },
+    {
+      "desc": "Acheampong on making his mark at Chelsea in programme exclusive | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T12:01:06.548829+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3AwSDVzNnlRdGJqclZLMm1IekZHVDNzSGVqbUdiMWlvQUxDS1BoRTFIOHpHQ2NRM29oZ2djNGZrb0xVaDRpTnFtbV9KdnRKS2g5SkxfSjJEQ2ltZDg1NldFZnFJS1ZsQXc5T1I5SG9nZGo2bXVtcTRTa3k2XzJ0dmNaZktKV2c2bXdHeVlvX1R6QjJNNWRXal96UExiQVFZT2dqY2p0NWE?oc=5",
+      "published": "2026-12-21T06:39:21+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Acheampong on making his mark at Chelsea in programme exclusive | News | Official Site - Chelsea Football Club"
     },
     {
       "desc": "‘I can confirm’: Romano verifies Man Utd interest in Premier League attacker who’s ‘keen’ on Old Trafford move in Jan Li",
@@ -8430,120 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Sacked Man Utd manager spotted in Emirates stands for Arsenal clash as Red Devils face being BOTTOM at Christmas"
-    },
-    {
-      "desc": "SIR JIM RATCLIFFE looked fuming after watching Manchester United go behind early on at Arsenal. The United chief, 74, wa",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T18:00:55.339319+00:00",
-      "link": "https://www.thesun.co.uk/sport/41462639/sir-jim-ratcliffe-angry-arsenal-goal-tzolis-harry-maguire/",
-      "published": "2026-12-20T17:10:06+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Sir Jim Ratcliffe seen seething at Emirates while watching Arsenal take early lead after Harry Maguire gaffe for Man Utd"
-    },
-    {
-      "desc": "Arnór Adalsteinsson Breidablik Defender, Profile & Stats Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T00:00:53.928716+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRWlqNTl2OWM2b0R0ckVsR21wRDhIektvcHByNFlTby1GeVF1bUJlNFJmZExWTURZdWdWWEFrbERYQ1JPUjBnaEtWZ0Y4TjYydHpmdFpYbHJnOC1xNFV1ODF1dmJkWnJ5YzB0MloxQTcxX1RxZHVzRmt5ZjlDQUtTWGFhRlcwSlE?oc=5",
-      "published": "2026-12-20T17:02:59+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Arnór Adalsteinsson Breidablik Defender, Profile & Stats - Premier League"
-    },
-    {
-      "desc": "BBC SPORT star Gabby Logan revealed her legendary dad Terry Yorath was left in tears when she told him she had booked Wa",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T18:00:55.339340+00:00",
-      "link": "https://www.thesun.co.uk/sport/41462160/gabby-logan-dad-terry-yorath-death-leeds-wales/",
-      "published": "2026-12-20T17:01:30+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "BBC Sport icon Gabby Logan reveals touching gesture that left her dad in tears just hours before his tragic death"
-    },
-    {
-      "desc": "Chelsea’s best moments against Aston Villa at Stamford Bridge | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T21:58:43.485555+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdDFkTFlYekExQVpmRG9RSXJxY3p5c0NzZWk5YkNaMzlyVXdtNjRhbnFBS0JEa2tkQThnZG5JN2hOaENGdE5xRWI3aGRlWW1jQklKVW05aThGQnEwZzNEU0hkWjBfTThOZFVCdFZKXzNkZWdVR21FTFA1SU1pb1R2UnVidFprYTQtZnpPMlhaLTNzQ0ljMzVncUl3Rm1GWE5sVXRr?oc=5",
-      "published": "2026-12-20T17:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea’s best moments against Aston Villa at Stamford Bridge | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Christos Tzolis fires Arsenal in front early against Manchester United.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-20T17:00:54.766745+00:00",
-      "link": "https://www.skysports.com/watch/video/13626198/goal-c-tzolis-7-arsenal-1-0-manchester-utd",
-      "published": "2026-12-20T16:43:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "'What a BEAUTY!' - Tzolis fires Arsenal in front early against Man Utd"
-    },
-    {
-      "desc": "David Ornstein tips Man Utd to make two ‘big’ signings and spend over £50m TEAMtalk",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T18:49:17.474139+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcGtJNGM0M0FRYW9Oa2tWalh3M3hhX1g0bGZ2VlFCbkNseVdKOEtubmdpSDlycW1NQkR0STFxQWJkVGYzQm1GdTBmdTVNUmpyaHQwb1Y5LXZMR014aTc4eEtqOE1FSFhUMzF6VWdNZjl6Q2J4bno0UDFkVlNsdGxaWGhEUHVsalRzYkFUXzN0ZDdweHVMRnlVZ1ZJSG54Q3MyQTlJWDRWMHdjRHFGcW5pX2llYURmbjRIdFE?oc=5",
-      "published": "2026-12-20T16:31:05+00:00",
-      "publisher": "https://www.teamtalk.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "David Ornstein tips Man Utd to make two ‘big’ signings and spend over £50m - TEAMtalk"
-    },
-    {
-      "desc": "FREE TO WATCH: Highlights from Nottingham Forest's match against Everton in the Premier League.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-20T17:00:54.766774+00:00",
-      "link": "https://www.skysports.com/watch/video/13626180/nottingham-forest-2-1-everton-premier-league-highlights",
-      "published": "2026-12-20T16:19:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Forest survive nervy finish to secure win against Everton"
-    },
-    {
-      "desc": "FREE TO WATCH: Highlights from Sunderland's match against Crystal Palace in the Premier League.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-20T17:00:54.766798+00:00",
-      "link": "https://www.skysports.com/watch/video/13626177/sunderland-2-2-crystal-palace-premier-league-highlights",
-      "published": "2026-12-20T16:16:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Late SCENES! Last-gasp equaliser earns Sunderland point vs Palace"
-    },
-    {
-      "desc": "Match preview: Arsenal (A) Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T19:01:00.440559+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMF9RdWZqUXJCWXBGUzUwY2dTOVhVUXczVldIS1dMUXZJZy02dERnSFZuUXpkTkpycUV4ZTAzUVN6ZkdlcHE4N1piYXNubmRTNm4zdmN6QUg2SmlTbGdHTmk0Zi1LNkJBM0NvS0EtcHg4TWdFZXRobEc1U1Vid0pSZ0ZsWlpCcVdqSVpKckVaaE1ZZTk0SmZWNEN3?oc=5",
-      "published": "2026-12-20T16:04:06+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Match preview: Arsenal (A) - Manchester United"
-    },
-    {
-      "desc": "GARY NEVILLE would splash £100million on Harry Kane or Declan Rice to rescue Manchester United's season – three years af",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T17:00:54.766843+00:00",
-      "link": "https://www.thesun.co.uk/sport/41461610/gary-neville-names-100m-superstars-man-utd-need/",
-      "published": "2026-12-20T16:00:12+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Gary Neville names TWO £100m superstars Man Utd should sign in transfer shake-up… and they were both Ten Hag targets"
-    },
-    {
-      "desc": "Brighton increased the pressure on Ipswich manager Gary O'Neil with a comprehensive 4-0 victory at the Amex Stadium.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-20T17:00:54.766864+00:00",
-      "link": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
-      "published": "2026-12-20T16:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Brighton thrash Ipswich to increase pressure on O'Neil"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41110978/chelsea-emmanuel-emegha-robbed",
     "https://www.dailymail.com/sport/football/article-16314883/man-united-pochettino-liverpool-carrington-training.html",
     "https://www.bbc.co.uk/sport/football/articles/cx30g83716lzo",
     "https://www.thesun.co.uk/sport/41118564/arsenal-tomas-rosicky-brian-priske-sacked-sparta-prague",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41464102/gary-oneil-sacked-ipswich-brighton-defeat",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rUmRNTGdlSU9Tb0o5Vk9IaHE3LW9GaXpjNWZZN3h3VGl5M0trcVBxRjlsbXJBaVZMVlRSTG1sQURKSXlESHg0NXNsMElpZTN6UFVHbzczakw",
     "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po",
-    "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o"
+    "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o",
+    "https://www.thesun.co.uk/sport/41468429/roy-keane-micah-richards-sky-sports-ipswich-next-manager"
   ],
   "s_overflow": {},
   "schema_version": 4
