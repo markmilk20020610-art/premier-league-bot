@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 7,
+        "calls": 8,
         "errors": 0,
-        "requests": 7
+        "requests": 8
       }
     },
-    "calls": 7,
+    "calls": 8,
     "date": "2026-12-22",
     "errors": 0,
-    "input_tokens": 41994,
-    "output_tokens": 4735,
-    "requests": 7
+    "input_tokens": 46686,
+    "output_tokens": 5289,
+    "requests": 8
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1453,6 +1453,41 @@
       "title": "托马斯·弗兰克执教水晶宫首胜，伯恩茅斯十连胜逆转，布莱顿大胜",
       "updated_at": "2026-11-27T06:00:55.797505+00:00"
     },
+    "2e9b39c26a70": {
+      "article_title": "Man City appeal hearing concludes with outcome expected in January",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "f53b63528c664ef7",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 485
+        }
+      ],
+      "created_at": "2026-12-21T22:01:24.391360+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "d6ec80abd63bea24",
+      "event_id": "2e9b39c26a70",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-21T22:01:24.391360+00:00",
+          "origin": "created",
+          "title": "Man City appeal hearing concludes with outcome expected in January",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 485,
+      "title": "曼城财务违规上诉听证结束，裁决预计明年1月出炉",
+      "updated_at": "2026-12-21T22:01:25.140867+00:00"
+    },
     "30bdaccc7165": {
       "article_title": "Man Utd WILL get relegated predicts Premier League supercomputer but there’s a silver lining for Pochettino’s flops",
       "attempts": 1,
@@ -2047,41 +2082,6 @@
       "telegram_message_id": 370,
       "title": "波切蒂诺赛后安慰曼联小将海文",
       "updated_at": "2026-12-09T09:00:58.141291+00:00"
-    },
-    "443b6d938bd5": {
-      "article_title": "Mauricio Pochettino ‘to be handed tiny January transfer budget’ as Man Utd target three positions in need of fixing",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "80017dc4671fab77",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 225
-        }
-      ],
-      "created_at": "2026-11-24T02:01:03.949214+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "5cace5de6c69045a",
-      "event_id": "443b6d938bd5",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-24T02:01:03.949214+00:00",
-          "origin": "created",
-          "title": "Mauricio Pochettino ‘to be handed tiny January transfer budget’ as Man Utd target three positions in need of fixing",
-          "url": "https://www.thesun.co.uk/sport/41121753/mauricio-pochettino-man-utd-january-transfer-window"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41121753/mauricio-pochettino-man-utd-january-transfer-window",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 225,
-      "title": "波切蒂诺一月仅获小额预算，曼联引援目标三位置",
-      "updated_at": "2026-11-24T02:01:04.528273+00:00"
     },
     "45908595cc09": {
       "article_title": "Moment stunned Wayne Rooney finds out Man Utd’s horror results then asks ‘are we bottom?’ after I’m A Celeb win",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-21",
-  "last_scan_at": "2026-12-21T21:01:15.824178+00:00",
+  "last_scan_at": "2026-12-21T22:01:20.885314+00:00",
   "last_summary_sent_at": "2026-12-20T22:01:49.015644+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,66 @@
     "updated_at": "2026-12-20T22:01:48.992562+00:00"
   },
   "news_pool": [
+    {
+      "desc": "EMILIANO MARTINEZ might prefer to be in a cemetery than alone with his thoughts in West London tonight as Aston Villa ha",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T22:01:20.887644+00:00",
+      "link": "https://www.thesun.co.uk/sport/41474596/chelsea-player-ratings-aston-villa-estevao-emi-martinez-cemetery/",
+      "published": "2026-12-21T21:59:23+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Emi Martinez succumbs to Aston Villa boo boys during reunion as Estevao provides glimpse of excitement"
+    },
+    {
+      "desc": "EMILIANO MARTINEZ might wish he was still a Birmingham resident after his old club left Chelsea battered and bruised - e",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T22:01:20.887667+00:00",
+      "link": "https://www.thesun.co.uk/sport/41475486/chelsea-aston-villa-report-alysson-gomes-red-card/",
+      "published": "2026-12-21T21:59:20+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Chelsea 0 Aston Villa 2: Christmas thriller sees Blues crash and burn with two goals rules out alongside red card fiasco"
+    },
+    {
+      "desc": "MANCHESTER CITY’S top lawyer says the club’s appeal hearing has concluded. Legal teams for both the Premier League and C",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T22:01:20.887685+00:00",
+      "link": "https://www.thesun.co.uk/sport/41475425/man-city-appeal-financial-breaches-premier-league/",
+      "published": "2026-12-21T21:52:34+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘All finished’ – Man City appeal comes to an end with decision over serious financial breaches and punishment imminent"
+    },
+    {
+      "desc": "PREMIER LEAGUE legend Gary Neville slammed VAR after Alysson's red card was overturned during Aston Villa's win over Che",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T22:01:20.887702+00:00",
+      "link": "https://www.thesun.co.uk/sport/41475661/unai-emery-tunnel-aston-villa-chelsea-red-cards-var/",
+      "published": "2026-12-21T21:38:25+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Gary Neville blasts VAR during Chelsea vs Aston Villa as Alysson red controversially overturned after moment of madness"
+    },
+    {
+      "desc": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-21T22:01:20.887726+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T21:09:37+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Man City appeal hearing concludes with outcome expected in January"
+    },
+    {
+      "desc": "MANCHESTER United have been dealt another blow after slumping to the bottom of the table — as plans for a “circus tent” ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T22:01:20.887744+00:00",
+      "link": "https://www.thesun.co.uk/sport/41474370/man-utd-bin-stadium-circus-tent-plans/",
+      "published": "2026-12-21T21:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Fresh blow to bottom-of-table Man Utd as plans for 200m high ‘circus tent’ above new £2bn stadium will have to be binned"
+    },
     {
       "desc": "MANCHESTER UNITED are set to revive interest in Fulham left-back Antonee Robinson in January. The 29-year-old US interna",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7240,6 +7300,16 @@
       "publisher": "https://www.givemesport.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "Ornstein: £108m Star Ready to Join Arsenal After 'Interesting' Arteta Update - GiveMeSport"
+    },
+    {
+      "desc": "Now we have Mauricio Pochettino whose brand of wild optimism after the fifth defeat of his eight games in charge seemed ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-21T22:01:20.887892+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16379477/Mauricio-Pochettino-needs-Marcus-Rashford-key-component-Red-Devils-survival-avoid-relegation-IAN-LADYMAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-21T18:09:42+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Why Mauricio Pochettino needs Marcus Rashford, the key component to the Red Devils' survival and the strong force that could be pivotal to a"
     },
     {
       "desc": "GUINNESS WORLD RECORDS has waged war with Cristiano Ronaldo after an old social media post went viral. The Portuguese ic",
@@ -8470,80 +8540,9 @@
       "publisher": "https://www.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Acheampong on making his mark at Chelsea in programme exclusive | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "'Meant the world to me' - Andy Robertson sends thanks for Anfield reception Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T13:00:52.829218+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVTM2OG05d2t1cDhCX3R1R203cDlKUmJNbFFTbEcxUTFlMUpBNXFma1hFWHFoSS10d0hVcWVZS0RIS21rNFpKNzR2WUxUZzlfcTJGc3RxQ0FqUm8td29BVm96TVY3alNtOUhtOFVwNmhYYVRqUXFMWnY0VkQtTlRjc2poV3c0ZTVZQzhuNFVXbG4yNDE2ZGV5MzlJM0FRU01NT3V4ZGt4OA?oc=5",
-      "published": "2026-12-21T05:49:05+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "'Meant the world to me' - Andy Robertson sends thanks for Anfield reception - Liverpool FC"
-    },
-    {
-      "desc": "‘I can confirm’: Romano verifies Man Utd interest in Premier League attacker who’s ‘keen’ on Old Trafford move in Jan Li",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T07:12:06.136198+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZDFoaF9xSnR0ZWlhbGFGR2xWTzFRQXdlanFzUi1BM1BEV2NudFZLb3lTQTF1cnZOX0hPUGhpNVJCV0ppSmdDLXZZUmtsdEp1RHN1TkVNWTJJdTBHRmM5Tm9QUVE0WWlwMWRGZ0Y4aXFSY1lwbXVXMFhPUzIwS0JMeWhSQVZLMU5RQy1VeE8wbkdfdHlneGdueTZvOHp4MVlsWlJmbXBhSG9FeTkxb3NTWVRsZkl4eEllWTJROFh4cWFFUDBldVJKVVlEWlBubXVYdG10MXdqUW1Ibk1GcEd0YnZWWUVDZUFnWjdhWlZPNXBSS1hRQ19ReU5xajVldEV1QURCSEdhaGNNNkN6?oc=5",
-      "published": "2026-12-21T05:47:38+00:00",
-      "publisher": "https://www.livescore.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "‘I can confirm’: Romano verifies Man Utd interest in Premier League attacker who’s ‘keen’ on Old Trafford move in Jan - LiveScore"
-    },
-    {
-      "desc": "Chelsea Golf Blade Putter Cover - Black Official Chelsea Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T10:00:52.262140+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZk9mRllFUHBEWTlPNWY5M080LXR2OWJoR0ZIUVp4VWJSN0NvRjdlR1VRbUI2bW1WMk9xQ0FtbXlVNWlwTFM0YWNXeVdybU1rSnNmQTZWTGpPc3lVeXROTkowRGN3SUlmc29scVJxdXlTNDlnMzlSOXVqM0dhOUNaaGRzUGxzakE5eVpZUm9TOVdaUTRCN3ZtZ25aekhWZUl4OVRHc2lsNUNRTWZ5UEpVelNuamRUaWZzSTB4Mmw3cXNJalpERGdKZWFvTWRxcFUzU0Uw?oc=5",
-      "published": "2026-12-21T04:00:01+00:00",
-      "publisher": "https://store.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea Golf Blade Putter Cover - Black - Official Chelsea Store"
-    },
-    {
-      "desc": "Misc Rumor RealGM",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T04:00:54.479224+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zdzBDTDU0aDJ5aC03VlVTaEdHTW1aNlNDVVhKWFdpTk81OHZHZ05YTjQ4R1NTaWdGYW1BbDEwUENrMzM3UUhiWnlXV0VTRU5VUWhtNzZraFJHdFZpMDktdkJMSHVHMFIz?oc=5",
-      "published": "2026-12-21T03:49:03+00:00",
-      "publisher": "https://soccer.realgm.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Misc Rumor - RealGM"
-    },
-    {
-      "desc": "Fabrizio Romano: Man United have around £50m to spend in January, with Joshua Zirkzee's sale key AllFootball",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T04:00:54.479261+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLU5CcURZOTBnYlFJdU85N3ZMVnB2QXY0VVROUXB2QzRxdUhMN2VrSzNhVXV0ZkJGT0N6RWJpU1FnTHhrRm9mNy1lT3ZoZEtmdlhhT3VCc2ZxS3VId0tnV19nUVB4Q1BUNThmTmZrNUNVOVRETlZ6cEw0azlMZWItS2ZsT2hHTkxqanVaZ00yaw?oc=5",
-      "published": "2026-12-21T03:39:20+00:00",
-      "publisher": "https://www.allfootballapp.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano: Man United have around £50m to spend in January, with Joshua Zirkzee's sale key - AllFootball"
-    },
-    {
-      "desc": "Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T05:00:52.750732+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV1RxaDFxV0gtNXhrWkZCY2d6dkRSc0tLMnlHMzdteFpLNmdSVWpwaEFyX2Zjek85elRvNWo1UmZvdTFTUHQ0UEN5VlYxenNvazh4Q3ZVX3F3VTZfQTdrNXdSU3VXcEdxX2RUOHhhcE84OVpqXzRiSEdOcXVzdzVxY3dsYjExR0ttV0E?oc=5",
-      "published": "2026-12-21T02:54:16+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "Lloyd Pryce-Jones Stats This Season & Career Statistics Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T07:00:56.328649+00:00",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TX1BMVHBGaHJQSjlwZUZOc1pSX0FlVU9UalhOOWlRdkZDQmZTbFJQYzlhQk9TeXZwdGxVRWxmbzA4NkRNT0pGRXVIZXBCeFVObGdodm9yMGMxZjhoR3gxRDJnOHFyR1EtaVVpV0VYZS03RGRMVU1JU3hkSQ?oc=5",
-      "published": "2026-12-21T02:54:13+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Lloyd Pryce-Jones Stats This Season & Career Statistics - Premier League"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41121753/mauricio-pochettino-man-utd-january-transfer-window",
     "https://www.thesun.co.uk/sport/41121284/kevin-de-bruyne-man-city-napoli-champions-league",
     "https://www.thesun.co.uk/sport/41122421/nicky-butt-launches-blistering-attack-man-utd-disaster",
     "https://www.thesun.co.uk/sport/41124360/jamie-carragher-chelsea-levi-colwill-wesley-fofana-transfer-news",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo",
     "https://www.thesun.co.uk/sport/41473282/ian-ure-dead-man-utd-arsenal-icon",
     "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do",
-    "https://www.thesun.co.uk/sport/41475000/man-utd-antonee-robinson-transfer-fulham"
+    "https://www.thesun.co.uk/sport/41475000/man-utd-antonee-robinson-transfer-fulham",
+    "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo"
   ],
   "s_overflow": {},
   "schema_version": 4
