@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 5,
+        "calls": 6,
         "errors": 0,
-        "requests": 5
+        "requests": 6
       }
     },
-    "calls": 5,
+    "calls": 6,
     "date": "2026-12-22",
     "errors": 0,
-    "input_tokens": 30089,
-    "output_tokens": 3345,
-    "requests": 5
+    "input_tokens": 36159,
+    "output_tokens": 4103,
+    "requests": 6
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -787,6 +787,41 @@
       "telegram_message_id": 258,
       "title": "阿森纳女足解雇主帅蕾妮·斯莱格斯",
       "updated_at": "2026-11-27T18:01:06.269707+00:00"
+    },
+    "1367e1ecf544": {
+      "article_title": "Burnley under transfer embargo for late accounts",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "6141aa4723f214cd",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 483
+        }
+      ],
+      "created_at": "2026-12-21T20:01:17.806572+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "950269a0bbb74f5e",
+      "event_id": "1367e1ecf544",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-21T20:01:17.806572+00:00",
+          "origin": "created",
+          "title": "Burnley under transfer embargo for late accounts",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 483,
+      "title": "伯恩利因逾期提交账目被EFL实施转会禁令",
+      "updated_at": "2026-12-21T20:01:18.320178+00:00"
     },
     "13780b9098ee": {
       "article_title": "Attempted murder investigation launched after Europa League violence as former European Champions slapped with ban",
@@ -3622,41 +3657,6 @@
       "telegram_message_id": 441,
       "title": "马赛因球迷骚乱被罚欧战剩余主场空场",
       "updated_at": "2026-12-18T15:01:10.908108+00:00"
-    },
-    "7fefb60e423a": {
-      "article_title": "Raya injury 'not too serious' says relieved Arteta",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "d13dfaa7034ff937",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 221
-        }
-      ],
-      "created_at": "2026-11-23T18:01:04.663066+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "fb19f8cb433f9e5c",
-      "event_id": "7fefb60e423a",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-23T18:01:04.663066+00:00",
-          "origin": "created",
-          "title": "Raya injury 'not too serious' says relieved Arteta",
-          "url": "https://www.skysports.com/football/news/12040/13615438/david-raya-injury-arsenal-goalkeeper-avoids-surgery-and-blow-is-not-as-bad-as-first-feared-says-mikel-arteta"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.skysports.com/football/news/12040/13615438/david-raya-injury-arsenal-goalkeeper-avoids-surgery-and-blow-is-not-as-bad-as-first-feared-says-mikel-arteta",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 221,
-      "title": "阿尔特塔确认拉亚肩伤无大碍 无需手术",
-      "updated_at": "2026-11-23T18:01:05.283288+00:00"
     },
     "815271dd3897": {
       "article_title": "Ince charged with assaulting police officer and motoring offences",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-21",
-  "last_scan_at": "2026-12-21T19:00:52.902520+00:00",
+  "last_scan_at": "2026-12-21T20:01:13.640100+00:00",
   "last_summary_sent_at": "2026-12-20T22:01:49.015644+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,96 @@
     "updated_at": "2026-12-20T22:01:48.992562+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Richarlison, Kovacic, Lisandro, Balde – Fabrizio Romano provides transfer updates Soccer News",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T20:01:13.642221+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlZaNVdCOHV6WGpOcFpEWFpoRTdVWmN0YkZMNWtwbGdVNjJ1am5uWFFPT3pWdVVNa0NYNWo5R040LVBUN2I1RGVQRVpIRGoxcGtEd0FUak5vaXNLdVBod3ZUdi13QVc4N3BkaVJvQmlJZDNMamhiYnp5bzNpaHZldElYbGFXRzEwM0NOVzByYUhNYm91UENvdEl3SFdaR2dBME5OeU1PU2oxaGQ4UWI2Tg?oc=5",
+      "published": "2026-12-21T19:57:02+00:00",
+      "publisher": "https://www.soccernews.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Richarlison, Kovacic, Lisandro, Balde – Fabrizio Romano provides transfer updates - Soccer News"
+    },
+    {
+      "desc": "ROSS McCORMACK has revealed how Steve Bruce “went off on one” before he could even explain why a faulty electric gate ha",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T20:01:13.642244+00:00",
+      "link": "https://www.thesun.co.uk/sport/41474658/championship-icon-40-lifts-lid-steve-bruce/",
+      "published": "2026-12-21T19:53:05+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Championship icon, 40, lifts lid on infamous Steve Bruce moment after failing to turn up to training"
+    },
+    {
+      "desc": "CRISTIANO RONALDO has been slammed by an Al-Nassr legend who has questioned the star's age. Fahad Al-Herafy scored 74 go",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T20:01:13.642263+00:00",
+      "link": "https://www.thesun.co.uk/sport/41474514/cristiano-ronaldo-slammed-al-nassr-legend/",
+      "published": "2026-12-21T19:52:51+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Cristiano Ronaldo slammed by Al-Nassr legend who questions legend’s age and makes shock prediction over future transfer"
+    },
+    {
+      "desc": "BEN WHITE, Kai Havertz and Christos Tzolis played huge tactical roles as Arsenal bagged a narrow win over Manchester Uni",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T20:01:13.642280+00:00",
+      "link": "https://www.thesun.co.uk/sport/41473976/arsenal-man-utd-havertz-white-trick-tzolis-tactics-exposed/",
+      "published": "2026-12-21T19:28:41+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "How Arsenal outsmarted Man Utd with brilliant ‘TRAFFIC CONE’ trick, Ben White U-turn and roaming Christos Tzolis role"
+    },
+    {
+      "desc": "CHELSEA lovers can enjoy unbeatable VIP experience at Stamford Bridge at an unmissable price with these top deals. Perfe",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T20:01:13.642296+00:00",
+      "link": "https://www.thesun.co.uk/sport/39471356/chelsea-ticket-deal-price-hotel-premier-league-stamford-bridge/",
+      "published": "2026-12-21T19:28:15+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Chelsea tickets and VIP hospitality for Premier League games at Stamford Bridge from just £155pp"
+    },
+    {
+      "desc": "ASTON Villa fans can enjoy the thrill of matchday live at Villa Park with these outstanding ticket and hotel packages. P",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T20:01:13.642310+00:00",
+      "link": "https://www.thesun.co.uk/sport/39504960/aston-villa-tickets-hotel-premier-league-villa-park/",
+      "published": "2026-12-21T19:27:05+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Aston Villa ticket and hotel deals for all Premier League and Champions League games at Villa Park"
+    },
+    {
+      "desc": "FOOTBALL fans can enjoy the spine-tingling atmosphere of Champions League matches with unmissable ticket and VIP hospita",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T20:01:13.642344+00:00",
+      "link": "https://www.thesun.co.uk/sport/40258344/real-madrid-liverpool-man-city-champions-league-match-breaks/",
+      "published": "2026-12-21T19:21:16+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "UEFA Champions League tickets and official VIP packages from just £100pp to see football’s biggest stars live"
+    },
+    {
+      "desc": "COLE PALMER has been left out of Chelsea's starting XI for tonight's clash with Aston Villa after suffering a bout of il",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T20:01:13.642359+00:00",
+      "link": "https://www.thesun.co.uk/sport/41474168/cole-palmer-dropped-from-xi-to-face-aston-villa/",
+      "published": "2026-12-21T19:07:59+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Chelsea star Cole Palmer DROPPED from XI to face Aston Villa as ace named on bench by Xabi Alonso with Estevao starting"
+    },
+    {
+      "desc": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-21T20:01:13.642378+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T19:03:41+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Burnley under transfer embargo for late accounts"
+    },
     {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
@@ -7250,6 +7340,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Former Premier League striker, 47, released by eighth tier club after making 117 appearances"
+    },
+    {
+      "desc": "Top 20 moments under Mikel Arteta Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T20:01:13.642685+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZkFoUUdZbzU0WFVlVWdMVHVUenVFUzlFenlEdlVENWx5UE1feGZGZXA1bUwzU0JtcGJsdk5ieTBSelJJcXduRUxISEVKTE8zTFdQZjZiMEVLM2MtS3ZLOWJMQjdGZlZveTlEZThZQWpmUFNBdVpoTTF1U2htRXdxZ1ZB?oc=5",
+      "published": "2026-12-21T15:47:55+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Top 20 moments under Mikel Arteta - Arsenal.com"
     },
     {
       "desc": "NATHAN SALT: As they hit rock bottom at Christmas for the first time in 90 years, here is why there ARE reasons for opti",
@@ -8440,110 +8540,9 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Why Mauricio Pochettino needs Marcus Rashford, the key component to the Red Devils' survival and the strong force that could be pivotal to a"
-    },
-    {
-      "desc": "21 Rayan Aït-Nouri Man City Shop",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T03:01:03.843886+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM3ppdHZpMHpBWEhYTXBYTzNNakdjODczLTdlZEpJUGpSOGozVEVIM0FGcFI2VE9MM0ptVEV5Z1FrazlVenlEa01XczdmenF0aEE4alR1TTd6bC1MWUxBdWJMYTdXRWJRdjl1cmZ4cU5FTUY4U3Y4d1FyVkZXWTcxWTV6ZUh3UmJ6V1RPQXU3blBfaWs5X21QUHlGMzlGdFRLUkNUS3VEQ3YzaXp4OW1yQTFJajc1U3JubGExeXdDaExnYmZhREZGRGpncUJ4WmF6YmpBOEZhaUt5dERC?oc=5",
-      "published": "2026-12-20T23:43:09+00:00",
-      "publisher": "https://shop.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "21 Rayan Aït-Nouri - Man City Shop"
-    },
-    {
-      "desc": "Four games, including second-bottom Manchester United’s trip to league leaders Arsenal.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-20T23:00:54.388703+00:00",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035xqv?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T23:05:15+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Match of the Day"
-    },
-    {
-      "desc": "Carrick: We're making it difficult for ourselves Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T04:00:54.479566+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYndwbGJDazhHeURlWFFZMGZPZC1rOUZ0UUtLVkF2RW5rbkJoSl9OeklDLVM4UXRod1RwNWpUTF9OenVzeG1ZOE8wMFFIQXFzanhpR0E0YVpZa0ZENUppMFNRZzY5cGxJMlM1U05QbmpaTnEtbVhnZDdaT3E4STJmdFFJaw?oc=5",
-      "published": "2026-12-20T22:46:08+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Carrick: We're making it difficult for ourselves - Manchester United"
-    },
-    {
-      "desc": "The top stories and transfer rumours from Monday's newspapers...",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-21T00:00:53.927425+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
-      "published": "2026-12-20T22:45:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch"
-    },
-    {
-      "desc": "ALEJANDRO GARNACHO’S career is in limbo again. The winger has made just seven appearances — and no starts — since joinin",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T23:00:54.388758+00:00",
-      "link": "https://www.thesun.co.uk/sport/41464998/alejandro-garnachos-career-in-limbo/",
-      "published": "2026-12-20T22:30:09+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Alejandro Garnacho’s career in limbo as Chelsea boss Xabi Alonso makes January transfer decision over ex-Man Utd flop"
-    },
-    {
-      "desc": "Alonso provides update on Reece James, Jamie Gittens and Jorrel Hato | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T00:00:53.927480+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmtDdG5JMzg4bkZXcENXeVBkUkgySDdaYkRMWUFkWTBOT0c4bzlMQlp2cDl2bDBGRHdmQm4wY0lGTTl6T3JfTmVxNzUwR0U2WUZMM2xzajRieG1oREtabmMxQWJQeW5hdDhXcHNKdjIzWjhUT3hxVGpRNzFOSC1vUE9uTHlUVG5Ba2NRWVRZUlFDUWJLZkZDVDZaWERody1nbVU3X1d2SjdzbEdwUVE?oc=5",
-      "published": "2026-12-20T22:30:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Alonso provides update on Reece James, Jamie Gittens and Jorrel Hato | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-21T00:00:53.927512+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T22:18:55+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "State of play as European football enters winter break"
-    },
-    {
-      "desc": "ANDERLECHT star Adriano Bertaccini has been hailed for his quick thinking after stopping a rival from collapsing followi",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T23:00:54.388778+00:00",
-      "link": "https://www.thesun.co.uk/sport/41464927/anderlecht-standard-liege-adriano-bertaccini-ibrahim-karamoko-collapse-clash/",
-      "published": "2026-12-20T22:13:49+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Incredible moment of sportsmanship as player grabs rival and prevents him from collapsing after sickening clash of heads"
-    },
-    {
-      "desc": "Watch highlights from matchday fourteen in the German Bundesliga.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-20T23:00:54.388813+00:00",
-      "link": "https://www.bbc.co.uk/iplayer/episode/l0059717?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T21:54:15+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Bundesliga"
-    },
-    {
-      "desc": "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job The New York Times",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T21:58:43.484289+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTEpzTTAxY19Db2VpOXlFYm5NUGxTWVRpcGdaYXlzWW13ZlJ3UFNZcnhIMkZyQ2JwS2UzaHRMVWlZY3ZQbTViUFpWdUtYbGxvUUFxY3Q1N0ttZFNfWVFEMTlQaXRPWjZ6cnYtdDlqOWRyX1hFX1J0RUo4WGdjejhDWW5jQnZSdjVKNEdLSXlMS0xzYjIxZFRCLW5hdFQ1M1VPV0c0a2dlbUtmQmE3YVh3?oc=5",
-      "published": "2026-12-20T21:45:21+00:00",
-      "publisher": "https://www.nytimes.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job - The New York Times"
     }
   ],
   "processed_urls": [
-    "https://www.skysports.com/football/news/12040/13615438/david-raya-injury-arsenal-goalkeeper-avoids-surgery-and-blow-is-not-as-bad-as-first-feared-says-mikel-arteta",
     "https://www.thesun.co.uk/sport/41121126/man-utd-news-mauricio-pochettino-relegation",
     "https://www.thesun.co.uk/sport/41121753/mauricio-pochettino-man-utd-january-transfer-window",
     "https://www.thesun.co.uk/sport/41121284/kevin-de-bruyne-man-city-napoli-champions-league",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41468429/roy-keane-micah-richards-sky-sports-ipswich-next-manager",
     "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo",
     "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo",
-    "https://www.thesun.co.uk/sport/41473282/ian-ure-dead-man-utd-arsenal-icon"
+    "https://www.thesun.co.uk/sport/41473282/ian-ure-dead-man-utd-arsenal-icon",
+    "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do"
   ],
   "s_overflow": {},
   "schema_version": 4
