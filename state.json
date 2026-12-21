@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 23,
+        "calls": 24,
         "errors": 0,
-        "requests": 23
+        "requests": 24
       }
     },
-    "calls": 23,
+    "calls": 24,
     "date": "2026-12-21",
     "errors": 0,
-    "input_tokens": 133729,
-    "output_tokens": 15815,
-    "requests": 23
+    "input_tokens": 140038,
+    "output_tokens": 16561,
+    "requests": 24
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1802,41 +1802,6 @@
       "telegram_message_id": 219,
       "title": "英国四地联合获得2035年女足世界杯主办权",
       "updated_at": "2026-11-23T16:00:59.449896+00:00"
-    },
-    "409c04be5bac": {
-      "article_title": "Ngumoha stars as Liverpool thrash 10-man Man Utd",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "f381db631188f632",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 216
-        }
-      ],
-      "created_at": "2026-11-23T03:01:07.816766+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "e7947d38df67e02a",
-      "event_id": "409c04be5bac",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-23T03:01:07.816766+00:00",
-          "origin": "created",
-          "title": "Ngumoha stars as Liverpool thrash 10-man Man Utd",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c933g77knz00o"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.bbc.co.uk/sport/football/videos/c933g77knz00o",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 216,
-      "title": "利物浦4-0大胜十人曼联，恩古莫哈闪耀",
-      "updated_at": "2026-11-23T03:01:08.480439+00:00"
     },
     "40ab31eee96e": {
       "article_title": "Chelsea ‘put extra staff member on bench to give Enzo Maresca substitution reminders’ during injury row",
@@ -5093,6 +5058,41 @@
       "title": "科迪揭秘切尔西定位球教练如何击溃曼城",
       "updated_at": "2026-12-13T00:01:03.800013+00:00"
     },
+    "bfa7dbc8f054": {
+      "article_title": "Tottenham agree to sell Richarlison to Trabzonspor",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "63f68501dc39c330",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 478
+        }
+      ],
+      "created_at": "2026-12-21T11:00:55.138674+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "764ece36096e77c0",
+      "event_id": "bfa7dbc8f054",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-21T11:00:55.138674+00:00",
+          "origin": "created",
+          "title": "Tottenham agree to sell Richarlison to Trabzonspor",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 478,
+      "title": "热刺同意以约1000万镑将理查利森出售至特拉布宗体育",
+      "updated_at": "2026-12-21T11:00:55.820490+00:00"
+    },
     "c1a032236cbe": {
       "article_title": "Nicky Butt launches blistering attack on ‘worst Man Utd team ever seen’ and brands club ‘disaster from top to bottom’",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-21",
-  "last_scan_at": "2026-12-21T10:00:52.259300+00:00",
+  "last_scan_at": "2026-12-21T11:00:51.075055+00:00",
   "last_summary_sent_at": "2026-12-20T22:01:49.015644+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,66 @@
     "updated_at": "2026-12-20T22:01:48.992562+00:00"
   },
   "news_pool": [
+    {
+      "desc": "TOTTENHAM have agreed a deal with Mo Salah’s Turkish side for the sale of Richarlison. Trabzonspor have had an offer of ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T11:00:51.076890+00:00",
+      "link": "https://www.thesun.co.uk/sport/41467509/tottenham-agree-richarlison-transfer/",
+      "published": "2026-12-21T10:55:51+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "EXCLUSIVE: Tottenham agree £10m Richarlison transfer with Brazil ace, 29, in line to join Premier League legend"
+    },
+    {
+      "desc": "Is Martinez right for the USMNT? Plus: Muller questions MLS stars who ‘just don’t care’ The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T11:00:51.076911+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWXVIYTBwempDeGc5ZlBUMk9vYVk4R2VnLTd6Tm1XaWdOX0VRdVNhZS0wR2M0a3FSTVFWU1RsZFJIX0VkQkNOM2lVWUJZVGJ4dTZfbzRqYUNmRHZGMy1aZEVjWlY3Ry1HeFYyYjR4SURuRC1PajRfTThMclFpRl85enNmS1Y?oc=5",
+      "published": "2026-12-21T10:46:09+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Is Martinez right for the USMNT? Plus: Muller questions MLS stars who ‘just don’t care’ - The New York Times"
+    },
+    {
+      "desc": "ROY KEANE and Micah Richards had a fiery back-and-forth about Marcus Rashford in front of the Sky Sports cameras. Former",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T11:00:51.076927+00:00",
+      "link": "https://www.thesun.co.uk/sport/41467032/roy-keane-micah-richards-marcus-rashford-man-utd-arsenal/",
+      "published": "2026-12-21T10:45:05+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘Just because he’s your pal’ – Roy Keane savages Sky Sports pundit for defence of Marcus Rashford after Man Utd loss"
+    },
+    {
+      "desc": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-21T11:00:51.076944+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T10:44:59+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Tottenham agree to sell Richarlison to Trabzonspor"
+    },
+    {
+      "desc": "Lamine Camara Liverpool: Romano Confirms January Talks Dave.Sport",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T11:00:51.076966+00:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BSE5sZXM4bVNUQmtmMlNNdTI2SW03Q0huSDlVTkJtLXpicnBycm5iREJvSl9tY1YwbWxHZ1dMY2pVS3RRX2hMWFRhcmVsOVE0WHdRUW5tQnRtR0pFNUJlTHlMd1liOUJLcnNyeDRRbw?oc=5",
+      "published": "2026-12-21T10:24:31+00:00",
+      "publisher": "https://dave.sport",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Lamine Camara Liverpool: Romano Confirms January Talks - Dave.Sport"
+    },
+    {
+      "desc": "MANCHESTER UNITED are reportedly weighing up a shock January swoop for Ollie Watkins. But the Red Devils could be forced",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-21T11:00:51.076979+00:00",
+      "link": "https://www.thesun.co.uk/sport/41466781/man-utd-ollie-watkins-transfer-aston-villa-mauricio-pochettino/",
+      "published": "2026-12-21T10:00:45+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd ‘consider shock Ollie Watkins transfer and could sell THREE stars to make January deal happen’"
+    },
     {
       "desc": "MAURICIO POCHETTINO may have accidentally found the answer to save Manchester United and Ruben Amorim will be waiting to",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7090,6 +7150,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Chelsea vs Aston Villa – Our 8/1 bet builder tip, plus get £50 in free bets | Paddy Power"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-21T11:00:51.077040+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13625649/raphinha-kylian-mbappe-and-jude-bellingham-in-the-goals-as-lazio-score-six-and-leverkusen-go-top-euro-debrief",
+      "published": "2026-12-21T09:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Euro Debrief: We need to talk about Raphinha"
     },
     {
       "desc": "CHELSEA host Aston Villa meet at Stamford Bridge on Monday, both looking for three points to take them closer to the top",
@@ -7192,6 +7262,26 @@
       "title": "Merson: The next six games will decide Chelsea's season"
     },
     {
+      "desc": "Dates confirmed for Benfica play-off tie in Women's Champions League Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T11:00:51.077151+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbFhXOXQ3Uk5QZHVOM3FZTTZzSy1ES1oxaFBrVFhEeVFxbEZ3d3ZsTVItSW1TYkxzUHZqSFZJR1RHT2dKWjNjbjhFc2d5U3NpcjlNaTh4bGRwT2hDUy1RQkhqd0haUnVYV2o4WVA2SzAxdUI5dDJ1eC1TUHQwNDUwcFNSakpXMmw1SG04a1dOSVRFc21XRkM4?oc=5",
+      "published": "2026-12-21T08:00:00+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "Dates confirmed for Benfica play-off tie in Women's Champions League - Manchester City FC"
+    },
+    {
+      "desc": "Chelsea vs Aston Villa: All you need to know | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T11:00:51.077164+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZzlsdWJ0QkNuSzU3NkxDNVhoTnhtVklyOEtCX2tjdmNxQnNHYTg0STdxVXlKWWlNb0JLbks3d2NCM016eUZZeS00b0lqczlYVzAxMURheWRPTTZ6ckN1LXB0RDR3bkVvYmQ1c1UtbE51djVBZ2FYUEljNmNiT2oycE9VOXZ6SlRNSHlKMlR2S2o5d1g4TWc?oc=5",
+      "published": "2026-12-21T08:00:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Chelsea vs Aston Villa: All you need to know | News | Official Site - Chelsea Football Club"
+    },
+    {
       "desc": "Chelsea Football Club",
       "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-21T10:00:52.262029+00:00",
@@ -7240,6 +7330,26 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "'I felt I was representing all girls' - life as a female Premier League official"
+    },
+    {
+      "desc": "Harley Windsor Stockport County U21 Defender, Profile & Stats Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T11:00:51.077238+00:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01N0hsSXZoeE1fUEJKNTNWb0gwRkxIcE5saVpRMm5LanQzbHlndkVNazIwcVlkVWV3eTFkUU9iekI2U3o2QXc5clV0a19SekRmWldKVEs0QXRIUEJyY21rTXgzTUZCakVXLXJHVXQ5Q2tITndjMGppbENQZw?oc=5",
+      "published": "2026-12-21T06:45:55+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Harley Windsor Stockport County U21 Defender, Profile & Stats - Premier League"
+    },
+    {
+      "desc": "Kian Stanford Preston North End U21 Midfielder, Profile & Stats Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-21T11:00:51.077255+00:00",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FWHVkWmRuQVdlc2NkNU8zcmN3bVVkWkRMSXl3UlM0bXJULTI1Wk5lcVpLaHhzRnNCWlhxVmo4VnJDRjBPQ1pSTl9zY3JYRnBOcFd2Z3JBaFJDLVBlTnFmS2o4eTlXVmdKMHBVUmQzRVRUcUMwaEs4?oc=5",
+      "published": "2026-12-21T06:45:22+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Kian Stanford Preston North End U21 Midfielder, Profile & Stats - Premier League"
     },
     {
       "desc": "‘I can confirm’: Romano verifies Man Utd interest in Premier League attacker who’s ‘keen’ on Old Trafford move in Jan Li",
@@ -8430,120 +8540,9 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Brighton thrash Ipswich to increase pressure on O'Neil"
-    },
-    {
-      "desc": "Kevin Danso headed in a last-gasp equaliser for Sunderland as Crystal Palace failed to hold on to another 2-0 lead.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-20T17:00:54.766886+00:00",
-      "link": "https://www.skysports.com/football/sunderland-vs-crystal-palace/report/559603",
-      "published": "2026-12-20T16:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Sunderland snatch late point as Palace sacrifice another lead"
-    },
-    {
-      "desc": "FOREST'S Dan Ndoye and Liam Delap both scored to seal a 2-1 win over Everton on David Moyes' 500th Premier League game a",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T16:00:47.619267+00:00",
-      "link": "https://www.thesun.co.uk/sport/41461838/forest-beat-everton-2-1-ndoye-delap/",
-      "published": "2026-12-20T15:59:29+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Nottingham Forest 2 Everton 1: Ndoye and Delap on target as Toffees’ horror form sees them slide towards relegation zone"
-    },
-    {
-      "desc": "Sunderland's Kevin Danso scored a last-minute equaliser against Crystal Palace.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-20T17:00:54.766928+00:00",
-      "link": "https://www.skysports.com/watch/video/13626152/goal-k-danso-905-sunderland-2-2-crystal-palace",
-      "published": "2026-12-20T15:59:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "That ROAR! Sunderland net last-gasp equaliser vs Palace"
-    },
-    {
-      "desc": "Chloe looking forward to 2027 after strong finish Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T18:49:17.474224+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbzd2UmdmeklTeVNKQkstTkh1Wlhlajh6TDJINEVXLWtualBEWHZSNkF6ZWZDVWp6Z3dOQmZJRUppUUsyM0ZndTJlX0tZV2xILTJBVlY3LWpYTloxVFRPc0xoZjhDYy1VQ0I4bWJvUll0OFI2OENDREFwdURmQ0VKYzZ2SzdlZXdZYlU2R0pndE5tdVVKMXZ3?oc=5",
-      "published": "2026-12-20T15:58:19+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Chloe looking forward to 2027 after strong finish - Arsenal.com"
-    },
-    {
-      "desc": "SUNDERLAND missed a chance for vital three points to pile the pressure on Manchester United. Dario Osorio struck twice i",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T16:00:47.619293+00:00",
-      "link": "https://www.thesun.co.uk/sport/41461730/suderland-2-2-crystal-palace-match-report-premier-league/",
-      "published": "2026-12-20T15:58:04+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Sunderland 2 Crystal Palace 2: Danso snatches 95th-MINUTE equaliser to fight from two goals down in boost to Man Utd"
-    },
-    {
-      "desc": "Welcome to Daily Mail Sport's live coverage for the latest updates from the Emirates as leaders Arsenal host struggling ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-20T16:00:47.619323+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16379473/Arsenal-vs-Manchester-United-Premier-League-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-20T15:57:32+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Arsenal vs Manchester United: Marcus Rashford STARTS at the Emirates as team news leaks ahead of clash - and crisis club Red Devils sit bott"
-    },
-    {
-      "desc": "DIEGO GOMEZ’S double inflicted more misery on Ipswich as fans turned on manager Gary O’Neil once again. Chants of “you’r",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T16:00:47.619342+00:00",
-      "link": "https://www.thesun.co.uk/sport/41461878/brighton-ipswich-gomez-gross-crush-seagulls-third/",
-      "published": "2026-12-20T15:53:59+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Brighton 4 Ipswich 0: Gomez double and Gross screamer send Seagulls third as visitors fear being bottom at Christmas"
-    },
-    {
-      "desc": "Man Utd news LIVE: Latest updates from Old Trafford The Sun",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T19:01:00.440678+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNnRaLVVvU19JbHR1WWFDYzlZaEpLWGNRd0N2MjhBWUdGamhkbkkyTTFPM19pZ2hqSFlRRGsySHo1TFFFdEdfaUpDdlJzTFR2MHJCemJoWmJXbGJ6LWQ4LW9ybzItQTZLS0U5UW5hVmdUaEJZQ3lWUUU0Zld0Y09aQWM4VlpiZVRpUGYyM3RPencwQ1o5cXlRbi1NS0szdE9vcmxaRVpBdVZzTUlRaXhNUW9KdHBTeDlENGR4TFB3S2E?oc=5",
-      "published": "2026-12-20T15:44:55+00:00",
-      "publisher": "https://www.thesun.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Man Utd news LIVE: Latest updates from Old Trafford - The Sun"
-    },
-    {
-      "desc": "MIDDLESBROUGH star Sebastian Berhalter suffered a horrifying hand injury during a Man-of-the-Match performance against P",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-20T16:00:47.619360+00:00",
-      "link": "https://www.thesun.co.uk/sport/41461136/efl-middlesbrough-gruesome-injury-portsmouth-sebastian-berhalter-championship/",
-      "published": "2026-12-20T15:44:06+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "EFL star shows off gruesome hand injury after sealing Man of the Match award in win with fans left horrified"
-    },
-    {
-      "desc": "Team news: Konsa and Hincapie come into defence Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-20T16:00:47.619377+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1ZCQ2JuaVhTTFlHazFTWW96bDlvUUxQZEU5SEpaOVdKRUdoQWpNR3NWX1dLOHVUUDlOTlVxY0pNVllsc3N3RWZ6NHlndHZ3ZndjelV6b0NzckVJYVpqSTBrWE5yYlRBdF9RYlhnRVhjM0xJVkFkdWxKbkUyWnFiMHJMM251dmluTmxPcV8wdVB1UQ?oc=5",
-      "published": "2026-12-20T15:43:07+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Team news: Konsa and Hincapie come into defence - Arsenal.com"
-    },
-    {
-      "desc": "Harrison Armstrong pulled one back for Everton in their Premier League clash with Nottingham Forest.",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-20T16:00:47.619391+00:00",
-      "link": "https://www.skysports.com/watch/video/13626132/goal-h-armstrong-75-nottm-forest-2-1-everton",
-      "published": "2026-12-20T15:42:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Armstrong pulls one back for Everton!"
     }
   ],
   "processed_urls": [
-    "https://www.bbc.co.uk/sport/football/videos/c933g77knz00o",
     "https://www.thesun.co.uk/sport/41110978/chelsea-emmanuel-emegha-robbed",
     "https://www.dailymail.com/sport/football/article-16314883/man-united-pochettino-liverpool-carrington-training.html",
     "https://www.bbc.co.uk/sport/football/articles/cx30g83716lzo",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo",
     "https://www.thesun.co.uk/sport/41464102/gary-oneil-sacked-ipswich-brighton-defeat",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rUmRNTGdlSU9Tb0o5Vk9IaHE3LW9GaXpjNWZZN3h3VGl5M0trcVBxRjlsbXJBaVZMVlRSTG1sQURKSXlESHg0NXNsMElpZTN6UFVHbzczakw",
-    "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po"
+    "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po",
+    "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o"
   ],
   "s_overflow": {},
   "schema_version": 4
