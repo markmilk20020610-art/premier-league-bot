@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 19,
+        "calls": 20,
         "errors": 0,
-        "requests": 19
+        "requests": 20
       }
     },
-    "calls": 19,
+    "calls": 20,
     "date": "2026-12-22",
     "errors": 0,
-    "input_tokens": 117018,
-    "output_tokens": 13436,
-    "requests": 19
+    "input_tokens": 122279,
+    "output_tokens": 14042,
+    "requests": 20
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -577,6 +577,41 @@
       "telegram_message_id": 403,
       "title": "曼城3-3切尔西：科尔威尔乌龙+双VAR争议，马雷斯卡旧主对决",
       "updated_at": "2026-12-12T20:00:53.621376+00:00"
+    },
+    "0f506e5ecba3": {
+      "article_title": "Man Utd boss Mauricio Pochettino ‘eyeing January transfer swoop for Spain international in bid to beat relegation’",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "21cec908861036c5",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 487
+        }
+      ],
+      "created_at": "2026-12-22T08:00:58.129395+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "766fbea9cea81a0d",
+      "event_id": "0f506e5ecba3",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-22T08:00:58.129395+00:00",
+          "origin": "created",
+          "title": "Man Utd boss Mauricio Pochettino ‘eyeing January transfer swoop for Spain international in bid to beat relegation’",
+          "url": "https://www.thesun.co.uk/sport/41476903/man-utd-transfer-news-roberto-fernandez-pochettino"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41476903/man-utd-transfer-news-roberto-fernandez-pochettino",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 487,
+      "title": "曼联保级警报拉响：太阳报称波切蒂诺盯上西班牙国脚罗伯托·费尔南德斯",
+      "updated_at": "2026-12-22T08:00:59.474686+00:00"
     },
     "10ac37e1f9b5": {
       "article_title": "Mikel Arteta slapped with touchline BAN just 14 minutes into Arsenal’s clash against Man City",
@@ -1838,41 +1873,6 @@
       "title": "曼联2-2葡萄牙体育：拉门斯失误送礼，B费双响救主，新帅波切蒂诺无缘首胜",
       "updated_at": "2026-11-26T00:01:01.010090+00:00"
     },
-    "3a7de007879b": {
-      "article_title": "De Bruyne knows fans will call Man City a ‘DISGRACE’ over cheating – but he’ll still be proud even if stripped of titles",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "b5d6d8097f6fa3de",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 226
-        }
-      ],
-      "created_at": "2026-11-24T03:01:11.133782+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "a45ceabbb03e3366",
-      "event_id": "3a7de007879b",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-24T03:01:11.133782+00:00",
-          "origin": "created",
-          "title": "De Bruyne knows fans will call Man City a ‘DISGRACE’ over cheating – but he’ll still be proud even if stripped of titles",
-          "url": "https://www.thesun.co.uk/sport/41121284/kevin-de-bruyne-man-city-napoli-champions-league"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41121284/kevin-de-bruyne-man-city-napoli-champions-league",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 226,
-      "title": "曼城财务违规被判有罪，德布劳内称球迷会骂俱乐部是耻辱",
-      "updated_at": "2026-11-24T03:01:11.782401+00:00"
-    },
     "3cb7ee6ac1ed": {
       "article_title": "Bruno Fernandes caught ranting on Man Utd bench seconds after being subbed off in chaotic Sporting clash",
       "attempts": 1,
@@ -2082,41 +2082,6 @@
       "telegram_message_id": 370,
       "title": "波切蒂诺赛后安慰曼联小将海文",
       "updated_at": "2026-12-09T09:00:58.141291+00:00"
-    },
-    "443b6d938bd5": {
-      "article_title": "Mauricio Pochettino ‘to be handed tiny January transfer budget’ as Man Utd target three positions in need of fixing",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "80017dc4671fab77",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 225
-        }
-      ],
-      "created_at": "2026-11-24T02:01:03.949214+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "5cace5de6c69045a",
-      "event_id": "443b6d938bd5",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-24T02:01:03.949214+00:00",
-          "origin": "created",
-          "title": "Mauricio Pochettino ‘to be handed tiny January transfer budget’ as Man Utd target three positions in need of fixing",
-          "url": "https://www.thesun.co.uk/sport/41121753/mauricio-pochettino-man-utd-january-transfer-window"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41121753/mauricio-pochettino-man-utd-january-transfer-window",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 225,
-      "title": "波切蒂诺一月仅获小额预算，曼联引援目标三位置",
-      "updated_at": "2026-11-24T02:01:04.528273+00:00"
     },
     "45908595cc09": {
       "article_title": "Moment stunned Wayne Rooney finds out Man Utd’s horror results then asks ‘are we bottom?’ after I’m A Celeb win",
@@ -7055,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-22",
-  "last_scan_at": "2026-12-22T07:00:57.015126+00:00",
+  "last_scan_at": "2026-12-22T08:00:52.737839+00:00",
   "last_summary_sent_at": "2026-12-21T22:01:55.424305+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7076,6 +7041,66 @@
     "updated_at": "2026-12-21T22:01:55.406050+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Bayern Munich play the long game with Kai Havertz as Arsenal face contract dilemma Lente Desportiva",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-22T08:00:52.740434+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOExSV254RTNmYUpiS09XeFNjUjV0bmVKRnNfQnpfak9MdXBFSDdOVUo4TE43R1RrS0gwUmF5b2tGYnFUTnUxSmQtTVp0WmljeXdGSThwY2tTZDdCaVg2OE5RVmhtZ3NIVmNGbGFtOGlrTHBURVpnUUtsMGd2SkkycVpCUUlYcnJSMHMyX0ZWa1dsN2RCMmd2QkR6Y1BxaExPeTFIckZzQVU1Zk5vbTA4QQ?oc=5",
+      "published": "2026-12-22T07:44:00+00:00",
+      "publisher": "https://lentedesportiva.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Bayern Munich play the long game with Kai Havertz as Arsenal face contract dilemma - Lente Desportiva"
+    },
+    {
+      "desc": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old pla",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-22T08:00:52.740462+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T07:31:03+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "The teenager capped by three countries and tipped to replace Kane"
+    },
+    {
+      "desc": "Fabrizio Romano Transfer News: Camara to Liverpool, Man Utd deal close, Simakan latest FootballTransfers.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-22T08:00:52.740485+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMmRIc051NlNLMkxzTEE0aUthNWd1cWNlUHhiMmJFNWMyV0cwWlhFRkcyRk01QWhJNDY2c0UySWZEQm92ME4wdnZHQjJ1eE54UHY3UDNHWldfLU9tQUFiMkdOQ09SLUxEd1ZjTWxfRzFKWHBkbWtIc0phc0xQUWVNd3ZNbXpjbUprVFNiTkN1SlBUN2JCRTVJLXdNQU1RQ01QR0RVcWpBZmhvd01ndFR2N1VCMGlQZHFnUWFvNGZRcWdTMkwzNlZWUkQtcjdKcGRTNVZmVWNiMFhxZ0VacGNQckJpMW0ydHR5Vm1hSWRSVzc5Z09PSHNN?oc=5",
+      "published": "2026-12-22T07:31:00+00:00",
+      "publisher": "https://www.footballtransfers.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano Transfer News: Camara to Liverpool, Man Utd deal close, Simakan latest - FootballTransfers.com"
+    },
+    {
+      "desc": "MATT BARLOW: Tottenham have reached an agreement with Trabzonspor to sell Richarlison for £10million in January. The dea",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-22T08:00:52.740511+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16385333/tottenham-richarlison-trobzonspor-turkey-sale-agreed.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-22T07:22:35+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Tottenham reach agreement to sell Richarlison for £10m... but Brazilian forward has not said yes to move"
+    },
+    {
+      "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-22T08:00:52.740531+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T07:18:25+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Who am I? Plus today's other quizzes"
+    },
+    {
+      "desc": "MANCHESTER UNITED are keen on Spain international Roberto Fernandez to fire them to Premier League safety, according to ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-22T08:00:52.740551+00:00",
+      "link": "https://www.thesun.co.uk/sport/41476903/man-utd-transfer-news-roberto-fernandez-pochettino/",
+      "published": "2026-12-22T07:04:40+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd boss Mauricio Pochettino ‘eyeing January transfer swoop for Spain international in bid to beat relegation’"
+    },
     {
       "desc": "Cherries to host Chelsea PGA in FAWNL Cup quarter-finals Premier League",
       "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7135,6 +7160,16 @@
       "publisher": "https://www.chosun.com",
       "source": "https://www.thefa.com/rss",
       "title": "Park Dong-won's Shocking Transfer Triggers Catcher Chain Movement - 조선일보"
+    },
+    {
+      "desc": "Zac Whitelock Matches Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-22T08:00:52.740616+00:00",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TOGJYNk15NTdQSUVta2lMQlJBWmF5Rm5URzJmbUY4N3hJMVZnRHc1OEx3TzVjb29YT1RnY25HczRpTThQelhmYXJFXy1XcnkyUms2V09KOEhKdGwwdGJZR3ZRc2piSkg0T2dnTzJZWDFFWEtZdmNoSA?oc=5",
+      "published": "2026-12-22T03:35:24+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Zac Whitelock Matches - Premier League"
     },
     {
       "desc": "Fabrizio Romano highlights Adin Licina as Juventus monitors young talent at Cremonese in Serie B KarloBag.eu",
@@ -8505,80 +8540,9 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "England assistant Barry on Ipswich job shortlist"
-    },
-    {
-      "desc": "When Emi Martinez is in the goal by the Stamford Bridge away end, the Villa fans will likely give him hell for what he s",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-21T13:00:52.828568+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-21T12:23:35+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "The Emi Martinez Enigma: Why his managers are happy to turn a blind eye to Chelsea wind-up merchant's antics - even when he makes his own te"
-    },
-    {
-      "desc": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T19:00:52.904997+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUZaa2E4RE5ReWo0aVJBTU81WEFEd3R2Qk82X1BzSmRrOWgtc3ZRUGd0RHJBdXZabXdZc0hXZ2JZZkZiX0MtOHh6ejNwV3E0U0tOUHNkNG11TDFucENRcElsZi1kdTItQVg3QTNmakFSQ0JHMTFCQkhyVjlUQXRJUWtTajZHVHNhQ2pheTlwcHo0TzNPMDRHU1J0VnZoQQ?oc=5",
-      "published": "2026-12-21T12:22:33+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "Romano: Liverpool Hold Talks to Sign 'One of the Best Midfielders in the World' GiveMeSport",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T13:00:52.828585+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdm1DdXc5dmhvUFZuRUNoXzF4NlRQMmR3MmoyMzlpT3FFZkdNajM0akVTVW9QR2p5YTh4T0VYOE9GbkNTS2prRkJNM05zS1BqWHUtZHNPMnFidDg2WG5xenNzTUJPWWViU3FzcUVtZElsRm9OOEhNUkxreXBxNUpoa0E0NG1FUQ?oc=5",
-      "published": "2026-12-21T12:16:14+00:00",
-      "publisher": "https://www.givemesport.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano: Liverpool Hold Talks to Sign 'One of the Best Midfielders in the World' - GiveMeSport"
-    },
-    {
-      "desc": "That is a sentence that would have seemed unfathomable to ever write, even amid the club's struggles since Sir Alex Ferg",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-21T13:00:52.828604+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16384917/The-numbers-prove-Man-United-need-Christmas-miracle-beat-drop-Mauricio-Pochettinos-sit-bottom-time-90-YEARS.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-21T12:14:27+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Revealed: The numbers that prove Man United need a Christmas miracle to beat the drop - as Mauricio Pochettino's side sit bottom for the fir"
-    },
-    {
-      "desc": "RIO FERDINAND has been mocked by football fans following a bizarre gesture during Carlos Tevez's testimonial match. The ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-21T13:00:52.828645+00:00",
-      "link": "https://www.thesun.co.uk/sport/41468782/camera-rio-ferdinand-diego-maradona-carlos-tevez-man-united/",
-      "published": "2026-12-21T12:13:59+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "‘All for cameras.. so embarrassing’ – Rio Ferdinand slated for strange Diego Maradona gesture during Carlos Tevez match"
-    },
-    {
-      "desc": "ISAAN KHAN AT THE EMIRATES: A recurring theme of Arsenal's season continues: patches of utter dominance followed by a wo",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-21T13:00:52.828664+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16379479/Arsenal-Man-United-Premier-League-analysis.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-21T12:07:41+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Fragile and nervous Arsenal survived another second-half slump but lacked control and Noni Madueke must find a ruthless streak, writes ISAAN"
-    },
-    {
-      "desc": "Interview | How Armin Pecsi is maximising his loan spell away from Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-21T13:00:52.828678+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLXZJck9XUzlzZlBycUVJNmdkRERpSVA1TFRpU3ZJbnZ2d2lGYjZaelF6ekdWSDlua3hKVUxfeF9xTVRZU01FVkFGeXRQeEwxSG1nNEY5YmRQcGFoRjRsS3JORjBSeXdpWDFFS28tYUh0SEN2UUszNGd3R0lNMGdBLW1jLW9zVERkUHpma2lrT1lMSjhJWDJhaF9ONWNZZ3h4SXc?oc=5",
-      "published": "2026-12-21T12:02:31+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Interview | How Armin Pecsi is maximising his loan spell away from Liverpool - Liverpool FC"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41121284/kevin-de-bruyne-man-city-napoli-champions-league",
     "https://www.thesun.co.uk/sport/41122421/nicky-butt-launches-blistering-attack-man-utd-disaster",
     "https://www.thesun.co.uk/sport/41124360/jamie-carragher-chelsea-levi-colwill-wesley-fofana-transfer-news",
     "https://www.skysports.com/football/news/12040/13615973/barnet-midfielder-isiah-noel-williams-charged-with-three-counts-of-rape-and-one-count-of-engaging-in-sexual-communication-with-a-child",
@@ -8777,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41473282/ian-ure-dead-man-utd-arsenal-icon",
     "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do",
     "https://www.thesun.co.uk/sport/41475000/man-utd-antonee-robinson-transfer-fulham",
-    "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo"
+    "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo",
+    "https://www.thesun.co.uk/sport/41476903/man-utd-transfer-news-roberto-fernandez-pochettino"
   ],
   "s_overflow": {},
   "schema_version": 4
