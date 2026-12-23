@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2026-12-24",
     "errors": 0,
-    "input_tokens": 17975,
-    "output_tokens": 1748,
-    "requests": 3
+    "input_tokens": 22713,
+    "output_tokens": 2439,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -577,6 +577,41 @@
       "telegram_message_id": 487,
       "title": "曼联保级警报拉响：太阳报称波切蒂诺盯上西班牙国脚罗伯托·费尔南德斯",
       "updated_at": "2026-12-22T08:00:59.474686+00:00"
+    },
+    "10796a13ea37": {
+      "article_title": "Championship star, 26, charged with rape as defender suspended by club",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "5e25400b07a0f0ea",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 494
+        }
+      ],
+      "created_at": "2026-12-23T18:01:26.889065+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "1e0c74321d4bf45a",
+      "event_id": "10796a13ea37",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-23T18:01:26.889065+00:00",
+          "origin": "created",
+          "title": "Championship star, 26, charged with rape as defender suspended by club",
+          "url": "https://www.thesun.co.uk/sport/41491202/championship-star-charged-rape"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41491202/championship-star-charged-rape",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 494,
+      "title": "英冠博尔顿后卫理查德·泰勒被控强奸并遭俱乐部停赛",
+      "updated_at": "2026-12-23T18:01:27.637879+00:00"
     },
     "10ac37e1f9b5": {
       "article_title": "Mikel Arteta slapped with touchline BAN just 14 minutes into Arsenal’s clash against Man City",
@@ -4533,41 +4568,6 @@
       "title": "英超周中焦点战前瞻：布伦特福德主场迎战阿森纳",
       "updated_at": "2026-12-02T07:16:11.812437+00:00"
     },
-    "abf08f3fa4cb": {
-      "article_title": "Man City 2 Napoli 2: Champions League clash ends in huge controversy as City stars rage at ref for ‘ending game early’",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "566c8ff7790dc9ee",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 233
-        }
-      ],
-      "created_at": "2026-11-25T00:00:57.599285+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "f28779b56cd20cb1",
-      "event_id": "abf08f3fa4cb",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-25T00:00:57.599285+00:00",
-          "origin": "created",
-          "title": "Man City 2 Napoli 2: Champions League clash ends in huge controversy as City stars rage at ref for ‘ending game early’",
-          "url": "https://www.thesun.co.uk/sport/41138398/man-city-draw-napoli-rayan-cherki-champions-league-hojlund"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://www.thesun.co.uk/sport/41138398/man-city-draw-napoli-rayan-cherki-champions-league-hojlund",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 233,
-      "title": "曼城2-2那不勒斯终场判罚争议，蓝月球员怒斥裁判提前吹哨",
-      "updated_at": "2026-11-25T00:00:58.273128+00:00"
-    },
     "ace55af71795": {
       "article_title": "‘We can do what we want’ – Man City director’s shameful boast over ‘fiddling sponsors data’ to plug £9.9m blackhole",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-23",
-  "last_scan_at": "2026-12-23T17:31:56.334790+00:00",
+  "last_scan_at": "2026-12-23T18:01:21.079225+00:00",
   "last_summary_sent_at": "2026-12-22T22:01:35.452108+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,16 @@
     "updated_at": "2026-12-22T22:01:35.429451+00:00"
   },
   "news_pool": [
+    {
+      "desc": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC ",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-23T18:01:21.081490+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T17:45:27+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Who is in Ballon d'Or contention at halfway point?"
+    },
     {
       "desc": "Official Spurs Website Tottenham Hotspur",
       "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -8530,20 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Moment swarm of BEES wreak havoc in middle of football game as terrified players forced to lie flat on ground"
-    },
-    {
-      "desc": "IN-FORM Newcastle United host Manchester City in a late, late Boxing Day cracker. Register an account with BOYLE Sports,",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-22T18:01:02.066864+00:00",
-      "link": "https://www.thesun.co.uk/sport/41471840/newcastle-man-city-boylesports-offers/",
-      "published": "2026-12-22T17:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Newcastle vs Man City: Bet £10, Get £20 free bets + 25% Bet Builder win boost | BOYLE Sports"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41138398/man-city-draw-napoli-rayan-cherki-champions-league-hojlund",
     "https://www.dailymail.com/sport/football/article-16318613/Leny-Yoro-red-card-OVERTURNED-Man-United-star-available-Brentford-clash-controversial-dismissal-Liverpool-trouncing.html",
     "https://www.dailymail.com/sport/football/article-16319727/Rasmus-Hojlund-taunts-Man-City-United.html",
     "https://www.dailymail.com/sport/football/article-16319773/Jude-Bellingham-scores-best-goal-life-stunning-long-range-volley-helps-Real-Madrid-come-thump-PSV-Eindhoven-5-1-Champions-League.html",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41486072/cole-palmer-mansion-robbed-villa-match",
     "https://www.dailymail.com/sport/football/article-16389529/Man-United-transfer-news-Ivan-Toney.html",
     "https://www.dailymail.com/sport/football/article-16390953/EFL-footballer-Richard-Taylor-charged-rape-Bolton-Wanderers.html",
-    "https://www.thesun.co.uk/sport/41492751/man-utd-fitness-coach-news"
+    "https://www.thesun.co.uk/sport/41492751/man-utd-fitness-coach-news",
+    "https://www.thesun.co.uk/sport/41491202/championship-star-charged-rape"
   ],
   "s_overflow": {},
   "schema_version": 4
