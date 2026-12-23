@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 27,
+        "calls": 28,
         "errors": 0,
-        "requests": 27
+        "requests": 28
       }
     },
-    "calls": 27,
+    "calls": 28,
     "date": "2026-12-23",
     "errors": 0,
-    "input_tokens": 159194,
-    "output_tokens": 17266,
-    "requests": 27
+    "input_tokens": 165758,
+    "output_tokens": 17852,
+    "requests": 28
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -227,41 +227,6 @@
       "telegram_message_id": 257,
       "title": "阿森纳女足主帅斯莱格斯经双方同意离任",
       "updated_at": "2026-11-27T17:01:00.998330+00:00"
-    },
-    "0982b0305fdc": {
-      "article_title": "Tottenham breakout star Luca Williams-Barnett set to snub Chelsea and Man Utd transfer interest with bumper new deal",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "b1383d9edf0cae99",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 230
-        }
-      ],
-      "created_at": "2026-11-24T16:01:03.089572+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "9287881871dc04c8",
-      "event_id": "0982b0305fdc",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-24T16:01:03.089572+00:00",
-          "origin": "created",
-          "title": "Tottenham breakout star Luca Williams-Barnett set to snub Chelsea and Man Utd transfer interest with bumper new deal",
-          "url": "https://www.thesun.co.uk/sport/41127223/luca-williams-barnett-snubs-chelsea-man-utd-tottenham-deal"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://www.thesun.co.uk/sport/41127223/luca-williams-barnett-snubs-chelsea-man-utd-tottenham-deal",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 230,
-      "title": "热刺新星威廉姆斯-巴内特将续约，拒绝切尔西曼联",
-      "updated_at": "2026-11-24T16:01:03.868112+00:00"
     },
     "09ea8636834a": {
       "article_title": "Le Bris provides Sadiki and Reinildo injury update - Premier League",
@@ -5863,6 +5828,41 @@
       "title": "切尔西双星凌晨5点被逐出酒店 主帅阿隆索私下谈话后仍将出战曼城",
       "updated_at": "2026-12-12T00:00:59.173036+00:00"
     },
+    "d68f76ba7c5b": {
+      "article_title": "EFL footballer Richard Taylor charged with rape - and is recalled from his loan move and suspended immediately",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "09115122ea10f489",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 492
+        }
+      ],
+      "created_at": "2026-12-23T15:00:56.871729+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "bd3fb014ea8ef68f",
+      "event_id": "d68f76ba7c5b",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-23T15:00:56.871729+00:00",
+          "origin": "created",
+          "title": "EFL footballer Richard Taylor charged with rape - and is recalled from his loan move and suspended immediately",
+          "url": "https://www.dailymail.com/sport/football/article-16390953/EFL-footballer-Richard-Taylor-charged-rape-Bolton-Wanderers.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16390953/EFL-footballer-Richard-Taylor-charged-rape-Bolton-Wanderers.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 492,
+      "title": "博尔顿后卫理查德·泰勒被控强奸，俱乐部召回租借并停赛",
+      "updated_at": "2026-12-23T15:00:57.542713+00:00"
+    },
     "d7c8773b78bc": {
       "article_title": "Bungling Chelsea break three unwanted records in Forest defeat with Alonso losing same as Rosenior in fewer games",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-23",
-  "last_scan_at": "2026-12-23T14:00:58.435658+00:00",
+  "last_scan_at": "2026-12-23T15:00:53.959280+00:00",
   "last_summary_sent_at": "2026-12-22T22:01:35.452108+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,56 @@
     "updated_at": "2026-12-22T22:01:35.429451+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Senne Lammens has opened up on changes Mauricio Pochettino has introduced to Manchester United's training sessions, admi",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-23T15:00:53.961178+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16391055/Senne-Lammens-reveals-Mauricio-Pochettinos-training-regime-came-big-shock.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-23T14:50:06+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Senne Lammens reveals Mauricio Pochettino's training regime came as a 'big shock' - and admits Man United's players used to 'do what they wa"
+    },
+    {
+      "desc": "Klopp called time on a trophy-laden nine-year spell at Anfield in 2024, and took the role of Germany boss after last sum",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-23T15:00:53.961202+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16390831/jurgen-klopp-liverpool-transformation-weight-loss.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-23T14:41:27+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "'Everyone knows I've had my hair and teeth fixed': Ex-Liverpool boss Jurgen Klopp reveals secrets of his transformation - and three-stone we"
+    },
+    {
+      "desc": "‘One to watch’: Fabrizio Romano drops exciting Liverpool transfer update CaughtOffside",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-23T15:00:53.961219+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSmE5dW4tRVBkY1l5ZkR2dGZvVFFDVF9mN3ZZZEFlYW13LUQ5WTF4VC1xUi1ia3FraVBTRzF5R2pBQVR2c0UzVUlUWE1DcHAxenV3cnJoNkZnSEZKeTVhTFotaEpQUGptZWZGMzFDNkhjeDhYOTRUVDk1Sm5ZOGp6VGxVVGFnTEl3NzRoeUdiUUVRSENDM1NhZ0E4bGdEMVBha09Xd1h5WE9wUdIBrwFBVV95cUxPTnV3TXROU2F6aFpKY3BDZk5UYXRtQjJUMFpUYlNNQzlMZmxPLWtqSUM1VjAxS1NBZDFMUUpndGZ5M01fYjlERGM4N093RW5UTHlzZlhqTzJUdUZTOXRBVkdHZm5NMmdMalgxOVFBa0tZNzJqZjhtRFBjVkJ3Z0o5d3ZCMFh0aFZ3czJwZl8yd1RvUk82ZkhlYzB6SVE4RllYdTN5MDlpUTg0Q0JNc004?oc=5",
+      "published": "2026-12-23T14:28:00+00:00",
+      "publisher": "https://www.caughtoffside.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "‘One to watch’: Fabrizio Romano drops exciting Liverpool transfer update - CaughtOffside"
+    },
+    {
+      "desc": "The Championship club have recalled Taylor, 26, from his loan at League One Bromley and have put him on 'precautionary s",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-23T15:00:53.961237+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16390953/EFL-footballer-Richard-Taylor-charged-rape-Bolton-Wanderers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-23T14:18:04+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "EFL footballer Richard Taylor charged with rape - and is recalled from his loan move and suspended immediately"
+    },
+    {
+      "desc": "Who was in contention for Player of the Matchweek? Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-23T15:00:53.961251+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTjlmLVBsWWVEVkFiQTVheWVodUg0Umc1LTdpbnVJYk8tdk1teXlTaF9UMGtXaWhadGZyeThQVF94bnN2MEJYc1hGRWZobVJicE1jQkd2UlpSeU00aVZydFhLNUlDS2JHM3hsUDVWMURKVzc3QmNHc3kxdUUzUmk2dDVqLW5XdHhpVzhhNTRNZWx6WWhT?oc=5",
+      "published": "2026-12-23T14:09:00+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Who was in contention for Player of the Matchweek? - Premier League"
+    },
     {
       "desc": "SKY SPORTS have announced a landmark broadcast deal as they continue to expand their coverage of women's sport. The broa",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7070,6 +7120,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge"
+    },
+    {
+      "desc": "Liverpool Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-23T15:00:53.961296+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjNRdURYQjR6OTVmVmMtZXJsRUx2Q0l2MDk4ZDNfU1ZVamEtVHEwS0VTSnNnZEN3d1plZFNvUkZKQ0NBRmFDRWZEZHJERFZjd3BRYmVFOTA1Q1B3TmNWM1hBdVJTcG1wQnNYS1I1QlNoY24yRUZMUkNWUUlFRnBBNU1vRmt5UkV5T3ZHYjMwbnVEYWlhYnlUVHBFX0c?oc=5",
+      "published": "2026-12-23T13:27:40+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Liverpool - Liverpool FC"
     },
     {
       "desc": "Fabrizio Romano Shares Update on Man Utd Signing Real Madrid Star Eder Militao GiveMeSport",
@@ -7152,6 +7212,16 @@
       "title": "Cristiano Ronaldo retirement u-turn? Al-Nassr superstar has one 'special' reason to extend Saudi stay beyond 2027 - Yahoo Sports"
     },
     {
+      "desc": "FPL Festive Fixtures Guide: Rotation Risks, Suspensions and Best Picks Opta Analyst",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-23T15:00:53.961405+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1RPRl9oRWptYW9CdHdSaVpvWVFMZDZ3Z3FPR1c5VFVaSG9IeS1GeVBMc05VRDdoNklhMjJaMTVnMW9NLTB3cm5ka1pfbG8yTGpXQW1tME9pRzFmcHlyU3pMNU1yVzBja3pGWHMxbjMxZWN1Ylc0bTk1T19OTnVpb054cEtob0VPejkzME01dVg2N3dP?oc=5",
+      "published": "2026-12-23T12:28:17+00:00",
+      "publisher": "https://theanalyst.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "FPL Festive Fixtures Guide: Rotation Risks, Suspensions and Best Picks - Opta Analyst"
+    },
+    {
       "desc": "Behind the scenes of Hincapie’s new contract Arsenal.com",
       "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-23T13:00:55.331481+00:00",
@@ -7190,6 +7260,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Championship star, 26, charged with rape as defender suspended by club"
+    },
+    {
+      "desc": "Ex-SPFL Premiership star, 26, charged with rape as defender suspended by club The Scottish Sun",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-23T15:00:53.961457+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcG5nSW1CcGo2T3RsbmNBZURXWDF4dzQ1T1BDLU90ZUs1aDduQW8zc2Fpd1JBMWwwS2swQTBYLU85MFA0WUFRM3BIRTZZbm9LbFYwQVZNenFMdFBmRy1YUzBsR3lSdk40a3pTcy1jbnBxWUJPT090N0gwNEVEYm11U05zdGhHZ2hqVy1lOEpWRVo?oc=5",
+      "published": "2026-12-23T12:20:00+00:00",
+      "publisher": "https://www.thescottishsun.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Ex-SPFL Premiership star, 26, charged with rape as defender suspended by club - The Scottish Sun"
     },
     {
       "desc": "Track Order - Chelsea Store Official Chelsea Store",
@@ -7320,6 +7400,16 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "O'Reilly agrees contract extension as Man City appeal verdict looms"
+    },
+    {
+      "desc": "Valentin Barco seeks loan move away from Chelsea in January Yahoo Sports",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-23T15:00:53.961583+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdEh2RWk3bUNGQzVmbEwtQ01EM2IzVU03clNmZzlGOV9sTDRJUGItWmM3Ul81SkpUVzNwVlJqYkpvTHNpOENQVi1CczJac01FZ25WNENlc2xZdE5IY0NLVVBnSURIdm15ZEVnTHVJRzlyQm81aWFsSHVnejE2MzQ0X0RRdDBaQzhxSjJ0cXdhWQ?oc=5",
+      "published": "2026-12-23T10:43:00+00:00",
+      "publisher": "https://sports.yahoo.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Valentin Barco seeks loan move away from Chelsea in January - Yahoo Sports"
     },
     {
       "desc": "Paul Scholes has suggested Robert Lewandowski as a potential loan signing for Manchester United - and the 38-year-old st",
@@ -7460,6 +7550,16 @@
       "publisher": "https://www.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Coventry vs Chelsea preview: TV channel, kick-off time and how to watch | News | Official Site - Chelsea Football Club"
+    },
+    {
+      "desc": "Which Gunners loved scoring at Christmas most? Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-23T15:00:53.961751+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTZRNmcyTjhWSDN1bVM0SkRRZ21uOV8xRnBJMG9OQ1ZrZ0NhbzE5VEUwRzNKOEh4NndfUTBSVEpmX2VlZTczUHAtTTN4eDFYdU5XTWlnMkpFU2FKSVlROGZrVWU4Qkxxc0stV0VLY0RXQUVzVktMMFR6Y2FYcEZzSzA1WEgweG9KM1JzZ1RHME9kZl9V?oc=5",
+      "published": "2026-12-23T08:32:26+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Which Gunners loved scoring at Christmas most? - Arsenal.com"
     },
     {
       "desc": "Romano: Chido Obi to return to Man Utd, not staying with first team 懂球帝",
@@ -8440,110 +8540,9 @@
       "publisher": "https://www.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "Carabao Cup and Premier League fixtures update - Manchester City FC"
-    },
-    {
-      "desc": "Three February away games selected for live TV coverage | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-22T20:00:55.661201+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU3dzOWR3Z29rYk5OblJVQ1ZwRm9LX1RPalhrbnNfbVJqa1UyZzVzVENxcEZfSy1QbzlhY3dKRUFDZzZOalFtc2V4bVYzUGYwT2lXY29XR21RTHFZSWVnRVpTUmxDaVU3MUhuQzF4SFgwM05tSWVSVnFyNlpjODh5Nl9XTHhJamhrUGJ2emdiRnE1bTFFZktWWWM3Y1Axdw?oc=5",
-      "published": "2026-12-22T16:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Three February away games selected for live TV coverage | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "DIEGO Maradona's doctor Leopoldo Luque has been jailed for 10 years after the football legend's medical team were accuse",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-22T16:01:04.275837+00:00",
-      "link": "https://www.thesun.co.uk/sport/41483741/diego-maradona-death-doctor-negligence/",
-      "published": "2026-12-22T15:46:22+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Maradona’s doctor jailed for 10 years as six members of medical team convicted over footballer legend’s negligent death"
-    },
-    {
-      "desc": "CHELSEA legends turned up to watch their beloved team face Aston Villa at Stamford Bridge - only to be left with the Blu",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-22T16:01:04.275873+00:00",
-      "link": "https://www.thesun.co.uk/sport/41482259/chelsea-terry-hazard-matic-aston-villa-defeat/",
-      "published": "2026-12-22T15:44:57+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Chelsea legends including Terry and Hazard turn out in force to watch Villa defeat as fans accuse flops of ‘disrespect’"
-    },
-    {
-      "desc": "Rangers' allocation at St Johnstone is reduced by more than 1,000 following the use of pyrotechnics by some of the Ibrox",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-22T16:01:04.275926+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T15:42:35+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Rangers hit with ticket sanctions over fans' pyro use"
-    },
-    {
-      "desc": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-22T16:01:04.275957+00:00",
-      "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T15:38:48+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Bellingham takes nan as he is honoured by hometown"
-    },
-    {
-      "desc": "DREAM TEAM managers have until 11am on Boxing Day to confirm their transfers for Double Gameweek 16. This is an easy dea",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-22T16:01:04.275983+00:00",
-      "link": "https://www.thesun.co.uk/sport/41482698/chelsea-fantasy-football-transfer-tips-double-gameweek-16/",
-      "published": "2026-12-22T15:34:59+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Chelsea stars among transfer recommendations for Double Gameweek 16 despite defeat to Aston Villa"
-    },
-    {
-      "desc": "It's easy to forget how different the 2022 World Cup was to those that went before - but what can we expect in 20234?",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-22T16:01:04.276014+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T15:33:06+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?"
-    },
-    {
-      "desc": "Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-22T17:01:22.100703+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSNnNybE9VWENyV0xZR1ItWVhaRmpkOUpvcVFXNnQxQll2RVY3MFdyWGJjUEVGeXpBSno2dllJTHJDaGxaQmg1NA?oc=5",
-      "published": "2026-12-22T15:31:40+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "- Manchester United"
-    },
-    {
-      "desc": "FRESH from being crowned King of the Jungle, Wayne Rooney has landed ANOTHER plush TV gig. The Manchester United legend,",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-22T16:01:04.276041+00:00",
-      "link": "https://www.thesun.co.uk/sport/41478866/wayne-rooney-reinvented-tv-star-bbc-show/",
-      "published": "2026-12-22T15:30:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "From I’m A Celeb win to his own BBC show, how Wayne Rooney reinvented himself as TV star after quitting manager dugout"
-    },
-    {
-      "desc": "BETTING markets have been suspended for England assistant Anthony Barry to take over at Ipswich Town following Gary O'Ne",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-22T16:01:04.276065+00:00",
-      "link": "https://www.thesun.co.uk/sport/41482222/thomas-tuchel-ipswich-anthony-barry-gary-oneil/",
-      "published": "2026-12-22T15:21:36+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Betting suspended on next Ipswich manager in huge blow to England and Thomas Tuchel"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41127223/luca-williams-barnett-snubs-chelsea-man-utd-tottenham-deal",
     "https://www.skysports.com/football/news/12040/13616033/leny-yoro-red-card-ref-chief-howard-webb-backs-process-that-saw-man-utd-defender-sent-off-at-liverpool",
     "https://www.thesun.co.uk/sport/41138398/man-city-draw-napoli-rayan-cherki-champions-league-hojlund",
     "https://www.dailymail.com/sport/football/article-16318613/Leny-Yoro-red-card-OVERTURNED-Man-United-star-available-Brentford-clash-controversial-dismissal-Liverpool-trouncing.html",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41476903/man-utd-transfer-news-roberto-fernandez-pochettino",
     "https://www.thesun.co.uk/sport/41479891/man-utd-fall-chelsea-could-sneak-into-europe",
     "https://www.thesun.co.uk/sport/41486072/cole-palmer-mansion-robbed-villa-match",
-    "https://www.dailymail.com/sport/football/article-16389529/Man-United-transfer-news-Ivan-Toney.html"
+    "https://www.dailymail.com/sport/football/article-16389529/Man-United-transfer-news-Ivan-Toney.html",
+    "https://www.dailymail.com/sport/football/article-16390953/EFL-footballer-Richard-Taylor-charged-rape-Bolton-Wanderers.html"
   ],
   "s_overflow": {},
   "schema_version": 4
