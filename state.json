@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 16,
+        "calls": 17,
         "errors": 0,
-        "requests": 16
+        "requests": 17
       }
     },
-    "calls": 16,
+    "calls": 17,
     "date": "2026-12-23",
     "errors": 0,
-    "input_tokens": 99357,
-    "output_tokens": 9619,
-    "requests": 16
+    "input_tokens": 102878,
+    "output_tokens": 10276,
+    "requests": 17
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -5233,6 +5233,41 @@
       "title": "曼联下调足总杯对切尔西票价",
       "updated_at": "2026-12-19T09:01:07.897386+00:00"
     },
+    "c7dca466b612": {
+      "article_title": "Man United add Ivan Toney to their January transfer targets as they look to avoid relegation - but Red Devils would have to pay striker £1.2",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "52ece4a05aff3788",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 491
+        }
+      ],
+      "created_at": "2026-12-23T05:01:34.295402+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "03b72d74fc2798db",
+      "event_id": "c7dca466b612",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-23T05:01:34.295402+00:00",
+          "origin": "created",
+          "title": "Man United add Ivan Toney to their January transfer targets as they look to avoid relegation - but Red Devils would have to pay striker £1.2",
+          "url": "https://www.dailymail.com/sport/football/article-16389529/Man-United-transfer-news-Ivan-Toney.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16389529/Man-United-transfer-news-Ivan-Toney.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 491,
+      "title": "曼联将伊万·托尼列入一月转会目标",
+      "updated_at": "2026-12-23T05:01:35.066588+00:00"
+    },
     "c7eb6191a7f3": {
       "article_title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
       "attempts": 1,
@@ -5687,41 +5722,6 @@
       "telegram_message_id": 336,
       "title": "每日邮报独家：英格兰女足世界杯名单初探，凯莉位置不稳",
       "updated_at": "2026-12-05T21:14:21.559261+00:00"
-    },
-    "d1e1ea751809": {
-      "article_title": "Barnet midfielder charged with rape",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "21ac8cb35247564f",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 229
-        }
-      ],
-      "created_at": "2026-11-24T14:00:55.729770+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "449345739d8f176d",
-      "event_id": "d1e1ea751809",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-24T14:00:55.729770+00:00",
-          "origin": "created",
-          "title": "Barnet midfielder charged with rape",
-          "url": "https://www.skysports.com/football/news/12040/13615973/barnet-midfielder-isiah-noel-williams-charged-with-three-counts-of-rape-and-one-count-of-engaging-in-sexual-communication-with-a-child"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.skysports.com/football/news/12040/13615973/barnet-midfielder-isiah-noel-williams-charged-with-three-counts-of-rape-and-one-count-of-engaging-in-sexual-communication-with-a-child",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 229,
-      "title": "巴尼特中场伊赛亚·诺埃尔-威廉姆斯被控三项强奸罪及一项与儿童进行性交流罪",
-      "updated_at": "2026-11-24T14:00:56.286932+00:00"
     },
     "d36f3a926a18": {
       "article_title": "Hull stars wear JAMIE O’HARA MASK after scoring vs Spurs with fans hailing it as ‘greatest celebration in Prem history’",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-23",
-  "last_scan_at": "2026-12-23T04:01:02.717421+00:00",
+  "last_scan_at": "2026-12-23T05:01:30.229154+00:00",
   "last_summary_sent_at": "2026-12-22T22:01:35.452108+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -8543,7 +8543,6 @@
     }
   ],
   "processed_urls": [
-    "https://www.skysports.com/football/news/12040/13615973/barnet-midfielder-isiah-noel-williams-charged-with-three-counts-of-rape-and-one-count-of-engaging-in-sexual-communication-with-a-child",
     "https://www.thesun.co.uk/sport/41127223/luca-williams-barnett-snubs-chelsea-man-utd-tottenham-deal",
     "https://www.skysports.com/football/news/12040/13616033/leny-yoro-red-card-ref-chief-howard-webb-backs-process-that-saw-man-utd-defender-sent-off-at-liverpool",
     "https://www.thesun.co.uk/sport/41138398/man-city-draw-napoli-rayan-cherki-champions-league-hojlund",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo",
     "https://www.thesun.co.uk/sport/41476903/man-utd-transfer-news-roberto-fernandez-pochettino",
     "https://www.thesun.co.uk/sport/41479891/man-utd-fall-chelsea-could-sneak-into-europe",
-    "https://www.thesun.co.uk/sport/41486072/cole-palmer-mansion-robbed-villa-match"
+    "https://www.thesun.co.uk/sport/41486072/cole-palmer-mansion-robbed-villa-match",
+    "https://www.dailymail.com/sport/football/article-16389529/Man-United-transfer-news-Ivan-Toney.html"
   ],
   "s_overflow": {},
   "schema_version": 4
