@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 17,
+        "calls": 18,
         "errors": 0,
-        "requests": 17
+        "requests": 18
       }
     },
-    "calls": 17,
+    "calls": 18,
     "date": "2026-12-24",
     "errors": 0,
-    "input_tokens": 110725,
-    "output_tokens": 11309,
-    "requests": 17
+    "input_tokens": 115525,
+    "output_tokens": 11805,
+    "requests": 18
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2993,6 +2993,41 @@
       "title": "曼联里斯本竞技争议平局：两球被吹+门将失误，波切蒂诺炮轰裁判",
       "updated_at": "2026-11-26T01:01:09.921464+00:00"
     },
+    "6a7e00757b3a": {
+      "article_title": "New Nico O’Reilly deal proves Man City still the place to be, claims Enzo Maresca as boss lifts lid on January transfers",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "bb82cf4fc9f86acf",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 498
+        }
+      ],
+      "created_at": "2026-12-24T06:00:56.712742+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "8b49146b2d2b856a",
+      "event_id": "6a7e00757b3a",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-24T06:00:56.712742+00:00",
+          "origin": "created",
+          "title": "New Nico O’Reilly deal proves Man City still the place to be, claims Enzo Maresca as boss lifts lid on January transfers",
+          "url": "https://www.thesun.co.uk/sport/41496257/enzo-maresca-praises-man-city-after-nico-oreilly-deal"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41496257/enzo-maresca-praises-man-city-after-nico-oreilly-deal",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 498,
+      "title": "马雷斯卡称奥赖利续约证明曼城吸引力",
+      "updated_at": "2026-12-24T06:00:58.002721+00:00"
+    },
     "6b55e3d2724f": {
       "article_title": "Football Regulator chief warns he’s not afraid to boot out Man City owners if they fail in appeal against guilty verdict",
       "attempts": 1,
@@ -4182,41 +4217,6 @@
       "telegram_message_id": 407,
       "title": "太阳报：若波切蒂诺无法扭转颓势，格雷泽家族或出售曼联",
       "updated_at": "2026-12-13T10:00:56.781455+00:00"
-    },
-    "9800a7712607": {
-      "article_title": "Jude Bellingham scores 'the best goal of my life' as his stunning long-range volley helps Real Madrid come from behind to thump PSV Eindhove",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "fe28f44b7f4d107c",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 236
-        }
-      ],
-      "created_at": "2026-11-25T02:00:50.983329+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "d63d3a24ec158e78",
-      "event_id": "9800a7712607",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-25T02:00:50.983329+00:00",
-          "origin": "created",
-          "title": "Jude Bellingham scores 'the best goal of my life' as his stunning long-range volley helps Real Madrid come from behind to thump PSV Eindhove",
-          "url": "https://www.dailymail.com/sport/football/article-16319773/Jude-Bellingham-scores-best-goal-life-stunning-long-range-volley-helps-Real-Madrid-come-thump-PSV-Eindhoven-5-1-Champions-League.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16319773/Jude-Bellingham-scores-best-goal-life-stunning-long-range-volley-helps-Real-Madrid-come-thump-PSV-Eindhoven-5-1-Champions-League.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 236,
-      "title": "贝林厄姆惊天凌空斩当选生涯最佳进球，皇马5-1逆转埃因霍温",
-      "updated_at": "2026-11-25T02:00:51.663083+00:00"
     },
     "9840b3487ffb": {
       "article_title": "Liverpool star Ronald Araujo reveals sleeping pill struggles and living in poverty on £10-a-week before Anfield revival",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-24",
-  "last_scan_at": "2026-12-24T05:00:56.504345+00:00",
+  "last_scan_at": "2026-12-24T06:00:53.116094+00:00",
   "last_summary_sent_at": "2026-12-23T22:01:49.408707+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,16 @@
     "updated_at": "2026-12-23T22:01:49.389343+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Ebbsfleet to appeal six-point deduction as Truro City go top for Christmas Fan Banter",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-24T06:00:53.118927+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdnN2bDRqUW1xdk1IQnNjal9sS1lya0pQSDI0UXkwdFdUYkZtVmlzd3A4TTgtX0ZxS3hiU1REQ0ZEWUFab0dhWEtwWlZhZmVVRHdaU2lldVpsYy10azdUaXAwVUtNdzRscWo5eXFacUc0WWFvTGstQUV5ZUN2N2JIbjhhZkVCVmc1OU81LU5PRXkxNE1LUHhaWmxGNzAwVUtW?oc=5",
+      "published": "2026-12-24T05:10:35+00:00",
+      "publisher": "https://fanbanter.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Ebbsfleet to appeal six-point deduction as Truro City go top for Christmas - Fan Banter"
+    },
     {
       "desc": "Mackley: We can't dwell on it Premier League",
       "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -8530,20 +8540,9 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Achraf Dari Brest Defender, Profile & Stats - Premier League"
-    },
-    {
-      "desc": "Newcastle vs Man City Referee: Attwell, Gillett on VAR The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-23T06:00:53.001840+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRl9FRzhsU2N2VWpRRWtYN3Rpemtqdm9NdVVZMVAxcGU3cmJwTFFUYnlKRnd2MVpYT0hTSWZNdUpiUGdsOTRxbEhqOHpPRUo3SmlTdHdOSXNGclJnSE45WVF6emQ1bm9tb1VJQVlDZVlQRTlRMFFaRFpkeU9VUzEwTVdSX2FWVEwwT1lROTIwVjYzYlotbEhtSXMyeVdLS241Y3c?oc=5",
-      "published": "2026-12-23T04:45:18+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Newcastle vs Man City Referee: Attwell, Gillett on VAR - The False 9"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16319773/Jude-Bellingham-scores-best-goal-life-stunning-long-range-volley-helps-Real-Madrid-come-thump-PSV-Eindhoven-5-1-Champions-League.html",
     "https://www.thesun.co.uk/sport/41139753/alan-shearer-arsenal-penalty-borussia-dortmund-champions-league",
     "https://www.thesun.co.uk/sport/41139045/tomas-soucek-hammers-west-ham-portsmouth",
     "https://www.thesun.co.uk/sport/41139716/unai-emery-alejandro-garnacho-aston-villa-galatasaray-bench-missing",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41492751/man-utd-fitness-coach-news",
     "https://www.thesun.co.uk/sport/41491202/championship-star-charged-rape",
     "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUZnYU1BSzVHOEltRDNSOGMzZDF0WmhmdUtOelRvLWF6MnVCVThZMExPODBGdXI5ZlFVeTd4T0cxdjNkX1Q4Y0FnQTRtVVdWYXhpMUo1Z1lMUE9JTzdxb3NhOFRpZy1YTFBDaEV6dVBsS3plaHVFTUF0US03UnpINDNJV3BwQnk2WUs1a0lxTVB6dzZnb2tjcQ"
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUZnYU1BSzVHOEltRDNSOGMzZDF0WmhmdUtOelRvLWF6MnVCVThZMExPODBGdXI5ZlFVeTd4T0cxdjNkX1Q4Y0FnQTRtVVdWYXhpMUo1Z1lMUE9JTzdxb3NhOFRpZy1YTFBDaEV6dVBsS3plaHVFTUF0US03UnpINDNJV3BwQnk2WUs1a0lxTVB6dzZnb2tjcQ",
+    "https://www.thesun.co.uk/sport/41496257/enzo-maresca-praises-man-city-after-nico-oreilly-deal"
   ],
   "s_overflow": {},
   "schema_version": 4
