@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 10,
+        "calls": 11,
         "errors": 0,
-        "requests": 10
+        "requests": 11
       }
     },
-    "calls": 10,
+    "calls": 11,
     "date": "2026-12-24",
     "errors": 0,
-    "input_tokens": 66714,
-    "output_tokens": 6854,
-    "requests": 10
+    "input_tokens": 73544,
+    "output_tokens": 7536,
+    "requests": 11
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2048,41 +2048,6 @@
       "title": "曼城就对阵阿森纳五次争议判罚联系Pro Ref寻求澄清",
       "updated_at": "2026-11-30T18:01:10.538894+00:00"
     },
-    "419f6bd5560a": {
-      "article_title": "Man United FURIOUS with Howard Webb after he backed decision to send off Leny Yoro at Anfield: Club to take fight to Premier League as red c",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "157807abe7a1f390",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 234
-        }
-      ],
-      "created_at": "2026-11-25T01:00:57.410614+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "6e6380a94d850ca8",
-      "event_id": "419f6bd5560a",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-25T01:00:57.410614+00:00",
-          "origin": "created",
-          "title": "Man United FURIOUS with Howard Webb after he backed decision to send off Leny Yoro at Anfield: Club to take fight to Premier League as red c",
-          "url": "https://www.dailymail.com/sport/football/article-16318613/Leny-Yoro-red-card-OVERTURNED-Man-United-star-available-Brentford-clash-controversial-dismissal-Liverpool-trouncing.html"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16318613/Leny-Yoro-red-card-OVERTURNED-Man-United-star-available-Brentford-clash-controversial-dismissal-Liverpool-trouncing.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 234,
-      "title": "曼联怒斥韦伯力挺约罗红牌，将向英超讨说法",
-      "updated_at": "2026-11-25T01:00:58.030466+00:00"
-    },
     "441adcfc873e": {
       "article_title": "Classy Pochettino immediately consoles Ayden Heaven after Man Utd star’s horror miss against RB Leipzig",
       "attempts": 1,
@@ -2187,6 +2152,41 @@
       "telegram_message_id": 250,
       "title": "前曼联球星达伦·吉布森自曝成瘾挣扎，妻子曾以为他离世",
       "updated_at": "2026-11-26T02:50:58.281949+00:00"
+    },
+    "4652fd31e936": {
+      "article_title": "Footballing world pays tribute to former Premier League goalkeeper Russell Hoult - The Independent",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "187c8e0e3f067036",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 497
+        }
+      ],
+      "created_at": "2026-12-24T00:00:56.861243+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "b6a2d89c69cbfbfa",
+      "event_id": "4652fd31e936",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-24T00:00:56.861243+00:00",
+          "origin": "created",
+          "title": "Footballing world pays tribute to former Premier League goalkeeper Russell Hoult - The Independent",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUZnYU1BSzVHOEltRDNSOGMzZDF0WmhmdUtOelRvLWF6MnVCVThZMExPODBGdXI5ZlFVeTd4T0cxdjNkX1Q4Y0FnQTRtVVdWYXhpMUo1Z1lMUE9JTzdxb3NhOFRpZy1YTFBDaEV6dVBsS3plaHVFTUF0US03UnpINDNJV3BwQnk2WUs1a0lxTVB6dzZnb2tjcQ"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUZnYU1BSzVHOEltRDNSOGMzZDF0WmhmdUtOelRvLWF6MnVCVThZMExPODBGdXI5ZlFVeTd4T0cxdjNkX1Q4Y0FnQTRtVVdWYXhpMUo1Z1lMUE9JTzdxb3NhOFRpZy1YTFBDaEV6dVBsS3plaHVFTUF0US03UnpINDNJV3BwQnk2WUs1a0lxTVB6dzZnb2tjcQ",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 497,
+      "title": "前英超门将拉塞尔·豪尔特逝世，足球界集体悼念",
+      "updated_at": "2026-12-24T00:00:57.409951+00:00"
     },
     "46d075e692a9": {
       "article_title": "Crystal Palace 2 Man Utd 1: Red Devils beaten by bottom club as Mateta double leaves Pochettino’s men in relegation mire",
@@ -6458,41 +6458,6 @@
       "title": "利物浦4-2伯恩茅斯晋级联赛杯四强，阿劳霍与麦康奈尔首回合停赛",
       "updated_at": "2026-12-16T23:01:02.824803+00:00"
     },
-    "ea5fdd215837": {
-      "article_title": "Rasmus Hojlund MOCKS Man City as ex-Man United star is caught telling fans there is 'one team in Manchester' after scoring for Napoli - desp",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "f00996d5fed942f6",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 235
-        }
-      ],
-      "created_at": "2026-11-25T01:38:35.047344+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "ddfd06afe9ce47bd",
-      "event_id": "ea5fdd215837",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-25T01:38:35.047344+00:00",
-          "origin": "created",
-          "title": "Rasmus Hojlund MOCKS Man City as ex-Man United star is caught telling fans there is 'one team in Manchester' after scoring for Napoli - desp",
-          "url": "https://www.dailymail.com/sport/football/article-16319727/Rasmus-Hojlund-taunts-Man-City-United.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16319727/Rasmus-Hojlund-taunts-Man-City-United.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 235,
-      "title": "霍伊伦德反戈一击后嘲讽曼城：曼彻斯特只有一支球队",
-      "updated_at": "2026-11-25T01:38:35.650978+00:00"
-    },
     "ea6ba030d625": {
       "article_title": "Premier League's full 958-page dossier on Man City guilty verdict released: Director 'lied consistently and repeatedly' and 'sham' contract",
       "attempts": 1,
@@ -7055,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-24",
-  "last_scan_at": "2026-12-23T23:00:49.590410+00:00",
+  "last_scan_at": "2026-12-24T00:00:52.094669+00:00",
   "last_summary_sent_at": "2026-12-23T22:01:49.408707+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7076,6 +7041,16 @@
     "updated_at": "2026-12-23T22:01:49.389343+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Footballing world pays tribute to former Premier League goalkeeper Russell Hoult The Independent",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-24T00:00:52.096544+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUZnYU1BSzVHOEltRDNSOGMzZDF0WmhmdUtOelRvLWF6MnVCVThZMExPODBGdXI5ZlFVeTd4T0cxdjNkX1Q4Y0FnQTRtVVdWYXhpMUo1Z1lMUE9JTzdxb3NhOFRpZy1YTFBDaEV6dVBsS3plaHVFTUF0US03UnpINDNJV3BwQnk2WUs1a0lxTVB6dzZnb2tjcQ?oc=5",
+      "published": "2026-12-23T23:04:00+00:00",
+      "publisher": "https://www.independent.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Footballing world pays tribute to former Premier League goalkeeper Russell Hoult - The Independent"
+    },
     {
       "desc": "New referees' committee and urgent investigation: Zamalek issue five fiery demands to the FA Goal.com",
       "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7177,6 +7152,16 @@
       "title": "Gary Neville insists he has PROOF Bruno Fernandes 'wanted' to come off in 7-0 thrashing by Liverpool as he reignites row - and reveals he ta"
     },
     {
+      "desc": "‘No chance’: Liverpool send clear message to interested clubs as Fabrizio Romano rules out January exit for defender Liv",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-24T00:00:52.096703+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNVnk4THBnUHdrR0pqcjBmSEljal9iTjFtYmNDNi1mbzV5Zkc2NFN3MHhrSy0zMXgwa0dKeWRCR3BQOTF0aTJzRmJDMmdwS1lhLXA0cTZOSm5BcFRiMU00aW5pY1RJelB2VVkyX3lDM2Y1eEgwaEJWZHExRmdfblJ5QVl0aHp4ajdUQzR6OGJhSEVLMEpXeDFpVkptU2RwdTlGWE9raTgyVTdGclNBUWlRUGY4NU5uSENsRC1WT0c5c0V5SUxEdmhrRm9ka0ZXdEFFMm1kSmZ1bmZRWGx0MW1wWlI2YVNxWU90LVhSa2ljQkdURGtyZEhldWxmZmE1bDB6Y2liU3RCcWxQYkZtOGJNRHd6NTI?oc=5",
+      "published": "2026-12-23T21:26:51+00:00",
+      "publisher": "https://www.livescore.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "‘No chance’: Liverpool send clear message to interested clubs as Fabrizio Romano rules out January exit for defender - LiveScore"
+    },
+    {
       "desc": "Christmas has come early for Cristiano Ronaldo, who moved eight goals away from 1000 and helped fire Al-Nassr to Saudi S",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-23T22:08:29.225804+00:00",
@@ -7215,6 +7200,16 @@
       "publisher": "https://www.facebook.com",
       "source": "https://www.thefa.com/rss",
       "title": "Such devastating news to bring you this evening, former Premier League goalkeeper Russell Hoult has died aged 54 following a battle with can"
+    },
+    {
+      "desc": "Chelsea Crest Keyring Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-24T00:00:52.096765+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVzBYdWVnczBYMGlobEdJbGJUZ2lBYmZ3VmpmUHAtWTlWSzdndTRIMGNPYlJaenRURW9uSEF6bGF2SjlULURRUlZwZHYzWUl1RF9XaUhkN0ViMmw2Tjl0X1dzek5YaXl4RDRsTmhxZlVNdUJOVDhHZ18xZ1QySFI4WUJqb0xGYS1FdW9wSXh5cjRIYUxMMmlfOEpFWUltZjhLaTBNaHAwNGppXzFVOHBYMFo1UTlQUUF4Q3FFTmtRYVN5a3VSOHhj?oc=5",
+      "published": "2026-12-23T20:54:47+00:00",
+      "publisher": "https://eustore.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Chelsea Crest Keyring - Chelsea Football Club"
     },
     {
       "desc": "Misc Rumor RealGM",
@@ -7317,6 +7312,16 @@
       "title": "Man Utd: Romano delivers shock Mourinho 'message' on signing 'perfect' Real Madrid star in January - Football365"
     },
     {
+      "desc": "Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-24T00:00:52.096919+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ySUZybDBnVUp5OUt5MFpyX1IwRUZvS3pTalNKOEFVbEhhRnJlUEF4RHE1NWNFLXR0Y2tGelRfclFSS2hCYkRVdGZUWk9ZZnVPU21UUWxxQmJlS3RMVEE?oc=5",
+      "published": "2026-12-23T18:43:53+00:00",
+      "publisher": "https://ticketing.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "- Liverpool FC"
+    },
+    {
       "desc": "Mosquera Loan Ruled Out: Arteta Says ‘We’re Going to Need Him’ (23 December) The False 9",
       "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-23T19:00:53.299895+00:00",
@@ -7387,6 +7392,16 @@
       "title": "Barcelona tickets and 2-night hotel deals from £309pp for huge match weekend away at the iconic Nou Camp"
     },
     {
+      "desc": "My Account | Tickets - Man City Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-24T00:00:52.096978+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
+      "published": "2026-12-23T17:53:22+00:00",
+      "publisher": "https://tickets.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "My Account | Tickets - Man City - Manchester City FC"
+    },
+    {
       "desc": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC ",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "first_seen": "2026-12-23T18:01:21.081490+00:00",
@@ -7395,6 +7410,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Who is in Ballon d'Or contention at halfway point?"
+    },
+    {
+      "desc": "Scottish Premiership news, transfers, rumours, gossip and more Sky Sports",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-24T00:00:52.097003+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHlJWEtxaXQtTGxoM0w4SE1XSUZ6ZTFqbzlsalJxUXZyRVJIbmpUajYxWlhDWWNjUTBzSXZ2dkoteUowbWNzdFZXUGtUZmNuMmxFZXBPckpTWFpMVHlENXpualpqblN5TnZSVmNpRUl3X0ktUGk1VjVsWWhyS1NweTFKRFYyMmtieXFqVzRIdERsYlBzbXdEa0YtenYzWTRkWXdueW5zVVhtd3VUTHYxOUg2NA?oc=5",
+      "published": "2026-12-23T17:34:56+00:00",
+      "publisher": "https://www.skysports.com",
+      "source": "https://www.thefa.com/rss",
+      "title": "Scottish Premiership news, transfers, rumours, gossip and more - Sky Sports"
     },
     {
       "desc": "Everton make four changes at Newcastle Premier League",
@@ -8515,70 +8540,9 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "Emirates FA Cup Round 3 - Nottingham Forest v Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "Spurs Nike Womens White Sports Bra I Spurs Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-23T04:01:02.721126+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDgzZlRqQkdyZVR0NF9EWXItWmlwNWJ3a3lpYS12N1VoNy1JSlAtd3VRY1o3M3hHUFF2T0VIYW40bGQxNXlVek91WmdINkt3SlVRYmFfUmQ2bGFaU0JWdkt1cThBN21GaDFEYXg0N0ppRDZDdTFpcUw3MldqM1UzcDAtcmNrNWZHZWlwdnlaNUczSDg?oc=5",
-      "published": "2026-12-23T02:15:42+00:00",
-      "publisher": "https://shop.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Spurs Nike Womens White Sports Bra I Spurs - Tottenham Hotspur"
-    },
-    {
-      "desc": "Inside Anfield: Liverpool 2-1 Tottenham Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-23T03:01:04.378018+00:00",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QMW05YlJseWd2M201a3o2YzZYQmJBMm1pcDZqemtWR2RXSDZGVDFlaXZFa2tnTmVNU3J3N1FURmxERGdkOVp3UDZWUGdSM2E3T1NIelctZktEaVJhd1lSWHRad1NMdzhmc1Y2R0k0N3ExTk9RSUdsWlRMZw?oc=5",
-      "published": "2026-12-23T02:09:41+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Inside Anfield: Liverpool 2-1 Tottenham - Liverpool FC"
-    },
-    {
-      "desc": "Man City News Today: Appeal Hearing, Donnarumma Error, Cup Semis (23 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-23T02:00:53.175355+00:00",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBY01vVWFYMnQ4VzV4UDhSSjB1ZHFMRWdxLW9hbkxEaHNLSk9ISmF0dFE3NWFYRWFZOHR2TFRKajZuWXk5Z3ZXXzhuSF93VGotVVlKRTlXSXZrdDJPSmtLbnM3MlN2c3JqQlZuN3c3Q0NaRnlZYTQzZGw2NA?oc=5",
-      "published": "2026-12-23T01:22:14+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Man City News Today: Appeal Hearing, Donnarumma Error, Cup Semis (23 December) - The False 9"
-    },
-    {
-      "desc": "It is the time of year when cup runs occupy the minds of many a football fan, as the third round of the FA Cup fast appr",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-23T00:00:52.148688+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16374903/Cup-Run-contributes-530-000-donated-Dementia-Carers-campaign-duo-run-239-miles-FA-Cup-stadiums.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-22T23:57:03+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Cup Run contributes to £530,000 donated to our Dementia Carers Together campaign as duo run 239 miles between FA Cup stadiums"
-    },
-    {
-      "desc": "Romano: Milan want Pierre Ganiou in January; Endrick only has eyes for Milan 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-23T01:01:11.139893+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8za2N4SE0yTHRDOVgzXzVXSTBJNG5UZ0VXeEJKYU9kWlU3NllSOURocjZZOTIweHhvR1dEOFVBNkFWM3B4ZG01OTE3RmJpN21xWmNwcm1GQQ?oc=5",
-      "published": "2026-12-22T23:57:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano: Milan want Pierre Ganiou in January; Endrick only has eyes for Milan - 懂球帝"
-    },
-    {
-      "desc": "Watch the Festive Fixtures unfold on NBC and Peacock! Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-23T06:00:53.002205+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObkZ6UFk3MlVETFpBYXZ6cXc1d25BUHJJaWhyMjhrdG91SFFJblBhTG10WVplbkdvUjNrTVU5b1d6ZzhRZ0VYNmhLaG1Pd2RoUlAzYjg3ZkZZTWx0QzBnVzIzV1JtR0c3eDF2VmlCNHRtSm1Sdl9tRkl4YkVmdkhOSFNJbWNBMHBoM21USkFpeFhjR3BqYzJuUG01MkpLSGs?oc=5",
-      "published": "2026-12-22T23:36:23+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Watch the Festive Fixtures unfold on NBC and Peacock! - Premier League"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16319727/Rasmus-Hojlund-taunts-Man-City-United.html",
     "https://www.dailymail.com/sport/football/article-16319773/Jude-Bellingham-scores-best-goal-life-stunning-long-range-volley-helps-Real-Madrid-come-thump-PSV-Eindhoven-5-1-Champions-League.html",
     "https://www.thesun.co.uk/sport/41139753/alan-shearer-arsenal-penalty-borussia-dortmund-champions-league",
     "https://www.thesun.co.uk/sport/41139045/tomas-soucek-hammers-west-ham-portsmouth",
@@ -8777,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16390953/EFL-footballer-Richard-Taylor-charged-rape-Bolton-Wanderers.html",
     "https://www.thesun.co.uk/sport/41492751/man-utd-fitness-coach-news",
     "https://www.thesun.co.uk/sport/41491202/championship-star-charged-rape",
-    "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o"
+    "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUZnYU1BSzVHOEltRDNSOGMzZDF0WmhmdUtOelRvLWF6MnVCVThZMExPODBGdXI5ZlFVeTd4T0cxdjNkX1Q4Y0FnQTRtVVdWYXhpMUo1Z1lMUE9JTzdxb3NhOFRpZy1YTFBDaEV6dVBsS3plaHVFTUF0US03UnpINDNJV3BwQnk2WUs1a0lxTVB6dzZnb2tjcQ"
   ],
   "s_overflow": {},
   "schema_version": 4
