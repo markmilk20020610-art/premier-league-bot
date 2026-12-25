@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 18,
+        "calls": 19,
         "errors": 0,
-        "requests": 18
+        "requests": 19
       }
     },
-    "calls": 18,
+    "calls": 19,
     "date": "2026-12-25",
     "errors": 0,
-    "input_tokens": 115582,
-    "output_tokens": 12504,
-    "requests": 18
+    "input_tokens": 121542,
+    "output_tokens": 13274,
+    "requests": 19
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -647,41 +647,6 @@
       "telegram_message_id": 284,
       "title": "阿森纳对曼城焦点战开场14分钟，阿尔特塔被出示黄牌并遭禁赛",
       "updated_at": "2026-11-29T17:59:30.760155+00:00"
-    },
-    "117220f68938": {
-      "article_title": "Erling Haaland sparks fear among fans after concerning TV interview as he admits he is 'questioning everything' after Man City's draw with N",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "6d3ad0244c7e7602",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 241
-        }
-      ],
-      "created_at": "2026-11-25T10:29:53.008675+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "a5443383bcc38f30",
-      "event_id": "117220f68938",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-25T10:29:53.008675+00:00",
-          "origin": "created",
-          "title": "Erling Haaland sparks fear among fans after concerning TV interview as he admits he is 'questioning everything' after Man City's draw with N",
-          "url": "https://www.dailymail.com/sport/football/article-16320567/Erling-Haaland-concerning-TV-interview-Man-City-draw-Napoli.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16320567/Erling-Haaland-concerning-TV-interview-Man-City-draw-Napoli.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 241,
-      "title": "哈兰德赛后采访坦言球队状态令人担忧",
-      "updated_at": "2026-11-25T10:29:53.678293+00:00"
     },
     "120e736cfb4d": {
       "article_title": "‘Call him’ – Sky Sports pundit tips Man Utd legend Roy Keane for stunning return to management",
@@ -3062,6 +3027,41 @@
       "telegram_message_id": 394,
       "title": "邮报专栏：阿森纳较上赛季退步，已非欧洲顶级球队",
       "updated_at": "2026-12-12T11:00:56.644214+00:00"
+    },
+    "6c458798c14f": {
+      "article_title": "Robertson to leave Liverpool at the end of the season - Premier League",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "cff528882d017daa",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 504
+        }
+      ],
+      "created_at": "2026-12-25T07:00:58.319849+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "e3f8140a50a5d92c",
+      "event_id": "6c458798c14f",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-25T07:00:58.319849+00:00",
+          "origin": "created",
+          "title": "Robertson to leave Liverpool at the end of the season - Premier League",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWIwN09sVnFNWUNoUks5aEVDSnY3OTAtc25YZnBQU2JRNjJvUDE3UGR4YVNDaU96U3JIeEpMNlFKR2hIa0dKMlUtNHJsaDNMVEdNT0JRcEJiMWlZejVsOXhUM1FKWXZyRC02ZHNEOXpzZGxHb2UzVjlkTzhraFo3enozUEZHTURKQTV5UzBhOTUwaFpjdHpPN2NEM29KQTdfemc4VDVIZnVBbV9TWEFB"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWIwN09sVnFNWUNoUks5aEVDSnY3OTAtc25YZnBQU2JRNjJvUDE3UGR4YVNDaU96U3JIeEpMNlFKR2hIa0dKMlUtNHJsaDNMVEdNT0JRcEJiMWlZejVsOXhUM1FKWXZyRC02ZHNEOXpzZGxHb2UzVjlkTzhraFo3enozUEZHTURKQTV5UzBhOTUwaFpjdHpPN2NEM29KQTdfemc4VDVIZnVBbV9TWEFB",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 504,
+      "title": "罗伯逊确认赛季末离开利物浦",
+      "updated_at": "2026-12-25T07:00:59.417886+00:00"
     },
     "6c951f1707cf": {
       "article_title": "Liverpool favour Fajardo as new technical director",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-25",
-  "last_scan_at": "2026-12-25T06:00:55.392784+00:00",
+  "last_scan_at": "2026-12-25T07:00:53.111297+00:00",
   "last_summary_sent_at": "2026-12-24T22:01:29.814409+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7100,6 +7100,16 @@
       "publisher": "https://www.arsenal.com",
       "source": "https://rsshub.app/twitter/user/Arsenal",
       "title": "Test your memory by taking our 2026 Arsenal crossword! - Arsenal.com"
+    },
+    {
+      "desc": "Merry Christmas from Chelsea FC! | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-25T07:00:53.114766+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRExaZUw3MnNZYWp6UTlHNndTaDBnYVlfVExGdzdSSkNLWmM1MnZBUVJwd1h2STcxRmZQSkVKaHNNamFhTUJpMVZyTTJncVJZTnJfaDMtb2xyTVM2TUJYMWw3Wmxudy0zV2MtOEotVGhZUTNuajFOWFJIZXk2OEpuQlRReGY?oc=5",
+      "published": "2026-12-25T00:01:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Merry Christmas from Chelsea FC! | News | Official Site - Chelsea Football Club"
     },
     {
       "desc": "GLASNER'S THOUGHTS ON MAN UTD TRIP Premier League",
@@ -7212,6 +7222,36 @@
       "title": "- Official Chelsea Store"
     },
     {
+      "desc": "Kieran Haynes Matches Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-25T07:00:53.114946+00:00",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55RWQ4cEVLeUNjcEQwdjRaLTdFWGVWcHJ2clFaNXl6VV90SkVtRlNad0JoejQ1MUVpeVdROUt4eFRXUmEzV2E1M3NTQWZWcS1GYkZHbEtLN0o5bEF5dmpQUnBSNHpIZGN2emZmQUdPRjRxRG1oR0RuTQ?oc=5",
+      "published": "2026-12-24T21:27:31+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Kieran Haynes Matches - Premier League"
+    },
+    {
+      "desc": "Robertson to leave Liverpool at the end of the season Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-25T07:00:53.114974+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWIwN09sVnFNWUNoUks5aEVDSnY3OTAtc25YZnBQU2JRNjJvUDE3UGR4YVNDaU96U3JIeEpMNlFKR2hIa0dKMlUtNHJsaDNMVEdNT0JRcEJiMWlZejVsOXhUM1FKWXZyRC02ZHNEOXpzZGxHb2UzVjlkTzhraFo3enozUEZHTURKQTV5UzBhOTUwaFpjdHpPN2NEM29KQTdfemc4VDVIZnVBbV9TWEFB?oc=5",
+      "published": "2026-12-24T21:27:28+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Robertson to leave Liverpool at the end of the season - Premier League"
+    },
+    {
+      "desc": "Liverpool squad pose in Santa hats for annual Christmas photo Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-25T07:00:53.114999+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeExLVDRsSG14am9yN3U0QjlqV1Z2N1NyY0U2TzRkLXBuajgwR1R1V25EaEs2ZE9hNXc3ZEYxTmZQbmFQNW1rM2pPSE5nLVJoVjVqUDMwNXZNWl9uMXlTOXdLV0I2X2IwdXZ0ZmpIaGhCcmZKY2NBUW9UNmY3Zmw4MnU4Szg1eWdLUy1TNjdiY1F0YkJ6bWpvVjVB?oc=5",
+      "published": "2026-12-24T21:19:31+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Liverpool squad pose in Santa hats for annual Christmas photo - Liverpool FC"
+    },
+    {
       "desc": "Details of Richarlison's deal with Trabzonspor have been revealed after he agreed to leave Tottenham to link up with Mo ",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-24T23:00:58.097215+00:00",
@@ -7242,6 +7282,16 @@
       "title": "Gallery: Blues surprise local hospitals ahead of Christmas - Chelsea Football Club"
     },
     {
+      "desc": "Training update from Carrington Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-25T07:00:53.115145+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVzVFSUtFQ29xakhrcWNSNGtoM2J5blhMVExoQjctZnAxS29rak1GVE9Nd211bWtLMGdVcENSOVhmNW11RlNyQkRpMGYzT1kwcVVWcjF0OEMxVERDcmowZW5lUEd4NXJpd0pxcXJYUEZqSzRXel9fTjlRcHJSLU5aUkVHZw?oc=5",
+      "published": "2026-12-24T19:34:50+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Training update from Carrington - Premier League"
+    },
+    {
       "desc": "MANCHESTER UNITED are reportedly eyeing a swoop for USA international Folarin Balogun. The former Arsenal forward earned",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-24T20:00:51.025793+00:00",
@@ -7270,6 +7320,16 @@
       "publisher": "https://www.livescore.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Fabrizio Romano: Liverpool alert to ‘more easy and realistic option in the market’ ahead of January - LiveScore"
+    },
+    {
+      "desc": "Wolves Express | Stateside support for the Old Gold Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-25T07:00:53.115214+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFQ5WWY0SUwzNzFCb241V3o4dFgxdVRqc3lWSTIwNmw4WjZiR29mQnpTSzZwcE1Fa3hBQUt4ZXhIdnliaF9HNzEwWmRjSUtzNi03Q2NuaGhTdUxySXhMUWlxYk9ZbEdhY2VlNUVlNDI5cDVkWl9jQk5vQ203MURZa2c5a0tEVmJPS1FpY1VwcmJrWUw5SlI2bnNhZw?oc=5",
+      "published": "2026-12-24T19:15:02+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Wolves Express | Stateside support for the Old Gold - Premier League"
     },
     {
       "desc": "Training gallery: All together for Leeds Premier League",
@@ -8480,70 +8540,9 @@
       "publisher": "https://www.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Yoro: The small thing that keeps everyone together - Manchester United"
-    },
-    {
-      "desc": "FPL Focus: Prepare your squads for a feast of football! Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-24T14:00:55.967406+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1ZUWV9FeF9HRnJzY29PZnpLeXpESFkwLXlUaTM1QlhESVkwTmxDbWJDVk10US1OazFpSzJiZFVYSVlwTkFmS1puM1JadWtubG9hNm5oSHV3b2EzNTBpSk1HVXBrM1Y0RFVOemI5OVc1MTNzUGVhX2RzeGZCd2RFeWlvNExYY294ZTBjeFZWSFRKRTVqNmdBN3ZtR2Eybm8?oc=5",
-      "published": "2026-12-24T08:49:50+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "FPL Focus: Prepare your squads for a feast of football! - Arsenal.com"
-    },
-    {
-      "desc": "Liverpool Transfer News: Lamine Camara Back on Radar as Fabrizio Romano Names Monaco Midfielder One to Watch Dave.Sport",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-24T09:01:00.984047+00:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfSk5uUVhvcURVcURxMU5zbXhpbU9KSGF0T1ZRTWlBZ1JzYnRYbVVkYkpWdkpzLUhpZ0lCS0lZWWt5N0VxcUthNndtWUo1bkNmV0V6U1NvMHB3Z0VPMWxuR21KVG9FZVFmdktTRXNncXhTWjNuVG16ZA?oc=5",
-      "published": "2026-12-24T08:48:00+00:00",
-      "publisher": "https://dave.sport",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Liverpool Transfer News: Lamine Camara Back on Radar as Fabrizio Romano Names Monaco Midfielder One to Watch - Dave.Sport"
-    },
-    {
-      "desc": "FOOTBALL fans can book an unbeatable break to see Bayern Munich in one of the greatest sporting cities in Europe. Fans c",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-24T09:01:00.984069+00:00",
-      "link": "https://www.thesun.co.uk/sport/40198113/harry-kane-bayern-munich-tickets-hotel-deals/",
-      "published": "2026-12-24T08:33:46+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Official Bayern Munich match tickets and hotel packages to Allianz Arena from just £169pp"
-    },
-    {
-      "desc": "FANCY taking in a world-class football clash at AC Milan's iconic San Siro stadium? Football fans can experience the mag",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-24T09:01:00.984088+00:00",
-      "link": "https://www.thesun.co.uk/sport/39559460/ac-milan-san-siro-serie-ticket-hotel-packages/",
-      "published": "2026-12-24T08:31:46+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "AC Milan ticket and two-night hotel deals to see Serie A matches at the famous San Siro from just £239pp"
-    },
-    {
-      "desc": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-24T09:01:00.984119+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T08:26:09+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "EFL preview: Boro going up? McClaren going down?"
-    },
-    {
-      "desc": "Gossip: Reds maintain interest in Camara Yahoo",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-24T14:00:55.967451+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSmlmYng3UXgxN0k1aDRRNG1oajd0VVZOSkRfd2NDRFhUa0dfbnBCNVBza3ZzOWZwazBmRWFVdkRyTHVxb1BGVHhjb3NzLTFFTm9sRUdYbXFvVzhCS0d4U0tMVWszSVBmLVpwZmhpRl9nNGdST1c1clBzWm95a29CRXBwaXl5Mm03TDZj?oc=5",
-      "published": "2026-12-24T08:15:47+00:00",
-      "publisher": "https://malaysia.news.yahoo.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Gossip: Reds maintain interest in Camara - Yahoo"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16320567/Erling-Haaland-concerning-TV-interview-Man-City-draw-Napoli.html",
     "https://www.skysports.com/football/news/12040/13616290/raheem-sterling-former-england-international-given-suspended-12-month-jail-sentence-for-dangerous-driving",
     "https://www.dailymail.com/sport/football/article-16320565/Raheem-Sterling-arrives-court-drug-driving.html",
     "https://www.thesun.co.uk/sport/41146359/newcastle-united-new-stadium-saudi-sell-stake",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3ZyRUktSE5mUHlITTdLeEoyTWxJM2hKSUo2dkgzY19HUkFiX3kxTjVQWUlSS1FRTDRkUmZESUdYUFNmQkduYWZ3NW9nRmFpVXhlcFVQU3ZoMnk0bXRGbjctbUd5TmJqZWZ6WXdYMFhRVkFDdzN5dTRpbU83bGpBTmxucThiTVJ4",
     "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
-    "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o"
+    "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWIwN09sVnFNWUNoUks5aEVDSnY3OTAtc25YZnBQU2JRNjJvUDE3UGR4YVNDaU96U3JIeEpMNlFKR2hIa0dKMlUtNHJsaDNMVEdNT0JRcEJiMWlZejVsOXhUM1FKWXZyRC02ZHNEOXpzZGxHb2UzVjlkTzhraFo3enozUEZHTURKQTV5UzBhOTUwaFpjdHpPN2NEM29KQTdfemc4VDVIZnVBbV9TWEFB"
   ],
   "s_overflow": {},
   "schema_version": 4
