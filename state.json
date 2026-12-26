@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 7,
+        "calls": 8,
         "errors": 0,
-        "requests": 7
+        "requests": 8
       }
     },
-    "calls": 7,
+    "calls": 8,
     "date": "2026-12-27",
     "errors": 0,
-    "input_tokens": 41042,
-    "output_tokens": 4184,
-    "requests": 7
+    "input_tokens": 46655,
+    "output_tokens": 4921,
+    "requests": 8
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2678,6 +2678,41 @@
       "title": "曼城财务违规上诉今日开庭",
       "updated_at": "2026-12-14T11:00:56.939089+00:00"
     },
+    "65dfa38ef6c7": {
+      "article_title": "Newcastle 1 Man City 2: Doku worldie bails out hapless Donnarumma to keep title race alive",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "7a42cdbc10470b1d",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 508
+        }
+      ],
+      "created_at": "2026-12-26T22:00:59.588833+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "ba004c984df1bb26",
+      "event_id": "65dfa38ef6c7",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-26T22:00:59.588833+00:00",
+          "origin": "created",
+          "title": "Newcastle 1 Man City 2: Doku worldie bails out hapless Donnarumma to keep title race alive",
+          "url": "https://www.thesun.co.uk/sport/41523351/newcastle-1-man-city-2-doku-donnarumma-title-race"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41523351/newcastle-1-man-city-2-doku-donnarumma-title-race",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 508,
+      "title": "多纳鲁马低级失误送礼，多库39秒闪电扳平，曼城2-1纽卡保住争冠悬念",
+      "updated_at": "2026-12-26T22:01:00.334730+00:00"
+    },
     "6709f14f0a5a": {
       "article_title": "Europa Fight League! Marseille hooligans descend on Levski Sofia end after 'Nazi salute' - while Besiktas match is SUSPENDED due to pro-Pale",
       "attempts": 1,
@@ -3867,41 +3902,6 @@
       "telegram_message_id": 456,
       "title": "布伦特福德门将凯莱赫直红，纽卡4-1大胜",
       "updated_at": "2026-12-19T17:01:19.685234+00:00"
-    },
-    "8890bd655bf0": {
-      "article_title": "Raheem Sterling avoids jail for £270,000 Lamborghini crash: England star handed suspended prison sentence after telling court he underwent 1",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "7f9f0104a781160e",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 243
-        }
-      ],
-      "created_at": "2026-11-25T14:01:00.586701+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "b4aad22b61f22f7a",
-      "event_id": "8890bd655bf0",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-25T14:01:00.586701+00:00",
-          "origin": "created",
-          "title": "Raheem Sterling avoids jail for £270,000 Lamborghini crash: England star handed suspended prison sentence after telling court he underwent 1",
-          "url": "https://www.dailymail.com/sport/football/article-16320565/Raheem-Sterling-arrives-court-drug-driving.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16320565/Raheem-Sterling-arrives-court-drug-driving.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 243,
-      "title": "斯特林危险驾驶及持有笑气被判缓刑，免于入狱",
-      "updated_at": "2026-11-25T14:01:01.201572+00:00"
     },
     "8b196c67ddeb": {
       "article_title": "Poch: Man Utd 'good enough' to stay up despite dropping joint-bottom",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-26",
-  "last_scan_at": "2026-12-26T21:00:54.417064+00:00",
+  "last_scan_at": "2026-12-26T22:00:54.920397+00:00",
   "last_summary_sent_at": "2026-12-25T22:01:46.733289+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,96 @@
     "updated_at": "2026-12-25T22:01:46.714384+00:00"
   },
   "news_pool": [
+    {
+      "desc": "MANCHESTER CITY survived another Gianluigi Donnarumma howler to snatch a thrilling 2-1 victory against Newcastle. The ex",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-26T22:00:54.923817+00:00",
+      "link": "https://www.thesun.co.uk/sport/41523351/newcastle-1-man-city-2-doku-donnarumma-title-race/",
+      "published": "2026-12-26T21:59:05+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Newcastle 1 Man City 2: Doku worldie bails out hapless Donnarumma to keep title race alive"
+    },
+    {
+      "desc": "SIMON JONES: Bayern Munich have added Man United forward Marcus Rashford to their list of January transfer targets. The ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-26T22:00:54.923890+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16395303/bayern-munich-marcus-rashford-january-target.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-26T21:49:43+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Bayern Munich add Marcus Rashford to list of January targets - as former Bournemouth defender is included on Man United's shortlist"
+    },
+    {
+      "desc": "LIVERPOOL star Kosta Tsimikas faces a possible driving ban after he was caught using a mobile phone behind the wheel. Th",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-26T22:00:54.923920+00:00",
+      "link": "https://www.thesun.co.uk/sport/41523430/liverpool-star-kosta-tsimikas-faces-driving-ban-phone/",
+      "published": "2026-12-26T21:49:01+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Liverpool star Kosta Tsimikas facing possible driving ban after being caught using mobile phone behind the wheel"
+    },
+    {
+      "desc": "TRENT ALEXANDER-ARNOLD is set to snub a January return to the Premier League or a move to Germany – and instead fight fo",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-26T22:00:54.923947+00:00",
+      "link": "https://www.thesun.co.uk/sport/41523610/trent-alexander-arnold-liverpool-transfer-decision/",
+      "published": "2026-12-26T21:47:21+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Trent Alexander-Arnold makes Premier League return decision with Liverpool boss Iraola interested in transfer"
+    },
+    {
+      "desc": "NEWCASTLE star Malick Thiaw was left bloodied following a sickening clash of heads with team-mate Joelinton against Manc",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-26T22:00:54.923972+00:00",
+      "link": "https://www.thesun.co.uk/sport/41523612/malick-thiaw-sickening-head-clash-team-mate/",
+      "published": "2026-12-26T21:45:34+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Newcastle star Malick Thiaw in sickening head clash with team-mate as Sky Sports cameras pan away"
+    },
+    {
+      "desc": "BRENTFORD goalkeeper Ellery Balcombe finally made his Premier League debut - 19 years after joining the club. The 27-yea",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-26T22:00:54.924027+00:00",
+      "link": "https://www.thesun.co.uk/sport/41523188/brentford-goalkeeper-makes-ellery-balcombe-league-debut-19-years/",
+      "published": "2026-12-26T21:18:17+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Premier League goalkeeper, 27, makes league debut 19 YEARS after joining club"
+    },
+    {
+      "desc": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liver",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-26T22:00:54.924057+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T21:16:32+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-26T22:00:54.924079+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "published": "2026-12-26T21:08:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Hull latest: Jakirovic skips press conference due to illness"
+    },
+    {
+      "desc": "Wolves 2-0 Man Utd: Pereira excited for the future after big win Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-26T22:00:54.924147+00:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0UWhCQ0k5eDdVYjFqbFdzbmtiazJxX1NXQWZJUGtjaWowUEV5aC04Y1VZdjVFd0FvN3MtUWxUZWJUanRySzVDM2FKb3luN0RYR291VUNvOS1jelFHcFc0VXM2RVdUSXhXQTZyOA?oc=5",
+      "published": "2026-12-26T21:02:46+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Wolves 2-0 Man Utd: Pereira excited for the future after big win - Premier League"
+    },
     {
       "desc": "LEWIS STEELE AT MKM STADIUM: Liverpool would have traversed the journey to Humberside fearing they were to be the next v",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
@@ -7072,6 +7162,16 @@
       "title": "Ornstein: Bayern Munich are actually desperate enough to consider Marcus Rashford - Yahoo Sports"
     },
     {
+      "desc": "Andoni Iraola press conference | Every word after Hull City 1-1 Liverpool Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-26T22:00:54.924227+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTVlGZTZkTm1faEIzLUVRSGl6VFJ6SmpsOWNFcFAtVV8wVjRPYmNTU2xacWZneEtMNGp5YUNRZzgxOGNCU2RLOUswVzBRVEhVaFhaS3lhOFNvVmw3V2Y0QVFjSHNrblQ3WXdTTHRjWHhPdlJZLWxrOXNnQzJiVEUwbUlaYS1YaFZMNHhvWDNBT3l3c2xxRGJUMzdBWnpMd2s?oc=5",
+      "published": "2026-12-26T20:41:54+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Andoni Iraola press conference | Every word after Hull City 1-1 Liverpool - Liverpool FC"
+    },
+    {
       "desc": "CAMBRIDGE conceded an absolutely INSANE own goal in League One which led to a humiliating 2-0 loss at Notts County. The ",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-26T21:00:54.419962+00:00",
@@ -7080,6 +7180,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Cambridge concede DISASTROUS own goal against Notts County after comical air swing with goalkeeper busy arguing with ref"
+    },
+    {
+      "desc": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-26T22:00:54.924270+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+      "published": "2026-12-26T20:35:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw"
     },
     {
       "desc": "MICHAIL ANTONIO made his first appearance in English football after 753 DAYS following his horror car crash. The former ",
@@ -7410,6 +7520,16 @@
       "publisher": "https://tribuna.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "Bayern Munich considering Marcus Rashford move — David Ornstein - Tribuna.com"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-26T22:00:54.924865+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+      "published": "2026-12-26T18:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Magical Manzambi produces again as Fulham pushing self-destruct button"
     },
     {
       "desc": "ALEJANDRO GARNACHO has demanded to LEAVE Aston Villa ahead of the January transfer window. The Argentine joined the Vill",
@@ -8032,6 +8152,16 @@
       "title": "Brereton Diaz heads Sheff Utd past Boro"
     },
     {
+      "desc": "Press conference: United v Forest Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-26T22:00:54.925340+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc2VNdTlxTHNhTWhQZmJyR21Vai1FcWJTMFZJWlY1dzVYLTBKNnJUTDFSbjdhQ3ZsYmxmejhlZklRdmxKekxwcDdwc2NUeGE1VV9Xc1ZMeHhHblZIMUpCaEJkdHdlVFFJOC1DZC1YYkFHbDctOV9UR3c5dnV1RkVhcG8zZ0F4YTl3NFR5MVpwZEdHSzRudUN6UWg5SjlxcUloNkE4MjV5OUhpWDJl?oc=5",
+      "published": "2026-12-26T14:26:44+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Press conference: United v Forest - Manchester United"
+    },
+    {
       "desc": "Ahead of Manchester United's Premier League clash against Nottingham Forest, Mauricio Pochettino gives an update on the ",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-26T15:01:02.372407+00:00",
@@ -8410,140 +8540,9 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "No Alysson for Aston Villa vs Leeds United LIVE!"
-    },
-    {
-      "desc": "McCabe on iconic Drogba moment and winning trophies of her own at Chelsea | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-26T15:01:02.372772+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWjlqQmlsWDVzTlZvcU12NWJsR3gyVDR2c3NleTRTRzJaZlRqTHV3S2tNOER1alFkVnNzaS11aTA2c2ZkWXFwaEE5SUFnNzFwODVCdmt1aDJ5NVF1N2FJZy1idUVSYTJBTDVBcTJqVHVXdVJsc1NBVmN4T3BiTnZsTWl1bUNmRm5sSVN3ZjZtLW5ZMzFkbVRGZ3c3OFpaNEpCQU55V05RTWJHc3pWS21xMGZOeVhiQQ?oc=5",
-      "published": "2026-12-26T11:00:00+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "McCabe on iconic Drogba moment and winning trophies of her own at Chelsea | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Mohamed Salah's best friend in football is defending him as 'a Muslim who represents his faith with class and dignity' i",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-26T11:00:56.035162+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16394627/mohamed-salah-dejan-lovren-christmas-photo.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-26T10:51:22+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Liverpool legend Mohamed Salah is defended against 'abandoning Islam' claims over his Christmas family photo by best friend in football, Dej"
-    },
-    {
-      "desc": "ARSENAL enjoyed a year to remember as they finally won the Premier League for the first time in 22 years. Even with that",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-26T11:00:56.035186+00:00",
-      "link": "https://www.thesun.co.uk/sport/41485339/arsenal-review-hero-wheels-fell-off/",
-      "published": "2026-12-26T10:50:58+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Arsenal 2026 review from unlikely hero of the year and one to watch for 2027 to the moment the wheels almost fell off"
-    },
-    {
-      "desc": "Trent Alexander-Arnold reaches ‘final decision’ on leaving Real Madrid in January TEAMtalk",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-26T12:00:53.087063+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeHVNZVVaTktsei0xdjZuelp2V3hnZ1gwOWxoeFZ3TjNRMWhrSzB0ZG5mWVRXOEJIeS1lZF9WckRxdFdfUWxFNXA4TElXcXRVelN0ZGNPTUZLa1VILW9kckRpazdZWVhHR3FqTy1oMmtpeW5TRnNBcWNhWDJWVXhNblU1S1FoMndnRDlZbjFuVjRoQlRwX2gtSjJ3NmJZMnFGQlJWRGY0dnZzQQ?oc=5",
-      "published": "2026-12-26T10:49:29+00:00",
-      "publisher": "https://www.teamtalk.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Trent Alexander-Arnold reaches ‘final decision’ on leaving Real Madrid in January - TEAMtalk"
-    },
-    {
-      "desc": "Huntelaar, 43, scored 409 goals for teams as gilded as Real Madrid, AC Milan, Ajax, Schalke, and the Netherlands but nev",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-26T11:00:56.035219+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16394613/How-footballs-demand-striker-unrecognisable-burnt-Klaas-Jan-Huntelaar-returns-public-life-slowly-improving-quit-job-disappeared.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-26T10:45:51+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "How football's once most in-demand striker became unrecognisable and burnt out: Klaas-Jan Huntelaar returns to public life and is 'slowly im"
-    },
-    {
-      "desc": "MARCOS LLORENTE has shockingly shared himself eating critically endangered baby eels at Christmas. The 31-year-old showc",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-26T11:00:56.035238+00:00",
-      "link": "https://www.thesun.co.uk/sport/41506668/world-cup-marcos-llorente-christmas-meal-baby-eels/",
-      "published": "2026-12-26T10:42:16+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "World Cup winner sparks fury over his lavish 11-course Christmas meal including critically endangered baby eels"
-    },
-    {
-      "desc": "FPL Festive Fixtures Guide: Rotation Risks, Suspensions and Best Picks Opta Analyst",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-26T18:00:46.722793+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1RPRl9oRWptYW9CdHdSaVpvWVFMZDZ3Z3FPR1c5VFVaSG9IeS1GeVBMc05VRDdoNklhMjJaMTVnMW9NLTB3cm5ka1pfbG8yTGpXQW1tME9pRzFmcHlyU3pMNU1yVzBja3pGWHMxbjMxZWN1Ylc0bTk1T19OTnVpb054cEtob0VPejkzME01dVg2N3dP?oc=5",
-      "published": "2026-12-26T10:40:46+00:00",
-      "publisher": "https://theanalyst.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "FPL Festive Fixtures Guide: Rotation Risks, Suspensions and Best Picks - Opta Analyst"
-    },
-    {
-      "desc": "RELEGATION threatened Manchester United have suffered a major blow in their pursuit of Spanish striker Roberto Fernandez",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-26T11:00:56.035257+00:00",
-      "link": "https://www.thesun.co.uk/sport/41506724/man-utd-arsenal-roberto-fernandez-transfer/",
-      "published": "2026-12-26T10:37:17+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd suffer major blow in Roberto Fernandez transfer chase as Arsenal ‘monitor’ Espanyol forward"
-    },
-    {
-      "desc": "Test your memory by taking our 2026 Arsenal crossword! Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-26T18:00:46.722805+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVHNhUnJ3dnpDenJJdVpVdEZ6dEZ3bllTbEJ2VUdoaUFScXVQM3RlX3hXZ0RPMnpFMVFacFNmeXdTa2t4OGJPZ3hKWExzQ1hxLU80QUFzWkhFMjZlZHNQQkwxWHdnT0I5dWNzLTRKaFFFUTA3VU5HcEpVZmFpYmJjdjlISmttUQ?oc=5",
-      "published": "2026-12-26T10:25:20+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Test your memory by taking our 2026 Arsenal crossword! - Arsenal.com"
-    },
-    {
-      "desc": "Ranked: Our top five Boxing Day goals since 2000 Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-26T12:00:53.087198+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTjVhVWdyT1haN005bnhOWDNCSThaNHIteElFcWJxS2ZYSFdzZVpTdEVXNE40YTVHYUk1a3FLczJGaGM3MXpFTW92bWRIYlpnMzQ0aEYyc1FVajI0QnNSaTBqUFV1VlI4a2pSOEFybHdGMW95eEpxMlZrMHM2RnU3ZmJuVGtnXzFPMUpnUWI5RG5IdHdvUDRN?oc=5",
-      "published": "2026-12-26T10:03:08+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Ranked: Our top five Boxing Day goals since 2000 - Arsenal.com"
-    },
-    {
-      "desc": "Moises Caicedo on his affection and respect for 'top player' Romeo Lavia | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-26T11:00:56.035305+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWDk3cUl4eVNudTlyeVFaRWVNdC1yV1NoamxfQnZZcW9tSThHLXdPbHNiMlBHdDhyWkJFYmZPVkhZQTFoU3lGcU5reTczYmFxQzdfMmd4V2RXWGltV1A3ZWdWaFh2VzRETmZXUklVdE5TZE1rdWFpSmlHcWUzeXh0dS1SQ0ZTdVZKb3Z0UDZmTHVWY3NIMi1FZUgybUI4bUh4enBQeE1uVVlITS12ZTlnaUpn?oc=5",
-      "published": "2026-12-26T10:02:49+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Moises Caicedo on his affection and respect for 'top player' Romeo Lavia | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Every Premier League goal we've scored on Boxing Day Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-26T12:00:53.087235+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYzRKMHpiMVZKRE9tRFkyd0F3Q1oxc3lfYjhMaDhfVVdhNU80dWRqTEZ6alJoOXc4OHdZVWg4c1VrU1Q2NHpMSEZjdExHUl9nV0VIQ1RjWHdwWEJkNl9raG1weGgteDViMDBNcU5Xcm1sOWVCcGdVN1cwQ01QOFNFemZYN1FGZUF4Z3luY1ZyZWt6NTUtdEMyQ0VR?oc=5",
-      "published": "2026-12-26T09:55:00+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Every Premier League goal we've scored on Boxing Day - Arsenal.com"
-    },
-    {
-      "desc": "FORMER Chelsea star Hernan Crespo is set to welcome a child with his glamorous fiancee almost two decades his junior. Cr",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-26T10:00:55.173932+00:00",
-      "link": "https://www.thesun.co.uk/sport/41506447/hernan-crespo-chelsea-star-become-dad-again/",
-      "published": "2026-12-26T09:54:45+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Former Chelsea star, 51, to become a dad again with glamorous fiancee, 33, as they share sweet baby bump pic"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16320565/Raheem-Sterling-arrives-court-drug-driving.html",
     "https://www.thesun.co.uk/sport/41146359/newcastle-united-new-stadium-saudi-sell-stake",
     "https://www.thesun.co.uk/sport/41153695/sporting-man-utd-result-senne-lammens-error",
     "https://www.thesun.co.uk/sport/41151034/man-utd-ratings-sporting-lammens-pochettino",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
     "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWIwN09sVnFNWUNoUks5aEVDSnY3OTAtc25YZnBQU2JRNjJvUDE3UGR4YVNDaU96U3JIeEpMNlFKR2hIa0dKMlUtNHJsaDNMVEdNT0JRcEJiMWlZejVsOXhUM1FKWXZyRC02ZHNEOXpzZGxHb2UzVjlkTzhraFo3enozUEZHTURKQTV5UzBhOTUwaFpjdHpPN2NEM29KQTdfemc4VDVIZnVBbV9TWEFB",
-    "https://www.thesun.co.uk/sport/41499238/xabi-alonso-chelsea-christmas-list-cole-palmer-joao-pedro"
+    "https://www.thesun.co.uk/sport/41499238/xabi-alonso-chelsea-christmas-list-cole-palmer-joao-pedro",
+    "https://www.thesun.co.uk/sport/41523351/newcastle-1-man-city-2-doku-donnarumma-title-race"
   ],
   "s_overflow": {},
   "schema_version": 4
