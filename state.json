@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2026-12-28",
     "errors": 0,
-    "input_tokens": 19697,
-    "output_tokens": 2047,
-    "requests": 3
+    "input_tokens": 25616,
+    "output_tokens": 2704,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1732,41 +1732,6 @@
       "telegram_message_id": 347,
       "title": "曼城在得知违规判决后仍豪掷4.5亿镑引援",
       "updated_at": "2026-12-06T16:01:00.231706+00:00"
-    },
-    "39d08f5eaf22": {
-      "article_title": "Man Utd ratings: Senne Lammens’ mistakes are simply inexcusable as Bruno Fernandes bails out flops once again",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "f1eac6b6a44a2090",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 247
-        }
-      ],
-      "created_at": "2026-11-26T00:01:00.411483+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "e435ca19fb9ba10f",
-      "event_id": "39d08f5eaf22",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-26T00:01:00.411483+00:00",
-          "origin": "created",
-          "title": "Man Utd ratings: Senne Lammens’ mistakes are simply inexcusable as Bruno Fernandes bails out flops once again",
-          "url": "https://www.thesun.co.uk/sport/41151034/man-utd-ratings-sporting-lammens-pochettino"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41151034/man-utd-ratings-sporting-lammens-pochettino",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 247,
-      "title": "曼联2-2葡萄牙体育：拉门斯失误送礼，B费双响救主，新帅波切蒂诺无缘首胜",
-      "updated_at": "2026-11-26T00:01:01.010090+00:00"
     },
     "3cb7ee6ac1ed": {
       "article_title": "Bruno Fernandes caught ranting on Man Utd bench seconds after being subbed off in chaotic Sporting clash",
@@ -3902,6 +3867,41 @@
       "telegram_message_id": 456,
       "title": "布伦特福德门将凯莱赫直红，纽卡4-1大胜",
       "updated_at": "2026-12-19T17:01:19.685234+00:00"
+    },
+    "8aca321c1bc5": {
+      "article_title": "Rashford scores as Man Utd win to move out of drop zone",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "8975b92acfe9bd8c",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 512
+        }
+      ],
+      "created_at": "2026-12-27T19:00:54.703356+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "19d3066b4f3db7c0",
+      "event_id": "8aca321c1bc5",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-27T19:00:54.703356+00:00",
+          "origin": "created",
+          "title": "Rashford scores as Man Utd win to move out of drop zone",
+          "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 512,
+      "title": "拉什福德破756天球荒 曼联2-0森林逃离降级区",
+      "updated_at": "2026-12-27T19:00:55.529841+00:00"
     },
     "8b196c67ddeb": {
       "article_title": "Poch: Man Utd 'good enough' to stay up despite dropping joint-bottom",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-27",
-  "last_scan_at": "2026-12-27T18:00:55.481567+00:00",
+  "last_scan_at": "2026-12-27T19:00:50.589981+00:00",
   "last_summary_sent_at": "2026-12-26T22:01:31.534192+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,66 @@
     "updated_at": "2026-12-26T22:01:31.503194+00:00"
   },
   "news_pool": [
+    {
+      "desc": "MANCHESTER UNITED climbed out of the relegation zone with a 2-0 win over Nottingham Forest - keeping a clean sheet for t",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-27T19:00:50.592503+00:00",
+      "link": "https://www.thesun.co.uk/sport/41527380/man-utd-ratings-forest-rashford/",
+      "published": "2026-12-27T18:31:45+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd ratings: Dorgu stakes claim for problem position and Maguire a rock but Mbeumo is completely anonymous"
+    },
+    {
+      "desc": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester Unite",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-27T19:00:50.592526+00:00",
+      "link": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
+      "published": "2026-12-27T18:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Rashford scores as Man Utd win to move out of drop zone"
+    },
+    {
+      "desc": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-27T19:00:50.592553+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T18:24:04+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Rashford on target in vital Man Utd win - how they rated at Old Trafford"
+    },
+    {
+      "desc": "MARCUS RASHFORD helped Manchester United off the foot of the table with his first goal for the club in two years. The En",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-27T19:00:50.592574+00:00",
+      "link": "https://www.thesun.co.uk/sport/41528115/man-utd-nottingham-forest-match-report-tielemans-rashford/",
+      "published": "2026-12-27T18:24:01+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd 2 Nottingham Forest 0: Red Devils OUT of relegation zone as Rashford scores stunning first club goal in 756 DAYS"
+    },
+    {
+      "desc": "Joao Pedro marked his Chelsea return after two months out with a goal.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-27T19:00:50.592595+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T18:07:23+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?"
+    },
+    {
+      "desc": "WHERE the hell has common sense gone in modern football?On Boxing Day at the London Stadium, stewards stooped to a jaw-d",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-27T19:00:50.592614+00:00",
+      "link": "https://www.thesun.co.uk/sport/41527709/west-hams-scrooges-banning-norwich-fans-philippe-clement-flags/",
+      "published": "2026-12-27T18:05:52+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "West Ham’s London Stadium Scrooges stooped to new low by banning Norwich fans’ Philippe Clement cancer tribute flags"
+    },
     {
       "desc": "MANCHESTER UNITED are considering a surprise bid for Juventus ace Lloyd Kelly ahead of the January transfer window, repo",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7102,6 +7162,16 @@
       "title": "Dowman starts for Arsenal against Crystal Palace LIVE!"
     },
     {
+      "desc": "Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two ",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-27T19:00:50.592811+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+      "published": "2026-12-27T17:13:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Alonso says Joao Pedro among world's best strikers and gives injury update"
+    },
+    {
       "desc": "Fabrizio Romano: Liverpool may face imminent January exit The Empire of The Kop",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-27T18:00:55.485435+00:00",
@@ -7120,6 +7190,26 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Chelsea's hopes of Champions League football rest solely on Joao Pedro, writes KIERAN GILL - and the moment that made it clear Wesley Fofana"
+    },
+    {
+      "desc": "Man Utd Target Gibbs-White as Fernandes Replacement cwibc.co.id",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-27T19:00:50.592873+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XSHUzeFN1TGRmSko1UUM0Ql8xV19jcEllRkNfUU5IVXRORDItR0lXcFdoMXNXZENRMkN6eXlESDYxVzZWLThQdVhBdm1VTWt5U1JwUXI3STRsQnNoQkE?oc=5",
+      "published": "2026-12-27T16:44:53+00:00",
+      "publisher": "https://cwibc.co.id",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Man Utd Target Gibbs-White as Fernandes Replacement - cwibc.co.id"
+    },
+    {
+      "desc": "Man Utd news LIVE: Latest updates from Old Trafford The Sun",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-27T19:00:50.592891+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOE9kQ1RHbmdBeHFQQlVTTVBGb0NELTRvRXpmdmgyLTFUTzB5QmRmamVKMVROeGpiUDJoZktZNWFfZ0RDWDZocG9JU2s2czdDRGR2bHBaVnpDa2l2aEs3UGdXU2w4S3JsSXpvZmdMUlR5OHNNT3B3MGY5M2lnc2FENEROcHUtbEVaSXo2WTludWNXczVuVTloTlJrOGdWekNSVkwyMHA1Z2duQnF5emtxZ1hZYzE3dllrbmpZY25rQy0?oc=5",
+      "published": "2026-12-27T16:44:00+00:00",
+      "publisher": "https://www.thesun.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Man Utd news LIVE: Latest updates from Old Trafford - The Sun"
     },
     {
       "desc": "REAL MADRID star Yan Diomande had to be saved by police following some chaotic scenes at a concert where he was mobbed b",
@@ -8450,100 +8540,9 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Bayern Munich add Marcus Rashford to list of January targets - as former Bournemouth defender is included on Man United's shortlist"
-    },
-    {
-      "desc": "LIVERPOOL star Kosta Tsimikas faces a possible driving ban after he was caught using a mobile phone behind the wheel. Th",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-26T22:00:54.923920+00:00",
-      "link": "https://www.thesun.co.uk/sport/41523430/liverpool-star-kosta-tsimikas-faces-driving-ban-phone/",
-      "published": "2026-12-26T21:49:01+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Liverpool star Kosta Tsimikas facing possible driving ban after being caught using mobile phone behind the wheel"
-    },
-    {
-      "desc": "TRENT ALEXANDER-ARNOLD is set to snub a January return to the Premier League or a move to Germany – and instead fight fo",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-26T22:00:54.923947+00:00",
-      "link": "https://www.thesun.co.uk/sport/41523610/trent-alexander-arnold-liverpool-transfer-decision/",
-      "published": "2026-12-26T21:47:21+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Trent Alexander-Arnold makes Premier League return decision with Liverpool boss Iraola interested in transfer"
-    },
-    {
-      "desc": "NEWCASTLE star Malick Thiaw was left bloodied following a sickening clash of heads with team-mate Joelinton against Manc",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-26T22:00:54.923972+00:00",
-      "link": "https://www.thesun.co.uk/sport/41523612/malick-thiaw-sickening-head-clash-team-mate/",
-      "published": "2026-12-26T21:45:34+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Newcastle star Malick Thiaw in sickening head clash with team-mate as Sky Sports cameras pan away"
-    },
-    {
-      "desc": "BRENTFORD goalkeeper Ellery Balcombe finally made his Premier League debut - 19 years after joining the club. The 27-yea",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-26T22:00:54.924027+00:00",
-      "link": "https://www.thesun.co.uk/sport/41523188/brentford-goalkeeper-makes-ellery-balcombe-league-debut-19-years/",
-      "published": "2026-12-26T21:18:17+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Premier League goalkeeper, 27, makes league debut 19 YEARS after joining club"
-    },
-    {
-      "desc": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liver",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-26T22:00:54.924057+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T21:16:32+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-26T22:00:54.924079+00:00",
-      "link": "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "published": "2026-12-26T21:08:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Hull latest: Jakirovic skips press conference due to illness"
-    },
-    {
-      "desc": "Hull 1-1 Liverpool: Watch Andoni Iraola's post-match press conference Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-27T04:00:58.416147+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnNRZzdITlFhWnhnZGp1aE90ZVVfdXhxMWRNdUhSUzl6UUdBZ0tHQndzVU9XRG4tRTdCVmxnMTEzc0ZHMFRrdE8tQ0dVMU9EWHUtb0c4Sjk4dV9ZbHA0LTZTSUxQOUdEWnV0eU9fZThTWDBTLUtVeW5KUlBaNGNGS210c3JJRXBLV3hQcW1rcHVPa0FOd1VaeERhRQ?oc=5",
-      "published": "2026-12-26T21:07:10+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Hull 1-1 Liverpool: Watch Andoni Iraola's post-match press conference - Liverpool FC"
-    },
-    {
-      "desc": "Wolves 2-0 Man Utd: Pereira excited for the future after big win Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-26T22:00:54.924147+00:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0UWhCQ0k5eDdVYjFqbFdzbmtiazJxX1NXQWZJUGtjaWowUEV5aC04Y1VZdjVFd0FvN3MtUWxUZWJUanRySzVDM2FKb3luN0RYR291VUNvOS1jelFHcFc0VXM2RVdUSXhXQTZyOA?oc=5",
-      "published": "2026-12-26T21:02:46+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Wolves 2-0 Man Utd: Pereira excited for the future after big win - Premier League"
-    },
-    {
-      "desc": "LEWIS STEELE AT MKM STADIUM: Liverpool would have traversed the journey to Humberside fearing they were to be the next v",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-26T21:00:54.419879+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16388985/hull-city-liverpool-premier-league-isak-shooting-boots.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-26T20:58:26+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Fury and frustration for Liverpool in 1-1 draw with Hull: Andoni Iraola rages at equaliser with Joe Gomez off the pitch, while Alexander Isa"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41151034/man-utd-ratings-sporting-lammens-pochettino",
     "https://www.dailymail.com/sport/football/article-16322755/Mauricio-Pochettino-says-Man-United-punished-officials-having-two-goals-ruled-Youri-Tielemans-sent-Sporting-Lisbon-draw-Ashley-Young-calls-referees-performance-DISGRACE.html",
     "https://www.thesun.co.uk/sport/41154695/bruno-fernandes-man-utd-bench-rant-subbed-sporting-lisbon",
     "https://www.thesun.co.uk/sport/41152149/darron-gibson-addiction-man-utd-sunderland-everton",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41499238/xabi-alonso-chelsea-christmas-list-cole-palmer-joao-pedro",
     "https://www.thesun.co.uk/sport/41523351/newcastle-1-man-city-2-doku-donnarumma-title-race",
     "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o",
-    "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605"
+    "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
+    "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611"
   ],
   "s_overflow": {},
   "schema_version": 4
