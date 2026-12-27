@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 1,
+        "calls": 2,
         "errors": 0,
-        "requests": 1
+        "requests": 2
       }
     },
-    "calls": 1,
+    "calls": 2,
     "date": "2026-12-28",
     "errors": 0,
-    "input_tokens": 6833,
-    "output_tokens": 640,
-    "requests": 1
+    "input_tokens": 13379,
+    "output_tokens": 1310,
+    "requests": 2
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -122,41 +122,6 @@
       "telegram_message_id": 422,
       "title": "赫尔城2-0热刺升第六，德泽尔比称送礼",
       "updated_at": "2026-12-15T01:01:01.878858+00:00"
-    },
-    "057aae8f541e": {
-      "article_title": "Sporting 2 Man Utd 2: Lammens horror show costs Pochettino first win in rollercoaster clash after TWO howlers",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "c6a5489727de3bf5",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 245
-        }
-      ],
-      "created_at": "2026-11-25T22:00:58.041307+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "698c7a0751b18118",
-      "event_id": "057aae8f541e",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-25T22:00:58.041307+00:00",
-          "origin": "created",
-          "title": "Sporting 2 Man Utd 2: Lammens horror show costs Pochettino first win in rollercoaster clash after TWO howlers",
-          "url": "https://www.thesun.co.uk/sport/41153695/sporting-man-utd-result-senne-lammens-error"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41153695/sporting-man-utd-result-senne-lammens-error",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 245,
-      "title": "曼联客场2-2葡萄牙体育，门将拉门斯两次低级失误葬送胜局",
-      "updated_at": "2026-11-25T22:00:58.664304+00:00"
     },
     "080043f67733": {
       "article_title": "Man City 2 Hull 1: Donnarumma’s blushes saved by Haaland double as keeper makes yet another shocking howler",
@@ -3693,6 +3658,41 @@
       "title": "利物浦vs热刺首发公布：索博斯洛伊客串右后卫",
       "updated_at": "2026-12-19T17:35:32.847709+00:00"
     },
+    "7f9cd4d1a2d6": {
+      "article_title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "f4cb421ea86d4ee7",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 511
+        }
+      ],
+      "created_at": "2026-12-27T17:00:55.563814+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "03e96c5c79bcf0ab",
+      "event_id": "7f9cd4d1a2d6",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-27T17:00:55.563814+00:00",
+          "origin": "created",
+          "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
+          "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 511,
+      "title": "若昂·佩德罗帽子戏法，切尔西3-1客胜考文垂",
+      "updated_at": "2026-12-27T17:00:56.219257+00:00"
+    },
     "7fbd9c251456": {
       "article_title": "Tottenham vs Fulham - Premier League: Spurs held to disappointing draw as Bergvall equaliser saves Roberto De Zerbi's side",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-27",
-  "last_scan_at": "2026-12-27T16:00:51.350036+00:00",
+  "last_scan_at": "2026-12-27T17:00:51.611846+00:00",
   "last_summary_sent_at": "2026-12-26T22:01:31.534192+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,96 @@
   },
   "news_pool": [
     {
+      "desc": "COVENTRY CITY 1-3 CHELSEA - KIERAN GILL: The Blues need the striker if they are to get back to where they believe they b",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-27T17:00:51.615382+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16388991/chelsea-joao-pedro-champions-league-fofana.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-27T16:46:38+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Chelsea's hopes of Champions League football rest solely on Joao Pedro, writes KIERAN GILL - and the moment that made it clear Wesley Fofana"
+    },
+    {
+      "desc": "REAL MADRID star Yan Diomande had to be saved by police following some chaotic scenes at a concert where he was mobbed b",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-27T17:00:51.615415+00:00",
+      "link": "https://www.thesun.co.uk/sport/41526695/real-madrid-yan-diomande-rescued-police-mobbed-fans/",
+      "published": "2026-12-27T16:38:05+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Real Madrid star has to be rescued by police in worrying scenes after being mobbed by fans at concert"
+    },
+    {
+      "desc": "TV presenter Diletta Leotta took social media by storm with a bikini snap while taking a sunny holiday in the Maldives w",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-27T17:00:51.615444+00:00",
+      "link": "https://www.thesun.co.uk/sport/41527189/diletta-leotta-maldives-bikini-loris-karius-liverpool-schalke/",
+      "published": "2026-12-27T16:37:33+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Diletta Leotta dubbed ‘work of art’ as she wears tiny bikini on Maldives beach with husband Loris Karius"
+    },
+    {
+      "desc": "HULL hero Oli McBurnie has hilariously revealed he did not know where former club Las Palmas were located before agreein",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-27T17:00:51.615471+00:00",
+      "link": "https://www.thesun.co.uk/sport/41526754/oli-mcburnie-shock-laliga-stint-las-palmas-hull/",
+      "published": "2026-12-27T16:33:33+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘Was basically Africa’ – Oli McBurnie reveals shock at where he ended up playing during year-long stint in LaLiga"
+    },
+    {
+      "desc": "Pochettino: We have a plan with and without the ball Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-27T17:00:51.615498+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXVVa2dranpxcWEzTmRsRFBxM1NkMUhPbGpabE1Ra1pQbFN6UExaUXAzY3p6MjdyY3V6Y0FQUHdZcEhsbVRDdF9lb1hzeWJtczNhYWZDY1VjWUF6ek5RcHRnUXVXNGEya1FnZjdkcmhyNldETEpUZWExbnhfRUdMNjdxZk5mNTUzNWV5YUFyYUJYbS1TY29nTFFIVkI?oc=5",
+      "published": "2026-12-27T16:31:12+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Pochettino: We have a plan with and without the ball - Manchester United"
+    },
+    {
+      "desc": "An X Factor moment from Altena highlights the gulf between Hearts and Hibernian in Edinburgh derby, writes Tom English.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-27T17:00:51.615530+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T16:20:12+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare"
+    },
+    {
+      "desc": "Fabrizio Romano reveals Man Utd ‘in love’ with £54m ex-Liverpool star Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-27T17:00:51.615577+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVW1UMWY5bk5sSGlwdEFsY1Jsa1dlNWlKaHVqbWthVENrMTZDWGNITnJPS3J1eVBRdlR3X3ZpajRmQlU0d0JjZklzVFp4U0F5emliakRCekNPS1FjN2JSbzhYYjZ4bW9qWUJTU2VjeVg2eTlUbHRHRGRjZ1ltZWxRWklTN3NWdVdvX1pUb0pDMFJqNFQzNXIyS1BoaldjcnVJbjVhdDBn?oc=5",
+      "published": "2026-12-27T16:04:14+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano reveals Man Utd ‘in love’ with £54m ex-Liverpool star - Football365"
+    },
+    {
+      "desc": "'CPR' stole the show at the CBS Arena, with Coventry left stunned by a Joao Pedro hat-trick who declared \"I'm back\" befo",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-27T17:00:51.615604+00:00",
+      "link": "https://www.thesun.co.uk/sport/41526069/chelsea-ratings-coventry-joao-pedro-hat-trick-wesley-fofana/",
+      "published": "2026-12-27T16:01:26+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Chelsea ratings: Joao Pedro and Cole Palmer sizzle as star parntership revived but woeful Wes Fofana can’t escape heat"
+    },
+    {
+      "desc": "Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-27T17:00:51.615626+00:00",
+      "link": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
+      "published": "2026-12-27T16:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry"
+    },
+    {
       "desc": "JOAO PEDRO returned a saviour, bagged a treble, declared he was back and then dropped to the floor. Xabi Alonso cannot s",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-27T16:00:51.352846+00:00",
@@ -7050,6 +7140,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Coventry 1 Chelsea 3: Joao Pedro bags hat-trick on first start since October to send Blues up to 8th"
+    },
+    {
+      "desc": "Why Cunha is absent for the Forest game Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-27T17:00:51.615669+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaVZ5TEN6elZBaVlfOHU1UnNuVGhsaVJWTE5SXzM1bFI5M1pNTHU1TjBLanBtd21hMU1GWm9kMHpCclRKVGFsVE5BblBoSm5Kb01XS1hZRWR6Vmt4V0VXOFNpOTNIODNxSlRoRHJpc0pFUnJrck4wSWF2SnNXZTFWQWxMOWs?oc=5",
+      "published": "2026-12-27T15:53:27+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Why Cunha is absent for the Forest game - Manchester United"
     },
     {
       "desc": "ALVARO ARBELOA's days as Fulham boss appear to be numbered after a chastening run of form. The Cottagers were thrashed 4",
@@ -7100,6 +7200,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Fans can’t believe football legend’s sticker is on Harry Potter’s wall in cupboard under the stairs in new HBO series"
+    },
+    {
+      "desc": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more The New Yor",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-27T17:00:51.615805+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV1VmOUF1azhGN2NmVXplYUZ1UzhrbXRrYS15QnB1SjViYl9IR3FtRjFiMk5vbThDSVp1cUdySFY2WmYyUnlDdUphZExTeWNhUWExZnBPNDN4QzFlMlVxdWROUW90NHZWQkh1S1lWOVpjRmxpYllhV1pMQTNoMWdWa2MzeHJOcEZmanBYVEJ3VjNma25FOVRSWDh1OUFtQVp4X3dOalZ4TEI2ZnBvakh3UFI2N0I2LXZQTWVSU21STkNqYUNibl9DSXp6VVJvY0dyM1o0?oc=5",
+      "published": "2026-12-27T15:11:00+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more - The New York Times"
     },
     {
       "desc": "'We will stay up' - How many teams in bottom three at Christmas do this? Premier League",
@@ -7430,6 +7540,16 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "Liverpool - Liverpool FC"
+    },
+    {
+      "desc": "Man Utd set for transfer windfall as star ‘opens door’ to January move London Evening Standard",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-27T17:00:51.616147+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU05IRDgtQkFOZWdrS0NpeWZCVGtfcG9RVFhQVDdWWlo1NDVJUUtKcHN3N2xJSnotdHRnX0lfWV9scXBmd2Z2UG9uRUlNcG51NGxMNzFCbGF0X1NVby1yeE9JMDAxVGJJY1pmSVhITHFPLTJlNnNoYzVYd3dxVjlxVEtmdUhQby05Y05PQjEyZWUzeWhKZUN5ag?oc=5",
+      "published": "2026-12-27T11:14:55+00:00",
+      "publisher": "https://www.standard.co.uk",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Man Utd set for transfer windfall as star ‘opens door’ to January move - London Evening Standard"
     },
     {
       "desc": "FOR Manchester United 2026 has been a year of highs and incredible lows. The club managed to recover from a poor start t",
@@ -8420,130 +8540,9 @@
       "publisher": "https://www.espn.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White - ESPN"
-    },
-    {
-      "desc": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defe",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-26T21:00:54.420008+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T20:22:07+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "The referee 'panicked' - Iraola critical over Hull equaliser"
-    },
-    {
-      "desc": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro B",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-26T21:00:54.420033+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T20:21:21+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip"
-    },
-    {
-      "desc": "Haaland becomes 16th top scorer in Premier League history Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-27T01:00:51.048553+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSGRoNjg1R1JxTDMzX1RyTksyTmJ4SG5VcTVnTExqQ2dlWlRKYTNxSTZCank4cW9VdzljcUJfMDloNE5DUFQ0X2RtdkdpdGlNbE5xMnVmZEJWQXBzRWZnZ0VHLTk0ZEpGRGlrWUlUS0ZfYm5UQ1Y5Z3F5cTlDNml0aU5FWUVieGFRU0RyUUt5NA?oc=5",
-      "published": "2026-12-26T20:20:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Haaland becomes 16th top scorer in Premier League history - Manchester City FC"
-    },
-    {
-      "desc": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which re",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-26T21:00:54.420056+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T20:19:36+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Gomez unsure why he was asked to leave pitch"
-    },
-    {
-      "desc": "Listen: Live Audio Commentary Of Everton v Sunderland Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-27T01:00:51.048575+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdWJ2R1djakJ5a2tHTmVmdFNkYm96ZVJaczN3UHJLUGxiSW9tdElKVjdOT0NPdVZvd3ZXVU9Ec3ZnajVnMjlYTHktaTdQaDk1MEo1eDMycHJyUVBwV2o3eXNZaVNsRHhEQzBxYWhEU0pVUnUycDNuVV9UQkZpczJGZzVkVWJidTV1WnRXUEJETjN4ODlNSmUzQW5nMmVaZVE?oc=5",
-      "published": "2026-12-26T20:16:21+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Listen: Live Audio Commentary Of Everton v Sunderland - Premier League"
-    },
-    {
-      "desc": "FURIOUS Andoni Iraola confronted referee Darren England following Liverpool's controversial 1-1 draw at Hull. Alexis Mac",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-26T21:00:54.420076+00:00",
-      "link": "https://www.thesun.co.uk/sport/41522672/alisson-andoni-iraola-referee-clash-hull-liverpool-1-1/",
-      "published": "2026-12-26T20:09:22+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Fuming Andoni Iraola ushered away from referee by Alisson as Liverpool held to 1-1 draw at Hull"
-    },
-    {
-      "desc": "DOMINIK SZOBOSZLAI was not impressed when team-mate Milos Kerkez ruffled his silky locks during their celebrations after",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-26T21:00:54.420118+00:00",
-      "link": "https://www.thesun.co.uk/sport/41522757/dominik-szoboszlai-fumes-milos-kerkez-for-touching-his-hair/",
-      "published": "2026-12-26T20:08:49+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Watch moment Dominik Szoboszlai fumes at Liverpool team-mate for touching his HAIR during goal celebration"
-    },
-    {
-      "desc": "IAN HERBERT: It's when you're mortgaged up to the hilt that losing a level of income you've become accustomed to really ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-26T23:00:59.277639+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16385209/Manchester-United-relegation-finances-transfers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-26T19:44:46+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Revealed: The full eye-watering cost of Man United going down - and why the alarming figures should force owners to go all out in this trans"
-    },
-    {
-      "desc": "Milos Kerkez suspended for Aston Villa v Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-26T21:00:54.420197+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV0VvZVd3QUdBR0sxM2F4bmREQmhjdWNXVXpLbnpRX0ppZGFlWGJzUVF3YXpBTUNUQ0hBSFpaRW9qdS05YVZ6WTZDdzhKbU5Xd0ZmTnVGSWEzX0ZzZVoyR0lVME13eXBPcVh6aDk3a1FGSGxHYks2elBIZHVhMzNvRkg2d2NucXJxSS1V?oc=5",
-      "published": "2026-12-26T19:36:53+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Milos Kerkez suspended for Aston Villa v Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "Bailey Miller Videos & Best Moments Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-27T01:00:51.048652+00:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxekU5NUFGZElsbDd4cHAwano5aEs1ZmhKTmVVa0FIMUJuRU5xT01YUF9VWWFvTjNiY2VXcDlzWVhDOVpneFlBY2ZGWUNDcGE1YnByV3dmWFYzYm9qUlgtbkJ2UjhzQW1DTUNKUEI5MHNYWm5jbWc?oc=5",
-      "published": "2026-12-26T19:36:05+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Bailey Miller Videos & Best Moments - Premier League"
-    },
-    {
-      "desc": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-26T20:00:54.919325+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T19:34:43+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool"
-    },
-    {
-      "desc": "WEST HAM'S forgotten ace Maxwel Cornet came off the bench for his first minutes with the club in a staggering 979 DAYS. ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-26T20:00:54.919343+00:00",
-      "link": "https://www.thesun.co.uk/sport/41521401/premier-league-efl-championship-west-ham-maxwel-cornet/",
-      "published": "2026-12-26T19:34:02+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Forgotten Premier League star, 30, comes off bench in EFL clash to make first appearance in 979 DAYS"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41153695/sporting-man-utd-result-senne-lammens-error",
     "https://www.thesun.co.uk/sport/41151034/man-utd-ratings-sporting-lammens-pochettino",
     "https://www.dailymail.com/sport/football/article-16322755/Mauricio-Pochettino-says-Man-United-punished-officials-having-two-goals-ruled-Youri-Tielemans-sent-Sporting-Lisbon-draw-Ashley-Young-calls-referees-performance-DISGRACE.html",
     "https://www.thesun.co.uk/sport/41154695/bruno-fernandes-man-utd-bench-rant-subbed-sporting-lisbon",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWIwN09sVnFNWUNoUks5aEVDSnY3OTAtc25YZnBQU2JRNjJvUDE3UGR4YVNDaU96U3JIeEpMNlFKR2hIa0dKMlUtNHJsaDNMVEdNT0JRcEJiMWlZejVsOXhUM1FKWXZyRC02ZHNEOXpzZGxHb2UzVjlkTzhraFo3enozUEZHTURKQTV5UzBhOTUwaFpjdHpPN2NEM29KQTdfemc4VDVIZnVBbV9TWEFB",
     "https://www.thesun.co.uk/sport/41499238/xabi-alonso-chelsea-christmas-list-cole-palmer-joao-pedro",
     "https://www.thesun.co.uk/sport/41523351/newcastle-1-man-city-2-doku-donnarumma-title-race",
-    "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o"
+    "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o",
+    "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605"
   ],
   "s_overflow": {},
   "schema_version": 4
