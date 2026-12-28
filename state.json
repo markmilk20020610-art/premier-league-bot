@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2026-12-29",
     "errors": 0,
-    "input_tokens": 19345,
-    "output_tokens": 2190,
-    "requests": 3
+    "input_tokens": 26118,
+    "output_tokens": 2789,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3518,6 +3518,41 @@
       "title": "拜仁传奇诺伊尔切蛋糕意外割伤手指，暗示赛季末或退役",
       "updated_at": "2026-11-30T08:00:58.373390+00:00"
     },
+    "7d2ee014ba3f": {
+      "article_title": "Inter Milan exploring summer move for under-fire Man City goalkeeper Gianluigi Donnarumma - as shot-stopper faces axe over high profile erro",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "3b22f6ae14bdee67",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 518
+        }
+      ],
+      "created_at": "2026-12-28T19:01:10.333499+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "b7b92a527e62c2d0",
+      "event_id": "7d2ee014ba3f",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-28T19:01:10.333499+00:00",
+          "origin": "created",
+          "title": "Inter Milan exploring summer move for under-fire Man City goalkeeper Gianluigi Donnarumma - as shot-stopper faces axe over high profile erro",
+          "url": "https://www.dailymail.com/sport/football/article-16398073/Inter-Milan-exploring-summer-Man-City-goalkeeper-Gianluigi-Donnarumma.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16398073/Inter-Milan-exploring-summer-Man-City-goalkeeper-Gianluigi-Donnarumma.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 518,
+      "title": "国米探索夏窗签回多纳鲁马，曼城门将或因失误被弃",
+      "updated_at": "2026-12-28T19:01:11.554189+00:00"
+    },
     "7f0307f1e8f6": {
       "article_title": "FA Cup third round draw in full: Chelsea to host Man Utd as Arsenal visit former winners with huge derby to take place",
       "attempts": 1,
@@ -3972,41 +4007,6 @@
       "telegram_message_id": 423,
       "title": "赫尔城2-0热刺升第六，热刺门将乌龙送礼",
       "updated_at": "2026-12-15T05:01:09.785404+00:00"
-    },
-    "8e48ef81a25a": {
-      "article_title": "Fifa confirms internal data stolen in cyber attack",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "ff793eb6749d75d4",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 252
-        }
-      ],
-      "created_at": "2026-11-26T11:41:18.044595+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "f96225a14efe1d8e",
-      "event_id": "8e48ef81a25a",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-26T11:41:18.044595+00:00",
-          "origin": "created",
-          "title": "Fifa confirms internal data stolen in cyber attack",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crd61nvg4d84o"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/crd61nvg4d84o",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 252,
-      "title": "FIFA确认遭黑客网络攻击，内部数据被盗",
-      "updated_at": "2026-11-26T11:41:18.708280+00:00"
     },
     "8f323a2d86cb": {
       "article_title": "Latest Man City bombshell has stripped the club of any remaining dignity, proved it was rotten at the top and will make very difficult readi",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-28",
-  "last_scan_at": "2026-12-28T18:00:59.225954+00:00",
+  "last_scan_at": "2026-12-28T19:01:06.799475+00:00",
   "last_summary_sent_at": "2026-12-27T22:01:28.750719+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,66 @@
   },
   "news_pool": [
     {
+      "desc": "Bobby Kerr dies aged 79 as Sunderland pay tribute to FA Cup-winning captain The Mirror",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-28T19:01:06.802585+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUGVPblM1bmVyMFhOM0RBdEdCalVJallpOFc3QnU3ZDhoUkVCNXJ4dTNLSml5ZXJ3V2Roc3MtYmF6LUJHRmFURzNEYzNzd09ua1dLLWg3d28tSXhMazZsd2FZSFpmSFE2YV85Nnpqb2lPMHZoQ21YeU9Bc0o2WGFLb2FLONIBiAFBVV95cUxQU2RrbXdpOVEtN01DRjdRdFpMcHUyNmR1OGdHZ0JKSmFBSndGT3JOcXkyODN5UkluNFpYME9HMmt5REhST2lQMWpobE9xLTAtNGE0dzdJQnQ5ZElsamthNUljdjkxak1WazJVLWJzamU4dnB0dE9qZXozbXA0ekIyYmxCQ1VEcDR3?oc=5",
+      "published": "2026-12-28T18:48:00+00:00",
+      "publisher": "https://www.mirror.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Bobby Kerr dies aged 79 as Sunderland pay tribute to FA Cup-winning captain - The Mirror"
+    },
+    {
+      "desc": "SIMON JONES: The Italian champions want a new goalkeeper for the summer and are exploring the idea of bringing the 27-ye",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-28T19:01:06.802628+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16398073/Inter-Milan-exploring-summer-Man-City-goalkeeper-Gianluigi-Donnarumma.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-28T18:35:22+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Inter Milan exploring summer move for under-fire Man City goalkeeper Gianluigi Donnarumma - as shot-stopper faces axe over high profile erro"
+    },
+    {
+      "desc": "FORMER Premier League star Gerard Deulofeu has moved a giant step closer to an incredible football comeback after return",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-28T19:01:06.802654+00:00",
+      "link": "https://www.thesun.co.uk/sport/41534734/forgotten-premier-league-star-injury-return-gerard-deulofeu-barcelona/",
+      "published": "2026-12-28T18:35:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Forgotten Premier League star, 32, takes huge step towards fairytale return to football after 1,436 days injured"
+    },
+    {
+      "desc": "New summer transfer may be on for Liverpool after Fabrizio Romano update The Empire of The Kop",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-28T19:01:06.802680+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVTczVUhYcjdyd1Bka2IxM0owUDQyUzlZNWtBckpNazJCOXRSZ0RyXzJsVURfZzFmWDZjdVY4dHBRV2RualB0ek9RcmVFeTA2SGs5Qlg2dnJKWThIUlE3OVRNaHBHT2R5V2l4clFUSkJJRzUzNHJ6dU52MnhITlVuTHVMQm5iSl9BQzJYM1lMb0g1eFQxc19ISVBLNWV1RV9JSS02blFVNjQ5VVhoTFhLcy1CT05tQdIBuwFBVV95cUxPQ2M4RWU3NG5mT0hIWlBVTi1iQnRIYmVnQkZKM25ueEh6TjVWcUhxVXBlUlVOam9La09pRGdxSFNLWmg3RWIzVHlKcTdiTjN1bU5MWHUxeFhhcWZGRGlzVlBBeUZjbnFjSVVndmFCN0QxNWtEMGgtUkdCem9KV1RmSjNScllDWm1nUnN5bnRSYlQyVXJlNUhYT3VSY2J2YjN6em5ROTU5LXlpYmRodXF1dWUxV3hxR3N6Y09B?oc=5",
+      "published": "2026-12-28T18:33:55+00:00",
+      "publisher": "https://www.empireofthekop.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "New summer transfer may be on for Liverpool after Fabrizio Romano update - The Empire of The Kop"
+    },
+    {
+      "desc": "Man Utd dealt huge January blow as Fabrizio Romano confirms official transfer u-turn FootballTransfers.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-28T19:01:06.802737+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMEplZ1ZvRHQxZkg2ekY5ZEdNeW0tN0xhRlM4VEwzUGZqRWNJdmhOMXZSNF9ONlNFMGpJV1I2ekR0emt1d3JFcjFVeXV6YjRNZy15SUkwVWdiOEJKbl9RbGdJNWdpQVJ4TUIxWE5YUXViX3plY3hiVF9heVR3dmxaamtZbkdlQzJMZFlZT0o3SkVzRS03NFRpQzM4TWZOVU1keks3ZmVvLWlxLTZ1TldMNnlrYWtmbnhMSmRXZk5pZ0U3ekhfWXg0ZjBjbGNnMVRxd3FqM1hoaXMwWllPTjRpSGZ5UW1RbVRoakFaRlJGdk9HdHpvU3ZsbF9oSQ?oc=5",
+      "published": "2026-12-28T18:01:00+00:00",
+      "publisher": "https://www.footballtransfers.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Man Utd dealt huge January blow as Fabrizio Romano confirms official transfer u-turn - FootballTransfers.com"
+    },
+    {
+      "desc": "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for p",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-28T19:01:06.802785+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
+      "published": "2026-12-28T17:48:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Should players be sent off for feigning injury?"
+    },
+    {
       "desc": "Fabrizio Romano reveals the name behind Manchester United's pursuit of Nico Schlotterbeck BVB Buzz",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-28T18:00:59.229384+00:00",
@@ -7062,6 +7122,16 @@
       "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo"
     },
     {
+      "desc": "Arsenal would not have been champions without Manchester City and then Liverpool kicking them into second three seasons ",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-28T19:01:06.802862+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16397845/Arsenal-win-title-lost-edge-writes-CRAIG-HOPE-feckless-rivals-unable-mount-challenge-Mikel-Artetas-decline.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-28T17:40:06+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Arsenal will win the title but have lost their edge, writes CRAIG HOPE - with their feckless rivals unable to mount a serious challenge, Mik"
+    },
+    {
       "desc": "The number of Premier League clubs seeking new owners or significant investors in 2027 stretches into double figures, re",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-28T18:00:59.229457+00:00",
@@ -7070,6 +7140,16 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "REVEALED: The 10 Premier League sides open to investors in 2027 - and why clubs in the 'Big Six' and beyond are now in desperate need of out"
+    },
+    {
+      "desc": "‘We hope he stays…’: Pochettino sends clear message to INEOS over sought-after Red ahead of window opening utdreport",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-28T19:01:06.802910+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWFcta0VUaVR2MUhQLUJ5dW1zLWNZNWVsSHJ2NXMySzBLSUpoOTlNVC10T2lzd0dWRGhjR1Vxa2ZxOWZXYkNpQ0tYQkFGeHNpSmtxNk5Cc0o2X1kwOWY2MmRNQ2FqSEMyZXNZWmEySlVKYklLQmNDTmZxNmp5bi11Qlg5N3VEVV9QeU00R1NRVGxPeW1OTmxpNWZSVmZUTV9jelMtNWY3RVLSAa4BQVVfeXFMT0pSTlpFb0llWE1aLUViS2dNZW1BQjRBazFLU2diMHAxeU8xMDFaTjkwTWdPck1veTNHLWRtWHBpQTdycWxxaUVhOG50bXk4S0t4eE41bldqOHQyTF9kbU5ObUd4YlZaWXVjd19FU2hfSDlHd1JkTmZCVk9CZ0RYQy12eE5KdnRrOWZubzFzZ0Y3dGdiWVctenpDZnc2MUFrb09zZWhsVGhHSE1WMWJn?oc=5",
+      "published": "2026-12-28T17:29:37+00:00",
+      "publisher": "https://utdreport.co.uk",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "‘We hope he stays…’: Pochettino sends clear message to INEOS over sought-after Red ahead of window opening - utdreport"
     },
     {
       "desc": "Faversham Signs Jadama as Wingate Builds Strong Season BeritaJejaring.co.id",
@@ -8460,90 +8540,9 @@
       "publisher": "https://www.arsenal.com",
       "source": "https://rsshub.app/twitter/user/Arsenal",
       "title": "Merino looks ahead after draw at Palace - Arsenal.com"
-    },
-    {
-      "desc": "Alonso on a 'solid, serious and very professional' win Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-28T06:00:50.397040+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYkRsbVJsTXNRQUsxeUtObXIwSnlFV2h4UUVfZWlPbnAyRWdSU0tmc0tlQjFBSG9nb1JOTG81LTl3Vy1QeHY0ejNDQ3NhaFlBMjRlcDVvSnBxaXJrVlJCU3Q3SHRwdTRxSTBQM1ZjMUVTSTBldm0zRVRVZjNBZ0l3ZF81cmdlZGFwVXkzWWxHVHNaYnZEd01rMHFGWW5lUQ?oc=5",
-      "published": "2026-12-27T23:04:05+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Alonso on a 'solid, serious and very professional' win - Premier League"
-    },
-    {
-      "desc": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' g",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-27T23:30:13.295856+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T23:01:46+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?"
-    },
-    {
-      "desc": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-27T23:30:13.295877+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T23:01:18+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Should Arsenal's goal have been ruled out for handball?"
-    },
-    {
-      "desc": "THOMAS FRANK wants more VAR cameras at Premier League grounds - and insists Kai Havertz’s opener for Arsenal should have",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-27T23:00:52.114068+00:00",
-      "link": "https://www.thesun.co.uk/sport/41530121/thomas-frank-var-arsenal-crystal-palace-kai-havertz/",
-      "published": "2026-12-27T22:55:38+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Thomas Frank blasts controversial Kai Havertz goal for Arsenal as Crystal Palace boss demands MORE VAR cameras in Prem"
-    },
-    {
-      "desc": "Carrick: There's some character in that dressing room Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-28T05:00:54.552538+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQTZqWl9IOGR5UFRiMDQ4QzN0cUxmVXBnbXNDQ0tfX1hlZkFzMlREVVB4NG9BYmxnZ3hNcjUydzdhd1lXMmc1TGtoaXUtVFRuWXhtMVJhTDljSjd5TllScktZeXBqTy1XdWFGVVkxZE9aMVowX0tHZ0JXQTNRQzh3eHJmNlMwcTNuLUVMUzE4cE93MFVLSFJXcWRnZw?oc=5",
-      "published": "2026-12-27T22:31:08+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Carrick: There's some character in that dressing room - Manchester United"
-    },
-    {
-      "desc": "Report: Crystal Palace 1-1 Arsenal Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-27T23:30:13.295960+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTZfV3BBcU5DQlVmY1hNVGYtWEVVNEo2UXRlZEFrTGtqVnZlS09NMzRzU2pzZnh6SENQRnd6QV9yaWZFU2RTNTVZeU1ET1NIZ1pNSk9MSzY1dlFqZER5RDRTYTh5cXdWcWY5LTB6b01vT1lkMFRfZE93RjdWb3Njaw?oc=5",
-      "published": "2026-12-27T22:07:44+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Report: Crystal Palace 1-1 Arsenal - Arsenal.com"
-    },
-    {
-      "desc": "MAURICIO POCHETTINO wants ‘special’ Marcus Rashford to stay and fire Manchester United to Prem safety. German giants Bay",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-27T23:00:52.114134+00:00",
-      "link": "https://www.thesun.co.uk/sport/41529899/mauricio-pochettino-marcus-rashford-bayern-munich-transfer-man-utd/",
-      "published": "2026-12-27T22:02:46+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Mauricio Pochettino urges ‘special’ Marcus Rashford to snub Bayern Munich and save Man Utd from relegation after heroics"
-    },
-    {
-      "desc": "Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Cry",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-27T23:00:52.114151+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
-      "published": "2026-12-27T22:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Keane: 'Complacent' Arsenal slacking and giving teams hope"
     }
   ],
   "processed_urls": [
-    "https://www.bbc.co.uk/sport/football/articles/crd61nvg4d84o",
     "https://www.dailymail.com/sport/football/article-16325217/marseille-levski-sofia-besiktas-sunderland-europe.html",
     "https://news.google.com/rss/articles/CBMiggJBVV95cUxNOV9QaGhwZ1RuN0hTU1hmNUZDZXQzV0FiemIxbFNCWGQ0X2UwVmxsZWx0UDNILVd4VXRXQnZaUlE1Z2xKOTBHd280d2ZucW5EYl9aM0FfRFJlOXlKOTI5dnNjT3lMaXZWUlBWcXJXXzg4WnhIdDJ5a3RlbkRneXFyZVQ4Y0JoOWFGSklCVDgtWXg2bnZxQzJfWVY3R2Y3cnItTmN5OHJha3JENVlKdVBTZkVac184SHU4TXhnMmZSZkJBRVQyTElHOWlYSnZTc0JscWZ3RUppbE9penJndHVPRlZVY3VoM2dwNElXeTZjZUtJU0JCeVJmbERMQmdJVlpYOXc",
     "https://www.dailymail.com/sport/football/article-16324333/bournemouth-brighton-crystal-palace-sunderland-europe.html",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno",
     "https://www.thesun.co.uk/sport/41530121/thomas-frank-var-arsenal-crystal-palace-kai-havertz",
     "https://www.dailymail.com/sport/football/article-16396493/Mauricio-Pochettino-Marcus-Rashford-Bayern-Munich-Man-United.html",
-    "https://www.bbc.co.uk/sport/football/articles/c3j448758708o"
+    "https://www.bbc.co.uk/sport/football/articles/c3j448758708o",
+    "https://www.dailymail.com/sport/football/article-16398073/Inter-Milan-exploring-summer-Man-City-goalkeeper-Gianluigi-Donnarumma.html"
   ],
   "s_overflow": {},
   "schema_version": 4
