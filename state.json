@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 7,
+        "calls": 8,
         "errors": 0,
-        "requests": 7
+        "requests": 8
       }
     },
-    "calls": 7,
+    "calls": 8,
     "date": "2026-12-29",
     "errors": 0,
-    "input_tokens": 46840,
-    "output_tokens": 4626,
-    "requests": 7
+    "input_tokens": 54064,
+    "output_tokens": 5380,
+    "requests": 8
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2643,41 +2643,6 @@
       "title": "多纳鲁马低级失误送礼，多库39秒闪电扳平，曼城2-1纽卡保住争冠悬念",
       "updated_at": "2026-12-26T22:01:00.334730+00:00"
     },
-    "6709f14f0a5a": {
-      "article_title": "Europa Fight League! Marseille hooligans descend on Levski Sofia end after 'Nazi salute' - while Besiktas match is SUSPENDED due to pro-Pale",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "f879566fd5933772",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 254
-        }
-      ],
-      "created_at": "2026-11-27T00:00:58.766954+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "f054e8253c45177e",
-      "event_id": "6709f14f0a5a",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-27T00:00:58.766954+00:00",
-          "origin": "created",
-          "title": "Europa Fight League! Marseille hooligans descend on Levski Sofia end after 'Nazi salute' - while Besiktas match is SUSPENDED due to pro-Pale",
-          "url": "https://www.dailymail.com/sport/football/article-16325217/marseille-levski-sofia-besiktas-sunderland-europe.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16325217/marseille-levski-sofia-besiktas-sunderland-europe.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 254,
-      "title": "欧联杯球迷骚乱：马赛球迷冲入莱夫斯基索菲亚看台，贝西克塔斯比赛因政治标语被中止",
-      "updated_at": "2026-11-27T00:00:59.388594+00:00"
-    },
     "687ef09642d4": {
       "article_title": "Wissa’s wild celebration against old club Brentford backfires as he’s booked & now SUSPENDED after being booed by fans",
       "attempts": 1,
@@ -5058,6 +5023,41 @@
       "title": "太阳报：切尔西坚持信任哈维·阿隆索，尽管球队急需指导",
       "updated_at": "2026-11-28T11:00:59.655266+00:00"
     },
+    "bc5b504fbd72": {
+      "article_title": "Everton open talks over £29m Espanyol hotshot Roberto Fernandez: David Moyes makes his move for Arsenal and Tottenham target who was offered",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "befd25b32b2edee0",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 519
+        }
+      ],
+      "created_at": "2026-12-28T22:00:59.284476+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "fb69b5246f304135",
+      "event_id": "bc5b504fbd72",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-28T22:00:59.284476+00:00",
+          "origin": "created",
+          "title": "Everton open talks over £29m Espanyol hotshot Roberto Fernandez: David Moyes makes his move for Arsenal and Tottenham target who was offered",
+          "url": "https://www.dailymail.com/sport/football/article-16398337/Everton-talks-Espanyol-Roberto-Fernandez-David-Moyes-Arsenal-Tottenham-target.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16398337/Everton-talks-Espanyol-Roberto-Fernandez-David-Moyes-Arsenal-Tottenham-target.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 519,
+      "title": "埃弗顿就西班牙人前锋罗伯托·费尔南德斯展开谈判",
+      "updated_at": "2026-12-28T22:00:59.863299+00:00"
+    },
     "bd2dda288e2e": {
       "article_title": "Arsenal vs Man City controversy as Jurrien Timber AVOIDS red card after Jeremy Doku’s claim he pulled his hair",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-28",
-  "last_scan_at": "2026-12-28T21:41:59.658553+00:00",
+  "last_scan_at": "2026-12-28T22:00:54.876734+00:00",
   "last_summary_sent_at": "2026-12-27T22:01:28.750719+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,26 @@
     "updated_at": "2026-12-27T22:01:28.727042+00:00"
   },
   "news_pool": [
+    {
+      "desc": "SIMON JONES: Espanyol have a set release clause which rises by a further £4.2m later in January so Everton have made the",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-28T22:00:54.878769+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16398337/Everton-talks-Espanyol-Roberto-Fernandez-David-Moyes-Arsenal-Tottenham-target.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-28T21:49:15+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Everton open talks over £29m Espanyol hotshot Roberto Fernandez: David Moyes makes his move for Arsenal and Tottenham target who was offered"
+    },
+    {
+      "desc": "Everton make enquiry over potential move for Espanyol striker Roberto Fernandez The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-28T22:00:54.878789+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVEhXNVFIQ25rYml6Mm9kUDFPMHVmc3VoSXV5eHV1djBPRDEzN1FaTXZibjktMVg1TUNaRF96QUZQRjd0RVV0X1huRUZDVDlXLVhyVldUQ1dRZklOcDlyTmg0YmJfTGVydkJlU2xVQndiajRrVjFMcmNEZTEzVXFTZkp1MEV3cW1KTTUyTEFQZEV3MUFZRTYta3hyQmxuNXY0RnQxbXVWZw?oc=5",
+      "published": "2026-12-28T21:36:53+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Everton make enquiry over potential move for Espanyol striker Roberto Fernandez - The New York Times"
+    },
     {
       "desc": "Ellie Carpenter on her 'home away from home' at Chelsea | News | Official Site Chelsea Football Club",
       "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7250,6 +7270,16 @@
       "publisher": "https://www.footballtransfers.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Man Utd dealt huge January blow as Fabrizio Romano confirms official transfer u-turn - FootballTransfers.com"
+    },
+    {
+      "desc": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-28T22:00:54.878974+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13627892/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
+      "published": "2026-12-28T18:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "PL Predictions: How will your team fare this midweek?"
     },
     {
       "desc": "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for p",
@@ -8510,40 +8540,9 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "UNSEEN Tunnel cam from Liverpool vs Aston Villa | Inside Anfield - Liverpool FC"
-    },
-    {
-      "desc": "Arsenal vs Everton | Season 2005/2006 | Premier League Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-28T11:00:56.820893+00:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11TkJSMFpoaF9tUkZ6dFVWTmlwckZFUy0xRkxtd0JkU0hkSjM4bE1ZNkVjNFdXT2pvaUxLRVY5MUFrZnZZbHdQWHBROERYaDJBcUM2Y25LTEJVdHZ3Vk92Rmk0bEpXNmprcnlvR25qX0dSdTUxUHFIQg?oc=5",
-      "published": "2026-12-28T05:51:47+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Arsenal vs Everton | Season 2005/2006 | Premier League - Premier League"
-    },
-    {
-      "desc": "Havertz Handball: VAR Saw Nothing Conclusive, Frank Wants Cameras (28 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-28T05:00:54.551965+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGFfbFpSc0J0c3Vaa2pDcjFQNHdrd3Zpb3dyMmJmSklNYUo0R3ZTeE80eTBHM2g1OHVKSlc2cW45Z0J6eWZzeGlwb194LWNJeTZfcHdxOE5USUFIVFhGVm56cVhuSFV2cTd6LUlsSng5UVd3YklZZDMxT0NHRWY1ejB6UXRlS1ZWd3hiWVcwQWFmLXJjX0luejE1em11R3M?oc=5",
-      "published": "2026-12-28T04:41:45+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "Havertz Handball: VAR Saw Nothing Conclusive, Frank Wants Cameras (28 December) - The False 9"
-    },
-    {
-      "desc": "Lamine Camara 'enthusiastic' about joining Liverpool in January, says Fabrizio Romano 懂球帝",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-28T04:00:50.914666+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RdzNvNXFBN1NMUEVyLV9hTWh3bVY4N0JZTndSRl9mUk5SNGVrd3BVMmZwUy0wZTJqZEN4N1NseFpzd1ZFWDE1Y0hZSGxteFE?oc=5",
-      "published": "2026-12-28T03:17:00+00:00",
-      "publisher": "https://m.dongqiudi.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Lamine Camara 'enthusiastic' about joining Liverpool in January, says Fabrizio Romano - 懂球帝"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16325217/marseille-levski-sofia-besiktas-sunderland-europe.html",
     "https://news.google.com/rss/articles/CBMiggJBVV95cUxNOV9QaGhwZ1RuN0hTU1hmNUZDZXQzV0FiemIxbFNCWGQ0X2UwVmxsZWx0UDNILVd4VXRXQnZaUlE1Z2xKOTBHd280d2ZucW5EYl9aM0FfRFJlOXlKOTI5dnNjT3lMaXZWUlBWcXJXXzg4WnhIdDJ5a3RlbkRneXFyZVQ4Y0JoOWFGSklCVDgtWXg2bnZxQzJfWVY3R2Y3cnItTmN5OHJha3JENVlKdVBTZkVac184SHU4TXhnMmZSZkJBRVQyTElHOWlYSnZTc0JscWZ3RUppbE9penJndHVPRlZVY3VoM2dwNElXeTZjZUtJU0JCeVJmbERMQmdJVlpYOXc",
     "https://www.dailymail.com/sport/football/article-16324333/bournemouth-brighton-crystal-palace-sunderland-europe.html",
     "https://www.bbc.co.uk/sport/football/articles/cmy49d5kpw78o",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41530121/thomas-frank-var-arsenal-crystal-palace-kai-havertz",
     "https://www.dailymail.com/sport/football/article-16396493/Mauricio-Pochettino-Marcus-Rashford-Bayern-Munich-Man-United.html",
     "https://www.bbc.co.uk/sport/football/articles/c3j448758708o",
-    "https://www.dailymail.com/sport/football/article-16398073/Inter-Milan-exploring-summer-Man-City-goalkeeper-Gianluigi-Donnarumma.html"
+    "https://www.dailymail.com/sport/football/article-16398073/Inter-Milan-exploring-summer-Man-City-goalkeeper-Gianluigi-Donnarumma.html",
+    "https://www.dailymail.com/sport/football/article-16398337/Everton-talks-Espanyol-Roberto-Fernandez-David-Moyes-Arsenal-Tottenham-target.html"
   ],
   "s_overflow": {},
   "schema_version": 4
