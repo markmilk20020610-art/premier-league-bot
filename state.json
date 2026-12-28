@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 11,
+        "calls": 12,
         "errors": 0,
-        "requests": 11
+        "requests": 12
       }
     },
-    "calls": 11,
+    "calls": 12,
     "date": "2026-12-28",
     "errors": 0,
-    "input_tokens": 73290,
-    "output_tokens": 7751,
-    "requests": 11
+    "input_tokens": 79267,
+    "output_tokens": 8517,
+    "requests": 12
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1453,6 +1453,41 @@
       "title": "超级计算机预测曼联本赛季将降级",
       "updated_at": "2026-12-01T08:01:06.547637+00:00"
     },
+    "3225d3f70179": {
+      "article_title": "Mauricio Pochettino pleads for 'special player' Marcus Rashford to stay at Manchester United amid Bayern Munich interest - as boss insists u",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "486e17d910e9ad86",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 516
+        }
+      ],
+      "created_at": "2026-12-28T01:00:56.503594+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "01e1498995f01e0d",
+      "event_id": "3225d3f70179",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-28T01:00:56.503594+00:00",
+          "origin": "created",
+          "title": "Mauricio Pochettino pleads for 'special player' Marcus Rashford to stay at Manchester United amid Bayern Munich interest - as boss insists u",
+          "url": "https://www.dailymail.com/sport/football/article-16396493/Mauricio-Pochettino-Marcus-Rashford-Bayern-Munich-Man-United.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16396493/Mauricio-Pochettino-Marcus-Rashford-Bayern-Munich-Man-United.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 516,
+      "title": "波切蒂诺公开挽留拉什福德，回应拜仁兴趣",
+      "updated_at": "2026-12-28T01:00:57.059532+00:00"
+    },
     "324656a30d46": {
       "article_title": "Man Utd 0 Brentford 4: Woeful United humiliated in Pochettino’s first home game in charge with relegation serious threat",
       "attempts": 1,
@@ -1907,41 +1942,6 @@
       "telegram_message_id": 366,
       "title": "鲁尼在《我是名人》节目中得知曼联战绩后震惊发问：我们垫底了吗？",
       "updated_at": "2026-12-08T21:01:00.934498+00:00"
-    },
-    "45d2b49c6adf": {
-      "article_title": "Ex-Man Utd star Darron Gibson breaks down in tears over secret addiction hell and moment wife feared he’d died",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "9a81503124c40df7",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 250
-        }
-      ],
-      "created_at": "2026-11-26T02:50:57.646884+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "ad322c18e2702eac",
-      "event_id": "45d2b49c6adf",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-26T02:50:57.646884+00:00",
-          "origin": "created",
-          "title": "Ex-Man Utd star Darron Gibson breaks down in tears over secret addiction hell and moment wife feared he’d died",
-          "url": "https://www.thesun.co.uk/sport/41152149/darron-gibson-addiction-man-utd-sunderland-everton"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41152149/darron-gibson-addiction-man-utd-sunderland-everton",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 250,
-      "title": "前曼联球星达伦·吉布森自曝成瘾挣扎，妻子曾以为他离世",
-      "updated_at": "2026-11-26T02:50:58.281949+00:00"
     },
     "4652fd31e936": {
       "article_title": "Footballing world pays tribute to former Premier League goalkeeper Russell Hoult - The Independent",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-28",
-  "last_scan_at": "2026-12-28T00:01:03.310583+00:00",
+  "last_scan_at": "2026-12-28T01:00:50.452266+00:00",
   "last_summary_sent_at": "2026-12-27T22:01:28.750719+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,16 @@
     "updated_at": "2026-12-27T22:01:28.727042+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Arsenal News Today: Palace Draw, Clean Sheet Run and Saka Return (28 December) The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-28T01:00:50.455641+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNMFgtRVZlUk9sZF84MHVXZnJWa25BM1luMExDUTIzN3VQbnFCQkVEUW5keWdrV3l3RVpYckhkSzk0VnB3UUhieDBab3FDU3hOYTdyaXlWM1oxa3NZb0h2dEdNbEN5QXdnV3NrTUxIX1l2UXFnbmYyWGd3?oc=5",
+      "published": "2026-12-28T00:16:26+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Arsenal News Today: Palace Draw, Clean Sheet Run and Saka Return (28 December) - The False 9"
+    },
     {
       "desc": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with hi",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -7070,6 +7080,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "How Rashford gave Man Utd something different in number nine role"
+    },
+    {
+      "desc": "Fulham vs Manchester City Box Score - November 21, 2026 - The Athletic The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-28T01:00:50.455850+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTTlkXzZQNlJiV1BIR1RBZFFrSy10UWU4QzZuLURqRDB2QTFUOGNKMzVjNnAtYTBXbHdHSVFqSHJkRXRvazJWeVp5c2tvM2NqVkNqOVF5TUtOSmZDNFlDM1JKLUtOM19LaktNRGdlS1FoVjFScFVFVEV3YjQ5LTFGb3ByTkpuRk9GSi1TM3kwLTFQQ3k5?oc=5",
+      "published": "2026-12-27T23:12:08+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Fulham vs Manchester City Box Score - November 21, 2026 - The Athletic - The New York Times"
     },
     {
       "desc": "Arteta: \"We need to lift our levels\" Arsenal.com",
@@ -7290,6 +7310,16 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Crystal Palace fight back to frustrate Arsenal in draw"
+    },
+    {
+      "desc": "Highlights: Coventry City 1-3 Chelsea Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-28T01:00:50.456349+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xZHROeFhfMk5NcDd2dGNSTjFMRXUyaUVoOEVaY1ZSMGhSM0VMZGdCcTgxSnRDLU5fRGtGU3FyVXgzY01jSHdlUDBMY0w2Y09GbVUzdXhIYjA?oc=5",
+      "published": "2026-12-27T20:54:03+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Highlights: Coventry City 1-3 Chelsea - Premier League"
     },
     {
       "desc": "ALEJANDRO GARNACHO has reportedly been given the chance to reignite his career away from the Premier League. Garnacho is",
@@ -8510,40 +8540,9 @@
       "publisher": "https://www.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Caicedo on fighting for consistency and learning from Alonso | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Can Milos Kerkez's yellow card vs Hull be overturned to avoid ban for Aston Villa clash? Explained Tribuna.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-27T10:01:02.745470+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZWhLNzd0cW1lcTQ1MDgwa2tIWlNyVUdOc041Wkpua2NvdGhHQ3luMUxWNkFMbmFFNDkzVnJHSVhoekxaSEx2TnU2QzVmSVhfQ3ktbkJsMjA4Z0FlQ2JnVlRrMURvNHRyUEdBdmFOZlBnOTFmTVkzN3F3WEZ2ZzQ3RmZhTFh5OERreFFtS2NMSXhzRnN20gGaAUFVX3lxTE1xcWhwY2xnNUhNVHZUZXQ3SnJqUmJZdHZzLXZpeVNVc3N2Z3hVTzMzRGllQ2lWQWtRempCWkVONVRRRENLbk1DaTJRcWtOel9iYS1najVzSHBlZnZsMW9qZ0lmb3FmVXViNVhvV2dVYnhJUllDb3NwYkI1T2NQN2ZDQ0MzZ3czeFRDazA1aDhWZXlDaGRXT2JhckE?oc=5",
-      "published": "2026-12-27T07:36:40+00:00",
-      "publisher": "https://tribuna.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Can Milos Kerkez's yellow card vs Hull be overturned to avoid ban for Aston Villa clash? Explained - Tribuna.com"
-    },
-    {
-      "desc": "NOTTINGHAM FOREST boss Oliver Glasner wants Ipswich star Leif Davis to become his dream left wing-back. Glasner is poise",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-27T08:00:51.080478+00:00",
-      "link": "https://www.thesun.co.uk/sport/41524436/nottingham-forest-leif-davis-transfer-ipswich/",
-      "published": "2026-12-27T07:29:48+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Nottingham Forest line up £20m Leif Davis transfer from relegation rivals Ipswich as Glasner chases dream wing-back"
-    },
-    {
-      "desc": "Egyptian Super Cup: Ghazl El Mahalla apply to replace Al Ahly jadwallive.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-27T08:00:51.080495+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGUGtGMG1MOEFRZ3JYRlJ0NmlYcWpnQ3NTUE1CMndZREpJS3YxamItbHBOc00wLUxib2RLSXNZVXFBWTBXbUFMVG1DVVQ?oc=5",
-      "published": "2026-12-27T07:17:37+00:00",
-      "publisher": "https://jadwallive.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Egyptian Super Cup: Ghazl El Mahalla apply to replace Al Ahly - jadwallive.com"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41152149/darron-gibson-addiction-man-utd-sunderland-everton",
     "https://www.thesun.co.uk/sport/41155874/football-regulator-warns-man-city-owners",
     "https://www.bbc.co.uk/sport/football/articles/crd61nvg4d84o",
     "https://www.dailymail.com/sport/football/article-16325217/marseille-levski-sofia-besiktas-sunderland-europe.html",
@@ -8742,7 +8741,8 @@
     "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
     "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
     "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno",
-    "https://www.thesun.co.uk/sport/41530121/thomas-frank-var-arsenal-crystal-palace-kai-havertz"
+    "https://www.thesun.co.uk/sport/41530121/thomas-frank-var-arsenal-crystal-palace-kai-havertz",
+    "https://www.dailymail.com/sport/football/article-16396493/Mauricio-Pochettino-Marcus-Rashford-Bayern-Munich-Man-United.html"
   ],
   "s_overflow": {},
   "schema_version": 4
