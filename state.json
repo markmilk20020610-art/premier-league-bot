@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 1,
+        "calls": 2,
         "errors": 0,
-        "requests": 1
+        "requests": 2
       }
     },
-    "calls": 1,
+    "calls": 2,
     "date": "2026-12-30",
     "errors": 0,
-    "input_tokens": 6250,
-    "output_tokens": 530,
-    "requests": 1
+    "input_tokens": 12481,
+    "output_tokens": 1153,
+    "requests": 2
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -332,6 +332,41 @@
       "telegram_message_id": 482,
       "title": "曼联与阿森纳名宿伊恩·尤尔逝世，享年87岁",
       "updated_at": "2026-12-21T18:01:00.692144+00:00"
+    },
+    "0badb46f5e4e": {
+      "article_title": "Arsenal must use 'special talent' Dowman - Arteta",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "61cd34660e8659a3",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 525
+        }
+      ],
+      "created_at": "2026-12-29T16:30:48.214803+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "c2635f15db681e96",
+      "event_id": "0badb46f5e4e",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-29T16:30:48.214803+00:00",
+          "origin": "created",
+          "title": "Arsenal must use 'special talent' Dowman - Arteta",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 525,
+      "title": "阿尔特塔：道曼是特殊天才，阿森纳必须用好他",
+      "updated_at": "2026-12-29T16:30:48.953689+00:00"
     },
     "0cee4c20dc3b": {
       "article_title": "Man City will take action and demand 'full explanation' as boss Enzo Maresca hits out after side are denied 'blatant' last-minute penalty ag",
@@ -6493,41 +6528,6 @@
       "title": "英超官方公布曼城958页裁决书：董事被认定“反复撒谎”",
       "updated_at": "2026-12-06T15:00:49.498483+00:00"
     },
-    "eafbbc6a5b63": {
-      "article_title": "Gary Neville ‘absolutely certain’ Erling Haaland will leave Man City after seeing ‘something has changed’ at Etihad",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "d37c6fa05aa5bb01",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 259
-        }
-      ],
-      "created_at": "2026-11-27T20:01:03.443335+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "3a1c7f08d57f9184",
-      "event_id": "eafbbc6a5b63",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-27T20:01:03.443335+00:00",
-          "origin": "created",
-          "title": "Gary Neville ‘absolutely certain’ Erling Haaland will leave Man City after seeing ‘something has changed’ at Etihad",
-          "url": "https://www.thesun.co.uk/sport/41174415/gary-neville-erling-haaland-leaves-manchester-city-real-madrid"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41174415/gary-neville-erling-haaland-leaves-manchester-city-real-madrid",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 259,
-      "title": "加里·内维尔断言哈兰德18个月内离队加盟皇马",
-      "updated_at": "2026-11-27T20:01:03.980294+00:00"
-    },
     "eb16dfd7a8f1": {
       "article_title": "Who is Simon Pearce? ‘Architect and principal guiding hand’ behind £830m Man City sham who ‘lied consistently’",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-29",
-  "last_scan_at": "2026-12-29T16:00:55.111837+00:00",
+  "last_scan_at": "2026-12-29T16:30:44.648586+00:00",
   "last_summary_sent_at": "2026-12-28T22:01:29.075128+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,56 @@
     "updated_at": "2026-12-28T22:01:29.055114+00:00"
   },
   "news_pool": [
+    {
+      "desc": "GEORGINA RODRIGUEZ left fans in awe after showing off her incredible figure in a glamorous all-black outfit. The 32-year",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-29T16:30:44.650592+00:00",
+      "link": "https://www.thesun.co.uk/sport/41542273/georgina-rodriguez-flaunts-figure-leather-skirt/",
+      "published": "2026-12-29T16:27:38+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Cristiano Ronaldo’s wife Georgina Rodriguez flaunts incredible figure in leather skirt"
+    },
+    {
+      "desc": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-29T16:30:44.650615+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T16:20:29+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Arsenal must use 'special talent' Dowman - Arteta"
+    },
+    {
+      "desc": "Paul Pogba has called on Manchester United'slegends to stop 'killing' the current squad with their punditry. The Frenchm",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-29T16:30:44.650638+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16399481/man-united-paul-pogba-gary-neville-roy-keane-wayne-rooney.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-29T16:19:29+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "'You're KILLING Man United's players': Paul Pogba urges club legends Gary Neville, Wayne Rooney and Roy Keane to stop brutal criticism of fl"
+    },
+    {
+      "desc": "WHILE Arsenal fans clamour for new signings in the January transfer window, there could also be a handful of exits. Arse",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-29T16:30:44.650654+00:00",
+      "link": "https://www.thesun.co.uk/sport/41541965/arsenal-academy-loan-transfers-setford-salmon-ibrahim-annous/",
+      "published": "2026-12-29T16:05:50+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Arsenal mulling over four young stars’ futures including recalling Tommy Setford and sending him elsewhere"
+    },
+    {
+      "desc": "Best Chelsea Women's goals of 2026 | Video | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-29T16:30:44.650669+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53bnF3MXRJZkNva2RQZjF4aUxjTFQxa2sxTzh4Tlg1MzljVjlfMjhhZm5YNFllWng3VWhfRHpydlp1azVTMWxuTkJzaEM0cGxHblEwN0VOcl9uVW1jWDgxRE5qZW15bWdQMjF3UXVpUjNHcm1YLThuazBB?oc=5",
+      "published": "2026-12-29T16:00:01+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Best Chelsea Women's goals of 2026 | Video | Official Site - Chelsea Football Club"
+    },
     {
       "desc": "'He did not incite a walk-off': Egyptian FA announce surprise decision on Moatamed Gamal ban Goal.com",
       "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7222,6 +7272,16 @@
       "title": "‘I need to talk’ – Wesley Fofana issues grovelling apology to Chelsea and fans after being target of ‘f*** off’ chants"
     },
     {
+      "desc": "‘Prepared to pay’ – Fabrizio Romano confirms Everton transfer news Read Everton",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-29T16:30:44.650941+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ3BoTHR5di1GUmxWQ0Z2Z3BJWlZqZXRfTXVDenhZQ1RoclQ0UVNpZHFIZ0Q2UGljbmhmalZ5eXRlckRrOEQxRHgySmZwdmFqUXlXZmwwNExFazNiVlMwQktOQ193N1FEWFR3WWhQRTV3YVFhZVpLNWt5dEk5dXB6WDRKOURYdmFFUjQyMWM4cnI?oc=5",
+      "published": "2026-12-29T13:57:00+00:00",
+      "publisher": "https://readeverton.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "‘Prepared to pay’ – Fabrizio Romano confirms Everton transfer news - Read Everton"
+    },
+    {
       "desc": "JOHAN MANZAMBI (£5.1m) is currently among the most popular recruits ahead of Gameweek 17 and with good reason. The Aston",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-29T14:01:00.835436+00:00",
@@ -7350,6 +7410,16 @@
       "publisher": "https://www.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Pochettino: Rashford can be decisive for us - Manchester United"
+    },
+    {
+      "desc": "Rashford receives urgent Man Utd transfer plea amid Bayern interest FootballTransfers.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-29T16:30:44.651050+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdXFNV1ZZNV92MUZUMGFoekhPTTd5S000SUhGaFhtV1h3TmlfNktGN3dUUkQwRFo5aENEd3NRc1RIc0ttYVFrSkh5UUY3TE85dlFDTUxLR2tZQXRhVXo4MzE2ZnhTT2twc0c5QU1IVy1Vd0dsVGVFTkp5Q0k3d3JjLUNpR3FXcWR5bGNMMDNmVW0tY1ktUkFmaTZkbFpEcG9tckViZFQ4d1JZemNteG5XWHhqWVJNWDlsRjVnS3BFVzBXZms1RXV2dm9FU3FtWUYtRXpTVERQcEgxREZR?oc=5",
+      "published": "2026-12-29T12:25:00+00:00",
+      "publisher": "https://www.footballtransfers.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Rashford receives urgent Man Utd transfer plea amid Bayern interest - FootballTransfers.com"
     },
     {
       "desc": "RUBEN AMORIM struck a negative tone and Michael Carrick could sound negative. Mauricio Pochettino was brimming with posi",
@@ -7572,6 +7642,16 @@
       "title": "‘Just get them out’ – Wayne Rooney picks out Man Utd trio including Lisandro Martinez that must be binned in January"
     },
     {
+      "desc": "Gallery: Stepping up UWCL final training Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-29T16:30:44.651179+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRTQ2eE5SWEhmdVlORzJhNndvWHdUTVBaZWs0VWpOYzRLZi00N2wxWXlGRV9EY1BqNWFNbDZ3YXU5VkhXOEdHMjFYN0xtOXJzWmNVQXJZaERHd183d1plVTNDT29ybDhtVHFYVlRUejZNQV9DczMwcVNXckVEVkNYYTdUMGdUMC0yZDlPQzBR?oc=5",
+      "published": "2026-12-29T11:18:11+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Gallery: Stepping up UWCL final training - Premier League"
+    },
+    {
       "desc": "Pochettino: A step in the right direction Manchester United",
       "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-29T12:19:53.060122+00:00",
@@ -7750,6 +7830,16 @@
       "publisher": "https://www.football365.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Man Utd transfer: Romano delivers incredible £125m double deal boost as final January plan is revealed - Football365"
+    },
+    {
+      "desc": "Maresca's expression in the minutes after that Jacob Murphy goal up at Newcastle the other night told a story of upset a",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-29T16:30:44.651302+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16397337/geronimo-rulli-manchester-city-donnarumma.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-29T09:19:02+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "'Inside there's a fire': Why 'explosive' Man City No 2 Geronimo Rulli is the perfect replacement for error-prone Gianluigi Donnarumma"
     },
     {
       "desc": "FPL GW18 Deadline Day: Haaland Captain, João Pedro 75% Before 18:00 The False 9",
@@ -8450,100 +8540,9 @@
       "publisher": "https://www.empireofthekop.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "New summer transfer may be on for Liverpool after Fabrizio Romano update - The Empire of The Kop"
-    },
-    {
-      "desc": "After Lamine Camara: What Liverpool’s January transfer window should look like The Empire of The Kop",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-28T21:01:03.031610+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcV9hMktJUUhTQzhQR0xsTXdQeXlyM294MFNzeFc5SHBiU1dEd0ZRRzR0Ukx3d01WQUVjMEtCeHVqTEJtVmw5T0FfRVIzVVVtXzI5U05La2QxMS1Xd3IteHJiMTV2anFCaW81Sko3eF9OTklJRE4tY2ZjbVF3WEpYUHZvTVVzcTZfdXloeEd1RnJZenh2RXF1Z0VaTGR2QmI4dTBJYlZPMVhFWWhmZXUwSUNpTlpYWXpvSjc00gHAAUFVX3lxTFAwOEJVVEFfN1NFcmhBOXJMdmFmMS14SXRVQklEM0FiblMxQkIwTk51aWd3dnBHVEpTMjNwZHl4RTZISEZzWFJYVDVUZm1pZmF6Y1BRZFdyQ3o5TWpnakluZWw4QTZRREdUbnpLZ2JXend5WENGcjhycXQteEZOcG41ZFdvTDFGcW9LWkt6ODJVY2JRVUx3c2Y4S1NtVHJoNUczQWUtaEtqa243a1ZLTnVmRkZnb21uTEd4TkNTZjhoWQ?oc=5",
-      "published": "2026-12-28T18:16:06+00:00",
-      "publisher": "https://www.empireofthekop.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "After Lamine Camara: What Liverpool’s January transfer window should look like - The Empire of The Kop"
-    },
-    {
-      "desc": "Spurs vs Brighton | How to watch, team news, kit colours, key information Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-28T20:01:00.539579+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzQ5X0tUVHkxMHpQTzNrYW9pMTJzcl9BaHd5aTZhSUgxdlNwMXVKY1AzTXJjalFFSDFYUHFnby0zek9oeGs1dnBzeXVSTGZtVzh6dHFqUzVGalB6LUFKUkI5QmhGdXlyQzU4NUMtOHZJNUhhcDhTTHhZcWwzWW40R3B1VTFLWDU4WmxESUQzZ3ZYR2p0WEV3MmFJUzlLb09yMS1DVkh4d3dIaHN3UnVuOXZkMEY?oc=5",
-      "published": "2026-12-28T18:02:00+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Spurs vs Brighton | How to watch, team news, kit colours, key information - Tottenham Hotspur"
-    },
-    {
-      "desc": "Man Utd dealt huge January blow as Fabrizio Romano confirms official transfer u-turn FootballTransfers.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-28T19:01:06.802737+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMEplZ1ZvRHQxZkg2ekY5ZEdNeW0tN0xhRlM4VEwzUGZqRWNJdmhOMXZSNF9ONlNFMGpJV1I2ekR0emt1d3JFcjFVeXV6YjRNZy15SUkwVWdiOEJKbl9RbGdJNWdpQVJ4TUIxWE5YUXViX3plY3hiVF9heVR3dmxaamtZbkdlQzJMZFlZT0o3SkVzRS03NFRpQzM4TWZOVU1keks3ZmVvLWlxLTZ1TldMNnlrYWtmbnhMSmRXZk5pZ0U3ekhfWXg0ZjBjbGNnMVRxd3FqM1hoaXMwWllPTjRpSGZ5UW1RbVRoakFaRlJGdk9HdHpvU3ZsbF9oSQ?oc=5",
-      "published": "2026-12-28T18:01:00+00:00",
-      "publisher": "https://www.footballtransfers.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Man Utd dealt huge January blow as Fabrizio Romano confirms official transfer u-turn - FootballTransfers.com"
-    },
-    {
-      "desc": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-28T22:00:54.878974+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13627892/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
-      "published": "2026-12-28T18:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "PL Predictions: How will your team fare this midweek?"
-    },
-    {
-      "desc": "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for p",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-28T19:01:06.802785+00:00",
-      "link": "https://www.skysports.com/football/news/12040/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
-      "published": "2026-12-28T17:48:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Should players be sent off for feigning injury?"
-    },
-    {
-      "desc": "Fabrizio Romano reveals the name behind Manchester United's pursuit of Nico Schlotterbeck BVB Buzz",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-28T18:00:59.229384+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcXlicEJaaEFvQUJOR3hmNjI5RTRNNjhGanJnN0VqWDhndVBadFhjcWZDZnVOdDJBTmoxM2k3XzFjT2lnRWFocWtPQndjMF92a3EwMGx4LVJ0RU9rbXBtemhtZWlIMjBiTlhGbkxkNUs2WTNwTHdhZHBmdGxmUjRDeTRobjZDdmZpOWZrTDNfUThxNkVZZ2dMOENBeEp4czFHSHpsSS1IRHJSaDh4YmJ4M3F5WkdYVm1sNFUybFZ2bw?oc=5",
-      "published": "2026-12-28T17:45:00+00:00",
-      "publisher": "https://bvbbuzz.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano reveals the name behind Manchester United's pursuit of Nico Schlotterbeck - BVB Buzz"
-    },
-    {
-      "desc": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League ",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-28T18:00:59.229422+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T17:40:29+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo"
-    },
-    {
-      "desc": "Arsenal would not have been champions without Manchester City and then Liverpool kicking them into second three seasons ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-28T19:01:06.802862+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16397845/Arsenal-win-title-lost-edge-writes-CRAIG-HOPE-feckless-rivals-unable-mount-challenge-Mikel-Artetas-decline.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-28T17:40:06+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Arsenal will win the title but have lost their edge, writes CRAIG HOPE - with their feckless rivals unable to mount a serious challenge, Mik"
-    },
-    {
-      "desc": "The number of Premier League clubs seeking new owners or significant investors in 2027 stretches into double figures, re",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-28T18:00:59.229457+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16397625/premier-league-clubs-sale-investment.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-28T17:30:43+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "REVEALED: The 10 Premier League sides open to investors in 2027 - and why clubs in the 'Big Six' and beyond are now in desperate need of out"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41174415/gary-neville-erling-haaland-leaves-manchester-city-real-madrid",
     "https://www.thesun.co.uk/sport/41176575/chelsea-fans-abuse-fofana-interview",
     "https://www.thesun.co.uk/sport/41177696/xabi-alonso-clings-on-fofana-horror-show",
     "https://www.dailymail.com/sport/football/article-16327561/david-raya-misses-training-arsenal-man-city.html",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41537192/world-cup-star-heartbroken-wife-dies",
     "https://www.dailymail.com/sport/football/article-16399015/julian-quinones-wife-death.html",
     "https://www.thesun.co.uk/sport/41538217/patrice-evra-bruno-fernandes-paul-pogba-man-utd",
-    "https://www.skysports.com/football/news/12040/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview"
+    "https://www.skysports.com/football/news/12040/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
+    "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo"
   ],
   "s_overflow": {},
   "schema_version": 4
