@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 6,
+        "calls": 7,
         "errors": 0,
-        "requests": 6
+        "requests": 7
       }
     },
-    "calls": 6,
+    "calls": 7,
     "date": "2026-12-30",
     "errors": 0,
-    "input_tokens": 36540,
-    "output_tokens": 3656,
-    "requests": 6
+    "input_tokens": 42679,
+    "output_tokens": 4431,
+    "requests": 7
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3798,6 +3798,41 @@
       "title": "英超公布曼城财务违规案958页判决书全文",
       "updated_at": "2026-12-06T18:00:50.521770+00:00"
     },
+    "85cb8f51bf07": {
+      "article_title": "Michael Carrick shock name on shortlist for Fulham job just 47 days after Man Utd axe if Alvaro Arbeloa sacked",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "61e2c3633c00a68c",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 527
+        }
+      ],
+      "created_at": "2026-12-29T19:01:09.540195+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "94589f957fdcbd61",
+      "event_id": "85cb8f51bf07",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-29T19:01:09.540195+00:00",
+          "origin": "created",
+          "title": "Michael Carrick shock name on shortlist for Fulham job just 47 days after Man Utd axe if Alvaro Arbeloa sacked",
+          "url": "https://www.thesun.co.uk/sport/41543246/michael-carrick-fulham-job-shortlist-man-utd-axe"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41543246/michael-carrick-fulham-job-shortlist-man-utd-axe",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 527,
+      "title": "富勒姆主帅阿尔贝罗亚帅位告急，卡里克进入候选名单",
+      "updated_at": "2026-12-29T19:01:10.367481+00:00"
+    },
     "86a0e930fc4f": {
       "article_title": "Brentford 1 Newcastle 4: Kelleher’s straight red sees Bees crumble after Barnes double as hosts miss chance to go second",
       "attempts": 1,
@@ -4322,41 +4357,6 @@
       "telegram_message_id": 378,
       "title": "阿森纳主场2-4负皇马，创63年耻辱纪录",
       "updated_at": "2026-12-10T01:00:58.928672+00:00"
-    },
-    "9bc874966624": {
-      "article_title": "Fofana endures Chelsea disaster after shock interview as he’s hooked after fans tell him to ‘f*** off’ and penalty gaffe",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "48762ba1b6831dec",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 260
-        }
-      ],
-      "created_at": "2026-11-27T21:40:57.331885+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "95bab264786c48c7",
-      "event_id": "9bc874966624",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-27T21:40:57.331885+00:00",
-          "origin": "created",
-          "title": "Fofana endures Chelsea disaster after shock interview as he’s hooked after fans tell him to ‘f*** off’ and penalty gaffe",
-          "url": "https://www.thesun.co.uk/sport/41176575/chelsea-fans-abuse-fofana-interview"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41176575/chelsea-fans-abuse-fofana-interview",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 260,
-      "title": "切尔西球迷倒戈狂嘘福法纳，赛后争议采访引爆更衣室",
-      "updated_at": "2026-11-27T21:40:57.993489+00:00"
     },
     "9d9519c1ebf7": {
       "article_title": "Three things learned from Man Utd’s horrific defeat to Brentford, including Mauricio Pochettino’s poor player picks",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-29",
-  "last_scan_at": "2026-12-29T18:31:04.411586+00:00",
+  "last_scan_at": "2026-12-29T19:01:05.524772+00:00",
   "last_summary_sent_at": "2026-12-28T22:01:29.075128+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,36 @@
     "updated_at": "2026-12-28T22:01:29.055114+00:00"
   },
   "news_pool": [
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-29T19:01:05.527980+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published": "2026-12-29T18:42:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Man Utd latest: Juve defender on January transfer shortlist"
+    },
+    {
+      "desc": "Alex McCarthy injury update after Leicester City absence at Leyton Orient Leicester Mercury",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-29T19:01:05.528012+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcUFweVZlR2FFTWNIOGhSNmNhUEVNQkRfOXNpSlBsWkNlcUhhY2xhVFdzQW9KWVNQMGFPZ1dmUnhlbWdxVkxRU3JrQzE2MDZLZmkzMlhPWENFRXZuUWw5MjFpWEVZOXNNOGJIZkE4bzMxVWNSM1plQjVTalYzUlJZazVHX1RFT19wbXhaRFlZTjBEemhocVRJcUhYZEEzbHR3ZkU0QV9uRTZvcHZ2?oc=5",
+      "published": "2026-12-29T18:33:21+00:00",
+      "publisher": "https://www.leicestermercury.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Alex McCarthy injury update after Leicester City absence at Leyton Orient - Leicester Mercury"
+    },
+    {
+      "desc": "Sunderland City Council to fly flags at half mast for FA Cup winning captain Bobby Kerr Chronicle Live",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-29T19:01:05.528040+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUFKeGVMbGRCRERCMk5DR29DdVBDWlpweEFwY3Rja1NIRnVfOS1Qd0piajV1REF6ckxTS0d4aHN5dGVlX1NaZ0F3U3UzaU9hZVJiRG85RlhOZi1tbmZFSVpIekE0X0cxVE11UzlqV05uc2t5cjdvOXN0bmUwcnA2eG1jZHFfbjRnQzhpWnZFWHU4UEppd1p5a2pyRdIBoAFBVV95cUxQMnlpTU5zOVl2aDJOY3doeGdfVVlRTzcxdS1zT1J3SE5SS093M09yNHc0cHZSUU5HNGl0U3J3S0NaNEZSZ1psOGFpMEc5eXlZVFRZc1ZRRmVONDF6cF9wXzZmTXRSeDZRazNzOHBmWW1GbWtZU1hRbTZDMGIzR1oxOVc5cld5VHBSTzFRSUxUNm5ld1FPTS1sQWlBRzN5WUVL?oc=5",
+      "published": "2026-12-29T18:28:00+00:00",
+      "publisher": "https://www.chroniclelive.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Sunderland City Council to fly flags at half mast for FA Cup winning captain Bobby Kerr - Chronicle Live"
+    },
     {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
@@ -7082,6 +7112,16 @@
       "title": "Confirmed line-ups: Spurs vs Brighton - Tottenham Hotspur"
     },
     {
+      "desc": "Bobby Kerr: Sunderland’s 1973 FA Cup Captain Dies at 79 TechnoSports Media Group",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-29T19:01:05.528101+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaG1mNUJpamFtNUlXSDJuZjlrNU43cVhCT0VVLXVuQ0NkbHd5QlFoMVQteUNmQ1hVUkFHRDY0X0hPWUZmUEx4MUpvNDhrQVVsUzZ0TXRMNFNvN1RyRnQ5QkFrQmJWVTJObk50WXlCUEIycFRNc0VpcWZHWmI2V3N3OTRqN2hNS09Qcy01RXhPdw?oc=5",
+      "published": "2026-12-29T18:01:49+00:00",
+      "publisher": "https://technosports.co.in",
+      "source": "https://www.thefa.com/rss",
+      "title": "Bobby Kerr: Sunderland’s 1973 FA Cup Captain Dies at 79 - TechnoSports Media Group"
+    },
+    {
       "desc": "ENGLAND footie ace Jarell Quansah has scored after apparently proposing to his stunning WAG on a luxury holiday. Quansah",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2026-12-29T18:00:49.657296+00:00",
@@ -7110,6 +7150,16 @@
       "publisher": "https://www.givemesport.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Romano Reveals Man Utd's Stance on Loaning Star in January Amid Interest From European Giants - GiveMeSport"
+    },
+    {
+      "desc": "Liverpool Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-29T19:01:05.528176+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjNRdURYQjR6OTVmVmMtZXJsRUx2Q0l2MDk4ZDNfU1ZVamEtVHEwS0VTSnNnZEN3d1plZFNvUkZKQ0NBRmFDRWZEZHJERFZjd3BRYmVFOTA1Q1B3TmNWM1hBdVJTcG1wQnNYS1I1QlNoY24yRUZMUkNWUUlFRnBBNU1vRmt5UkV5T3ZHYjMwbnVEYWlhYnlUVHBFX0c?oc=5",
+      "published": "2026-12-29T17:21:51+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Liverpool - Liverpool FC"
     },
     {
       "desc": "The best training snaps ahead of Fulham derby Arsenal.com",
@@ -7342,6 +7392,16 @@
       "title": "Pep Guardiola’s daughter Maria stuns in busty bikini snap as she celebrates ‘26 in paradise’"
     },
     {
+      "desc": "Crystal Palace Home Carabao Cup 2627 Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-29T19:01:05.528659+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2drSDc0NzdyWHBpZ1BjMU1ZWlh3bVR0TTlVN19PY3FWWFdqT3Vha1BjcGVPUzNIN01qN2E4WGdwNkw1aGh6R1JuaW9BV2FPaGk0YW1pYjF3RHJVYkxBTWFZRUtpNlpaVlpXV0dzbEtSTmNzYjZHZlFqWmFGdWZvNHZvOF9PNTRJa0lKRFpiVThVeXJ4MFY4X3d6ZnBzMTZLMC1hbTVFdm44UHNt?oc=5",
+      "published": "2026-12-29T14:11:13+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Crystal Palace Home Carabao Cup 2627 - Liverpool FC"
+    },
+    {
       "desc": "Liverpool Liverpool FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-29T14:30:47.249797+00:00",
@@ -7420,6 +7480,16 @@
       "publisher": "https://readeverton.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "‘Prepared to pay’ – Fabrizio Romano confirms Everton transfer news - Read Everton"
+    },
+    {
+      "desc": "Romano gives huge Gallagher to Man Utd transfer update after claims Poch 'wants' Tottenham star Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-29T19:01:05.528777+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOXRWVzNndnhTYnlMNFViQXpOaWswUkhjRHBnN3lBTENnd1VYeXZQUDNucHJPRXMwYUFQNUthSU5FT3R6UGM3TnhpOTZyYlpNNkdjdHdvbU5rRlRobGp3ZVhtSEZxMTRtUk5YWk5RZXBfall6RVdyS0ZNTE1ELWFyRTd5X0VrRHhneWFj?oc=5",
+      "published": "2026-12-29T13:54:49+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano gives huge Gallagher to Man Utd transfer update after claims Poch 'wants' Tottenham star - Football365"
     },
     {
       "desc": "JOHAN MANZAMBI (£5.1m) is currently among the most popular recruits ahead of Gameweek 17 and with good reason. The Aston",
@@ -8470,80 +8540,9 @@
       "publisher": "https://www.sportbible.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Man Utd's three main targets for January now made clear with two signings already turned down - SPORTbible"
-    },
-    {
-      "desc": "SIMON JONES: Espanyol have a set release clause which rises by a further £4.2m later in January so Everton have made the",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-28T22:00:54.878769+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16398337/Everton-talks-Espanyol-Roberto-Fernandez-David-Moyes-Arsenal-Tottenham-target.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-28T21:49:15+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Everton open talks over £29m Espanyol hotshot Roberto Fernandez: David Moyes makes his move for Arsenal and Tottenham target who was offered"
-    },
-    {
-      "desc": "AARON RAMSEY has been given permission by Oxford to talk to Bristol City about their vacant managerial job. The 36-year-",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-28T23:00:55.195855+00:00",
-      "link": "https://www.thesun.co.uk/sport/41535845/aaron-ramsey-bristol-city-oxford-next-manager-championship/",
-      "published": "2026-12-28T21:43:10+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Ex-Arsenal star Aaron Ramsey, 36, given permission to hold talks with Championship strugglers after Oxford heroics"
-    },
-    {
-      "desc": "Everton make enquiry over potential move for Espanyol striker Roberto Fernandez The New York Times",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-28T22:00:54.878789+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVEhXNVFIQ25rYml6Mm9kUDFPMHVmc3VoSXV5eHV1djBPRDEzN1FaTXZibjktMVg1TUNaRF96QUZQRjd0RVV0X1huRUZDVDlXLVhyVldUQ1dRZklOcDlyTmg0YmJfTGVydkJlU2xVQndiajRrVjFMcmNEZTEzVXFTZkp1MEV3cW1KTTUyTEFQZEV3MUFZRTYta3hyQmxuNXY0RnQxbXVWZw?oc=5",
-      "published": "2026-12-28T21:36:53+00:00",
-      "publisher": "https://www.nytimes.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Everton make enquiry over potential move for Espanyol striker Roberto Fernandez - The New York Times"
-    },
-    {
-      "desc": "LFC Signed 26/27 Barcola Boxed Shirt Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-29T05:01:00.819472+00:00",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1iN0d5aWpLcWdzbTljc3NGLWxHOF9TZVByTkhfdkFXNFBtTnB2VGRMeEQ1VTI5Q0FHU3RjUUF1SWM0bHZUdnFEWTNERDJ2b0oycXFoUGRENFR0LUkxYjNnZmV4bVh6RG5WOWt0MF9KTFJTb3Rzb0VHR1o0VktuUQ?oc=5",
-      "published": "2026-12-28T21:29:56+00:00",
-      "publisher": "https://store.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "LFC Signed 26/27 Barcola Boxed Shirt - Liverpool FC"
-    },
-    {
-      "desc": "Ellie Carpenter on her 'home away from home' at Chelsea | News | Official Site Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-28T21:41:59.660400+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVDdTUm9fYi1CcmFESHpydmtKaGZNdG5UazRMcTN3aDViYXEwSUZCeVh3U0I0VVpsbzU5Sy1hUGFXWXduaFNGTzlqZUp1LTFvQm4tZVk1VUJVSmNxYjFJQnBKc2dmdU5KcFpJY25BUkF2amFmaS1kbW4xWHk1XzlkdEFEMUtxbU1aSTNzZzY2Qm1JUzBjS2ZYeEc2Yw?oc=5",
-      "published": "2026-12-28T21:11:15+00:00",
-      "publisher": "https://www.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Ellie Carpenter on her 'home away from home' at Chelsea | News | Official Site - Chelsea Football Club"
-    },
-    {
-      "desc": "Fabrizio Romano confirms Man Utd transfer blow as Arsenal face €100m hijack: FT Recap footballtransfers.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-28T21:41:59.660420+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQzY0R3FrQ2FxTFRyMEY1d1ZqN0RDNW9QaTdQMGdYeWlOZTJtaFRWUGczaWJaYnFHNUVsdzhNbGtiallZNkwzdUNZRU5ITThNLUsyT2FEOXl0SWR0NERyLVFVQnFaaDJxWG5VQkI2ZHlMS25Rb0p2VXpITnI0UXlEMXZaYzdFUkhqNEpiUTQ0bVpoNHRuOXFDRXVfT0pTNDhmbzlGT1BDS3FYc3FraVFxX29aaHYxWXk3T3FiWUprajdzenAtdGFjOVExREFreTFvQVFQcVEwU3dhNEdfaG9CR0FsYmJtTndkamw2djln?oc=5",
-      "published": "2026-12-28T21:01:00+00:00",
-      "publisher": "https://www.footballtransfers.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano confirms Man Utd transfer blow as Arsenal face €100m hijack: FT Recap - footballtransfers.com"
-    },
-    {
-      "desc": "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-28T21:01:03.031326+00:00",
-      "link": "https://www.bbc.co.uk/sounds/play/m0035wcg?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T21:00:00+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Monday Night Club"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41176575/chelsea-fans-abuse-fofana-interview",
     "https://www.thesun.co.uk/sport/41177696/xabi-alonso-clings-on-fofana-horror-show",
     "https://www.dailymail.com/sport/football/article-16327561/david-raya-misses-training-arsenal-man-city.html",
     "https://www.thesun.co.uk/sport/41178557/southampton-middlesbrough-eckert-azaz-spygate",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16399015/julian-quinones-wife-death.html",
     "https://www.thesun.co.uk/sport/41538217/patrice-evra-bruno-fernandes-paul-pogba-man-utd",
     "https://www.skysports.com/football/news/12040/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
-    "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo"
+    "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo",
+    "https://www.thesun.co.uk/sport/41543246/michael-carrick-fulham-job-shortlist-man-utd-axe"
   ],
   "s_overflow": {},
   "schema_version": 4
