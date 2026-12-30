@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 15,
+        "calls": 16,
         "errors": 0,
-        "requests": 15
+        "requests": 16
       }
     },
-    "calls": 15,
+    "calls": 16,
     "date": "2026-12-31",
     "errors": 0,
-    "input_tokens": 99780,
-    "output_tokens": 10337,
-    "requests": 15
+    "input_tokens": 106105,
+    "output_tokens": 10939,
+    "requests": 16
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-31",
-  "last_scan_at": "2026-12-30T22:06:16.003009+00:00",
+  "last_scan_at": "2026-12-30T22:30:44.542595+00:00",
   "last_summary_sent_at": "2026-12-30T22:01:31.200836+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,56 @@
     "updated_at": "2026-12-30T22:01:31.179140+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Match report: Fulham 1-2 Arsenal Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T22:30:44.546192+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkWi1lZFlLWWtKMzYzMWpFUmRvTXpncUZlQzk5b3ZLal83RjJRRnZ3LVBuZTNfMzlkLTdZM1NKaTBZamdXYmt2cDRZLU05Tl92TEdKanlfTDlld0QtZnY2Ql9tTmlHX1RySWw3SlhDUTVwS016YXRRNUVJWHUtZw?oc=5",
+      "published": "2026-12-30T22:28:24+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "Match report: Fulham 1-2 Arsenal - Arsenal.com"
+    },
+    {
+      "desc": "FEDERICO CHIESA scored with his first touch to round off a sensational Liverpool comeback at Villa Park. With the Reds 2",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-30T22:30:44.546259+00:00",
+      "link": "https://www.thesun.co.uk/sport/41566919/aston-villa-2-liverpool-5-premier-league-match-report/",
+      "published": "2026-12-30T22:18:52+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Aston Villa 2 Liverpool 5: Tyrone Mings’ red card sparks dramatic turnaround as Reds run riot in second half"
+    },
+    {
+      "desc": "Arsenal Player Ratings vs Fulham: 2-1, Raya Top for Match-Winning Throw The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T22:30:44.546288+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ1FEUWlNdGVPR3lBQUx1RlctVHNadUowdF9qSnhLdXhxbDE5M2VlMHRpLWZlWlcyX3NrYlExWU5nR0lDRHFRcFBVbkRLMWEwcTRJTWRKMmpaYS00TDJHRGlZaU53TGpURV9qam1oX2k1ckpHbTZZeVNSUmFrX3VUM1IzOEpEZw?oc=5",
+      "published": "2026-12-30T22:15:53+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/CharlesWatts",
+      "title": "Arsenal Player Ratings vs Fulham: 2-1, Raya Top for Match-Winning Throw - The False 9"
+    },
+    {
+      "desc": "Chelsea rounded off an improved December with a thumping 4-0 win over Ipswich.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-30T22:30:44.546310+00:00",
+      "link": "https://www.skysports.com/football/ipswich-town-vs-chelsea/report/559620",
+      "published": "2026-12-30T22:15:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Chelsea rampage past managerless Ipswich"
+    },
+    {
+      "desc": "CHELSEA are still far from the promised land but Moises is doing his best to lead them there. Blues captain Moises Caice",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-30T22:30:44.546333+00:00",
+      "link": "https://www.thesun.co.uk/sport/41567803/chelsea-crush-ipswich-morgan-rogers-wonder-goal/",
+      "published": "2026-12-30T22:07:06+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Ipswich 0 Chelsea 4: Morgan Rogers scores wonder goal as Blues batter managerless Tractor Boys"
+    },
     {
       "desc": "Fabrizio Romano drops Roberto Fernandez to Everton update, Newcastle approach confirmed Read Everton",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -8490,56 +8540,6 @@
       "publisher": "https://www.everton.news",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "Tyrique George is ready to replace Grealish — but he could still offer more - Everton News"
-    },
-    {
-      "desc": "Hume the one to go for in FPL Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-30T11:30:49.009766+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWUY1STl4R212eVJBa0t6dHRPOGZ6M3JSZWhTa1pSbGVISGlJUDBjV3FtMjlVUDV4WldyTGl2OFV3OWlfcE5VejN4MTJBS3g4RnRqTXo4ZUpoazk3VFN1LWNtaGtXLWZ1bHZiWWlndDRvRUNJMDV4RWZfaTFidEsxdQ?oc=5",
-      "published": "2026-12-30T08:51:24+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Hume the one to go for in FPL - Premier League"
-    },
-    {
-      "desc": "Chelsea FC | Tours Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-30T16:10:35.783664+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORUJMc1E3YlJrNjFYeTJXX3pFM3BFa0xydnRrSjlESExrZmx4ckpnNWtld2dkbV9taERZNHlMQVVKN19HQm5mUHhkb1JkamtjNjhYekY3TW1mVm9qa3lzbU1tM2dzS3V2Um80cGZheFR0NjF5TkZzQVh6bTJvdDROUHprQWktZ05qclliaVp6QzdKdzZqUVVWWFZRSQ?oc=5",
-      "published": "2026-12-30T08:47:50+00:00",
-      "publisher": "https://tours.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea FC | Tours - Chelsea Football Club"
-    },
-    {
-      "desc": "Man Utd Transfer News: United Focus Elsewhere as Conor Gallagher Move Is Played Down Ahead of January Dave.Sport",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-30T09:01:03.310466+00:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XUXBUTjdFT3UwSzhEbnRTZkNGaHE3MUFQMTZMbEpDbWtZQlQtbjVfaGRzRk1tX2RQaHNPcW1BeWFmU3hlUDR2amQ4QmVqR0VVRC1QQWFCMUZlNXJJSWpJVHRlS0FOdzNfcGZ3MGlLaHVGQQ?oc=5",
-      "published": "2026-12-30T08:47:00+00:00",
-      "publisher": "https://dave.sport",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Man Utd Transfer News: United Focus Elsewhere as Conor Gallagher Move Is Played Down Ahead of January - Dave.Sport"
-    },
-    {
-      "desc": "SANTOS goalkeeper Diogenes Vinicius da Silva posted a haunting final picture before he disappeared after a horror speedb",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-30T09:01:03.310503+00:00",
-      "link": "https://www.thesun.co.uk/sport/41558197/missing-footballer-last-photo-speedboat-crash/",
-      "published": "2026-12-30T08:44:28+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Haunting final selfie of missing footballer, 25, smiling with family & pals on speedboat hours before crash killed three"
-    },
-    {
-      "desc": "Arsenal transfer destroyed by rival offer with verdict reached as top candidates to finalise deal revealed TEAMtalk",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-30T11:30:49.009820+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRUR1RWZwOFpybk5rMDk5ZFNpbVJsbEZvMnNZcVBUMUR1aEotQkFNcHpYbFhiTzIwVTNpaWZRbE5DZm5leENYaU5ac2pUamdQcl9MbS1fcXR4ckx0MUl0QWU0eVQ5S2VHc3dRZGxDMHBvcUtzRWh6TTlCa0V0bnlLOTZQQlZqYkR1TTViRm9kY09WTVR6Y3dJdWtqNmdDNUphbkU0dmFTUFdabEFXR2xhWml0YjJoTE0?oc=5",
-      "published": "2026-12-30T08:36:51+00:00",
-      "publisher": "https://www.teamtalk.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Arsenal transfer destroyed by rival offer with verdict reached as top candidates to finalise deal revealed - TEAMtalk"
     }
   ],
   "processed_urls": [
