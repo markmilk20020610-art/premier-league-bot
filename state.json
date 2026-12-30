@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 44,
+        "calls": 45,
         "errors": 0,
-        "requests": 44
+        "requests": 45
       }
     },
-    "calls": 44,
+    "calls": 45,
     "date": "2026-12-30",
     "errors": 0,
-    "input_tokens": 269368,
-    "output_tokens": 29839,
-    "requests": 44
+    "input_tokens": 275402,
+    "output_tokens": 30457,
+    "requests": 45
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -4603,6 +4603,41 @@
       "title": "英超周中焦点战前瞻：布伦特福德主场迎战阿森纳",
       "updated_at": "2026-12-02T07:16:11.812437+00:00"
     },
+    "acd8c61926f8": {
+      "article_title": "Wayne Rooney says Marcus Rashford ‘doesn’t want to be at Man Utd’ and tips shock swap transfer for elite striker",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "7e3f26e22e1d8324",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 532
+        }
+      ],
+      "created_at": "2026-12-30T12:30:52.339990+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "e58d45cb89e5a584",
+      "event_id": "acd8c61926f8",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-30T12:30:52.339990+00:00",
+          "origin": "created",
+          "title": "Wayne Rooney says Marcus Rashford ‘doesn’t want to be at Man Utd’ and tips shock swap transfer for elite striker",
+          "url": "https://www.thesun.co.uk/sport/41560546/wayne-rooney-marcus-rashford-man-united-victor-osimhen"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41560546/wayne-rooney-marcus-rashford-man-united-victor-osimhen",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 532,
+      "title": "鲁尼建议曼联用拉什福德交换奥斯梅恩",
+      "updated_at": "2026-12-30T12:30:53.045092+00:00"
+    },
     "ace55af71795": {
       "article_title": "‘We can do what we want’ – Man City director’s shameful boast over ‘fiddling sponsors data’ to plug £9.9m blackhole",
       "attempts": 1,
@@ -5933,41 +5968,6 @@
       "title": "博尔顿后卫理查德·泰勒被控强奸，俱乐部召回租借并停赛",
       "updated_at": "2026-12-23T15:00:57.542713+00:00"
     },
-    "d7c8773b78bc": {
-      "article_title": "Bungling Chelsea break three unwanted records in Forest defeat with Alonso losing same as Rosenior in fewer games",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "2a5f7cd202cc5e06",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 265
-        }
-      ],
-      "created_at": "2026-11-28T08:00:54.196331+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "281a90edfa68d5e0",
-      "event_id": "d7c8773b78bc",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-28T08:00:54.196331+00:00",
-          "origin": "created",
-          "title": "Bungling Chelsea break three unwanted records in Forest defeat with Alonso losing same as Rosenior in fewer games",
-          "url": "https://www.thesun.co.uk/sport/41178806/chelsea-nottingham-forest-records-xabi-alonso"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41178806/chelsea-nottingham-forest-records-xabi-alonso",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 265,
-      "title": "切尔西2-3负诺丁汉森林，创三项不光彩纪录，阿隆索执教败场数已追平罗塞尼尔",
-      "updated_at": "2026-11-28T08:00:54.965132+00:00"
-    },
     "d87fff69bda7": {
       "article_title": "Jason Wilcox SACKED by Man United as director of football: New details emerge on damning performance reviews - with Omar Berrada on 'THIN IC",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-30",
-  "last_scan_at": "2026-12-30T12:00:57.397989+00:00",
+  "last_scan_at": "2026-12-30T12:30:48.581573+00:00",
   "last_summary_sent_at": "2026-12-29T22:01:19.481823+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,46 @@
     "updated_at": "2026-12-29T22:01:19.463631+00:00"
   },
   "news_pool": [
+    {
+      "desc": "FOOTBALL lovers can book unbeatable breaks to see some of the biggest games across the UK and Europe in 2027. Supporters",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-30T12:30:48.584903+00:00",
+      "link": "https://www.thesun.co.uk/sport/40226584/travel-real-madrid-barcelona-bayern-munich-champions-league/",
+      "published": "2026-12-30T12:17:56+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Football trips in UK and across Europe in 2027 to see Real Madrid and other live games"
+    },
+    {
+      "desc": "Arsenal agreement struck for Antonio Nusa as Fabrizio Romano reveals 'serious' update on January signing TEAMtalk",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T12:30:48.584937+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFdNTERDN3FqYTlqblcxZXFkd1pYYVNHcGxELWRnTlppNG82NU13N0hubnJBQXNJelZIUTU4aDJ5b3Q4c2ZwSFRVUElVQWh3QnFnYnA5T3FYMlhBNkwwUHJNWjBvbl9Ub2Vjc2VIQ3lKbC1EVFI3VUsxQ25yaDJlX3F0RzdWbzVJRGxvbVo1dnFsdUlxeGsxWkZSNEowVGdZYWp3bmZDVjE2Y2lL?oc=5",
+      "published": "2026-12-30T12:11:41+00:00",
+      "publisher": "https://www.teamtalk.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Arsenal agreement struck for Antonio Nusa as Fabrizio Romano reveals 'serious' update on January signing - TEAMtalk"
+    },
+    {
+      "desc": "WAYNE ROONEY has urged Manchester United to offload Marcus Rashford in a sensational swap deal for Victor Osimhen. The R",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-30T12:30:48.584964+00:00",
+      "link": "https://www.thesun.co.uk/sport/41560546/wayne-rooney-marcus-rashford-man-united-victor-osimhen/",
+      "published": "2026-12-30T12:03:23+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Wayne Rooney says Marcus Rashford ‘doesn’t want to be at Man Utd’ and tips shock swap transfer for elite striker"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-30T12:30:48.584999+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "published": "2026-12-30T12:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Brighton latest: Hurzeler happy with 'incredible' set-piece prowess"
+    },
     {
       "desc": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier L",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -7132,6 +7172,26 @@
       "title": "Man Utd and Arsenal target Roberto Fernandez ‘rejects Premier League club as he holds out on bigger transfer’"
     },
     {
+      "desc": "Transfer news LIVE: all the updates from 28 December to 3 January Goal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T12:30:48.585185+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdTJKbHItQXhCMDctYllGdFBkNVVINDlPanlfY2RCMDNmTERvNE9oZ3RHeGh2RVZsMlVISU1rOUdrX1g1NWdYX1RUaFRjWmIwamdnSmtZMDkzaVlpOHNFYWxMbmYyc3NQNlhNbTUyUG1tWnBlcV9FR0JTd05lYXNfY1dZWjE5X3JpbWFrSk8xaUY1emt1NzlyUDFfNS1faVU0a0hhZl9jN3ZDN25hNjRGYlNTZw?oc=5",
+      "published": "2026-12-30T11:00:46+00:00",
+      "publisher": "https://www.goal.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Transfer news LIVE: all the updates from 28 December to 3 January - Goal.com"
+    },
+    {
+      "desc": "Go Inside Training as we focus on Fulham Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T12:30:48.585208+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT1lhRnIzTFNycXdGdXM4NW1tdXRoeVctZkdfNzJxWVZtRnJIbEFQYk8wWVcwazgtNGlwYkczcHAyY2lFamVDZkh0dEhaTlhlZERnWEM1VmpxREVpQTBOX3VXZkxxUDRhNGhsemFETXFtWTdSSmFfeHpJTkZUZXVhUmRQcF9PYktDVkE?oc=5",
+      "published": "2026-12-30T11:00:18+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Go Inside Training as we focus on Fulham - Arsenal.com"
+    },
+    {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
       "first_seen": "2026-12-30T11:30:49.009456+00:00",
@@ -7202,6 +7262,16 @@
       "title": "Transfer news LIVE: all the latest from 28 December to 3 January - Goal.com"
     },
     {
+      "desc": "Massimo Decoene Videos & Best Moments Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T12:30:48.585389+00:00",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IbEtNMl9vVGlPNlN6THF4V0pvVTFoQ1hHTU9DSjVPMG03bFdBVC1oaGl1azY5QWcyOXpsUUlsQTB5YlotWTV3TFFxNC1ZcXVndGcwbXoxcFlyQmhmN0ROM3BaUDFqTC1mNFRtYXhfTTA0NWZvQzlvYg?oc=5",
+      "published": "2026-12-30T09:32:16+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Massimo Decoene Videos & Best Moments - Premier League"
+    },
+    {
       "desc": "Chelsea have asked their stars and staff to close their Fantasy Premier League accounts to avoid further instances of te",
       "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
       "first_seen": "2026-12-30T09:30:45.928632+00:00",
@@ -7250,6 +7320,26 @@
       "publisher": "https://www.footballtransfers.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Fabrizio Romano Transfer News: Real Madrid eye Olise as Man City star January future confirmed - FootballTransfers.com"
+    },
+    {
+      "desc": "🚨💣 €120M FEE! YILDIZ & NUSA BIG ONES! UNITED: WATKINS AGAIN! CARRERAS, STONES WANTS PL, ARBELOA… Howl.Link",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T12:30:48.585524+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBaWXN1R05UYzVMWlNIMjhXdmlZNmFKRlR3ZzI1RXpHVVZmdURVbmM1Xzg5MHJqOHFpcFAw?oc=5",
+      "published": "2026-12-30T09:00:04+00:00",
+      "publisher": "https://t.co",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "🚨💣 €120M FEE! YILDIZ & NUSA BIG ONES! UNITED: WATKINS AGAIN! CARRERAS, STONES WANTS PL, ARBELOA… - Howl.Link"
+    },
+    {
+      "desc": "Tyrique George is ready to replace Grealish — but he could still offer more Everton News",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T12:30:48.585549+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkRwRzRsZHhuWXRxRGhKbTRMVkNJVGwzNmNlS3EyOExiOE90ZXJ6c21LaENiem9CZkE0di1pX0dNUTRBd2lTalR4NG9NTG5sTlQtWkpRSlYyenVLU2EtYnprMzdkSUZLRW1tNDMxUUhfOThvWVVxbjc0aWxNalozbEZIdk8wakdGN3RpdEJfUi15dGU5RzY1bC1rVkMxMnBVaTFJRlplWjR3Y211cU1NcWk3T2ROYWQzejlNa2xVaHI?oc=5",
+      "published": "2026-12-30T09:00:00+00:00",
+      "publisher": "https://www.everton.news",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Tyrique George is ready to replace Grealish — but he could still offer more - Everton News"
     },
     {
       "desc": "Hume the one to go for in FPL Premier League",
@@ -7330,6 +7420,16 @@
       "publisher": "https://www.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Becky Spencer on her mentoring role and dodging TikTok dances | News | Official Site - Chelsea Football Club"
+    },
+    {
+      "desc": "Pochettino's message to Man Utd fans as 2026 draws to close Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T12:30:48.585645+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVh5Y293Y0NrX1ZCek41SG5WR2s0OWh0REZGcUM2QVNNc09SNmp5S0pJU2J4MnFETUEyNjl1TlZQbTNZaDA1enVwQWhwby1VZmk1Y1FaR3lTVjVNVlUzTkpZQ1M2Z0tuTU9GbU8xdnNmZEstM2s4OE5sQ3JOSG04WmFKTQ?oc=5",
+      "published": "2026-12-30T08:02:28+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Pochettino's message to Man Utd fans as 2026 draws to close - Manchester United"
     },
     {
       "desc": "MANCHESTER UNITED host Sunderland on Wednesday, looking to win back-to-back games for the first time this season. Brand-",
@@ -7510,6 +7610,16 @@
       "publisher": "https://www.nytimes.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "Brighton & Hove Albion vs Manchester City Box Score - October 31, 2026 - The Athletic - The New York Times"
+    },
+    {
+      "desc": "Mens Stadium Tottenham Hotspur Home Shirt 2026/27 Tottenham Hotspur",
+      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T12:30:48.585812+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUVZ3d2dLaTVfWnZ0M2RRYWh2M2ZmMTZMTmtMSEd1YU9seFhweExkZDlGUVpNelQwXzJ1a09oWThqenFSVEVMMTRUYnNJbmhKNmhRZ2QyZWxtbnBxSlg2UThlQnEtUjF1OFBIeWM4N3hrdE80R0lDLUszUTExcGI4WnZIaDhiMFVmUnZZLXdhLW9OWFpUZVZ5b3d5NWtqaTNna2ZaYXducw?oc=5",
+      "published": "2026-12-30T06:26:59+00:00",
+      "publisher": "https://shop.tottenhamhotspur.com",
+      "source": "https://rsshub.app/twitter/user/SpursOfficial",
+      "title": "Mens Stadium Tottenham Hotspur Home Shirt 2026/27 - Tottenham Hotspur"
     },
     {
       "desc": "Chelsea Football Club",
@@ -8430,120 +8540,9 @@
       "publisher": "https://www.tottenhamhotspur.com",
       "source": "https://rsshub.app/twitter/user/SpursOfficial",
       "title": "Official Spurs Website - Tottenham Hotspur"
-    },
-    {
-      "desc": "Rulli set for Premier League debut as City make four changes for Toffees Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-29T22:30:47.510331+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVDNPSWE2bXdVaF9zYWNWYkswbE5FTF92WVp1WFNpWEhUXzctZ0FPdnFPek56YXRYcjh6QnZ3aVlkNVdZX0RLcGtjQ3p4cTZVSTJ1dW0tb21jMWZFdGRsQzZ6SFJUUnFnbExIeGNaVUM2TWZuc2R6R1JjUFdWYWs3UWU0TDRmdw?oc=5",
-      "published": "2026-12-29T19:00:00+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "Rulli set for Premier League debut as City make four changes for Toffees - Manchester City FC"
-    },
-    {
-      "desc": "Buy Manhester United Mbeumo Home Jersey 26/27 Collectible Figurine Red Manchester United Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-30T02:30:45.313280+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMTlFcVFPbVFBVXMydU01MG41ZlVEc2FNdHpCcFBBc2ZZSXVBcjc3Y2xhNExGWVNPaDZDMjZqMjRYVkRlcldBU3puQWswTjNwQm1aVXJZTzZRbWVQcXg5M3R4YmRnZ0hZZzhxN3h4X1ZmXzJfLTJCVHdCd09uem51aDJMeDdpOWZtLVRaZ2RBVmtad1pPTVUyUU0ya3hNbHFIZ3c?oc=5",
-      "published": "2026-12-29T18:49:00+00:00",
-      "publisher": "https://store.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Buy Manhester United Mbeumo Home Jersey 26/27 Collectible Figurine Red - Manchester United Store"
-    },
-    {
-      "desc": "Buy Manhester United Sesko Away Jersey 26/27 Collectible Figurine Blue Manchester United Store",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-30T02:30:45.313311+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeTFrZ2szSklqU3JMbWdHOXFjQVZxMjRPU2hMMklreU0xV0ZIdEh5Yl9VaGgwVUxEeEg0TkxMa09vMGdyaEpNWWtUZ2VnZ2ctUjJsdDdpc01lb3htZnJGcEk1RGZnUGgtWDBrLTNTV1p4dUh3SjNWNWluRVlRZ3BybW85STNIM1VQN1MwLWdvbWJOQ19rQUZZa0x5OW1NWnpUTFE?oc=5",
-      "published": "2026-12-29T18:49:00+00:00",
-      "publisher": "https://store.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Buy Manhester United Sesko Away Jersey 26/27 Collectible Figurine Blue - Manchester United Store"
-    },
-    {
-      "desc": "De Zerbi on Tonali and Kudus absences Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-29T19:30:43.547270+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVdObVlreHJ3QmV4UUlBRURtSjNVaml1SDZEbW9pTzViNmVHcDlYRkpwNkxUbGFnNERnWVRlUXJtalRnMXIwU3ZZOF8yeTAyajV3UlUxX25WSUFwVklmMUxzdm5UeDRtQ05RZFBCd2JnUXI1ZlZuVzZDeFdwZ1V0RGJyMkV2OG0wR0c0?oc=5",
-      "published": "2026-12-29T18:47:26+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "De Zerbi on Tonali and Kudus absences - Tottenham Hotspur"
-    },
-    {
-      "desc": "Hackney On A Perfect Blues Bow Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-30T01:30:45.663851+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTWVMZTdCWlVmRWVZckVSVEkyQ0NVUmdhSy14UUZIaEw0bVZXWkw1ZjVHZU9JcVpJcjg0UE9kNGhGSzcyQnhRSlQweWFadnpJN0M1ZnpCTS1pdGgtWGVYUkc2QkRwM0RsbHUtbkdwbl9ZWFpVLTY0Yi1icXZMaWhqeFNB?oc=5",
-      "published": "2026-12-29T18:44:28+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Hackney On A Perfect Blues Bow - Premier League"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-29T19:01:05.527980+00:00",
-      "link": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "published": "2026-12-29T18:42:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Man Utd latest: Juve defender on January transfer shortlist"
-    },
-    {
-      "desc": "Alex McCarthy injury update after Leicester City absence at Leyton Orient Leicester Mercury",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-29T19:01:05.528012+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcUFweVZlR2FFTWNIOGhSNmNhUEVNQkRfOXNpSlBsWkNlcUhhY2xhVFdzQW9KWVNQMGFPZ1dmUnhlbWdxVkxRU3JrQzE2MDZLZmkzMlhPWENFRXZuUWw5MjFpWEVZOXNNOGJIZkE4bzMxVWNSM1plQjVTalYzUlJZazVHX1RFT19wbXhaRFlZTjBEemhocVRJcUhYZEEzbHR3ZkU0QV9uRTZvcHZ2?oc=5",
-      "published": "2026-12-29T18:33:21+00:00",
-      "publisher": "https://www.leicestermercury.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Alex McCarthy injury update after Leicester City absence at Leyton Orient - Leicester Mercury"
-    },
-    {
-      "desc": "David Ornstein reveals Kudus' West Ham contract details amid transfer speculations GhanaWeb",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-29T23:00:58.282989+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa2Rrd2xCOVdiLU1uOVhvcVJIUzdndHdic2ZjWHVNREhRREFlU3FsMkhvdTdTbWM2RHZENWVtbUwwX2tnRDEwWWp4dC1OWjNLTVBQSThkOUVhdXhLS3pubUJTclNHYmdQa1ZGS1h3RGZRLUJCNV81Q1ZCT1dISDRXUmprYXFlWW00d25EbE1iZXZKU3dfQzllaHJCcDRfY3BxV0p2RVYyOUFoRFlwWGMtVENWWWhDbEVfU0d5V2hWUDZ0OE4xR1dzd3RMRnFKUXRhNjJXcDRBNF9scGFOSmc?oc=5",
-      "published": "2026-12-29T18:31:30+00:00",
-      "publisher": "https://www.ghanaweb.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "David Ornstein reveals Kudus' West Ham contract details amid transfer speculations - GhanaWeb"
-    },
-    {
-      "desc": "Sunderland City Council to fly flags at half mast for FA Cup winning captain Bobby Kerr Chronicle Live",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-29T19:01:05.528040+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUFKeGVMbGRCRERCMk5DR29DdVBDWlpweEFwY3Rja1NIRnVfOS1Qd0piajV1REF6ckxTS0d4aHN5dGVlX1NaZ0F3U3UzaU9hZVJiRG85RlhOZi1tbmZFSVpIekE0X0cxVE11UzlqV05uc2t5cjdvOXN0bmUwcnA2eG1jZHFfbjRnQzhpWnZFWHU4UEppd1p5a2pyRdIBoAFBVV95cUxQMnlpTU5zOVl2aDJOY3doeGdfVVlRTzcxdS1zT1J3SE5SS093M09yNHc0cHZSUU5HNGl0U3J3S0NaNEZSZ1psOGFpMEc5eXlZVFRZc1ZRRmVONDF6cF9wXzZmTXRSeDZRazNzOHBmWW1GbWtZU1hRbTZDMGIzR1oxOVc5cld5VHBSTzFRSUxUNm5ld1FPTS1sQWlBRzN5WUVL?oc=5",
-      "published": "2026-12-29T18:28:00+00:00",
-      "publisher": "https://www.chroniclelive.co.uk",
-      "source": "https://www.thefa.com/rss",
-      "title": "Sunderland City Council to fly flags at half mast for FA Cup winning captain Bobby Kerr - Chronicle Live"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-29T18:31:04.413683+00:00",
-      "link": "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
-      "published": "2026-12-29T18:16:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Hull vs Leeds team news LIVE!"
-    },
-    {
-      "desc": "CHELSEA have told players and staff to shut their fantasy football accounts after yet another team news leak. Fantasy Pr",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-29T18:31:04.413705+00:00",
-      "link": "https://www.thesun.co.uk/sport/41543509/chelsea-players-ordered-delete-fpl-rogers-leak-pedro/",
-      "published": "2026-12-29T18:14:55+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Chelsea stars ordered to DELETE Fantasy Football teams after Morgan Rogers appeared to accidentally leak Joao Pedro news"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41178806/chelsea-nottingham-forest-records-xabi-alonso",
     "https://www.dailymail.com/sport/football/article-16324535/xabi-alonso-wesley-fofana-chelsea.html",
     "https://www.thesun.co.uk/sport/41179599/chelsea-xabi-alonso-nottingham-forest",
     "https://www.thesun.co.uk/sport/41183728/man-utd-ratings-maguire-pochettino-brentford",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41543246/michael-carrick-fulham-job-shortlist-man-utd-axe",
     "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo",
     "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo",
-    "https://www.dailymail.com/sport/football/article-16401427/morgan-rogers-fantasy-premier-league-chelsea-leak.html"
+    "https://www.dailymail.com/sport/football/article-16401427/morgan-rogers-fantasy-premier-league-chelsea-leak.html",
+    "https://www.thesun.co.uk/sport/41560546/wayne-rooney-marcus-rashford-man-united-victor-osimhen"
   ],
   "s_overflow": {},
   "schema_version": 4
