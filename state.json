@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 42,
+        "calls": 43,
         "errors": 0,
-        "requests": 42
+        "requests": 43
       }
     },
-    "calls": 42,
+    "calls": 43,
     "date": "2026-12-30",
     "errors": 0,
-    "input_tokens": 257420,
-    "output_tokens": 28344,
-    "requests": 42
+    "input_tokens": 263720,
+    "output_tokens": 29207,
+    "requests": 43
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1838,6 +1838,41 @@
       "title": "波切蒂诺赛后安慰曼联小将海文",
       "updated_at": "2026-12-09T09:00:58.141291+00:00"
     },
+    "45449e5cb82b": {
+      "article_title": "Morgan Rogers' Fantasy Premier League team is exposed as Chelsea stars and staff are told to DELETE their accounts over team news leaks",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "f31d36706c0cb10f",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 531
+        }
+      ],
+      "created_at": "2026-12-30T11:30:53.738883+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "b78b27f4a10b271e",
+      "event_id": "45449e5cb82b",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-30T11:30:53.738883+00:00",
+          "origin": "created",
+          "title": "Morgan Rogers' Fantasy Premier League team is exposed as Chelsea stars and staff are told to DELETE their accounts over team news leaks",
+          "url": "https://www.dailymail.com/sport/football/article-16401427/morgan-rogers-fantasy-premier-league-chelsea-leak.html"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16401427/morgan-rogers-fantasy-premier-league-chelsea-leak.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 531,
+      "title": "切尔西要求球员和员工删除梦幻英超账号，防止首发泄露",
+      "updated_at": "2026-12-30T11:30:55.040595+00:00"
+    },
     "45908595cc09": {
       "article_title": "Moment stunned Wayne Rooney finds out Man Utd’s horror results then asks ‘are we bottom?’ after I’m A Celeb win",
       "attempts": 1,
@@ -3342,41 +3377,6 @@
       "telegram_message_id": 392,
       "title": "利物浦与曼联争夺6600万镑球星，阿森纳追逐巴西新星",
       "updated_at": "2026-12-12T08:43:05.346980+00:00"
-    },
-    "78f35ab1d28d": {
-      "article_title": "Furious Eckert not impressed with Southampton mocking as Middlesbrough boss confronts Azaz in fiery Spygate clash",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "d9cde0d9365b0609",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 264
-        }
-      ],
-      "created_at": "2026-11-28T01:00:58.480176+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "3ad752b7a70c3d46",
-      "event_id": "78f35ab1d28d",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-28T01:00:58.480176+00:00",
-          "origin": "created",
-          "title": "Furious Eckert not impressed with Southampton mocking as Middlesbrough boss confronts Azaz in fiery Spygate clash",
-          "url": "https://www.thesun.co.uk/sport/41178557/southampton-middlesbrough-eckert-azaz-spygate"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41178557/southampton-middlesbrough-eckert-azaz-spygate",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 264,
-      "title": "南安普顿2-0米德尔斯堡：Spygate恩怨再燃，赛后爆发激烈冲突",
-      "updated_at": "2026-11-28T01:00:59.100594+00:00"
     },
     "79f4f24e74dd": {
       "article_title": "Man Utd legend Patrice Evra accuses QPR of deliberately THROWING Man City clash which saw Aguero win title",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-30",
-  "last_scan_at": "2026-12-30T11:01:21.993879+00:00",
+  "last_scan_at": "2026-12-30T11:30:49.006580+00:00",
   "last_summary_sent_at": "2026-12-29T22:01:19.481823+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,96 @@
     "updated_at": "2026-12-29T22:01:19.463631+00:00"
   },
   "news_pool": [
+    {
+      "desc": "CHELSEA travel to struggling Ipswich Town tonight looking for back-to-back away wins for the first time this season. Tot",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-30T11:30:49.009297+00:00",
+      "link": "https://www.thesun.co.uk/sport/41559984/ipswich-chelsea-palmer-rogers-odds-boost/",
+      "published": "2026-12-30T11:27:27+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Ipswich vs Chelsea: Get £20 in free bets, plus 9/4 Palmer, Rogers and Inciso odds boost with Tote"
+    },
+    {
+      "desc": "MANCHESTER UNITED target Dougie Freedman has announced he is leaving Saudi Arabian side Al Diriyah amid speculation over",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-30T11:30:49.009326+00:00",
+      "link": "https://www.thesun.co.uk/sport/41559897/man-utd-target-dougie-freedman-announces/",
+      "published": "2026-12-30T11:25:19+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd target Dougie Freedman announces he is leaving Saudi club Al Diriyah amid Old Trafford links"
+    },
+    {
+      "desc": "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibi",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-30T11:30:49.009365+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T11:22:04+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Mackay leaves Hibs amid recruitment restructure"
+    },
+    {
+      "desc": "Romano drops 'serious' Nusa to Arsenal update as agreement is reached amid Yildiz bid claim Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T11:30:49.009392+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaFFuVFdRRy1ZempjZ3hacVJYaXRISlFSVEZFLXZRUGY1Vk9janZGeXRRWlp5VWhPcm5wQmpONDRtYmZPWW1hTWNFWjYzY0ViLUtJNS1rZGNzekFaZWRUa1ZwS2dLT2F5Q1JoRFdvYlpEWlFDYVlxbEFwZnVhcy1FcUFfNGQ?oc=5",
+      "published": "2026-12-30T11:18:12+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano drops 'serious' Nusa to Arsenal update as agreement is reached amid Yildiz bid claim - Football365"
+    },
+    {
+      "desc": "MANCHESTER UNITED are looking to build on their weekend victory tonight when hosting Sunderland in the Premier League. P",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-30T11:30:49.009416+00:00",
+      "link": "https://www.thesun.co.uk/sport/41559740/marcus-rashford-man-utd-sunderland-bets/",
+      "published": "2026-12-30T11:15:51+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd vs Sunderland: Marcus Rashford 1+ shot on target (inc woodwork) at EVENS, plus £50 in free bets"
+    },
+    {
+      "desc": "MANCHESTER UNITED and Arsenal target Roberto Fernandez has reportedly turned down a move to Everton as he holds out for ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-30T11:30:49.009438+00:00",
+      "link": "https://www.thesun.co.uk/sport/41559804/man-utd-arsenal-fernandez-roberto-fernandez-transfer/",
+      "published": "2026-12-30T11:14:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd and Arsenal target Roberto Fernandez ‘rejects Premier League club as he holds out on bigger transfer’"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-30T11:30:49.009456+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+      "published": "2026-12-30T10:45:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Scot Prem: Under-fire Mackay sacked as Hibs reveal January transfer plans"
+    },
+    {
+      "desc": "Alexander Isak interview | Year in review and Liverpool's targets for 2027 Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T11:30:49.009480+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVTZQZlVkTm5PUmhwcExubkFzT084QWVQMENUT1dzZDVITnpBU2Rld2ZERmY0SmJCeXFCRWF3RDdoWlYxLUJiTXB3anVWeFloUHF2dnJHVkloQXpTbFBqQ2liRHpOdU9ibkRwVHhwU296VXoyWXJsemZqRk9fazZyNExMX3V4UjVLVHVnNV9rYjE0MG84QlZuV2kybGpVOHVY?oc=5",
+      "published": "2026-12-30T10:33:26+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Alexander Isak interview | Year in review and Liverpool's targets for 2027 - Liverpool FC"
+    },
+    {
+      "desc": "Fifa, world football's governing body, told the Irish Football Association that only players with a British passport cou",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-30T11:30:49.009504+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T10:31:39+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Fifa said NI players needed British passport in 2006"
+    },
     {
       "desc": "A FOOTBALLER in Kenya has gone viral after taking what fans have dubbed the longest penalty run-up ever. Muka Eugene lef",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7070,6 +7160,16 @@
       "publisher": "https://www.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "City v Tottenham Hotspur: Kick-off time and TV information - Manchester City FC"
+    },
+    {
+      "desc": "Transfer news LIVE: all the latest from 28 December to 3 January Goal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T11:30:49.009648+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZEhWSHJ6OWRKMzNmTXNHVTlKOUR2TTVRN1FVYmc4Y0d6eGM2U1F5UHdkWmdtVTA5MDRTd09tdG84OFZHWUZQOTY4c09jOXBfZ21mVllwMnVscnBFdWFqT0tCM1JFck1raDhkWnRDSW45V25hX2pRMUtScEV1VkNndnItRWVrWWxNWTIya0Z6UF9TR0hwLWRPSEVsZE9ZNGZRZ3diRDRXZlNsQnNiN1ZqWVdR?oc=5",
+      "published": "2026-12-30T09:39:57+00:00",
+      "publisher": "https://www.goal.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Transfer news LIVE: all the latest from 28 December to 3 January - Goal.com"
     },
     {
       "desc": "Chelsea have asked their stars and staff to close their Fantasy Premier League accounts to avoid further instances of te",
@@ -7122,6 +7222,16 @@
       "title": "Fabrizio Romano Transfer News: Real Madrid eye Olise as Man City star January future confirmed - FootballTransfers.com"
     },
     {
+      "desc": "Hume the one to go for in FPL Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T11:30:49.009766+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWUY1STl4R212eVJBa0t6dHRPOGZ6M3JSZWhTa1pSbGVISGlJUDBjV3FtMjlVUDV4WldyTGl2OFV3OWlfcE5VejN4MTJBS3g4RnRqTXo4ZUpoazk3VFN1LWNtaGtXLWZ1bHZiWWlndDRvRUNJMDV4RWZfaTFidEsxdQ?oc=5",
+      "published": "2026-12-30T08:51:24+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Hume the one to go for in FPL - Premier League"
+    },
+    {
       "desc": "Man Utd Transfer News: United Focus Elsewhere as Conor Gallagher Move Is Played Down Ahead of January Dave.Sport",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-30T09:01:03.310466+00:00",
@@ -7142,6 +7252,16 @@
       "title": "Haunting final selfie of missing footballer, 25, smiling with family & pals on speedboat hours before crash killed three"
     },
     {
+      "desc": "Arsenal transfer destroyed by rival offer with verdict reached as top candidates to finalise deal revealed TEAMtalk",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T11:30:49.009820+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRUR1RWZwOFpybk5rMDk5ZFNpbVJsbEZvMnNZcVBUMUR1aEotQkFNcHpYbFhiTzIwVTNpaWZRbE5DZm5leENYaU5ac2pUamdQcl9MbS1fcXR4ckx0MUl0QWU0eVQ5S2VHc3dRZGxDMHBvcUtzRWh6TTlCa0V0bnlLOTZQQlZqYkR1TTViRm9kY09WTVR6Y3dJdWtqNmdDNUphbkU0dmFTUFdabEFXR2xhWml0YjJoTE0?oc=5",
+      "published": "2026-12-30T08:36:51+00:00",
+      "publisher": "https://www.teamtalk.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Arsenal transfer destroyed by rival offer with verdict reached as top candidates to finalise deal revealed - TEAMtalk"
+    },
+    {
       "desc": "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "first_seen": "2026-12-30T08:31:23.992272+00:00",
@@ -7150,6 +7270,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Santos' Diogenes missing after fatal boat accident"
+    },
+    {
+      "desc": "Match Pack: Arsenal Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T11:30:49.009856+00:00",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95Z05DYUEtMVZ1TXotZHFDQ3JhRWZCaW8wYVpTV1FkdU1xN3c0NE9WSFRoSHVUNUxSb1ctQThEWkJmdEpxSzEybW5LUV8ydGVuNjVCUUdyOUx4R1RrNTZaa3NyLTZKd1Z4VXRkdGp3MDFOUQ?oc=5",
+      "published": "2026-12-30T08:16:14+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Match Pack: Arsenal - Premier League"
     },
     {
       "desc": "Romano explains Man United stance after being offered England international Tomori CaughtOffside",
@@ -7330,6 +7460,16 @@
       "publisher": "https://th.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "Kigamboni, Dar es Salaam - Manchester City FC"
+    },
+    {
+      "desc": "Brighton & Hove Albion vs Manchester City Box Score - October 31, 2026 - The Athletic The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T11:30:49.010078+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRTQ3Y3RNbUw4QkRJeDhMbUd5R29jNzRBbnNyeE01NEhWcF9ZbEVOeFdEVVN0ejJwYVdVWXJFNktkdzhFdGFKNE9pSnlDTkRqRGpwNGJFSDVrcFA5Q3R2em1fbnBadktMaTVaM2tRMkZnT3hHaEpxcGROR3JhMVZNYlBySTBPRF8yTDNTZm8yaWdJcldDV2psZTBqVk9pR1ZmQS14YWQ2Yw?oc=5",
+      "published": "2026-12-30T06:34:09+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Brighton & Hove Albion vs Manchester City Box Score - October 31, 2026 - The Athletic - The New York Times"
     },
     {
       "desc": "Chelsea Football Club",
@@ -8400,150 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "England football star Jarell Quansah ‘engaged to influencer’ as she shows of dazzling diamond ring in Maldives"
-    },
-    {
-      "desc": "LFC Mens Retro 96-98 Home Shirt Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-30T01:30:45.663881+00:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wYkhSZml2OGI3RENDa1U4YkhVc25QTzlnN1E2ZDFLT3JrYm1kSm1sTXVqYmF0R2kyVzN3SGg3Tkh4WENpV2pTa3FYMlVhbWx5bVROMzNWSjJtNktoRm9QSW42UTJWNkZXVUNmcmRCY19rR3VOeS1SeA?oc=5",
-      "published": "2026-12-29T17:54:17+00:00",
-      "publisher": "https://store.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "LFC Mens Retro 96-98 Home Shirt - Liverpool FC"
-    },
-    {
-      "desc": "Appeals committee cuts Metamed Gamal's ban to one match and a 10 thousand pound fine alsaudinews.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-29T20:01:05.613747+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0x5N25nZ1FNbXcxdGVtWUd3cTJ3ZUhodUc1Mkc4ZnJmUDl2c2cwT1l0SW5BNkpYbjk0Qi10Zk40ZEFkNmF2NzNjWjBIXy00RkNyTTVNMFo2cFgyeGM3bjgwNmlqNEcwc1FmUzdJNmRxSUkxeC1IT3dVSGJtcFE1THFJeUN0NndnSndxdm5IV1ZFTGF0WkNHcnY0SjA5WGNMalNDTF9NWjJ2U0NoNVRkbVJGVDlKTHQzY2s3WE5MVVFrVElTM2c?oc=5",
-      "published": "2026-12-29T17:48:10+00:00",
-      "publisher": "https://alsaudinews.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Appeals committee cuts Metamed Gamal's ban to one match and a 10 thousand pound fine - alsaudinews.com"
-    },
-    {
-      "desc": "James McClean has announced his retirement from professional football just two months after his contract was torn up by ",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-29T20:30:57.050208+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16400041/Poppy-protest-footballer-James-McClean-retires-37.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-29T17:42:12+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "James McClean retires at 37: Poppy protest footballer ends controversy-laden playing career - two months after contract at childhood club De"
-    },
-    {
-      "desc": "TYRONE MINGS is taking up a new hobby after revealing his plans to pursue a career away from the football. The Aston Vil",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-29T18:00:49.657325+00:00",
-      "link": "https://www.thesun.co.uk/sport/41543219/england-aston-villa-star-tyrone-mings-launches-dj-career/",
-      "published": "2026-12-29T17:39:56+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "‘Life’s too short’ – England star, 33, to launch shock new career as DJ despite still going strong in Premier League"
-    },
-    {
-      "desc": "Romano Reveals Man Utd's Stance on Loaning Star in January Amid Interest From European Giants GiveMeSport",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-29T18:00:49.657342+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTkRvbExvQzNsUGphMmZQTTRCX19PcURUOFNSNEJrYnItencwRVUtR2FZQmJVd0ZBNHNDbU1ELTRfMHg0LWZERVZwN0htX3hKbG9yTkdGY19aYU9JTGpvbzg4ZlpMM0tEeFhwd0NtUjNUbUZHLTZZMXV1Q0U3cWhDLQ?oc=5",
-      "published": "2026-12-29T17:36:21+00:00",
-      "publisher": "https://www.givemesport.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano Reveals Man Utd's Stance on Loaning Star in January Amid Interest From European Giants - GiveMeSport"
-    },
-    {
-      "desc": "Liverpool Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-29T19:01:05.528176+00:00",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjNRdURYQjR6OTVmVmMtZXJsRUx2Q0l2MDk4ZDNfU1ZVamEtVHEwS0VTSnNnZEN3d1plZFNvUkZKQ0NBRmFDRWZEZHJERFZjd3BRYmVFOTA1Q1B3TmNWM1hBdVJTcG1wQnNYS1I1QlNoY24yRUZMUkNWUUlFRnBBNU1vRmt5UkV5T3ZHYjMwbnVEYWlhYnlUVHBFX0c?oc=5",
-      "published": "2026-12-29T17:21:51+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Liverpool - Liverpool FC"
-    },
-    {
-      "desc": "The best training snaps ahead of Fulham derby Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-29T17:30:47.930144+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZWVKNFNLMy15VzVJdkdwelM5WVZSYXVkQUdZalE1SG0zNnBnX3paeExnXzdXbE9QYlJYSjBBQUFiS0ZwNUZBbW9ldWlxTFFJRUxuSmRscjZvNnFiZEN3SnE2OWpiZEFDMDlLUXpqSlpRTl93Sm5KTVU3SHJWbTlGbDBjSTl6RHU1SkJwWUpORDU?oc=5",
-      "published": "2026-12-29T17:12:17+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "The best training snaps ahead of Fulham derby - Arsenal.com"
-    },
-    {
-      "desc": "Six months of Enzo Maresca at Man City: Jazz music, ‘good energy’ and ignoring the ‘noise’ The New York Times",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-29T21:30:44.494506+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdWlSb0JhczZ5ZnBWZ0xFaXZCZkFIdmxuLVhJd0pYT0Z1T05EU2JXR0JaSGlyWFdrYVFvNDBVS1ZrR1A2NFdVUVpiRWEyVHVBUkloUERQMWdta2lWbUF0R3ROcFVQU2RWYU5ZeFJ0bnpGM3VDNFBwMEFTZGxEX3FfRmlENll6UTllZUxnajVnRDhLS05IZHI5YkF5ZENicndHbGU2bnJ4MlIwdWh3d2E5NS15dHgyRG1fMTh2YmxIc1N3VElzNnc2NUVLa21UZnJ2dllz?oc=5",
-      "published": "2026-12-29T17:11:20+00:00",
-      "publisher": "https://www.nytimes.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Six months of Enzo Maresca at Man City: Jazz music, ‘good energy’ and ignoring the ‘noise’ - The New York Times"
-    },
-    {
-      "desc": "Three Reds sign professional contracts Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-30T01:00:50.565870+00:00",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11Y3NxUFU5QnBGUVdKRUFaNmpuU3RtanlVTE0zS211cDM0WmRPelZHWHQ1VjVQTWtlc09DcWNaeGs0djNCcFoyZ0dQOHRMVFVBSURNbUFCcXd1UEF3NzAtaThQeC1Ienlmc24zdXVmOTZOT20yYzI3eg?oc=5",
-      "published": "2026-12-29T17:10:18+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Three Reds sign professional contracts - Manchester United"
-    },
-    {
-      "desc": "ASTON VILLA host Liverpool on Wednesday in what looks a corker of a Premier League fixture. Register an account with BOY",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-29T17:00:54.989415+00:00",
-      "link": "https://www.thesun.co.uk/sport/41542395/aston-villa-liverpool-free-bets-boylesports/",
-      "published": "2026-12-29T16:55:17+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Aston Villa vs Liverpool: Get £20 in free bets PLUS a 25% Bet Builder win boost | BOYLE Sports"
-    },
-    {
-      "desc": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a repl",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-29T17:00:54.989496+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T16:42:39+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Aluko likely to lead Ipswich in next two games"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-29T17:00:54.989554+00:00",
-      "link": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/live/560785",
-      "published": "2026-12-29T16:30:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Wrexham vs Blackburn team news LIVE!"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-29T20:01:05.613873+00:00",
-      "link": "https://www.skysports.com/football/southampton-vs-west-ham-united/live/560781",
-      "published": "2026-12-29T16:30:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Southampton vs West Ham LIVE!"
-    },
-    {
-      "desc": "GEORGINA RODRIGUEZ left fans in awe after showing off her incredible figure in a glamorous all-black outfit. The 32-year",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-29T16:30:44.650592+00:00",
-      "link": "https://www.thesun.co.uk/sport/41542273/georgina-rodriguez-flaunts-figure-leather-skirt/",
-      "published": "2026-12-29T16:27:38+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Cristiano Ronaldo’s wife Georgina Rodriguez flaunts incredible figure in leather skirt"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41178557/southampton-middlesbrough-eckert-azaz-spygate",
     "https://www.thesun.co.uk/sport/41178806/chelsea-nottingham-forest-records-xabi-alonso",
     "https://www.dailymail.com/sport/football/article-16324535/xabi-alonso-wesley-fofana-chelsea.html",
     "https://www.thesun.co.uk/sport/41179599/chelsea-xabi-alonso-nottingham-forest",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo",
     "https://www.thesun.co.uk/sport/41543246/michael-carrick-fulham-job-shortlist-man-utd-axe",
     "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo",
-    "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
+    "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo",
+    "https://www.dailymail.com/sport/football/article-16401427/morgan-rogers-fantasy-premier-league-chelsea-leak.html"
   ],
   "s_overflow": {},
   "schema_version": 4
