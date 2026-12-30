@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 49,
+        "calls": 50,
         "errors": 0,
-        "requests": 49
+        "requests": 50
       }
     },
-    "calls": 49,
+    "calls": 50,
     "date": "2026-12-30",
     "errors": 0,
-    "input_tokens": 299907,
-    "output_tokens": 33001,
-    "requests": 49
+    "input_tokens": 306276,
+    "output_tokens": 33625,
+    "requests": 50
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -3693,6 +3693,41 @@
       "title": "马赛因球迷骚乱被罚欧战剩余主场空场",
       "updated_at": "2026-12-18T15:01:10.908108+00:00"
     },
+    "7fd90c71e428": {
+      "article_title": "Santos goalkeeper dies after boating accident",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "aebb77a5e0d6665f",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 534
+        }
+      ],
+      "created_at": "2026-12-30T15:00:54.722803+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "e31be2163de1cbf6",
+      "event_id": "7fd90c71e428",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-30T15:00:54.722803+00:00",
+          "origin": "created",
+          "title": "Santos goalkeeper dies after boating accident",
+          "url": "https://www.skysports.com/football/news/12040/13628638/santos-goalkeeper-diogenes-vinicius-da-silva-dies-following-boating-accident-in-brazil"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.skysports.com/football/news/12040/13628638/santos-goalkeeper-diogenes-vinicius-da-silva-dies-following-boating-accident-in-brazil",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 534,
+      "title": "桑托斯门将迪奥热内斯·维尼修斯·达席尔瓦因船只事故去世",
+      "updated_at": "2026-12-30T15:00:55.532054+00:00"
+    },
     "815271dd3897": {
       "article_title": "Ince charged with assaulting police officer and motoring offences",
       "attempts": 1,
@@ -5022,41 +5057,6 @@
       "telegram_message_id": 411,
       "title": "阿森纳4-1伯恩茅斯，六分领跑英超",
       "updated_at": "2026-12-13T17:01:05.526224+00:00"
-    },
-    "bb871788c30d": {
-      "article_title": "Chelsea to stick with Xabi Alonso even though they’re in desperate need of guidance and lack anyone ready to provide it",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "232904d220a543c4",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 267
-        }
-      ],
-      "created_at": "2026-11-28T11:00:58.756791+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "c48adf13b52b83a5",
-      "event_id": "bb871788c30d",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-28T11:00:58.756791+00:00",
-          "origin": "created",
-          "title": "Chelsea to stick with Xabi Alonso even though they’re in desperate need of guidance and lack anyone ready to provide it",
-          "url": "https://www.thesun.co.uk/sport/41179599/chelsea-xabi-alonso-nottingham-forest"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41179599/chelsea-xabi-alonso-nottingham-forest",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 267,
-      "title": "太阳报：切尔西坚持信任哈维·阿隆索，尽管球队急需指导",
-      "updated_at": "2026-11-28T11:00:59.655266+00:00"
     },
     "bc5b504fbd72": {
       "article_title": "Everton open talks over £29m Espanyol hotshot Roberto Fernandez: David Moyes makes his move for Arsenal and Tottenham target who was offered",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-30",
-  "last_scan_at": "2026-12-30T14:30:46.047551+00:00",
+  "last_scan_at": "2026-12-30T15:00:51.494566+00:00",
   "last_summary_sent_at": "2026-12-29T22:01:19.481823+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,36 @@
     "updated_at": "2026-12-29T22:01:19.463631+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Manchester United sporting director search takes twist as Dougie Freedman now available AOL.co.uk",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T15:00:51.496405+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd21US1AxU2Jua0M4NEZGZDZrdEoyLXcxdG5IaDdkTkNYQ3R6V01VS1R6cGUtWDUzRmxzelZrQ2syMVhNamowSkhTZ296SFNLblIyOFNlNDlfbFBpYThVaWlhV1BVb2hBVXRnQTZranBCQ0kzZ2I1YXZCeEU5bWVmNlplWmwybklRb0hRSnBaZmRfdw?oc=5",
+      "published": "2026-12-30T14:32:01+00:00",
+      "publisher": "https://www.aol.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Manchester United sporting director search takes twist as Dougie Freedman now available - AOL.co.uk"
+    },
+    {
+      "desc": "JUDE BELLINGHAM has reportedly agreed a new six-year contract with Real Madrid that will see him handed a significant pa",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-30T15:00:51.496423+00:00",
+      "link": "https://www.thesun.co.uk/sport/41562052/jude-bellingham-mbappe-real-madrid-vini-jose-mourinho/",
+      "published": "2026-12-30T14:31:40+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Jude Bellingham ‘agrees new SIX-YEAR Real Madrid contract’ to boost £370k-a-week wages and ‘place him among the elite’"
+    },
+    {
+      "desc": "Man Utd told how to sign Nico Schlotterbeck in January as Fabrizio Romano reveals 'crazy' update Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T15:00:51.496440+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1k2cUUzU291NWhlRjR4MDZ2eXBMLWt6R3JtY3VqWWtvbkp6elFzbGc3R2VTcnktRmJXUXJBT2JhLUxrV281dzFRd3AyUHd1TzZFUENtTndYZWdwLTFvUmVyWThJS2Q0cHY2ZmRtQS0tSV81RWlsYjU4RVJVVFJvdlV5SHZSYWFSMGFCS185OHR2OG82WjJGTkE1bDNndWZScGpUUWNQQ2RFVEJYeEtEZm50eFdHWFF3eFE?oc=5",
+      "published": "2026-12-30T14:28:12+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Man Utd told how to sign Nico Schlotterbeck in January as Fabrizio Romano reveals 'crazy' update - Football365"
+    },
     {
       "desc": "LIVERPOOL star Alexis Mac Allister is NOT enjoying Manchester United's struggles. Despite the huge rivalry between the c",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7070,6 +7100,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Jack Wilshere emerges as alternative target to Aaron Ramsey for Bristol City job as Championship side eye Arsenal icons"
+    },
+    {
+      "desc": "Brazilian club Santos have announced the death of goalkeeper Diogenes Vinicius da Silva following a boating accident.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2026-12-30T15:00:51.496535+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13628638/santos-goalkeeper-diogenes-vinicius-da-silva-dies-following-boating-accident-in-brazil",
+      "published": "2026-12-30T14:03:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Santos goalkeeper dies after boating accident"
     },
     {
       "desc": "Arsenal Transfer Rumour: Gunners Remain Frontrunners for Antonio Nusa but Leipzig Refuse to Sell Even for €100m Dave.Spo",
@@ -7150,6 +7190,16 @@
       "publisher": "https://demokratis.co.id",
       "source": "https://www.thefa.com/rss",
       "title": "FA Charges West Brom Midfielder Over Lincoln Red Card Reaction - Demokratis.co.id"
+    },
+    {
+      "desc": "Arsenal Direct",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T15:00:51.496637+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTm9hQ3ZfTHNLdHVsYmluT2x2NDY2V3NIdHE2V0pwcGtsVXdNbThYU0xqSUl5b196NEFhY0R6VTE0RVRPNDFiZzNBMXdDdlozbURCZjJUczdNYldMREw0aQ?oc=5",
+      "published": "2026-12-30T13:24:35+00:00",
+      "publisher": "https://arsenaldirect.arsenal.com",
+      "source": "https://www.arsenal.com/rss/news",
+      "title": "- Arsenal Direct"
     },
     {
       "desc": "Rabby Nzingoula: West Bromwich Albion midfielder charged by FA after sending-off at Lincoln City BBC",
@@ -8490,60 +8540,9 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Moylan hat-trick sees Cardiff win at Birmingham in seven-goal epic"
-    },
-    {
-      "desc": "Tomas Soucek marked his 300th West Ham appearance in style by scoring twice in a 3-0 victory over fellow promotion hopef",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-29T23:00:58.282720+00:00",
-      "link": "https://www.skysports.com/football/southampton-vs-west-ham-united/report/560781",
-      "published": "2026-12-29T22:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Soucek fires West Ham to win at Southampton"
-    },
-    {
-      "desc": "MANCHESTER CITY goalkeeper Geronimo Rulli has been hailed after the Argentine produced a stunning reflex save against Ev",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-29T22:00:50.424368+00:00",
-      "link": "https://www.thesun.co.uk/sport/41553299/donnarumma-benched-rulli-stuns-everton-save-enzo-maresca/",
-      "published": "2026-12-29T21:54:15+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "‘Donnarumma is getting benched forever’ – Fans in awe of Man City No2 Rulli after incredible reflex save vs Everton"
-    },
-    {
-      "desc": "Middlesbrough will end the year sitting pretty at the top of the Sky Bet Championship after narrowly beating in-form Bol",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-29T22:00:50.424386+00:00",
-      "link": "https://www.skysports.com/football/middlesbrough-vs-bolton-wanderers/report/560778",
-      "published": "2026-12-29T21:45:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Boro see off Bolton to end year top"
-    },
-    {
-      "desc": "Stoke strengthened their bid for automatic promotion from the Sky Bet Championship as second-half goals from Bae Jun-ho,",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-29T22:30:47.509887+00:00",
-      "link": "https://www.skysports.com/football/bristol-city-vs-stoke-city/report/560775",
-      "published": "2026-12-29T21:45:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Stoke rise to second after win at Bristol City"
-    },
-    {
-      "desc": "Ben Brereton Diaz dealt a blow to his former club Derby as Sheffield United fought back to earn a 2-2 draw at rain-lashe",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-29T22:30:47.509907+00:00",
-      "link": "https://www.skysports.com/football/derby-county-vs-sheffield-united/report/560777",
-      "published": "2026-12-29T21:45:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Sheff Utd fight back to hold Derby"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41179599/chelsea-xabi-alonso-nottingham-forest",
     "https://www.thesun.co.uk/sport/41183728/man-utd-ratings-maguire-pochettino-brentford",
     "https://www.dailymail.com/sport/football/article-16324545/Desperate-dispirited-Man-United-thumped-4-0-Brentford-Old-Trafford-Mauricio-Pochettinos-welcome-party-ends-disaster-delusional-think-writes-CHRIS-WHEELER.html",
     "https://www.thesun.co.uk/sport/41191033/man-utd-brentford-record-fans-leave-early",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo",
     "https://www.dailymail.com/sport/football/article-16401427/morgan-rogers-fantasy-premier-league-chelsea-leak.html",
     "https://www.thesun.co.uk/sport/41560546/wayne-rooney-marcus-rashford-man-united-victor-osimhen",
-    "https://www.thesun.co.uk/sport/41558748/missing-brazilian-footballer-found-dead-speedboat-accident"
+    "https://www.thesun.co.uk/sport/41558748/missing-brazilian-footballer-found-dead-speedboat-accident",
+    "https://www.skysports.com/football/news/12040/13628638/santos-goalkeeper-diogenes-vinicius-da-silva-dies-following-boating-accident-in-brazil"
   ],
   "s_overflow": {},
   "schema_version": 4
