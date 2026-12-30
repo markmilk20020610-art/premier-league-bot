@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 51,
+        "calls": 1,
         "errors": 0,
-        "requests": 51
+        "requests": 1
       }
     },
-    "calls": 51,
-    "date": "2026-12-30",
+    "calls": 1,
+    "date": "2026-12-31",
     "errors": 0,
-    "input_tokens": 312727,
-    "output_tokens": 34313,
-    "requests": 51
+    "input_tokens": 5875,
+    "output_tokens": 644,
+    "requests": 1
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1593,6 +1593,41 @@
       "title": "伊普斯维奇主帅奥尼尔遭自家球迷“明早下课”歌声，0-4惨败布莱顿",
       "updated_at": "2026-12-20T18:01:00.023547+00:00"
     },
+    "3850cb532494": {
+      "article_title": "Final moments of doomed speedboat before horror accident killed footballer, 25, & family – as skipper arrested",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "861b34ea9f2a27ae",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 535
+        }
+      ],
+      "created_at": "2026-12-30T16:01:22.493692+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "ea7814beae8632bb",
+      "event_id": "3850cb532494",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-30T16:01:22.493692+00:00",
+          "origin": "created",
+          "title": "Final moments of doomed speedboat before horror accident killed footballer, 25, & family – as skipper arrested",
+          "url": "https://www.thesun.co.uk/sport/41562318/skipper-arrested-speedboat-horror-accident-footballer-family"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41562318/skipper-arrested-speedboat-horror-accident-footballer-family",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 535,
+      "title": "巴西门将迪奥热内斯·维尼修斯·达席尔瓦快艇倾覆事故身亡，船长被捕",
+      "updated_at": "2026-12-30T16:01:23.270048+00:00"
+    },
     "38b6e362c364": {
       "article_title": "‘No one wanted to know me’ – Dominic Calvert-Lewin admits being left on football scrapheap sparked wicked Leeds form",
       "attempts": 1,
@@ -2712,41 +2747,6 @@
       "telegram_message_id": 440,
       "title": "英超比赛用球被调查：多场比赛出现漏气",
       "updated_at": "2026-12-18T14:00:59.800907+00:00"
-    },
-    "69753a6bd32d": {
-      "article_title": "Man Utd ratings: Dismal Maguire plays himself OUT of new contract vs Brentford but Lacey shows his talent",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "ea624dd9e13db628",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 268
-        }
-      ],
-      "created_at": "2026-11-28T17:00:54.808841+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "8d40b868e4fb5f3d",
-      "event_id": "69753a6bd32d",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-28T17:00:54.808841+00:00",
-          "origin": "created",
-          "title": "Man Utd ratings: Dismal Maguire plays himself OUT of new contract vs Brentford but Lacey shows his talent",
-          "url": "https://www.thesun.co.uk/sport/41183728/man-utd-ratings-maguire-pochettino-brentford"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41183728/man-utd-ratings-maguire-pochettino-brentford",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 268,
-      "title": "曼联0-4惨败布伦特福德，创36年耻辱纪录",
-      "updated_at": "2026-11-28T17:00:55.448292+00:00"
     },
     "69dd3f68f160": {
       "article_title": "Breakout World Cup star's wife dies aged just 35: Julian Quinones in mourning days after spending Christmas with their children",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-30",
-  "last_scan_at": "2026-12-30T15:30:49.101524+00:00",
+  "last_scan_at": "2026-12-30T16:01:19.012194+00:00",
   "last_summary_sent_at": "2026-12-29T22:01:19.481823+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,36 @@
     "updated_at": "2026-12-29T22:01:19.463631+00:00"
   },
   "news_pool": [
+    {
+      "desc": "CHELSEA are reportedly preparing another approach for teenage Oxford sensation Mo Missanga. The winger, 18, is also bein",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-30T16:01:19.014332+00:00",
+      "link": "https://www.thesun.co.uk/sport/41562669/chelsea-transfer-news-oxford-mo-missanga-aaron-ramsey/",
+      "published": "2026-12-30T15:46:18+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Chelsea ‘accelerate transfer interest in £1million Oxford star Mo Missanga’ after already having bids knocked back"
+    },
+    {
+      "desc": "PAUL POGBA has sparked calls for a sensational third spell at Manchester United after fans spotted a telling detail in h",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-30T16:01:19.014351+00:00",
+      "link": "https://www.thesun.co.uk/sport/41562598/man-utd-fans-paul-pogba-patrice-evra-transfer-monaco/",
+      "published": "2026-12-30T15:44:50+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man Utd fans say ‘bring him back’ after spotting detail in Paul Pogba’s Instagram post"
+    },
+    {
+      "desc": "A TRAGIC video shows the final moments of the doomed speedboat carrying a Brazilian goalkeeper moments before it capsize",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-30T16:01:19.014385+00:00",
+      "link": "https://www.thesun.co.uk/sport/41562318/skipper-arrested-speedboat-horror-accident-footballer-family/",
+      "published": "2026-12-30T15:41:49+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Final moments of doomed speedboat before horror accident killed footballer, 25, & family – as skipper arrested"
+    },
     {
       "desc": "NICK WOLTEMADE wants to stay at Juventus after enjoying an impressive run of form while on loan from Newcastle. The Germ",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7270,6 +7300,16 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "Protecting Young Adult ticketing concessions - Liverpool FC"
+    },
+    {
+      "desc": "Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T16:01:19.014641+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTXRrOFVWaUJ0cFQ0NU9zQVZWX1Z2bmJOQWFKeVZ6T0FNR2ZpODZUM0hCZ2xzRHN4YXpIWnY4VUpYX3VoTWhJVVo5R1BGaTRHN0dScWZvYjkyZUx1a0h4dlJVaEd1T0dPeFk1OEIwRlpyYTl2S0dDZm9NUTBhcGF4U0d6dWpqb2lHd2M3bTNFMmpyazJzOXNYVWp2MnE0anpyNktucVJjOEd4Ti1FdjE5Mm5kVlZPSVVUVmVSdnBRM3V2RmlF?oc=5",
+      "published": "2026-12-30T13:10:13+00:00",
+      "publisher": "https://tickets.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "- Manchester United"
     },
     {
       "desc": "FORMER Crystal Palace sporting director Dougie Freedman has announced that he is returning to European football. The 52-",
@@ -8500,50 +8540,9 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Everton earn deserved point as Rulli saves Man City"
-    },
-    {
-      "desc": "Premier League With Pride to strengthen LGBTQ+ inclusion Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-30T02:30:45.312820+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOWNDaFFjRlZudDVtSHB1SERrLTRSX0xHM3VTOEZyd2YyWDRycDNWWE1mVHBoUDNscGQxQVZJMTRPSm9RcXZuYkN5dHpGaWducE1hdjNrTkFHUlJCbjNnODJyS2sxa0lXRWIzQ01fUFY1NVFUR2ZGT1NlekJOSWoxVHkteU9IaktMcGNJcHpDTG5ZYnJ4UW1jc3pQLVRhVEdOc2d3?oc=5",
-      "published": "2026-12-29T22:22:03+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Premier League With Pride to strengthen LGBTQ+ inclusion - Premier League"
-    },
-    {
-      "desc": "Everton 0 Manchester City 0 – Was Maresca right to bench Donnarumma? How big a boost was this for Moyes? The New York Ti",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-29T22:30:47.509685+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTUd6QklHTzBmUk53T3NJdGdidlJZNjBhOVMtbmFhc3NZa3oya0ZKOUJsM01LVTh0V1loQmk5VEN6N1JtMGhEd2lIY2FXRTktblZwMkpTZ3VidmtTaUwyWXBQWGxGeHMzaExZVnV0bkhLeldZd3dpUkVYNV95UmVCQ19TcEtjaEQ1dkxzQ19QSFVDaWhhQlNaQ3RKTWlDMWpTQjJHYlgwdkE?oc=5",
-      "published": "2026-12-29T22:21:12+00:00",
-      "publisher": "https://www.nytimes.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "Everton 0 Manchester City 0 – Was Maresca right to bench Donnarumma? How big a boost was this for Moyes? - The New York Times"
-    },
-    {
-      "desc": "How Everton and Man City players rated following their Premier League match.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-29T22:30:47.509742+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T22:12:39+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City"
-    },
-    {
-      "desc": "DAVID MOYES might wish he could play Manchester City every week. The Everton boss did Arsenal a huge favour when he mast",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-29T22:30:47.509771+00:00",
-      "link": "https://www.thesun.co.uk/sport/41557013/enzo-maresca-david-moyes-manchester-city-everton-erling-haaland/",
-      "published": "2026-12-29T22:11:13+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Maresca’s men fortunate to escape defeat but drop 2 more points in quest to catch leaders Arsenal"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41183728/man-utd-ratings-maguire-pochettino-brentford",
     "https://www.dailymail.com/sport/football/article-16324545/Desperate-dispirited-Man-United-thumped-4-0-Brentford-Old-Trafford-Mauricio-Pochettinos-welcome-party-ends-disaster-delusional-think-writes-CHRIS-WHEELER.html",
     "https://www.thesun.co.uk/sport/41191033/man-utd-brentford-record-fans-leave-early",
     "https://www.thesun.co.uk/sport/41192397/man-utd-brentford-mauricio-pochettino-omar-berrada",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16401427/morgan-rogers-fantasy-premier-league-chelsea-leak.html",
     "https://www.thesun.co.uk/sport/41560546/wayne-rooney-marcus-rashford-man-united-victor-osimhen",
     "https://www.thesun.co.uk/sport/41558748/missing-brazilian-footballer-found-dead-speedboat-accident",
-    "https://www.skysports.com/football/news/12040/13628638/santos-goalkeeper-diogenes-vinicius-da-silva-dies-following-boating-accident-in-brazil"
+    "https://www.skysports.com/football/news/12040/13628638/santos-goalkeeper-diogenes-vinicius-da-silva-dies-following-boating-accident-in-brazil",
+    "https://www.thesun.co.uk/sport/41562318/skipper-arrested-speedboat-horror-accident-footballer-family"
   ],
   "s_overflow": {},
   "schema_version": 4
