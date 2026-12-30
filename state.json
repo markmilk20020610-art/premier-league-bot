@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 45,
+        "calls": 46,
         "errors": 0,
-        "requests": 45
+        "requests": 46
       }
     },
-    "calls": 45,
+    "calls": 46,
     "date": "2026-12-30",
     "errors": 0,
-    "input_tokens": 275402,
-    "output_tokens": 30457,
-    "requests": 45
+    "input_tokens": 281360,
+    "output_tokens": 31022,
+    "requests": 46
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -87,6 +87,41 @@
       "telegram_message_id": 307,
       "title": "北安普顿解雇主帅克里斯·霍格",
       "updated_at": "2026-12-02T12:00:58.881038+00:00"
+    },
+    "04357c12117a": {
+      "article_title": "Missing Brazilian footballer, 25, found dead after horror speedboat accident killed baby, mum & nanny",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "bad06ae6d8bcb102",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 533
+        }
+      ],
+      "created_at": "2026-12-30T13:01:12.789219+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "9c7404e8ab9eba5a",
+      "event_id": "04357c12117a",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-30T13:01:12.789219+00:00",
+          "origin": "created",
+          "title": "Missing Brazilian footballer, 25, found dead after horror speedboat accident killed baby, mum & nanny",
+          "url": "https://www.thesun.co.uk/sport/41558748/missing-brazilian-footballer-found-dead-speedboat-accident"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41558748/missing-brazilian-footballer-found-dead-speedboat-accident",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 533,
+      "title": "巴西门将迪奥热内斯·维尼修斯·达席尔瓦快艇事故身亡",
+      "updated_at": "2026-12-30T13:01:13.554889+00:00"
     },
     "05776260187c": {
       "article_title": "De Zerbi: We gave Hull a 'big gift for Christmas'",
@@ -927,41 +962,6 @@
       "telegram_message_id": 529,
       "title": "埃弗顿0-0曼城：鲁利首秀零封，曼城争冠掉分",
       "updated_at": "2026-12-29T23:01:01.414628+00:00"
-    },
-    "1981ebe132e3": {
-      "article_title": "Cruel Xabi Alonso exposed Wesley Fofana by starting under-fire star: Chelsea boss was as much at fault at his liability of a defender - and",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "1f62cfed3fa172e5",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 266
-        }
-      ],
-      "created_at": "2026-11-28T09:00:58.968310+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "3a5f39d889a358bb",
-      "event_id": "1981ebe132e3",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-28T09:00:58.968310+00:00",
-          "origin": "created",
-          "title": "Cruel Xabi Alonso exposed Wesley Fofana by starting under-fire star: Chelsea boss was as much at fault at his liability of a defender - and",
-          "url": "https://www.dailymail.com/sport/football/article-16324535/xabi-alonso-wesley-fofana-chelsea.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16324535/xabi-alonso-wesley-fofana-chelsea.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 266,
-      "title": "阿隆索首发福法纳遭切尔西球迷嘘声，邮报批其用人失误",
-      "updated_at": "2026-11-28T09:00:59.707649+00:00"
     },
     "1d2eb1c91d9d": {
       "article_title": "Who decides Man City’s fate? Meet the three judges tasked with hearing Etihad side’s appeal after 958-page ruling",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-30",
-  "last_scan_at": "2026-12-30T12:30:48.581573+00:00",
+  "last_scan_at": "2026-12-30T13:01:09.725887+00:00",
   "last_summary_sent_at": "2026-12-29T22:01:19.481823+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,36 @@
     "updated_at": "2026-12-29T22:01:19.463631+00:00"
   },
   "news_pool": [
+    {
+      "desc": "BRAZILIAN top-flight goalkeeper Diogenes Vinicius da Silva has been confirmed dead after a horror speedboat accident kil",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-30T13:01:09.727951+00:00",
+      "link": "https://www.thesun.co.uk/sport/41558748/missing-brazilian-footballer-found-dead-speedboat-accident/",
+      "published": "2026-12-30T12:52:19+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Missing Brazilian footballer, 25, found dead after horror speedboat accident killed baby, mum & nanny"
+    },
+    {
+      "desc": "Charlie Savage had carelessly raised both hands when attempting to defend the set piece, with the referee correctly awar",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-30T13:01:09.728015+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16401531/Robbie-Savage-sons-blatant-handball-helps-father-job-knee-slides-pitch-celebrate.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-30T12:44:01+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Hands up if you want dad not to be sacked! Robbie Savage's son's blatant handball helps keep his father in a job - before he knee-slides acr"
+    },
+    {
+      "desc": "FORMER Germany and Bayern Munich striker Nils Petersen rocked up to the World Darts Championship in disguise – dressed a",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-30T13:01:09.728034+00:00",
+      "link": "https://www.thesun.co.uk/sport/41560946/former-bayern-star-dresses-baby-for-darts/",
+      "published": "2026-12-30T12:42:17+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Former Germany and Bayern star, 38, dresses as big BABY for World Darts Championship as he rocks up in disguise"
+    },
     {
       "desc": "FOOTBALL lovers can book unbeatable breaks to see some of the biggest games across the UK and Europe in 2027. Supporters",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -7230,6 +7260,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Footballer goes viral for ‘longest penalty run-up ever’ as fans joke ‘more entertaining than Arsenal’"
+    },
+    {
+      "desc": "Galatasaray agree increased clause amount for Liverpool and Tottenham target Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-30T13:01:09.728268+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYklJY1lQb2FFazJrb1FhY3JFSVJqX3F3U01UdnY0V2NfN3hQd1Jrb0tkYlBsby1MMDNMa28yVFVzd0hZeFo0eVdFcmswQkZqak9lU1ZpMEc4cG9jTEVZOXY0WEZGLUZkXzZIRlczWElEek83MU4tTm0xSnE3OWxqQTFvVGNhMGNEcElteTR5SjVBNjdUQngtdG82QklSUWZ6UVQ1QUpfcVpsOFRlMnc?oc=5",
+      "published": "2026-12-30T10:05:14+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Galatasaray agree increased clause amount for Liverpool and Tottenham target - Liverpool FC"
     },
     {
       "desc": "ROBBIE SAVAGE performed a knee-slide to celebrate his Peterborough side's win over Reading - after his son Charlie gave ",
@@ -8500,50 +8540,9 @@
       "publisher": "https://store.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Chelsea Nike Home Stadium Shirt 2026-27 with Hato 21 printing - Official Chelsea Store"
-    },
-    {
-      "desc": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to si",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-29T19:30:43.547219+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T19:21:32+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Chelsea open to selling Fofana - Wednesday's gossip"
-    },
-    {
-      "desc": "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-29T20:01:05.613653+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T19:18:47+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Oxford to appoint Appleton as interim head coach"
-    },
-    {
-      "desc": "How to watch Fulham v Arsenal live on TV Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-29T19:30:43.547240+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTTBsaUU4WmtvNTBJY2hoYkZyRHpOeXBhWFFramJkMjBfWHBQV0hMTmhDVUZCZFo4ZmhwMVc3aXVTT29TZ3RNMzlmTnZvbzVuR2Y5YTJTMnd5anlvZVBKblFLbzYwbWVnaHNBNENXOWlPR0x6Q1RWRjdhb282M3ZabmhNeUZLeEhibVE?oc=5",
-      "published": "2026-12-29T19:18:27+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "How to watch Fulham v Arsenal live on TV - Arsenal.com"
-    },
-    {
-      "desc": "Official Spurs Website Tottenham Hotspur",
-      "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-29T21:30:44.494227+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnZ1p3dTlPc1ZZN25fOXdRQjBGLXg5YnpyRmtOR0lkMGdKRk1CNVo4X0F3dF9jUDd4MXN1WXpGZzA5U1RCVGF2WG5OVlJjNEVnRUN2T0VHYWxyMkF2QWswR0JUeG0?oc=5",
-      "published": "2026-12-29T19:06:41+00:00",
-      "publisher": "https://www.tottenhamhotspur.com",
-      "source": "https://rsshub.app/twitter/user/SpursOfficial",
-      "title": "Official Spurs Website - Tottenham Hotspur"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16324535/xabi-alonso-wesley-fofana-chelsea.html",
     "https://www.thesun.co.uk/sport/41179599/chelsea-xabi-alonso-nottingham-forest",
     "https://www.thesun.co.uk/sport/41183728/man-utd-ratings-maguire-pochettino-brentford",
     "https://www.dailymail.com/sport/football/article-16324545/Desperate-dispirited-Man-United-thumped-4-0-Brentford-Old-Trafford-Mauricio-Pochettinos-welcome-party-ends-disaster-delusional-think-writes-CHRIS-WHEELER.html",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo",
     "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo",
     "https://www.dailymail.com/sport/football/article-16401427/morgan-rogers-fantasy-premier-league-chelsea-leak.html",
-    "https://www.thesun.co.uk/sport/41560546/wayne-rooney-marcus-rashford-man-united-victor-osimhen"
+    "https://www.thesun.co.uk/sport/41560546/wayne-rooney-marcus-rashford-man-united-victor-osimhen",
+    "https://www.thesun.co.uk/sport/41558748/missing-brazilian-footballer-found-dead-speedboat-accident"
   ],
   "s_overflow": {},
   "schema_version": 4
