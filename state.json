@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 7,
+        "calls": 8,
         "errors": 0,
-        "requests": 7
+        "requests": 8
       }
     },
-    "calls": 7,
+    "calls": 8,
     "date": "2027-01-01",
     "errors": 0,
-    "input_tokens": 43439,
-    "output_tokens": 4396,
-    "requests": 7
+    "input_tokens": 49184,
+    "output_tokens": 5149,
+    "requests": 8
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -262,41 +262,6 @@
       "telegram_message_id": 459,
       "title": "加克波双响，利物浦2-1热刺升至第三",
       "updated_at": "2026-12-19T20:30:31.972389+00:00"
-    },
-    "0aaddb1c3a4d": {
-      "article_title": "Furious Man City release statement over ‘a number of decisions made by the officials’ during controversial Arsenal draw",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "6225fe55c23c3fbf",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 287
-        }
-      ],
-      "created_at": "2026-11-29T23:58:17.926155+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "bdaa42c971c3107e",
-      "event_id": "0aaddb1c3a4d",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-29T23:58:17.926155+00:00",
-          "origin": "created",
-          "title": "Furious Man City release statement over ‘a number of decisions made by the officials’ during controversial Arsenal draw",
-          "url": "https://www.thesun.co.uk/sport/41203906/man-city-statement-decisions-officials-arsenal-draw"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://www.thesun.co.uk/sport/41203906/man-city-statement-decisions-officials-arsenal-draw",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 287,
-      "title": "曼城就争议判罚向Pro Ref发正式函件，要求解释",
-      "updated_at": "2026-11-29T23:58:18.490463+00:00"
     },
     "0af3e793897f": {
       "article_title": "Bruno is the PFA Players' Player of the Year - Premier League",
@@ -1277,6 +1242,41 @@
       "telegram_message_id": 463,
       "title": "德泽尔比炮轰利物浦一战点球漏判：热刺将等待解释",
       "updated_at": "2026-12-19T23:01:09.033193+00:00"
+    },
+    "2e0a9056305e": {
+      "article_title": "Everton aiming to have new owners by summer 2027",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "3fb55459a0d3ba18",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 550
+        }
+      ],
+      "created_at": "2026-12-31T19:01:15.853283+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "f5f504716d063454",
+      "event_id": "2e0a9056305e",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-31T19:01:15.853283+00:00",
+          "origin": "created",
+          "title": "Everton aiming to have new owners by summer 2027",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 550,
+      "title": "埃弗顿新东家谈判推进，预计2027年夏前完成出售",
+      "updated_at": "2026-12-31T19:01:16.742261+00:00"
     },
     "2e9b39c26a70": {
       "article_title": "Man City appeal hearing concludes with outcome expected in January",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-31",
-  "last_scan_at": "2026-12-31T18:30:47.829673+00:00",
+  "last_scan_at": "2026-12-31T19:01:12.099401+00:00",
   "last_summary_sent_at": "2026-12-30T22:01:31.200836+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,16 @@
     "updated_at": "2026-12-30T22:01:31.179140+00:00"
   },
   "news_pool": [
+    {
+      "desc": "ALEXIS SANCHEZ will reportedly spend the New Year UNEMPLOYED after being let go following a disastrous spell with his fo",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-31T19:01:12.101370+00:00",
+      "link": "https://www.thesun.co.uk/sport/41574968/transfer-news-alexis-sanchez-unemployed-montreal-impact/",
+      "published": "2026-12-31T18:30:55+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Alexis Sanchez becomes unemployed as £3m-a-year contract is torn up after disastrous spell with MLS side"
+    },
     {
       "desc": "Vote | Best Men's goal of 2026 Tottenham Hotspur",
       "feed_origin": "https://news.google.com/rss/search?q=site:tottenhamhotspur.com+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7260,6 +7270,16 @@
       "publisher": "https://www.marca.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Real Madrid have finalised the signing of JJ Gabriel - MARCA"
+    },
+    {
+      "desc": "Who was our Player of the Match v Sunderland? Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-31T19:01:12.101624+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPamk1UFJjdVdCUWNhZjNVeFc0VlVUdk5RbjZQMHBNMWV5TWZjdHV6dktrdzJqNGE4WDMzYzVla3pGcnA1bi1lTUx5d1p1S21EeEluQjBtT2g0OERvZDdnS3BGY2dNUzFwaFdHaWxpZHY3VTlzY1pld1c3WUk5WXhqdTd6SkhPWF9KWjBFeA?oc=5",
+      "published": "2026-12-31T16:01:21+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Who was our Player of the Match v Sunderland? - Manchester United"
     },
     {
       "desc": "Rayan Cherki's Manchester City Exit Stance Clarified by Fabrizio Romano in New Update Yahoo Sports",
@@ -7942,6 +7962,16 @@
       "title": "Report, reaction and highlights: Man Utd 2 Sunderland 0 - Manchester United"
     },
     {
+      "desc": "Pochettino provides Mount update Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-31T19:01:12.102047+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SQTY5QTRjbU5RQnBlYjVkT2hrTnRMa29YVEdfMDhnYWZ3QlRNNWtLT2F2ZFNFWUtSdjhhbE9zeE5Sdy1lMHZCNE9zNG04M3dsYUJ2dTh0TWwwdkh1T2lZZEVKZEx6eFRGaEh3bmk5SnozeHFTNnBCeVBtUm4?oc=5",
+      "published": "2026-12-31T11:17:19+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Pochettino provides Mount update - Manchester United"
+    },
+    {
       "desc": "Sir David Beckham's heartfelt tribute to Sir Alex Ferguson Manchester United",
       "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-31T18:30:47.834237+00:00",
@@ -8510,40 +8540,9 @@
       "publisher": "https://www.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Pochettino: Man Utd pushing for January signings - Manchester United"
-    },
-    {
-      "desc": "Cobham Next Gen vs Bournemouth: How to watch it live Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T05:30:46.496131+00:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUzhyN0Rnc21MbXFWblpNeHVQemFFUnMyVkFEcjRDQlR0MGRDbHR3OVNRLTBZMVZ4UmVlN3JoWnN4S3NhWU1HZ2VrSEdfTUxDMGd6LU1idVh5TU83R1ViNDFjbnByRFYyRkxFRjFVWTJzNE91OWpGOWRHNEFaMlk3WDRteXJWVGhEUkNMUTRPMzZldzk0T3VEVmVzaUJwZw?oc=5",
-      "published": "2026-12-31T03:14:57+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Cobham Next Gen vs Bournemouth: How to watch it live - Premier League"
-    },
-    {
-      "desc": "New Partner On Display At Everton's New Home Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T06:00:51.788521+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFYtQTcyYmhWaDRkblV1SFZVOVM0SzZTRjBmdUZaRFVEeVBLY1FBVXUyLUx3cHpteFl2WVBXY0FrcUpjcnB0ejVIWXJYNWRtMk43VGl1dWhrcWR0YktMdkxXWDRiNnUtMGxCNDNTUUZ6MWl0WUFaaGd5OU91ZTB3cjY2YWROSUpHMW9sNDJmZl9oZFE?oc=5",
-      "published": "2026-12-31T03:08:07+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "New Partner On Display At Everton's New Home - Premier League"
-    },
-    {
-      "desc": "Gallery: 40 Fulham snaps to finish off 2026 Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T06:00:51.788553+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWURxa1ZIM19DYnVKd2pCZU5kMHBsV3d1MGF4SkJpRUU4YWZJYnlHMVltWUNtTDY3aFM5M3ZJcGFud1YtVDl4RndXcWY4SFd1M1ExOGtMb2NfbEFDUzFZSUNNczdXMVRBcFdOTXp0bXVfemREcm1YUzgtcmw3YktySjZsZ1RVU2ZkSEU3QQ?oc=5",
-      "published": "2026-12-31T03:06:41+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Gallery: 40 Fulham snaps to finish off 2026 - Arsenal.com"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41203906/man-city-statement-decisions-officials-arsenal-draw",
     "https://www.dailymail.com/sport/football/article-16331123/man-city-penalty-gyokeres-anderson-arsenal-gvardiol.html",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3Zuc1k1QlVQNC12MFM4R3JJTGZILUNpbkZ0TWk0ejljdVYzVTJLWFRrVUVtdXJQOFVIWFZKYzBfUlpqc0NBOGVna2k4VDduN190SGRGRjNoRGxoRHA0cEJ5dUJLSXRSNUNESGFoQUFqUTZaeGJCRFViZzFuRUM5bnN5SUwzQXdsUWxYaHVVUUJENGRIVklr",
     "https://www.thesun.co.uk/sport/41204948/manuel-neuer-cake-injury-bayern-munich",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd3lETjdXaEdDdmtCVzNZRmlJNDJSb201eVN3V2tUdXVaUjlsTE5qTmZtaXVoYWY5ZFJyTUhHd1Q4Nkw5d1o4QUZlWnJCZ3p0Q0lIWmhfczFZVHRBRU1wSHprMjNpNFNaM09US0h5ZUZnNGppd01ZV3Z3ZVFfX0w3aXd4ZXZIUDZxY1h3UlV6RQ",
     "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG53SFQ1S2MtaGRKZUxGN2lPVnJvRWI4NEhqYXRMOWJKNGxfQjhaN0pJZkJkVncxVG1OQVRuSVRBZUF1TmVROVBnSExqaFZDcUxJRkxrS3NfMDdMT1ZPdFdxbUQwalNVQnZESGJhMW9PWVNDLUt6c0xJNEZUWEN0eVp2WklsWGN6dUtCNUx4VldPSlZD",
-    "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro"
+    "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+    "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo"
   ],
   "s_overflow": {},
   "schema_version": 4
