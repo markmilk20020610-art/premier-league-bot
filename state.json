@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 11,
+        "calls": 12,
         "errors": 0,
-        "requests": 11
+        "requests": 12
       }
     },
-    "calls": 11,
+    "calls": 12,
     "date": "2027-01-01",
     "errors": 0,
-    "input_tokens": 67598,
-    "output_tokens": 6875,
-    "requests": 11
+    "input_tokens": 73655,
+    "output_tokens": 7592,
+    "requests": 12
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -402,41 +402,6 @@
       "telegram_message_id": 525,
       "title": "阿尔特塔：道曼是特殊天才，阿森纳必须用好他",
       "updated_at": "2026-12-29T16:30:48.953689+00:00"
-    },
-    "0cee4c20dc3b": {
-      "article_title": "Man City will take action and demand 'full explanation' as boss Enzo Maresca hits out after side are denied 'blatant' last-minute penalty ag",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "179075561b9b266e",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 288
-        }
-      ],
-      "created_at": "2026-11-30T01:00:57.916066+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "d69287b789dec8af",
-      "event_id": "0cee4c20dc3b",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-30T01:00:57.916066+00:00",
-          "origin": "created",
-          "title": "Man City will take action and demand 'full explanation' as boss Enzo Maresca hits out after side are denied 'blatant' last-minute penalty ag",
-          "url": "https://www.dailymail.com/sport/football/article-16331123/man-city-penalty-gyokeres-anderson-arsenal-gvardiol.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16331123/man-city-penalty-gyokeres-anderson-arsenal-gvardiol.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 288,
-      "title": "曼城就绝杀点球被漏判向裁判机构发函讨要说法",
-      "updated_at": "2026-11-30T01:00:58.582874+00:00"
     },
     "0dff073ff9a4": {
       "article_title": "Manchester City accountants under investigation and facing potential career-ending bans in latest damning blow to club as they fight financi",
@@ -2747,6 +2712,41 @@
       "telegram_message_id": 440,
       "title": "英超比赛用球被调查：多场比赛出现漏气",
       "updated_at": "2026-12-18T14:00:59.800907+00:00"
+    },
+    "69828c6f4864": {
+      "article_title": "Alexis Sanchez to have £3m-a-year MLS contract TORN UP after no goals or assists in 17 games: Man United flop, 38, faces another termination",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "c9179f547f0a4eef",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 551
+        }
+      ],
+      "created_at": "2026-12-31T21:00:50.339315+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "14e6bf20a1812796",
+      "event_id": "69828c6f4864",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-31T21:00:50.339315+00:00",
+          "origin": "created",
+          "title": "Alexis Sanchez to have £3m-a-year MLS contract TORN UP after no goals or assists in 17 games: Man United flop, 38, faces another termination",
+          "url": "https://www.dailymail.com/sport/football/article-16404267/alexis-sanchez-mls-contract-terminated.html"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.dailymail.com/sport/football/article-16404267/alexis-sanchez-mls-contract-terminated.html",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 551,
+      "title": "桑切斯MLS合同被撕毁，38岁再失业",
+      "updated_at": "2026-12-31T21:00:51.000251+00:00"
     },
     "69dd3f68f160": {
       "article_title": "Breakout World Cup star's wife dies aged just 35: Julian Quinones in mourning days after spending Christmas with their children",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-31",
-  "last_scan_at": "2026-12-31T20:30:39.343512+00:00",
+  "last_scan_at": "2026-12-31T21:00:45.761256+00:00",
   "last_summary_sent_at": "2026-12-30T22:01:31.200836+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,26 @@
     "updated_at": "2026-12-30T22:01:31.179140+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-31T21:00:45.763041+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T20:39:11+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip"
+    },
+    {
+      "desc": "David Ornstein: Everton submit official offer for player as green-light given for talks Football FanCast",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-31T21:00:45.763059+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcjNhXzhuRUZ3bnZRYXR6bzBEaGFTQjd3UlQ1bm1nUnBpTTFYOF9yYUtKbWpiZi15VmRyUm9PMHNoWlJvX05KeXkyYUZaZThhSXJFMEpMX1RsQ3JlMlBvcHBfOFg5b29fSWFSM0pNYzJ1NW9zU0tJX3dEYjBSbi1aajhacWM0bXY4VF80bzFzV2p4UQ?oc=5",
+      "published": "2026-12-31T20:30:18+00:00",
+      "publisher": "https://www.footballfancast.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "David Ornstein: Everton submit official offer for player as green-light given for talks - Football FanCast"
+    },
     {
       "desc": "Everton Submit 35 Million Euro Bid for Espanyol Striker Fernandez cwibc.co.id",
       "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7190,6 +7210,16 @@
       "publisher": "https://www.nytimes.com",
       "source": "https://rsshub.app/twitter/user/David_Ornstein",
       "title": "Everton given permission to hold talks with Espanyol’s Roberto Fernandez - The New York Times"
+    },
+    {
+      "desc": "Pochettino: The energy is unbelievable Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-31T21:00:45.763282+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXZKU1ExZ3lXUXpWb3FYQ1NHQnc4WDJOZ25kVTRYcGp2NEQtemJlWTBRRGxUU3RoZVZxNGVBZVkySzZhcWNjckFIUGJaSDhKSmdINE5sZWp1c0o2ODNhdDRJbkdqd3N5RW1zellycFlfU3hDSDVWX085UjI4SmdiNzJabTktbmVMZS1WOEhoNkRodw?oc=5",
+      "published": "2026-12-31T18:44:09+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Pochettino: The energy is unbelievable - Manchester United"
     },
     {
       "desc": "ALEXIS SANCHEZ will reportedly spend the New Year UNEMPLOYED after being let go following a disastrous spell with his fo",
@@ -8510,40 +8540,9 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Transfer sagas and wonder kids - young players to watch in 2027"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2026-12-31T09:00:53.922525+00:00",
-      "link": "https://www.skysports.com/football/live-blog/12040/13567422/scottish-premiership-goals-and-free-match-highlights-of-every-game-in-2026-27-season",
-      "published": "2026-12-31T08:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "FREE Scottish Premiership highlights"
-    },
-    {
-      "desc": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-31T08:00:52.942921+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T07:56:20+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights"
-    },
-    {
-      "desc": "TIM REAM was left drenched by a sprinkler after making an appearance at Fulham. The club legend was joined by his childr",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-31T08:00:52.942957+00:00",
-      "link": "https://www.thesun.co.uk/sport/41569386/fulham-arsenal-tim-ream-interview-award/",
-      "published": "2026-12-31T07:55:16+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Fulham legend and his kids drenched by sprinkler while being interviewed on Craven Cottage pitch at half-time"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16331123/man-city-penalty-gyokeres-anderson-arsenal-gvardiol.html",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3Zuc1k1QlVQNC12MFM4R3JJTGZILUNpbkZ0TWk0ejljdVYzVTJLWFRrVUVtdXJQOFVIWFZKYzBfUlpqc0NBOGVna2k4VDduN190SGRGRjNoRGxoRHA0cEJ5dUJLSXRSNUNESGFoQUFqUTZaeGJCRFViZzFuRUM5bnN5SUwzQXdsUWxYaHVVUUJENGRIVklr",
     "https://www.thesun.co.uk/sport/41204948/manuel-neuer-cake-injury-bayern-munich",
     "https://www.skysports.com/football/news/12040/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG53SFQ1S2MtaGRKZUxGN2lPVnJvRWI4NEhqYXRMOWJKNGxfQjhaN0pJZkJkVncxVG1OQVRuSVRBZUF1TmVROVBnSExqaFZDcUxJRkxrS3NfMDdMT1ZPdFdxbUQwalNVQnZESGJhMW9PWVNDLUt6c0xJNEZUWEN0eVp2WklsWGN6dUtCNUx4VldPSlZD",
     "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
-    "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo"
+    "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo",
+    "https://www.dailymail.com/sport/football/article-16404267/alexis-sanchez-mls-contract-terminated.html"
   ],
   "s_overflow": {},
   "schema_version": 4
