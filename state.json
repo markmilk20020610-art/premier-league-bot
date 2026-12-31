@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 30,
+        "calls": 31,
         "errors": 0,
-        "requests": 30
+        "requests": 31
       }
     },
-    "calls": 30,
+    "calls": 31,
     "date": "2026-12-31",
     "errors": 0,
-    "input_tokens": 193170,
-    "output_tokens": 19684,
-    "requests": 30
+    "input_tokens": 199928,
+    "output_tokens": 20200,
+    "requests": 31
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -297,6 +297,41 @@
       "telegram_message_id": 287,
       "title": "曼城就争议判罚向Pro Ref发正式函件，要求解释",
       "updated_at": "2026-11-29T23:58:18.490463+00:00"
+    },
+    "0af3e793897f": {
+      "article_title": "Bruno is the PFA Players' Player of the Year - Premier League",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "85dc0fea30d62b1f",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 545
+        }
+      ],
+      "created_at": "2026-12-31T05:30:49.200012+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "08fa0c6385341272",
+      "event_id": "0af3e793897f",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-31T05:30:49.200012+00:00",
+          "origin": "created",
+          "title": "Bruno is the PFA Players' Player of the Year - Premier League",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaldYX1hsVzhheHhGY0d4alI1SEhra0twWnQtNmlmZU1ubExJcm9JX3dBTDJFYmlERF9EM3I0ZGZHYmJyQW9SR25vQ3FOY3JwM0E1VUhROUNHYkRCT2dDY2ZsUjN1VlpBNUZfZHNuSHhQSWlqb3o3cXFlOTlDcVFmc3JqcW10a2dfd1V4eVdHMTBLNUU"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaldYX1hsVzhheHhGY0d4alI1SEhra0twWnQtNmlmZU1ubExJcm9JX3dBTDJFYmlERF9EM3I0ZGZHYmJyQW9SR25vQ3FOY3JwM0E1VUhROUNHYkRCT2dDY2ZsUjN1VlpBNUZfZHNuSHhQSWlqb3o3cXFlOTlDcVFmc3JqcW10a2dfd1V4eVdHMTBLNUU",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 545,
+      "title": "布鲁诺当选PFA年度最佳球员",
+      "updated_at": "2026-12-31T05:30:50.713181+00:00"
     },
     "0b317857e806": {
       "article_title": "De Zerbi tells Udogie ‘if you have something to say, you know where I am’ after Spurs star wiped club from Instagram",
@@ -6703,41 +6738,6 @@
       "title": "诺维奇主帅克莱门特因病休养离队",
       "updated_at": "2026-12-07T09:43:03.530808+00:00"
     },
-    "f173d2fcc406": {
-      "article_title": "Bristol Rovers confirm Steve Evans exit amid ‘talks with Chelsea and England legend’ to take over as manager",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "741e3729e8640bec",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 278
-        }
-      ],
-      "created_at": "2026-11-29T13:01:06.576741+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "6245f84a23a79928",
-      "event_id": "f173d2fcc406",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-29T13:01:06.576741+00:00",
-          "origin": "created",
-          "title": "Bristol Rovers confirm Steve Evans exit amid ‘talks with Chelsea and England legend’ to take over as manager",
-          "url": "https://www.thesun.co.uk/sport/41198361/bristol-rovers-steve-evans-sacked-ashley-cole"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41198361/bristol-rovers-steve-evans-sacked-ashley-cole",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 278,
-      "title": "布里斯托流浪者解雇史蒂夫·埃文斯，阿什利·科尔被曝洽谈接任",
-      "updated_at": "2026-11-29T13:01:07.297362+00:00"
-    },
     "f1778aae2886": {
       "article_title": "Enzo Maresca insists he can NOT shed light on acrimonious Chelsea exit as Man City boss reveals explosive fallout with Stamford Bridge bosse",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-31",
-  "last_scan_at": "2026-12-31T05:00:47.850793+00:00",
+  "last_scan_at": "2026-12-31T05:30:46.493163+00:00",
   "last_summary_sent_at": "2026-12-30T22:01:31.200836+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,36 @@
     "updated_at": "2026-12-30T22:01:31.179140+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Man City review of 2026: End of the Guardiola era, legends depart and one huge off-field story The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-31T05:30:46.496057+00:00",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ySHF0ZXhzem5aM1hyUXZPZUFDN241aDlVbDlZVjhxNUVSb1NKdXdDWmRxVWszUm9PSkRQVFhaOXhmb1UyQUhlYS1yZkhvWEMzRFo3S0JRNFBfbWNJZHNBcGlUMnBDQ3htOUpYSno4S21lWjYtYy05QjZVZHNXZw?oc=5",
+      "published": "2026-12-31T05:16:22+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "Man City review of 2026: End of the Guardiola era, legends depart and one huge off-field story - The New York Times"
+    },
+    {
+      "desc": "The best of 2026: Our staff pick their favourite pieces (by their colleagues) The New York Times",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-31T05:30:46.496108+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWE9GbDBaNXhXdi1ENnpuY3Rnemhsc3lFd2VaSW05QlF3V21XN1U1NWJhQWhqT09EUGpXWXJDVGZLd0tLXzA2ZUxGd2kycTRDVmYzNXZ1SkJuLVJtc3hvNmpWLUFEYVRXLTFTUE01djFsWGhhQmxtcUphNTMxUzJXSDN6NVY?oc=5",
+      "published": "2026-12-31T05:13:34+00:00",
+      "publisher": "https://www.nytimes.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "The best of 2026: Our staff pick their favourite pieces (by their colleagues) - The New York Times"
+    },
+    {
+      "desc": "Cobham Next Gen vs Bournemouth: How to watch it live Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-31T05:30:46.496131+00:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUzhyN0Rnc21MbXFWblpNeHVQemFFUnMyVkFEcjRDQlR0MGRDbHR3OVNRLTBZMVZ4UmVlN3JoWnN4S3NhWU1HZ2VrSEdfTUxDMGd6LU1idVh5TU83R1ViNDFjbnByRFYyRkxFRjFVWTJzNE91OWpGOWRHNEFaMlk3WDRteXJWVGhEUkNMUTRPMzZldzk0T3VEVmVzaUJwZw?oc=5",
+      "published": "2026-12-31T03:14:57+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Cobham Next Gen vs Bournemouth: How to watch it live - Premier League"
+    },
     {
       "desc": "Como posso assistir a City x Tottenham Hotspur pela TV ao redor do mundo? Manchester City FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7210,6 +7240,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Why Man Utd's January agenda hangs on Rashford's future"
+    },
+    {
+      "desc": "Man Utd: Romano reveals ex-Crystal Palace man 'ready' for Old Trafford move after 'decision made' Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-31T05:30:46.496411+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUNLOHFHNV9nT0JqV19UN01BYzVQWXc0ZFlfelFqbE9iVTNRU0hJaUc0eWo4WDNLVWNTSTJBMkNMMWJMVENNNkpvRklScnRnbGhmcUwySE5Xd1lNQ2NLVFdYMWJJaGhGUmlHbGVycHZMZUVfTkVYVFNUTlpEbnJCaWhhUGp0NmNmLW5Ta2lFS1hhRlVOMDliNnN1NUFiLTI3OF9KMnpoZURzR0hXM0FEOENzMXdfZw?oc=5",
+      "published": "2026-12-31T00:04:37+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Man Utd: Romano reveals ex-Crystal Palace man 'ready' for Old Trafford move after 'decision made' - Football365"
     },
     {
       "desc": "Manchester City vs Newcastle United Box Score - December 26, 2026 - The Athletic The New York Times",
@@ -8500,50 +8540,9 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Chelsea ‘accelerate transfer interest in £1million Oxford star Mo Missanga’ after already having bids knocked back"
-    },
-    {
-      "desc": "PAUL POGBA has sparked calls for a sensational third spell at Manchester United after fans spotted a telling detail in h",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-30T16:01:19.014351+00:00",
-      "link": "https://www.thesun.co.uk/sport/41562598/man-utd-fans-paul-pogba-patrice-evra-transfer-monaco/",
-      "published": "2026-12-30T15:44:50+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd fans say ‘bring him back’ after spotting detail in Paul Pogba’s Instagram post"
-    },
-    {
-      "desc": "A TRAGIC video shows the final moments of the doomed speedboat carrying a Brazilian goalkeeper moments before it capsize",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-30T16:01:19.014385+00:00",
-      "link": "https://www.thesun.co.uk/sport/41562318/skipper-arrested-speedboat-horror-accident-footballer-family/",
-      "published": "2026-12-30T15:41:49+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Final moments of doomed speedboat before horror accident killed footballer, 25, & family – as skipper arrested"
-    },
-    {
-      "desc": "NICK WOLTEMADE wants to stay at Juventus after enjoying an impressive run of form while on loan from Newcastle. The Germ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-30T15:30:49.104913+00:00",
-      "link": "https://www.thesun.co.uk/sport/41562330/nick-woltemade-transfer-decision-stay-juventus-newcastle/",
-      "published": "2026-12-30T15:22:21+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Nick Woltemade makes transfer admission after leaving Newcastle for Juventus loan"
-    },
-    {
-      "desc": "Get your tickets for WSL clash with Man City Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-30T17:30:46.243430+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2s1ZGZfMnVqTVB3RlU1dU5iN0NxdXlSUmtLWTc0QXVjY0JuaUltOUlRSHYyYVhtOTVHQ2FDS0pIdW9SdlhncTNNSGRFVHNIX0wxWEgzYjc4OTNBMFhMZU13S1ZPdDhPVFNCU0lSTDM5ajNhd1JkYlp4QlppalRmWjdMbHIwWHE5SExBYTF5bw?oc=5",
-      "published": "2026-12-30T15:12:49+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Get your tickets for WSL clash with Man City - Arsenal.com"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41198361/bristol-rovers-steve-evans-sacked-ashley-cole",
     "https://www.thesun.co.uk/sport/41198744/everton-liverpool-jeremie-frimpong-dominik-szoboszlai",
     "https://www.thesun.co.uk/sport/41201870/arsenal-vs-man-city-controversy-timber-hair-pull-doku",
     "https://www.thesun.co.uk/sport/41201799/mikel-arteta-touchline-ban-arsenal-man-city-brentford",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo",
     "https://www.thesun.co.uk/sport/41564191/nottingham-forest-man-utd-dougie-freedman-crystal-palace",
     "https://www.skysports.com/football/fulham-vs-arsenal/report/559618",
-    "https://www.thesun.co.uk/sport/41568381/myles-lewis-skelly-arsenal-transfer-mikel-arteta"
+    "https://www.thesun.co.uk/sport/41568381/myles-lewis-skelly-arsenal-transfer-mikel-arteta",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaldYX1hsVzhheHhGY0d4alI1SEhra0twWnQtNmlmZU1ubExJcm9JX3dBTDJFYmlERF9EM3I0ZGZHYmJyQW9SR25vQ3FOY3JwM0E1VUhROUNHYkRCT2dDY2ZsUjN1VlpBNUZfZHNuSHhQSWlqb3o3cXFlOTlDcVFmc3JqcW10a2dfd1V4eVdHMTBLNUU"
   ],
   "s_overflow": {},
   "schema_version": 4
