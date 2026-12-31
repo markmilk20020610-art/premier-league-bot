@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2027-01-01",
     "errors": 0,
-    "input_tokens": 19137,
-    "output_tokens": 1644,
-    "requests": 3
+    "input_tokens": 25229,
+    "output_tokens": 2315,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -5583,41 +5583,6 @@
       "title": "曼联防线闹剧：马奎尔与希文比赛中头部相撞",
       "updated_at": "2026-12-13T22:01:00.399388+00:00"
     },
-    "cc6b3d5d1944": {
-      "article_title": "Man Utd ‘plotting shock January transfer for banished Tottenham forward Richarlison’ in relegation battle",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "307542c8dae00a61",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 286
-        }
-      ],
-      "created_at": "2026-11-29T23:00:57.054391+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "fa3a1659798b181e",
-      "event_id": "cc6b3d5d1944",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-29T23:00:57.054391+00:00",
-          "origin": "created",
-          "title": "Man Utd ‘plotting shock January transfer for banished Tottenham forward Richarlison’ in relegation battle",
-          "url": "https://www.thesun.co.uk/sport/41204151/man-utd-target-tottenham-richarlison"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41204151/man-utd-target-tottenham-richarlison",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 286,
-      "title": "曼联酝酿一月突袭热刺弃将理查利森",
-      "updated_at": "2026-11-29T23:00:57.673660+00:00"
-    },
     "cc9e461e31f7": {
       "article_title": "Man Utd’s day goes from bad to worse as Leny Yoro forced off just THREE minutes into delayed Coventry clash",
       "attempts": 1,
@@ -6773,6 +6738,41 @@
       "title": "恩佐·马雷斯卡谈切尔西分手：像一场不愉快的离婚",
       "updated_at": "2026-12-12T04:01:02.335031+00:00"
     },
+    "f35c05b1f8c0": {
+      "article_title": "Real Madrid agree to sign Gabriel on three-year deal",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "c87f4200d402fe9f",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 549
+        }
+      ],
+      "created_at": "2026-12-31T17:30:47.731345+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "c0144d88c3f702da",
+      "event_id": "f35c05b1f8c0",
+      "evidence_refs": [
+        {
+          "added_at": "2026-12-31T17:30:47.731345+00:00",
+          "origin": "created",
+          "title": "Real Madrid agree to sign Gabriel on three-year deal",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 549,
+      "title": "皇马签下曼联16岁新星JJ·加布里埃尔，三年合同落定",
+      "updated_at": "2026-12-31T17:30:48.385523+00:00"
+    },
     "f3da5dd96d43": {
       "article_title": "'My message was wrong': Fofana apologises to Chelsea fans over interview",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2026-12-31",
-  "last_scan_at": "2026-12-31T17:00:57.550168+00:00",
+  "last_scan_at": "2026-12-31T17:30:43.231159+00:00",
   "last_summary_sent_at": "2026-12-30T22:01:31.200836+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,106 @@
   },
   "news_pool": [
     {
+      "desc": "The 16-year-old, who has never played competitive senior football, walked out on United in September and has been traini",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-31T17:30:43.232950+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16404413/man-united-real-madrid-jj-gabriel.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-31T17:26:50+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Man United finally agree deal with Real Madrid for JJ Gabriel: 16-year-old yet to play a senior game signs three-year contract with signific"
+    },
+    {
+      "desc": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2026-12-31T17:30:43.232971+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T17:01:59+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Everton aiming to have new owners by summer 2027"
+    },
+    {
+      "desc": "JJ GABRIEL has officially been announced as a Real Madrid player following his Manchester United exit. Gabriel shocked t",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-31T17:30:43.232986+00:00",
+      "link": "https://www.thesun.co.uk/sport/41574160/real-madrid-sign-jj-gabriel-man-utd/",
+      "published": "2026-12-31T17:01:48+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "JJ Gabriel ANNOUNCED by Real Madrid as wonderkid, 16, completes transfer away from Man Utd"
+    },
+    {
+      "desc": "Real Madrid complete deal for J.J Gabriel -report Managing Madrid",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-31T17:30:43.233000+00:00",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SZkprVHRSenZfay1sSThVQThXbFNXTHlZbVdqWENCS2xyckNxZDdkU044MVRHT1VZeXJ4dl9yVVFuOGJBbzZUdzVYT1JiTDdmMnBtZWJLOFc0eElscGlQUmczVnJzN05CdFFvVDBuWXM2TXhLVzNXTA?oc=5",
+      "published": "2026-12-31T17:01:24+00:00",
+      "publisher": "https://www.managingmadrid.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Real Madrid complete deal for J.J Gabriel -report - Managing Madrid"
+    },
+    {
+      "desc": "LEWIS STEELE: The Friedkin Group recently celebrated their second anniversary as custodians of the Merseyside giants but",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-31T17:30:43.233017+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16404325/everton-new-owners-sell-february.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-31T17:00:52+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Everton expect to have new owners lined up by February - with at least TEN parties showing interest after Americans announced plans to sell"
+    },
+    {
+      "desc": "Despite spending north of £700million since winning the title 18 months ago, many fans believe more money is needed to t",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2026-12-31T17:30:43.233036+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16403997/Liverpool-transfer-news-Camara-Minteh-Elliott.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2026-12-31T17:00:46+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Liverpool transfer briefing: Latest on moves for Lamine Camara and Yankuba Minteh, two La Liga left backs on radar and Hull join race to res"
+    },
+    {
+      "desc": "CRISTIANO RONALDO'S Al-Nassr were victorious on Wednesday - lifting the Saudi Super Cup with a 3-1 victory over Al-Ahli.",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-31T17:30:43.233049+00:00",
+      "link": "https://www.thesun.co.uk/sport/41500016/most-decorated-footballers-cristiano-ronaldo/",
+      "published": "2026-12-31T17:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Most decorated footballers of all time as Cristiano Ronaldo draws level with Barcelona legend after Al-Nassr triumph"
+    },
+    {
+      "desc": "CHELSEA captain Moises Caicedo hailed wonderkid Chizzy Ezenwata after the teenager’s first-team debut. Ezenwata, 18, bec",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-31T17:30:43.233064+00:00",
+      "link": "https://www.thesun.co.uk/sport/41573708/chelsea-star-moises-caicedo-hails-wonderkid-chizzy-ezenwata/",
+      "published": "2026-12-31T17:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Latest Chelsea wonderkid Chizzy Ezenwata hailed by ‘proud’ Moises Caicedo as captain beams ‘he showed character we need’"
+    },
+    {
+      "desc": "MAX DOWMAN has been urged to follow in the footsteps of world teenage sensation Lamine Yamal after signing a £70,000-a-w",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2026-12-31T17:30:43.233078+00:00",
+      "link": "https://www.thesun.co.uk/sport/41574268/max-dowman-contract-david-raya-lamine-yamal-arsenal/",
+      "published": "2026-12-31T17:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Max Dowman, 17, told he can reach level of Lamine Yamal after signing £70,000-a-week Arsenal contract"
+    },
+    {
+      "desc": "Fabrizio Romano: Liverpool in direct talks over huge signing Yahoo Sports",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-31T17:30:43.233102+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZjFyQXg0V2g4OUlmMzk4NVY3OV9VcDVJM3hBeHJSTDYwdkpRTXZkRWV0YzVmSF9wc0ZXVi1FcWRlcXF6YnM0Ml9qR0VUVG5JZmd6cC1GNDIxcm9wS2Eyd1FnRnlsQXN2aUloN3F2MVV3Y2l3SUlOWkxtUkJwNWtUWTVfNmJXY3I2Y2cwODdkMmx1X3JUbndueDRn?oc=5",
+      "published": "2026-12-31T16:50:00+00:00",
+      "publisher": "https://sports.yahoo.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano: Liverpool in direct talks over huge signing - Yahoo Sports"
+    },
+    {
       "desc": "Fabrizio Romano confirms Man Utd star is joining Real Madrid – ‘here we go’ TEAMtalk",
       "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2026-12-31T17:00:57.553887+00:00",
@@ -7060,6 +7160,16 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Real Madrid agree to sign Gabriel on three-year deal"
+    },
+    {
+      "desc": "Man Utd: Romano reveals 'here we go' for first 2027 transfer as Real Madrid deal 'signed and sealed' Football365",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-31T17:30:43.233129+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSTFyaTJwVkFjYkpBRWJjS2pya0ktcFF1TUFPVlo4TS1wenRPM1NGWDV6WTFHbzViaF94WFZ2cVJXOWNoNXJfQWdjZE1XZzNnNENWdjUxYng3RXJqSktGeUdCcEJNQ1VyX3dnOUVhN0hvelpWVGUzSWtDVk5kRlNobTNRMlZ4WE1nbzFFY0NJUXlCUllVb0tMNF9ILUw0VGE1RzhOcjVNWlU1cl9udzFz?oc=5",
+      "published": "2026-12-31T16:26:07+00:00",
+      "publisher": "https://www.football365.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Man Utd: Romano reveals 'here we go' for first 2027 transfer as Real Madrid deal 'signed and sealed' - Football365"
     },
     {
       "desc": "Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
@@ -7180,6 +7290,16 @@
       "publisher": "https://www.tottenhamhotspur.com",
       "source": "https://rsshub.app/twitter/user/SpursOfficial",
       "title": "Win a signed Mateus Fernandes shirt - Tottenham Hotspur"
+    },
+    {
+      "desc": "Vote now: Liverpool's Player of the Month in December Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-31T17:30:43.233269+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcVNaUm9nTGgzcWlpWWFRT3lpckpVY293VVFLdWJBN3BoVmN3aTFYaGYxNlotRF9QazlWSTFFODMyTE9pNHRtTlRZMUtqMkxCNTBwZW1VeDVqeWtBb0ZyVjlncEVtQ0NtaHZOUnc2bjU3RWlCSHpkQlBzWFlnb3NLcGROdUlJLS1KRTVn?oc=5",
+      "published": "2026-12-31T15:15:55+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Vote now: Liverpool's Player of the Month in December - Liverpool FC"
     },
     {
       "desc": "Romano drops stunning Lukaku to Man Utd transfer update after green light to leave Fenerbahce Football365",
@@ -7750,6 +7870,16 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "Who was Liverpool's Player of the Match against Aston Villa? - Liverpool FC"
+    },
+    {
+      "desc": "Liverpool make Premier League history with comeback win at Aston Villa Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2026-12-31T17:30:43.233664+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRW9qWWhfMFduVmJRdkE2MjBBM2s0dHU5UW9wY2ZFUXJHUkJnaHJKaFdjX2NWcHBkQVhtTDB5LU5ZWUxweVl5QkgzcDBqcnhUX0c0WXFtMlREdUoyQndfTlgzbkFOZHNMbzBaOHNRZE5RUlFvNkV5MXVBbjV2cUZzbHl3UGlyRGN2bW1zcjBKdGY2T0xwTlhZQ2Z4VQ?oc=5",
+      "published": "2026-12-31T10:47:16+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Liverpool make Premier League history with comeback win at Aston Villa - Liverpool FC"
     },
     {
       "desc": "Maguire Penalty at Arsenal Was Wrong, Panel Rules, but VAR Cleared (31 December) The False 9",
@@ -8410,140 +8540,9 @@
       "publisher": "https://tickets.mancity.com",
       "source": "https://rsshub.app/twitter/user/ManCity",
       "title": "Tickets - Man City - Manchester City FC"
-    },
-    {
-      "desc": "Conor Bradley suspended for Liverpool v Brighton Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T07:30:46.388923+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa2k2QjNhODVtMW5jVGJ6R3MzUk0zR0dfNzgzaVpwMTNTc1NBa0RKeFJ0cENDZXdUS1JxdHE1MUdlclY3YTRHU29nUXdhOV9jT1F0MmYyTG85Zm41aVlXRi1aY3RkWDl4NFYyaUhaVFBDcGRnQ05wVTdjSlhOTEg3NlNoREFxbmh0Y1NhSHlrWnJGRXEwZkNHeUt3?oc=5",
-      "published": "2026-12-31T00:31:42+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Conor Bradley suspended for Liverpool v Brighton - Premier League"
-    },
-    {
-      "desc": "FPL Show: Free-Hit for only six or seven players Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T02:35:49.408648+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2cU83cUNVYWRTc2tyWWpIUWRyVnV1RWVRX0NGOUJfM3NxMUlvX2doUmJrUnZMTEdyRjRmS09BbG5tQjhDcmJKQVdkMlBKVmJGYXNjSktTaV9sTjVqZkJv?oc=5",
-      "published": "2026-12-31T00:30:49+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "FPL Show: Free-Hit for only six or seven players - Premier League"
-    },
-    {
-      "desc": "MAURICIO POCHETTINO appeared to rule out Marcus Rashford leaving Manchester United in January - and urged for \"common se",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-31T00:30:50.965732+00:00",
-      "link": "https://www.thesun.co.uk/sport/41568833/rashford-man-utd-transfer-pochettino/",
-      "published": "2026-12-31T00:26:39+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Pochettino makes decision on Rashford’s future and insists Man Utd transfer plans won’t change despite wins"
-    },
-    {
-      "desc": "Chelsea score FOUR in victory at Ipswich Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T07:00:50.811848+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZGxmUzBHbDNXa0ZzbkRuRkVmVHB5MGVrMEYxcDhkeXN3Zk1vRWMzaG1LaTEwNkMycXJYcWlYbl9kYkk1SDNnc2FYVjR6Q0QtQzJsWE1IRURMemtjT1BrWFgxLXE0TUpYMVd3eWZLTEZNZG9JUzlVd09rSWFQM0RwSDJBcjJ2aXp4T3B5bnNWMA?oc=5",
-      "published": "2026-12-31T00:25:21+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Chelsea score FOUR in victory at Ipswich - Premier League"
-    },
-    {
-      "desc": "Highlights: Fulham 1-2 Arsenal Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T00:30:50.965768+00:00",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpWVBITGtzLUlyallvdVptNTFxTFpYNUpGN0RiYk9OZ0Q3bDB6aHJ1OVI4Z2lDNngxQ1ZNbWtieWRIVDZiRC1iQW1zc0FXWDVXdldnMkNBbEJ4eW9mWm8waWpTclFTcjhHZ0RuNFdkdmMzRlAzNF9ONnNvNA?oc=5",
-      "published": "2026-12-31T00:23:15+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Highlights: Fulham 1-2 Arsenal - Arsenal.com"
-    },
-    {
-      "desc": "Arsenal News Today: Fulham Win, Lewis-Skelly Talk, Dowman Praise (31 December) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T00:30:50.965798+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05UDV6dlhRSnpSS0JaX08wV2pybkNKZjZYVHlrY0dxd3NJS1RtdTg3cHhDS0RzRnRvcTNYOEdKbGRSdWZ1MjBFNGZmSnN2VWhpY0NTZHRNSzZBZ3VzQWNDTnZXMzBVQjRpb2E4UWMtUGVaenZDM1RVZUJB?oc=5",
-      "published": "2026-12-31T00:20:52+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "Arsenal News Today: Fulham Win, Lewis-Skelly Talk, Dowman Praise (31 December) - The False 9"
-    },
-    {
-      "desc": "The FA Cup: City's all-time stats and facts Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T05:00:47.852852+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0VNN3RtTElNbFB4NTgwVUl1eFlkUzBtek9kYmlPNVVUSkRuOVFUR0pHSDVYY3BaSFJwVVNTT2ZIMlVidnFPVzViYXh0VjFFQ2Z3Wmd4ZmVTV29sZ21ERTZiM3UyVWNjTUNhZFpMcm9wQTBsRXlqSWhtU3duOW9qVUJrQVhRejBOOUE4NlEyYTg?oc=5",
-      "published": "2026-12-31T00:19:28+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "The FA Cup: City's all-time stats and facts - Premier League"
-    },
-    {
-      "desc": "Wolves Express | Racking up the wins Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T02:00:52.565301+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNUo2LXFzSFYxLXU4VGhwT2NBSHJJVEpSNGxKejRGMnZ1cExldXNma2pXMEUwUmpWeW5CT3g2TGVJb1RfbUU2SmdzdVRCS1JqLWtYYTNvNnBwZEdlS1BidkpkVHJpTEZEaHNES1pLaU0tbzlWb2MzS2hHZkszYWFnZnlfNy10cUE?oc=5",
-      "published": "2026-12-31T00:19:20+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Wolves Express | Racking up the wins - Premier League"
-    },
-    {
-      "desc": "Reds bowled over by India's visit Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T07:00:50.811887+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFlCdnVUcUNyVTE3bWE0eDZlcWtaQWxUTlN2R184UEg1NHRrWE03cGkwV3RmX09weDNrM2JtNHY4b0l6TXR3eU1jLTZlV3lPajJNbTFlak5ZWHpmWm1RTTlBblhYV05aTnNJQ2ZwRGRQcXdPdDNsTmZmRVhhTU5YQlh3d3E?oc=5",
-      "published": "2026-12-31T00:17:55+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Reds bowled over by India's visit - Premier League"
-    },
-    {
-      "desc": "Conor Bradley fitness update Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T06:30:53.160517+00:00",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03VWVHMW5KRXNHWjd3ZlN5M1ZBcEVwYUlidTdTOEVCZTRwU2JQd3RlWlBiMnBFS2x5S0FJa1FTd3FrSFRNTWNMb0FDMUk2anRFZ2lYS3A5NFJHSk40d2d2SVJnZ3hvSXhPb2NTLUZzTjhUUzJta2JOZUJlMUkyeUE?oc=5",
-      "published": "2026-12-31T00:13:55+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Conor Bradley fitness update - Premier League"
-    },
-    {
-      "desc": "LEWIS STEELE AT VILLA PARK: Liverpool looked down. But then came the moment of stupidity from Tyrone Mings that made wha",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-31T00:30:50.965837+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16396243/Liverpool-Tyrone-Mings.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-31T00:13:36+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Liverpool were on the ropes before Tyrone Mings' brainless red card sparked Aston Villa's spectacular collapse - as Reds close out the year "
-    },
-    {
-      "desc": "Key talking points from Wednesday's matches Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T06:00:51.788878+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXFIQTVGdlUzMGdWQmxEUmxHYkkyM2VXcnNVenNiaUFsZk5HTldDZnVWbm9JNFczYnpGby1NTzBoNXF4WGd1UUs1RGVGUE1FODVya1lhcGlVWDJxUXhMM1N0ZDIzaXFCWW5QUkI3cy10X1IwV2ZLczhVTFR6dGg1TXF0MmhualBESFl6VTd2TGw1dw?oc=5",
-      "published": "2026-12-31T00:12:18+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Key talking points from Wednesday's matches - Premier League"
-    },
-    {
-      "desc": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate t",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-31T00:30:50.965868+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T00:08:49+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Why Man Utd's January agenda hangs on Rashford's future"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41204151/man-utd-target-tottenham-richarlison",
     "https://www.thesun.co.uk/sport/41203906/man-city-statement-decisions-officials-arsenal-draw",
     "https://www.dailymail.com/sport/football/article-16331123/man-city-penalty-gyokeres-anderson-arsenal-gvardiol.html",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3Zuc1k1QlVQNC12MFM4R3JJTGZILUNpbkZ0TWk0ejljdVYzVTJLWFRrVUVtdXJQOFVIWFZKYzBfUlpqc0NBOGVna2k4VDduN190SGRGRjNoRGxoRHA0cEJ5dUJLSXRSNUNESGFoQUFqUTZaeGJCRFViZzFuRUM5bnN5SUwzQXdsUWxYaHVVUUJENGRIVklr",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaldYX1hsVzhheHhGY0d4alI1SEhra0twWnQtNmlmZU1ubExJcm9JX3dBTDJFYmlERF9EM3I0ZGZHYmJyQW9SR25vQ3FOY3JwM0E1VUhROUNHYkRCT2dDY2ZsUjN1VlpBNUZfZHNuSHhQSWlqb3o3cXFlOTlDcVFmc3JqcW10a2dfd1V4eVdHMTBLNUU",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd3lETjdXaEdDdmtCVzNZRmlJNDJSb201eVN3V2tUdXVaUjlsTE5qTmZtaXVoYWY5ZFJyTUhHd1Q4Nkw5d1o4QUZlWnJCZ3p0Q0lIWmhfczFZVHRBRU1wSHprMjNpNFNaM09US0h5ZUZnNGppd01ZV3Z3ZVFfX0w3aXd4ZXZIUDZxY1h3UlV6RQ",
     "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG53SFQ1S2MtaGRKZUxGN2lPVnJvRWI4NEhqYXRMOWJKNGxfQjhaN0pJZkJkVncxVG1OQVRuSVRBZUF1TmVROVBnSExqaFZDcUxJRkxrS3NfMDdMT1ZPdFdxbUQwalNVQnZESGJhMW9PWVNDLUt6c0xJNEZUWEN0eVp2WklsWGN6dUtCNUx4VldPSlZD"
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG53SFQ1S2MtaGRKZUxGN2lPVnJvRWI4NEhqYXRMOWJKNGxfQjhaN0pJZkJkVncxVG1OQVRuSVRBZUF1TmVROVBnSExqaFZDcUxJRkxrS3NfMDdMT1ZPdFdxbUQwalNVQnZESGJhMW9PWVNDLUt6c0xJNEZUWEN0eVp2WklsWGN6dUtCNUx4VldPSlZD",
+    "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro"
   ],
   "s_overflow": {},
   "schema_version": 4
