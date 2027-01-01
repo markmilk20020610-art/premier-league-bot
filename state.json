@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 16,
+        "calls": 17,
         "errors": 0,
-        "requests": 16
+        "requests": 17
       }
     },
-    "calls": 16,
+    "calls": 17,
     "date": "2027-01-02",
     "errors": 0,
-    "input_tokens": 94736,
-    "output_tokens": 9212,
-    "requests": 16
+    "input_tokens": 100410,
+    "output_tokens": 9825,
+    "requests": 17
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1068,6 +1068,41 @@
       "title": "裁判机构Pro Ref承认VAR漏判Gyokeres手球点球",
       "updated_at": "2026-12-03T12:01:05.568255+00:00"
     },
+    "23d09d33e6a9": {
+      "article_title": "Liverpool WIN Lamine Camara battle after Chelsea transfer collapse as midfielder tells Monaco he wants £47m Anfield move",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "dcbfb11a4c04b8f6",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 558
+        }
+      ],
+      "created_at": "2027-01-01T23:30:44.028314+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "c21addea1001a077",
+      "event_id": "23d09d33e6a9",
+      "evidence_refs": [
+        {
+          "added_at": "2027-01-01T23:30:44.028314+00:00",
+          "origin": "created",
+          "title": "Liverpool WIN Lamine Camara battle after Chelsea transfer collapse as midfielder tells Monaco he wants £47m Anfield move",
+          "url": "https://www.thesun.co.uk/sport/41590272/liverpool-win-lamine-camara-transfer-battle-chelsea"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://www.thesun.co.uk/sport/41590272/liverpool-win-lamine-camara-transfer-battle-chelsea",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 558,
+      "title": "利物浦接近4700万镑签下摩纳哥中场拉明·卡马拉",
+      "updated_at": "2027-01-01T23:30:44.599759+00:00"
+    },
     "2b38c10dbb37": {
       "article_title": "Mauricio Pochettino demands ‘clinical’ January transfer window to save Man Utd from catastrophic relegation",
       "attempts": 1,
@@ -1627,41 +1662,6 @@
       "telegram_message_id": 373,
       "title": "西汉姆联内部混乱：半空球场、斯科特·帕克承压、球迷怪罪球童",
       "updated_at": "2026-12-09T12:01:10.048816+00:00"
-    },
-    "4183ab2c68ae": {
-      "article_title": "Manchester City contact Pro Ref seeking clarity over five incidents vs. Arsenal - The New York Times",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "766c68dacd49cb8d",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 293
-        }
-      ],
-      "created_at": "2026-11-30T18:01:09.783476+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "76245bfc458d1661",
-      "event_id": "4183ab2c68ae",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-30T18:01:09.783476+00:00",
-          "origin": "created",
-          "title": "Manchester City contact Pro Ref seeking clarity over five incidents vs. Arsenal - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjZKYzlWZmNJbFVpX2NXVWxXRzZqUVdSc2c1eXV1OG5QdzluMDJOQ0tJRUlRa00yMWE0d2Y2SnJSMHBVNVY3NkEyZ0d3ZmxkeGE3eXlGX2owTE52Rk1CNks0LWZPN1ZGeUZQdXJNOEhNUWlFeEpUaFBnb2sxVkU1QzQxbjRNRmVUTzQtWEJTWQ"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjZKYzlWZmNJbFVpX2NXVWxXRzZqUVdSc2c1eXV1OG5QdzluMDJOQ0tJRUlRa00yMWE0d2Y2SnJSMHBVNVY3NkEyZ0d3ZmxkeGE3eXlGX2owTE52Rk1CNks0LWZPN1ZGeUZQdXJNOEhNUWlFeEpUaFBnb2sxVkU1QzQxbjRNRmVUTzQtWEJTWQ",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 293,
-      "title": "曼城就对阵阿森纳五次争议判罚联系Pro Ref寻求澄清",
-      "updated_at": "2026-11-30T18:01:10.538894+00:00"
     },
     "441adcfc873e": {
       "article_title": "Classy Pochettino immediately consoles Ayden Heaven after Man Utd star’s horror miss against RB Leipzig",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2027-01-02",
-  "last_scan_at": "2027-01-01T23:00:49.907836+00:00",
+  "last_scan_at": "2027-01-01T23:30:40.325795+00:00",
   "last_summary_sent_at": "2027-01-01T22:01:16.385452+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,56 @@
     "updated_at": "2027-01-01T22:01:16.361813+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Andoni Iraola Press Conference | Liverpool vs Coventry City | Premier League Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T23:30:40.329487+00:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53YkkxcjZVdC1ubnd3Vm1Bd2NOM1VscWhXcXNFa3l0NjhYazFkQ2x6eDJtaHFjZzFhMzVXc3FiMjQ5WEZEZEFPOVlvbnFvcTJpUUZfWXl4Ty13dHh0QTBsam1mRUZoZEVOVHpycE03ZEM3S3VhTk1xUHh3bw?oc=5",
+      "published": "2027-01-01T23:25:56+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Andoni Iraola Press Conference | Liverpool vs Coventry City | Premier League - Liverpool FC"
+    },
+    {
+      "desc": "Inside: Aston Villa 2-5 Liverpool | Ending 2026 with a BIG Win! Liverpool FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T23:30:40.329523+00:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnQ01oRDVzcXBVR1dMTFo5ay1pZndYclBPbThERmd5MG5EY1VOekFYVDRpTnFTb0NFbVowZEIwZkY1eW5ycmRlTS03RXNNNm83RjNrb0tTaDBPYWsxUHlkcDFmSEd2T05sbUszRzd1TEo4emtZMURMOTdOYw?oc=5",
+      "published": "2027-01-01T23:25:29+00:00",
+      "publisher": "https://www.liverpoolfc.com",
+      "source": "https://rsshub.app/twitter/user/LFC",
+      "title": "Inside: Aston Villa 2-5 Liverpool | Ending 2026 with a BIG Win! - Liverpool FC"
+    },
+    {
+      "desc": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2027-01-01T23:30:40.329557+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T23:17:56+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta"
+    },
+    {
+      "desc": "Arteta gives fitness update on Saka and Rice Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T23:30:40.329652+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTzYtRWNPRlBhbFBrWGRrcVRFakhoSm9Vb3Z0bGxKcXU1al9WR1dVbDN5d05oRlpEYTZYX1VLQUZTeGxTeTRUbjhtTFh2dkNYTVZfNjVBa1hZRUhjZXJpbEdRRHd0M2ZSdmFRYzNJODJuelV2dm5pNm5ETWdralFZQUJha1Jpbmx6MmQzQnFMbw?oc=5",
+      "published": "2027-01-01T23:05:18+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Arteta gives fitness update on Saka and Rice - Arsenal.com"
+    },
+    {
+      "desc": "عرض نقاط الجولة الأخيرة Fantasy Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T23:30:40.329679+00:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pc0VYTk5QX05wemRkZ0ZRaklNYy1sR1lhQXBqT3cwS0NrTGVxcjFCZ3ZsNmc4M0ZkTHpNWjFYZnpoTVA5eEU2MTJlLVVja1NQbzU3WFJTSEhwVDBqWUIzMk1XdXhXcFNlblRB?oc=5",
+      "published": "2027-01-01T23:04:34+00:00",
+      "publisher": "https://fantasy.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "عرض نقاط الجولة الأخيرة - Fantasy Premier League"
+    },
     {
       "desc": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -7142,6 +7192,16 @@
       "title": "Cracking defence, question marks in midfield & unbalanced attack.. can Arteta get Arsenal machine firing once again?"
     },
     {
+      "desc": "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revea",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2027-01-01T23:30:40.329871+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+      "published": "2027-01-01T22:17:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Calvert-Lewin: Scoring against Everton was about more than football"
+    },
+    {
       "desc": "IT was a New Year's Day to forget for Lincoln City who kicked off 2027 with a bizarre own-goal to top off a 3-0 loss awa",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2027-01-01T22:30:43.512026+00:00",
@@ -7180,6 +7240,26 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Calvert-Lewin shines as Leeds thrash Everton on poor night for Pickford"
+    },
+    {
+      "desc": "Fabrizio Romano: Liverpool may face imminent January exit LiveScore",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T23:30:40.329974+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMGwyQTRJakNzdThxbGs4djdfWDdJR24xbHV4bU8yT3FOMzdQZHNYQkVOR2JJbjNIRFJZeWtPeUFpQTVtMWFBNVVZRXAyLUVkUmZkZGRvNUFiUjZUclNmVTVYRHJiNEdZTWxOWG1RTXJnekNNVG5OLTR3RzdLVEdWWmlKRW45d3F0dzBzcDllX3VJRG1tSFljWnQ2bm5fUllVYkRtcGlWNEFJSXpDZ0ZGSzBCT0ExckNJRG1kWnF0MHJmTDd5V0ZRSVEzUnV3WWs1YnVB?oc=5",
+      "published": "2027-01-01T21:38:35+00:00",
+      "publisher": "https://www.livescore.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano: Liverpool may face imminent January exit - LiveScore"
+    },
+    {
+      "desc": "1968 Suite Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T23:30:40.330018+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84eE5QUXVkN0tTWFhrVWxfbE16MndUZWhkTzJXbTZ4SVlicWhrUlg3ZXBueDdjMW1sX25OLUJiTmE0MUhsdU44MkJQUjdSQkdwQWU2TXo4bw?oc=5",
+      "published": "2027-01-01T21:18:48+00:00",
+      "publisher": "https://events.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "1968 Suite - Manchester United"
     },
     {
       "desc": "Tottenham must react fast as Everton trigger Roberto Fernadnez release clause Spurs Web",
@@ -8460,90 +8540,9 @@
       "publisher": "",
       "source": "https://www.dailymail.com/sport/football/index.rss",
       "title": "Sports stars and their WAGs celebrate the New Year: Phil Foden hosts family party while World Cup villain Enzo Fernandez poses with his chil"
-    },
-    {
-      "desc": "MANCHESTER CITY are looking to return to winning ways when hosting Tottenham in the Premier League on Sunday. To kicksta",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2027-01-01T09:30:41.605034+00:00",
-      "link": "https://www.thesun.co.uk/sport/41563206/man-city-tottenham-goal-betting-offer/",
-      "published": "2027-01-01T09:00:00+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man City vs Tottenham: Get 50/1 for a goal to be scored in Premier League Super Sunday match | Sky Bet"
-    },
-    {
-      "desc": "Carrington Tours: Lammens shows Foster around Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T10:30:38.916212+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNYjVDdzlTRGM1UjVkWVB6Mks5VVRVbV9ZUHE0d0loTERVTUtFXzNLSFMxbDFnSXV1UEFwQWY1QnQ4VENqeUk1dUw5dmJFaEpQS1ZsNnRScndxTWVJcWtzc2NRQTBLLWJpN29YMC00RXNObTlfcVNUTDg4NDNOSlEzNFdLSGJFaXJRQnFXUWVRaXA2Nk5wcjRsVmtIUlNDQ2U2Sm9ObnhZRVJlVnRod0FObXRFMHAxTkRHUDBMUlJIU1hScGhKZ3lzWmZpY3hTd0NLY0lJSE1PSTNaQnd2Yk1CQ1VETUJkbkJOM2N4R1JDMHdUSm96a2xhTUtvSVZuWElYRVQ0Mg?oc=5",
-      "published": "2027-01-01T08:58:53+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Carrington Tours: Lammens shows Foster around - Manchester United"
-    },
-    {
-      "desc": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading in",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2027-01-01T09:00:56.875843+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T08:50:27+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Which striker is top priority? FPL gameweek 19 dilemmas"
-    },
-    {
-      "desc": "Liverpool v Coventry stats: Wirtz chance creation, past meetings and a sub landmark soon Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T11:31:03.652829+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR3hkTUp2OXZCRlFjd3VDOV9GTVJmQUx6bFM0bTU1SFNBRUZHbk5Pd25zSHFCTVlweDdwS01CV0JMU29ZemdMVnk5R2stcWd5SUNYQmRfbEZEdHpNNHFUbmRTd3lOSnNEUW5vWDE1NHpQcDJhLTNzOUhtbDRfWjNuVEk0Z2tGZzBjM24zNzJ5UXROX2NKOTIwMVVRZnR5a0pxaF9od1FRYWNCOEw0TE9mRjR5elhPb0N6WWJj?oc=5",
-      "published": "2027-01-01T08:50:19+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "Liverpool v Coventry stats: Wirtz chance creation, past meetings and a sub landmark soon - Liverpool FC"
-    },
-    {
-      "desc": "Who was in contention for Player of the Matchweek? Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T14:30:40.379194+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNzhFWmRzenljYmxQUFQzNGlUaDNkT2ZBcm5TdnBiNmpUYkpMb2lYNGRJaXNfcHRERUltbkJMczRkQ0FycFhRNTFHb05MODRyd3ludER1bG1vdE5RTW9kWlVIazVlZEZyNzhLU3RLNzQ4dEdCYlA4R2c4Xzh2MHRIdW9mTzhxVkV1MTdFRVlFLVMyZk1P?oc=5",
-      "published": "2027-01-01T08:42:42+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Who was in contention for Player of the Matchweek? - Premier League"
-    },
-    {
-      "desc": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2027-01-01T09:00:56.875884+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T08:25:39+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "The key player who never gets Wrexham headlines"
-    },
-    {
-      "desc": "[Jan 1] Dowman signs to 2029, Maguire penalty ruled wrong, Saka back in training, and more Buttondown",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T08:30:45.148210+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUlJmVVRaZEl1ZVJraDVHZDNUbVdzQ1dWNGxlQlQ4LUdTcml2U3N3ak9YSGpKZzNLV2l3UjEzUVRicTJPbGY4TFdLbGh2QmhYUEFxWmg4ZmJFQ1I3enRJcUZ4SWhUckwzV3M5QjhRTjBETG1lTjZYYnVQd2Y0SXZja0V4OUhOQ0JnWGNaNnQ0cXRpUjhS?oc=5",
-      "published": "2027-01-01T08:23:58+00:00",
-      "publisher": "https://buttondown.com",
-      "source": "https://rsshub.app/twitter/user/CharlesWatts",
-      "title": "[Jan 1] Dowman signs to 2029, Maguire penalty ruled wrong, Saka back in training, and more - Buttondown"
-    },
-    {
-      "desc": "Alonso: Chelsea's set-piece work is paying off Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T13:30:40.052874+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnY2Ukd4dV9Cc0pmUmtSeEFBWFg5TVpTOWVnTUQxVG1ZbUVBV0tsN0FJMU9oT3pkTlBXMHFsV1VUNFpXTE1HTWhySXhXQzYtRTRaMTQ4SlFYRnlzRy1hVDNKS0FnRWxkWExTQlJIUkJibWRRcTZkZ2VheVBZbFYwR3FRZF9NZmp0TWpENjJINFlMdkRw?oc=5",
-      "published": "2027-01-01T08:20:16+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Alonso: Chelsea's set-piece work is paying off - Premier League"
     }
   ],
   "processed_urls": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjZKYzlWZmNJbFVpX2NXVWxXRzZqUVdSc2c1eXV1OG5QdzluMDJOQ0tJRUlRa00yMWE0d2Y2SnJSMHBVNVY3NkEyZ0d3ZmxkeGE3eXlGX2owTE52Rk1CNks0LWZPN1ZGeUZQdXJNOEhNUWlFeEpUaFBnb2sxVkU1QzQxbjRNRmVUTzQtWEJTWQ",
     "https://www.thesun.co.uk/sport/41212146/man-city-demand-answers-arsenal-calls-proref",
     "https://www.thesun.co.uk/sport/41213541/europa-league-violence-attempted-murder-probe",
     "https://www.dailymail.com/sport/football/article-16332689/Premier-League-Referees-Manchester-City.html",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16404669/hull-robinio-vaz-sergej-jakirovic.html",
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HSF91X1BLRHNvNjVIRm9nN3dlTEpnNk5KWXZFU1dobnZnc2xMblFFZjVkS2xqV05OZW5XVWJrU3AzMUxmNXpZcTFrSzhySk0",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0xaWTk4VnJLdFRVckNFTldRWEd3NUtNV0YzUjFZZmFPSnVnbVpNU1dLekhZMGNUWlJUZ3drM3ZCX3paVXhIVXlRQmZScXNMUHJDcmNXRktjaVE4RmtvN21DMDVKQk82a1hmNTQ3QXo3OU0wN1ZJa0ZLY1F6LTNYQWhnWVZhcWU0ZHBWVHpZd1VOUQ",
-    "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no"
+    "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no",
+    "https://www.thesun.co.uk/sport/41590272/liverpool-win-lamine-camara-transfer-battle-chelsea"
   ],
   "s_overflow": {},
   "schema_version": 4
