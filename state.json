@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 49,
+        "calls": 50,
         "errors": 0,
-        "requests": 49
+        "requests": 50
       }
     },
-    "calls": 49,
+    "calls": 50,
     "date": "2027-01-01",
     "errors": 0,
-    "input_tokens": 293209,
-    "output_tokens": 36198,
-    "requests": 49
+    "input_tokens": 299152,
+    "output_tokens": 36849,
+    "requests": 50
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2027-01-01",
-  "last_scan_at": "2027-01-01T14:00:59.580099+00:00",
+  "last_scan_at": "2027-01-01T14:30:40.375882+00:00",
   "last_summary_sent_at": "2026-12-31T22:01:23.782685+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,56 @@
     "updated_at": "2026-12-31T22:01:23.764516+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Pochettino's pre-Brighton press conference Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T14:30:40.378355+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZjdaNExnN0VBM1I3S0ZvQ2NjT0dDd1BYLXQxQ3YyWGRKRXZUZFRkV1RoWUpoRWFDRnJlbEJsY2o5TEVrRjlKN0FLakgyRnIxNGJ6OXlzdFNUaXJ4M3JsVnAydWdzelJkN01IUUhVd3g2MVpfbXg2QVBjeVhpSlBFb01SS1U0b2ZMTExoNElaNWlQSWE1dzFMd0R0dloxTFIyOXlEdUU3RW50M2Zyc3g3dzBOTXZ6T2MyYnVaYWJGQjRtMWNLZEdhc2FxeFNrSmFWcF93cjJBS1luSk81TTFLYlNaZw?oc=5",
+      "published": "2027-01-01T14:26:15+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Pochettino's pre-Brighton press conference - Manchester United"
+    },
+    {
+      "desc": "Mauricio Pochettino has thanked former Manchester United midfielder Paul Pogba for calling on Old Trafford legends to st",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2027-01-01T14:30:40.378390+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16405271/Pochettino-Man-United-Pogba-killing-players.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2027-01-01T14:24:54+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Thanks Paul! Mauricio Pochettino hails ex-Man United star Pogba after he called out club legends for 'killing' his players with brutal pundi"
+    },
+    {
+      "desc": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priori",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2027-01-01T14:30:40.378415+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T14:09:28+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino"
+    },
+    {
+      "desc": "SIMON JONES: The 25-year-old has fallen out of favour under coach Enzo Maresca and is expected to leave this window.",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2027-01-01T14:30:40.378441+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16405611/Rayan-Ait-Nouri-Man-City-Saudi-Arabia.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2027-01-01T14:05:25+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "The transfer window is OPEN as the race for Rayan Ait-Nouri heats up and former Brighton star Solly March secures surprise move to Champions"
+    },
+    {
+      "desc": "LEWIS STEELE: The Dutchman's intital injury was hoped to be only a minor issue, but he has now missed six games and that",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2027-01-01T14:30:40.378482+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16405359/Virgil-van-Dijk-fitness-issue-Liverpool-captain.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2027-01-01T14:01:02+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "Mystery surrounding Virgil van Dijk's fitness grows with Liverpool captain set to miss SEVENTH game with troublesome knee issue"
+    },
     {
       "desc": "",
       "feed_origin": "https://www.skysports.com/rss/12040",
@@ -7182,6 +7232,16 @@
       "title": "Everton submit formal offer to sign Roberto Fernandez from Espanyol - Football-Talk"
     },
     {
+      "desc": "My Account | Tickets - Man City Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T14:30:40.378706+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIeHhhZGROUFV1dFl0TlE4TkxiX0N0eWZIa2JsR2EtSk5teV9IVHJCMmtZcXRNYVFIVGh0OFctNUh1bWhWc3U5dkZ4eGl4b2l6TE5HVHNBVF8?oc=5",
+      "published": "2027-01-01T12:24:05+00:00",
+      "publisher": "https://tickets.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "My Account | Tickets - Man City - Manchester City FC"
+    },
+    {
       "desc": "CHELSEA transfer target Mike Maignan has revealed he smashes televisions, lockers and walls in a bid to control his expl",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2027-01-01T12:30:56.171426+00:00",
@@ -7200,6 +7260,16 @@
       "publisher": "https://www.givemesport.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "‘Big Change’ - Fabrizio Romano Drops New Julian Alvarez Transfer Update For Arsenal - GiveMeSport"
+    },
+    {
+      "desc": "Man Utd news LIVE: Latest updates from Old Trafford The Sun",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T14:30:40.378750+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOE9kQ1RHbmdBeHFQQlVTTVBGb0NELTRvRXpmdmgyLTFUTzB5QmRmamVKMVROeGpiUDJoZktZNWFfZ0RDWDZocG9JU2s2czdDRGR2bHBaVnpDa2l2aEs3UGdXU2w4S3JsSXpvZmdMUlR5OHNNT3B3MGY5M2lnc2FENEROcHUtbEVaSXo2WTludWNXczVuVTloTlJrOGdWekNSVkwyMHA1Z2duQnF5emtxZ1hZYzE3dllrbmpZY25rQy0?oc=5",
+      "published": "2027-01-01T12:00:33+00:00",
+      "publisher": "https://www.thesun.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Man Utd news LIVE: Latest updates from Old Trafford - The Sun"
     },
     {
       "desc": "",
@@ -7550,6 +7620,16 @@
       "publisher": "https://www.liverpoolfc.com",
       "source": "https://rsshub.app/twitter/user/LFC",
       "title": "Liverpool v Coventry stats: Wirtz chance creation, past meetings and a sub landmark soon - Liverpool FC"
+    },
+    {
+      "desc": "Who was in contention for Player of the Matchweek? Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T14:30:40.379194+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNzhFWmRzenljYmxQUFQzNGlUaDNkT2ZBcm5TdnBiNmpUYkpMb2lYNGRJaXNfcHRERUltbkJMczRkQ0FycFhRNTFHb05MODRyd3ludER1bG1vdE5RTW9kWlVIazVlZEZyNzhLU3RLNzQ4dEdCYlA4R2c4Xzh2MHRIdW9mTzhxVkV1MTdFRVlFLVMyZk1P?oc=5",
+      "published": "2027-01-01T08:42:42+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Who was in contention for Player of the Matchweek? - Premier League"
     },
     {
       "desc": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
@@ -8460,86 +8540,6 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel"
-    },
-    {
-      "desc": "MAURICIO POCHETTINO appears to be moving quickly to help Manchester United beat the drop after one of his targets was re",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-31T16:30:43.985137+00:00",
-      "link": "https://www.thesun.co.uk/sport/41573559/man-utd-transfer-news-ruben-van-bommel-old-trafford/",
-      "published": "2026-12-31T16:07:12+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Man Utd transfer target spotted in Old Trafford director’s box during Sunderland clash"
-    },
-    {
-      "desc": "Real Madrid have finalised the signing of JJ Gabriel MARCA",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T16:30:43.985167+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbWo4c29sSGd1X2JLWmo5OE0tUDlsNVlCOGp1M3J5ODdXU2RHRVVIbXJIYUpjNlZvTHJBMGRtUzNVYjZKWHJmNFhUNzE3TUU2VjRoWVdlc0hXNlNFd0pFSjBpbktrTGxzMUlmR3p6MnNZb1hOVWxTdnE1aU4xUWVzWjlKNktXUDl0S285VnVjelIwdzU0aWhOTW4zNWFLa1JDSEVSM3NtcEpFUTZwRTY5bUVYUHNMeFFsSFY00gG7AUFVX3lxTE1CdlIxaVUxNHFJR3FYQjdsR01qRzBuUUh6OUZRZHItM0tzSDM5cTVGVGZVUXNYeG9BNlFjaWRtWGREeG5SUFlwMWRYa0gtS3BDY2hqbzdqVERpR0FGNUFDRF9IazFrMmRneHVLZWJ5ZTBFTjVmTUZvTEduc041dlN0cE8zOWFPLWE3emJhLUNjM2lzbjU1MGFwNG1Fa09YTU0tbHdlZGR6QmF0SDhKNEF4QnNkMFROYU9WQjg?oc=5",
-      "published": "2026-12-31T16:02:10+00:00",
-      "publisher": "https://www.marca.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Real Madrid have finalised the signing of JJ Gabriel - MARCA"
-    },
-    {
-      "desc": "Who was our Player of the Match v Sunderland? Manchester United",
-      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T19:01:12.101624+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPamk1UFJjdVdCUWNhZjNVeFc0VlVUdk5RbjZQMHBNMWV5TWZjdHV6dktrdzJqNGE4WDMzYzVla3pGcnA1bi1lTUx5d1p1S21EeEluQjBtT2g0OERvZDdnS3BGY2dNUzFwaFdHaWxpZHY3VTlzY1pld1c3WUk5WXhqdTd6SkhPWF9KWjBFeA?oc=5",
-      "published": "2026-12-31T16:01:21+00:00",
-      "publisher": "https://www.manutd.com",
-      "source": "https://rsshub.app/twitter/user/ManUtd",
-      "title": "Who was our Player of the Match v Sunderland? - Manchester United"
-    },
-    {
-      "desc": "Rayan Cherki's Manchester City Exit Stance Clarified by Fabrizio Romano in New Update Yahoo Sports",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T17:00:57.554027+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUY3WG5kUFY5bHBkOFhlbE15ckVoX21iaTB5RHdBYkEyRmdmSktGcHBMOXZEWTlNbWJsOWZQYml5d3pYMmZURk9oSUN0emtlTzN0ZkVmQ0MzdHJhd0xZbmtiSzRSdWJ0aDU0OU10LUcwUF9mZ3J0ckJlQkxQakJuT240dEQ3TGtzTUN2YW5KbHAyZmFT?oc=5",
-      "published": "2026-12-31T16:00:39+00:00",
-      "publisher": "https://sports.yahoo.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Rayan Cherki's Manchester City Exit Stance Clarified by Fabrizio Romano in New Update - Yahoo Sports"
-    },
-    {
-      "desc": "The former Man United and Arsenal star, 38, joined the Canadian club in the summer after leaving LaLiga side Sevilla, be",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-31T16:30:43.985209+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16404267/alexis-sanchez-mls-contract-terminated.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-31T15:59:28+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Alexis Sanchez to have £3m-a-year MLS contract TORN UP after no goals or assists in 17 games: Man United flop, 38, faces another termination"
-    },
-    {
-      "desc": "Real Madrid seal signing of JJ Gabriel, reports Fabrizio Romano BeSoccer Livescore",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T16:30:43.985238+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMVIyazlBOEpiX2pwdzNYeWRaa2lsWFNkMUhBXzE5ZGIyOWR1VzFFUDFhUXlUMjdrcFhZV3o5LVRBTlNYa2t5T2p0VEFzX0lTSTV5Zy1WeWpXbzVzVTVrS05GQkN5Qy1kejZwZTJvcTZ0U2dQcXFYcHVIQW1jTGIxZG9ZRnNwZFZmc1lLVTE5WVZSVDFjRnBLVnh4UDdURk1o?oc=5",
-      "published": "2026-12-31T15:58:38+00:00",
-      "publisher": "https://www.besoccer.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Real Madrid seal signing of JJ Gabriel, reports Fabrizio Romano - BeSoccer Livescore"
-    },
-    {
-      "desc": "Stoke City's women's performance director Steph Wakelin explained that the semi-professional side made the decision to t",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-31T16:30:43.985275+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16404027/stoke-city-women-reject-promotion-costs.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-31T15:58:02+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Title-chasing women's team Stoke City REJECT chance to be promoted, blaming 'massive jump' in costs... just hours before Bet365 boss Denise "
-    },
-    {
-      "desc": "EX-SWEDEN international star Rolf Bjorklund has had his leg amputated ... after being bitten by a RAT. The defender won ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-31T16:00:59.971473+00:00",
-      "link": "https://www.thesun.co.uk/sport/41573699/sweden-malmo-rolf-bjorklund-leg-amputated-rat-bite/",
-      "published": "2026-12-31T15:55:37+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Former international star forced to have goal-scoring leg amputated after being bitten by a RAT"
     }
   ],
   "processed_urls": [
