@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 15,
+        "calls": 16,
         "errors": 0,
-        "requests": 15
+        "requests": 16
       }
     },
-    "calls": 15,
+    "calls": 16,
     "date": "2027-01-02",
     "errors": 0,
-    "input_tokens": 89437,
-    "output_tokens": 8596,
-    "requests": 15
+    "input_tokens": 94736,
+    "output_tokens": 9212,
+    "requests": 16
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -612,41 +612,6 @@
       "telegram_message_id": 479,
       "title": "名嘴理查兹建议基恩重返伊普斯维奇执教",
       "updated_at": "2026-12-21T12:01:11.878274+00:00"
-    },
-    "121e057eafff": {
-      "article_title": "Premier League cult icon, 46, lands shock job as boss of Belgian strugglers OH Leuven after Champions League interim gig",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "2fcc4d961ee47104",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 292
-        }
-      ],
-      "created_at": "2026-11-30T14:00:56.717148+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "50f927f21a1af65e",
-      "event_id": "121e057eafff",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-30T14:00:56.717148+00:00",
-          "origin": "created",
-          "title": "Premier League cult icon, 46, lands shock job as boss of Belgian strugglers OH Leuven after Champions League interim gig",
-          "url": "https://www.thesun.co.uk/sport/41208420/premier-league-leuven-champions-league-dirk-kuyt"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41208420/premier-league-leuven-champions-league-dirk-kuyt",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 292,
-      "title": "库伊特出人意料执教比甲奥哈瓦里",
-      "updated_at": "2026-11-30T14:00:57.449153+00:00"
     },
     "1367e1ecf544": {
       "article_title": "Burnley under transfer embargo for late accounts",
@@ -4988,6 +4953,41 @@
       "title": "罗瑟汉姆联解雇主帅亚历克斯·布鲁斯，史蒂夫·麦克拉伦出任临时主帅",
       "updated_at": "2026-12-19T21:00:56.026215+00:00"
     },
+    "b8e1f1fd3c57": {
+      "article_title": "My family received death threats - Calvert-Lewin",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "389b17e8c0ac447a",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 557
+        }
+      ],
+      "created_at": "2027-01-01T23:00:53.366606+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "8b4744ce2d2868ac",
+      "event_id": "b8e1f1fd3c57",
+      "evidence_refs": [
+        {
+          "added_at": "2027-01-01T23:00:53.366606+00:00",
+          "origin": "created",
+          "title": "My family received death threats - Calvert-Lewin",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 557,
+      "title": "卡尔弗特-勒温披露家人遭死亡威胁",
+      "updated_at": "2027-01-01T23:00:54.073555+00:00"
+    },
     "bb237c84b7a0": {
       "article_title": "Arsenal thrash Bournemouth to go six points clear",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2027-01-02",
-  "last_scan_at": "2027-01-01T22:30:43.509566+00:00",
+  "last_scan_at": "2027-01-01T23:00:49.907836+00:00",
   "last_summary_sent_at": "2027-01-01T22:01:16.385452+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,106 @@
     "updated_at": "2027-01-01T22:01:16.361813+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2027-01-01T23:00:49.910497+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T22:44:00+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "My family received death threats - Calvert-Lewin"
+    },
+    {
+      "desc": "DOMINIC CALVERT-LEWIN dedicated his goal against Everton to wife Sandra after she received DEATH THREATS when he left th",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2027-01-01T23:00:49.910525+00:00",
+      "link": "https://www.thesun.co.uk/sport/41591851/dominic-calvert-lewin-wife-sandra-death-threats-everton-exit/",
+      "published": "2027-01-01T22:42:37+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Leeds hero Dominic Calvert-Lewin reveals wife subjected to vile death threats from sick trolls after Everton exit"
+    },
+    {
+      "desc": "Here, Daily Mail Sport takes a closer look at the most explosive comments made by Man United legends across podcasts and",
+      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
+      "first_seen": "2027-01-01T23:00:49.910557+00:00",
+      "link": "https://www.dailymail.com/sport/football/article-16405701/brutal-criticism-Man-United-legends-Gary-Neville-Roy-Keane-Wayne-Rooney-killed-Mauricio-Pochettino-stars.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "published": "2027-01-01T22:39:13+00:00",
+      "publisher": "",
+      "source": "https://www.dailymail.com/sport/football/index.rss",
+      "title": "'They are nothing', 'big babies' and 'giving two fingers to the club': The brutal criticism from Man United legends Gary Neville, Roy Keane "
+    },
+    {
+      "desc": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the ",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2027-01-01T23:00:49.910581+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T22:39:12+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Leeds beat struggling Everton to jump into top four"
+    },
+    {
+      "desc": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mik",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2027-01-01T23:00:49.910600+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+      "published": "2027-01-01T22:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Arteta: Saka closing in on Arsenal return against Ipswich"
+    },
+    {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2027-01-01T23:00:49.910617+00:00",
+      "link": "https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published": "2027-01-01T22:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Leeds latest: Redknapp calls CL hopes 'a reality' - but where will Leeds finish?"
+    },
+    {
+      "desc": "MIKEL ARTETA has hailed Declan Rice as Arsenal’s \"thermostat.\" Arteta labelled his midfield powerhouse the Gunners’ on-p",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2027-01-01T23:00:49.910639+00:00",
+      "link": "https://www.thesun.co.uk/sport/41579626/mikel-arteta-calls-declan-rice-thermostat-arsenal/",
+      "published": "2027-01-01T22:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Mikel Arteta bizarrely calls Declan Rice a ‘thermostat, not a thermometer’ as he reveals Arsenal star’s ‘unique quality’"
+    },
+    {
+      "desc": "BUKAYO SAKA could return to face Ipswich Town in a huge boost for Mikel Arteta’s side. Saka, 25, returned to Arsenal tra",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2027-01-01T23:00:49.910658+00:00",
+      "link": "https://www.thesun.co.uk/sport/41580751/arsenal-boost-bukayo-saka-injury-return-ipswich-training/",
+      "published": "2027-01-01T22:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Arsenal boost as Bukayo Saka could return to play Ipswich after missing two months and 15 games through injury"
+    },
+    {
+      "desc": "ANDONI IRAOLA is closing in on £47million Lamine Camara as he vows to make his Liverpool squad “stronger”. The Monaco ho",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2027-01-01T23:00:49.910678+00:00",
+      "link": "https://www.thesun.co.uk/sport/41590272/liverpool-win-lamine-camara-transfer-battle-chelsea/",
+      "published": "2027-01-01T22:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Liverpool WIN Lamine Camara battle after Chelsea transfer collapse as midfielder tells Monaco he wants £47m Anfield move"
+    },
+    {
+      "desc": "MIKEL ARTETA must get his squad balance just right to navigate a jam-packed New Year’s schedule. The Gunners’ kick off 2",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2027-01-01T23:00:49.910695+00:00",
+      "link": "https://www.thesun.co.uk/sport/41579980/mikel-arteta-arsenal-squad-management-lewis-skelly/",
+      "published": "2027-01-01T22:30:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Cracking defence, question marks in midfield & unbalanced attack.. can Arteta get Arsenal machine firing once again?"
+    },
     {
       "desc": "IT was a New Year's Day to forget for Lincoln City who kicked off 2027 with a bizarre own-goal to top off a 3-0 loss awa",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
@@ -8440,110 +8540,9 @@
       "publisher": "https://www.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "Alonso: Chelsea's set-piece work is paying off - Premier League"
-    },
-    {
-      "desc": "Fabrizio Romano greenlights €70m Liverpool signing FootballTransfers.com",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T08:30:45.148246+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNm1BR19nQVJWYzdsMTJWUDdiQVJ2Z3pNczE1RFMwdkFqX00xaDdSZ2Job0NzM0oyVkNYVEdmLTF1dElGM1dlTDZzOG42UWVabXNHYVpsZmhGSXFQSlI0dDJlMWRFMjVFZWJ1WnVyVi1zcGhXWWNaN0lfeHhldGNMV1JvckN0S24wMmxyLVBSUXdyc3V0YUlVcFA1LWZIbmdTdVZjcFpBM2hvSDY4R0hmVEZ6bDB5N3B6S1B0dVJiN3BuTkxt?oc=5",
-      "published": "2027-01-01T08:02:00+00:00",
-      "publisher": "https://www.footballtransfers.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano greenlights €70m Liverpool signing - FootballTransfers.com"
-    },
-    {
-      "desc": "Chelsea Cup Nike Third Stadium Long Sleeve Shirt 2026-27 with Cuthbert 8 printing Chelsea Football Club",
-      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T15:00:50.635090+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWmNOd0ZnaUw3RjZpWWxwRnJZZUNCbHBJYUNFVnlFaTRQd00yS1Z6UFBESHZRT3BJbHFmTmYxdzhwNGplVW44aGFUZmxNUU1vdDhzc0NNZmNscUQ3ZmpBaTZtNVExVnFuZVhneGZ4STE1emoyUU1PMVZhcXNPZC05OVdYWFNoUFJJdjlGMV9zMTU5c0NwNlBOalJGMUp0YU02XzU5aWxhUkZ2cVF4RzF5OUw4R2JLbWVoUUR1OVNlS1FDVGha?oc=5",
-      "published": "2027-01-01T07:55:47+00:00",
-      "publisher": "https://austore.chelseafc.com",
-      "source": "https://rsshub.app/twitter/user/ChelseaFC",
-      "title": "Chelsea Cup Nike Third Stadium Long Sleeve Shirt 2026-27 with Cuthbert 8 printing - Chelsea Football Club"
-    },
-    {
-      "desc": "Analysis: Anthony and Thiago reach goal involvement milestone in Coventry win Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T12:00:46.963443+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMlNjQTBJbXVsekxaZUgyQ0g3TkxxT2tMcnhrRlMxcnRQaTNMdFpZamZYS1FUcVFvUXZ4R1hVS1JrV1NzTGk1cnFHeHoyZ1ltbmgzVkZRek1IQ2pTYkZXUHdjcmZKWkllSl9rWVNsUklCMW9ZeTd6am9wZHl3NHIwQ2VncjdWdmIxUFBkS08weWZpVHZVeXdqYlhoTERadEY2UW9iUjhvVEs3YmpJWTZxMFc1STZ4SUxIWnNnUVFGVQ?oc=5",
-      "published": "2027-01-01T07:53:34+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Analysis: Anthony and Thiago reach goal involvement milestone in Coventry win - Premier League"
-    },
-    {
-      "desc": "January 2027 transfer window: Everything you need to know Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T11:38:56.109653+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0ROZ2NJRUYteFJ0YUJYbllvYjg5cmhHZjhtMVhEcWE2X3lmbTNqNC1TbjNlcnJDWEhNU2s2bzBIdVBac29kZjhIVGZlX0dVaU9jc1kzUnZnVU1UWlNUSFlUazA2NlpOZmtwN09kVl8wT3gyaVFHOW13Z21KV1NsU2s4dmVPWEl0YU90NndZYTNVdXA2aF9CcDYzZjhiUGcwUkpEUQ?oc=5",
-      "published": "2027-01-01T07:41:18+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "January 2027 transfer window: Everything you need to know - Premier League"
-    },
-    {
-      "desc": "Diogenes, 25, drowned off the coast of Armação dos Búzios alongside his 11-month-old son Miguel, his mother, Vilma Maria",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2027-01-01T11:00:50.025767+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16405087/arrested-speedboat-driver-diogenes-buzios-homicide.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2027-01-01T07:41:03+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Arrested speedboat driver blames soccer star Diogenes' partner and nanny for tragic accident that killed Brazilian goalkeeper and 11-month-o"
-    },
-    {
-      "desc": "Peixoto | 'We believe in our work' Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T08:30:45.148274+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOWhSMzZIV0NWOE9lbm1sR3JycF9YQi1zMW1NTlBubHBMZmdHQVJRWmh2TGt3ajY2WXRiV2IyTzRlS0RiSm0wLUZXS0k5TGZOMEdBY3lBd01CaWp2Xzk4ZHp5RG5LMWMtUTYyem9fVkgyMUFucEJTbUhSc2g3WUY5UTJ3?oc=5",
-      "published": "2027-01-01T07:30:19+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Peixoto | 'We believe in our work' - Premier League"
-    },
-    {
-      "desc": "Watch: ‘Exciting’ Tel signing will lift Spurs fans and players Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T11:31:03.652898+00:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZemE3dWt6REdwbTRSRkN6NmZsQnkwN1JNcWlkM2hVVTFIVHoyNFBfODhBbTJ0eDRIcUhzTXFEek5pMTFSanlMQnZyMzhSRTJjVDhvamkzaGVlY1hSS3ZhWVlwT2ZaZnBxR3NN?oc=5",
-      "published": "2027-01-01T07:27:38+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Watch: ‘Exciting’ Tel signing will lift Spurs fans and players - Premier League"
-    },
-    {
-      "desc": "Romano: Liverpool Open Talks With Club to Sign £60m Star for Iraola GiveMeSport",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T07:30:47.528571+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkZNRVZ4YVZkNzR6a1BjTXpFbnI4ak9uaDVxc0VhV2ZUQnRkM2RlVVJ4TEdpS3cxV0J4TDRsTExTTTZ4emhtOXliaWkwY3NicDJpMmEzQlJqaE5nTDZlajJGcTdPNnczQjN5cnE5T3FyTnd1RVlCalEtdWwtcEdxZENxMlpwd3IwWUZfNGhfMUg?oc=5",
-      "published": "2027-01-01T07:16:20+00:00",
-      "publisher": "https://www.givemesport.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano: Liverpool Open Talks With Club to Sign £60m Star for Iraola - GiveMeSport"
-    },
-    {
-      "desc": "Vote for your December Goal of the Month Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T09:30:41.605160+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPemx6Ql9NcmFYQUZGQmk3RzVnTjlOUmlES3BZZUNNTDZpdkg4N1ZjWFFKc0JERHJCanhzT09lWlQ3REdmNDk4cXhhT0hKTWhzNVp3OVFpaXkxZ3ZlaGFxc2VpN1NhRUZ0T1ZNamV6NVIzY1lxb08zLUkwdElaZ0QwaXQydVhrSW1HM3NFM1pBNA?oc=5",
-      "published": "2027-01-01T07:16:15+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Vote for your December Goal of the Month - Premier League"
-    },
-    {
-      "desc": "Winnable fixtures, FA Cup run, and more: Everything that could happen at Chelsea this month The Pride of London",
-      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T07:00:47.753121+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHY4ekwyWFBxMV9DN1ZVMnZjXzh0TEZzSlZOMEZ4TUV0a0MySXF5UVdUU2hUa2h0X2NraGxyUGRvY1pqQV8zUE1lOEs4RmdJMXo4a2p0SEk4U3VoNGlCc3JNQVUyVEdtZVVvZm93TndDby1Db1hsZk84SnpiNnk2RW8wVWpzOVY2RmZrbGtxVHREbkl5c3FzekJaeWNPYkpKMjlSNEJMS2gzTmRuSkNIeVA3Z012b2tV?oc=5",
-      "published": "2027-01-01T06:30:00+00:00",
-      "publisher": "https://theprideoflondon.com",
-      "source": "https://www.thefa.com/rss",
-      "title": "Winnable fixtures, FA Cup run, and more: Everything that could happen at Chelsea this month - The Pride of London"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41208420/premier-league-leuven-champions-league-dirk-kuyt",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjZKYzlWZmNJbFVpX2NXVWxXRzZqUVdSc2c1eXV1OG5QdzluMDJOQ0tJRUlRa00yMWE0d2Y2SnJSMHBVNVY3NkEyZ0d3ZmxkeGE3eXlGX2owTE52Rk1CNks0LWZPN1ZGeUZQdXJNOEhNUWlFeEpUaFBnb2sxVkU1QzQxbjRNRmVUTzQtWEJTWQ",
     "https://www.thesun.co.uk/sport/41212146/man-city-demand-answers-arsenal-calls-proref",
     "https://www.thesun.co.uk/sport/41213541/europa-league-violence-attempted-murder-probe",
@@ -8742,7 +8741,8 @@
     "https://www.dailymail.com/sport/football/article-16404267/alexis-sanchez-mls-contract-terminated.html",
     "https://www.dailymail.com/sport/football/article-16404669/hull-robinio-vaz-sergej-jakirovic.html",
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HSF91X1BLRHNvNjVIRm9nN3dlTEpnNk5KWXZFU1dobnZnc2xMblFFZjVkS2xqV05OZW5XVWJrU3AzMUxmNXpZcTFrSzhySk0",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0xaWTk4VnJLdFRVckNFTldRWEd3NUtNV0YzUjFZZmFPSnVnbVpNU1dLekhZMGNUWlJUZ3drM3ZCX3paVXhIVXlRQmZScXNMUHJDcmNXRktjaVE4RmtvN21DMDVKQk82a1hmNTQ3QXo3OU0wN1ZJa0ZLY1F6LTNYQWhnWVZhcWU0ZHBWVHpZd1VOUQ"
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0xaWTk4VnJLdFRVckNFTldRWEd3NUtNV0YzUjFZZmFPSnVnbVpNU1dLekhZMGNUWlJUZ3drM3ZCX3paVXhIVXlRQmZScXNMUHJDcmNXRktjaVE4RmtvN21DMDVKQk82a1hmNTQ3QXo3OU0wN1ZJa0ZLY1F6LTNYQWhnWVZhcWU0ZHBWVHpZd1VOUQ",
+    "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no"
   ],
   "s_overflow": {},
   "schema_version": 4
