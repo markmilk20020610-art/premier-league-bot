@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 3,
+        "calls": 4,
         "errors": 0,
-        "requests": 3
+        "requests": 4
       }
     },
-    "calls": 3,
+    "calls": 4,
     "date": "2027-01-02",
     "errors": 0,
-    "input_tokens": 17431,
-    "output_tokens": 1631,
-    "requests": 3
+    "input_tokens": 23223,
+    "output_tokens": 2144,
+    "requests": 4
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2027-01-01",
-  "last_scan_at": "2027-01-01T17:00:52.243545+00:00",
+  "last_scan_at": "2027-01-01T17:30:42.994576+00:00",
   "last_summary_sent_at": "2026-12-31T22:01:23.782685+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,66 @@
   },
   "news_pool": [
     {
+      "desc": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session las",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2027-01-01T17:30:42.996500+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T17:25:08+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training"
+    },
+    {
+      "desc": "Five players guaranteed to miss Liverpool vs Coventry and new doubt after illness ravages squad Liverpool Echo",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T17:30:42.996521+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2pyaFJjb1Yzb1Frb3k4cFptZS1MUWlHY1lvRi04cUZCSlNUQmtYdDhBY21FQWp5U3NDalJJU1haaExhRzJVNHJoNmxlVEFwNTRxdUJWTlZEdy1ESFlHOGl4SWxqMU1FMElWTEpMdWg1NnNjdWJ6M01EMGhHa25sN3RCN1l4M3U1cDFMVklpa1ZDNUJ3YTFUOUk2MWxkRmFqOGRIWGNRTVF3d9IBrwFBVV95cUxNdzEwSEFKZVhRTTNOOFdYNVhZT05MMWNWZm5nSGp6UGxCLW9rU3FlLThFbEUzVWJIMmNTWUh1ZTBBRHFUUnJmdHdJbExmaE9tN1pyeWROUXd6Z0c0TlVhdXRpM1JVYkRlZnNsUklHNUJ3UjJmZGRXVzVKS2wzUDBDMmJwS2tKSjBnZnEwejNkWktpZmF3MlBvOUpPTV9ETHNwTmZEQm1IMmdUY2M5RVQ4?oc=5",
+      "published": "2027-01-01T17:19:00+00:00",
+      "publisher": "https://www.liverpoolecho.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Five players guaranteed to miss Liverpool vs Coventry and new doubt after illness ravages squad - Liverpool Echo"
+    },
+    {
+      "desc": "Newport County beat leaders Barnet 2-0 to climb into League Two top 10 South Wales Argus",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T17:30:42.996568+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYTBQeThJN3V1SVRqNFVBNGZQUDR2a1I3aVNNNDhySFpoMHNwdnMzaGRaaEJtSzNIeW5IWmhxQ0ZUWEduTi1ianNHZy1QRnJCejZuT2Z5VWdDZURSQktsRmRxMV9sdHdydWFxalhNRlQ5ZERTcVZsaDhHMy01QnRTV3FxU1ZjcXV3dE00V3pCbzNCVkVqNzhaUA?oc=5",
+      "published": "2027-01-01T17:04:02+00:00",
+      "publisher": "https://www.southwalesargus.co.uk",
+      "source": "https://www.thefa.com/rss",
+      "title": "Newport County beat leaders Barnet 2-0 to climb into League Two top 10 - South Wales Argus"
+    },
+    {
+      "desc": "Fabrizio Romano announces two Man Utd transfers FootballTransfers.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T17:30:42.996583+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUkpzTzdrY1NRRDgyNFpxaWJUUWpNdWpuX0UwYV9fMy1GdG0xQkVaazAtbEd6YmlINllpajYzYXNuTmJVdUFSUmRnVlp4dnUwMUgxRktTbk9OTDdmMTlPU0cxTzhlNE1TZGh1czBRVmt4VWRONk9QTGRMZlVqTWZ1ekZ4eklVdGctd2oyVXZOd3o4cURNSUxPNjBDclk3YjAyRWNPREMyaW9ScFJwWldXejk1UHp4cWtXUUg3UE13Nk9POVVZ?oc=5",
+      "published": "2027-01-01T17:01:00+00:00",
+      "publisher": "https://www.footballtransfers.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano announces two Man Utd transfers - FootballTransfers.com"
+    },
+    {
+      "desc": "OLIVER GLASNER told record-breaker Morgan Gibbs-White he wants even MORE in 2027. The Nottingham Forest talisman wrote h",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2027-01-01T17:30:42.996598+00:00",
+      "link": "https://www.thesun.co.uk/sport/41574961/morgan-gibbs-white-liam-delap-glasner/",
+      "published": "2027-01-01T17:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Forest record-breaker Morgan Gibbs-White told to produce EVEN MORE as boss vows to turn Liam Delap into 20-goal striker"
+    },
+    {
+      "desc": "Christoph Klarer grabbed an 80th-minute winner as Birmingham came from behind to beat Portsmouth 2-1 in the Sky Bet Cham",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2027-01-01T17:30:42.996609+00:00",
+      "link": "https://www.skysports.com/football/birmingham-city-vs-portsmouth/report/560786",
+      "published": "2027-01-01T17:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Birmingham turn it around to beat Portsmouth"
+    },
+    {
       "desc": "BRAZILIAN footballer Arthur Sales has died at the age of 24 after suffering a head injury in training. The forward was p",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2027-01-01T17:00:52.246392+00:00",
@@ -7050,6 +7110,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Arthur Sales dead at 24: Brazilian striker dies 13 days after being rushed to hospital with training ground head injury"
+    },
+    {
+      "desc": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2027-01-01T17:30:42.996636+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T16:52:59+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Eyeing top six & facing relegation at same time - the Premiership paradox"
     },
     {
       "desc": "MANCHESTER UNITED striker Benjamin Sesko has not suffered any setbacks in his return from a shin injury but may return n",
@@ -7270,6 +7340,16 @@
       "publisher": "https://arsenaldirect.arsenal.com",
       "source": "https://rsshub.app/twitter/user/Arsenal",
       "title": "- Arsenal Direct"
+    },
+    {
+      "desc": "Team news for United's trip to Brighton Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T17:30:42.996853+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVnYtU0FXSlM3NUxXaTNNZ3k5QXh2VnVlMGd0ZEF4S0FRcUhfajJxSW9abVVwUEUxVGFSaUd4aDJ2VFV3VHFSY3NmY2lqSm9iVUY4ZHA0U1JCV1MyMDd1REh6LUllTVRWY2hacXdQUV9wdXlDMEQxcnZ1SU1xYUM0X282NmQ?oc=5",
+      "published": "2027-01-01T14:16:13+00:00",
+      "publisher": "https://www.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Team news for United's trip to Brighton - Manchester United"
     },
     {
       "desc": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priori",
@@ -7562,6 +7642,16 @@
       "title": "Bristol City vs West Ham LIVE!"
     },
     {
+      "desc": "",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2027-01-01T17:30:42.997040+00:00",
+      "link": "https://www.skysports.com/football/burnley-vs-sheffield-united/live/560788",
+      "published": "2027-01-01T12:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Burnley vs Sheffield United LIVE!"
+    },
+    {
       "desc": "THE League Two match between Swindon Town and Crawley Town has been postponed due to snow. Swindon confirmed the news on",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2027-01-01T12:00:46.962772+00:00",
@@ -7700,6 +7790,16 @@
       "publisher": "https://www.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Football hospitality: Begin 2027 in style with a VIP Matchday Experience! | News | Official Site - Chelsea Football Club"
+    },
+    {
+      "desc": "Erin Cuthbert on her favourite moments in 10 years at Chelsea | News | Official Site Chelsea Football Club",
+      "feed_origin": "https://news.google.com/rss/search?q=site:chelseafc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T17:30:42.997165+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSFlCNzVtb1ZOV1JXSUNiRDRrVU13SllYODlEaG1aTkdIMWs1RzZ5ZUstNm11eFBaNE8tdDBwUVY3SkxzVHBiczIyUzEyWHJ4VmR2Z1hZbzRUR3ZHX2Q2aDA2WGw3M2l0MW9rX201N3RjTWJfQnBRVlZZYS1pYmF4QmhsRy0tMkc4emY5YmtxU2k5OWloeE9IdkpWNmw2d3I3TjJDRlBR?oc=5",
+      "published": "2027-01-01T11:00:00+00:00",
+      "publisher": "https://www.chelseafc.com",
+      "source": "https://rsshub.app/twitter/user/ChelseaFC",
+      "title": "Erin Cuthbert on her favourite moments in 10 years at Chelsea | News | Official Site - Chelsea Football Club"
     },
     {
       "desc": "Liverpool hopes of Lamine Camara deal revealed as Monaco confirm transfer latest Liverpool FC",
@@ -8440,106 +8540,6 @@
       "publisher": "",
       "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "title": "Black football pioneer Stacey dies aged 82"
-    },
-    {
-      "desc": "Roberto Fernandez: Man United left trailing as Everton make strong move for Espanyol striker The Peoples Person",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T20:00:53.461155+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTm5SV2lQaFBFZVlJcnRpMHhiV3dZeXBub3pjeENUbTNMMzhITG9pWUZuOVpnWEN2ckNMV2h5elVNOTZ3cFJVWGx6VVBUQzBLbjlsS1JVbW1Ia2hJVzRRd0NPZmNyMm9oY1ZyR19NcGVpZmlWM3pVZTZsU0l2NUt2dTJZRGRveVJxcWtONHp3ZGdERDFWSlNkcGN6ek9tM1U4V2FVR3l3LVI1cHhyNzdTaQ?oc=5",
-      "published": "2026-12-31T19:42:33+00:00",
-      "publisher": "https://thepeoplesperson.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Roberto Fernandez: Man United left trailing as Everton make strong move for Espanyol striker - The Peoples Person"
-    },
-    {
-      "desc": "Fabrizio Romano confirms Liverpool star expected to leave Anfield Watch",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T00:30:45.427550+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFN2dmwzSVFZTGE5U1hBVkdLYkxmZVhpd0haOWJETU04QXFaX01NYzNaUmVxRG9JS1lUQVlGMzRNT2ZydmM0RjNiX19UV1Y2bmdFeGJIMFdBRVIzMU82VUMwa2hnX3hQU0s4WnlyQkdZR1N2MXhacl9yM1lnd2hOY0pDSzdoMkFNQmRNN0dmR0tEUGV0QV9KbF9pU3dXblZJTDlWZ1JEMFJabEU?oc=5",
-      "published": "2026-12-31T19:30:30+00:00",
-      "publisher": "https://www.anfieldwatch.co.uk",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Fabrizio Romano confirms Liverpool star expected to leave - Anfield Watch"
-    },
-    {
-      "desc": "David Ornstein reveals major January move for Arsenal transfer target now.arsenal",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T19:30:40.915227+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmlwclM2TjFNLUUwMjh6MWhkMDFRYjgxd0hsX1dHbTF2UkVMMk5GeXgzSDVXR0tWNlZjQmVmWEc0QTNmUU5FMndubG94RERaeWpMbnpCZGNjSFBUblB4NGV1Q2drd1Z6TW1ieDdPUWRRZ1ROeC1WSVIyakNldGJHaFNLUkJnOWg3Wno4Y2hFNFhNbXdHWFFHMlc5dHFvazlxNEtsTm1JVWViWlI0OXRxNQ?oc=5",
-      "published": "2026-12-31T19:29:24+00:00",
-      "publisher": "https://www.nowarsenal.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "David Ornstein reveals major January move for Arsenal transfer target - now.arsenal"
-    },
-    {
-      "desc": "SERGEJ JAKIROVIC has revealed Hull striker Robinio Vaz is AWOL. Tigers boss Jakirovic said he last saw the on-loan Roma ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-31T19:30:40.915244+00:00",
-      "link": "https://www.thesun.co.uk/sport/41575376/premier-league-news-hull-city-robinio-vaz-missing/",
-      "published": "2026-12-31T19:22:36+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "‘I don’t know where he is’ – Premier League striker hasn’t been seen since before Christmas, reveals manager"
-    },
-    {
-      "desc": "MAX DOWMAN has signed a new long-term contract with Arsenal, committing his future to the North London club. But he coul",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-31T19:30:40.915259+00:00",
-      "link": "https://www.thesun.co.uk/sport/41575135/arsenal-plan-fresh-contract-talks-max-dowman-wilshere/",
-      "published": "2026-12-31T19:20:56+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Arsenal files: Max Dowman ALREADY set for fresh contract talks after signing £70k-a-week deal as Wilshere targets loan"
-    },
-    {
-      "desc": "Job Ochieng Real Sociedad Forward, Profile & Stats Premier League",
-      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T02:30:47.582193+00:00",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wNzQxRFV6WTc0d1NJTkxFby1qcGt1RmpmVHZjQ09nY2dSSHUwS2EwbmVuZ1BYVTczZlkwVkpIVEk3T3ZrM2ZXa2ZzS3JGRkVrV2NvY3NFcUs1YldiOEV3OUpFRlBvZlNFTHdpa25qekltNU9x?oc=5",
-      "published": "2026-12-31T19:17:31+00:00",
-      "publisher": "https://www.premierleague.com",
-      "source": "https://www.premierleague.com/rss/news",
-      "title": "Job Ochieng Real Sociedad Forward, Profile & Stats - Premier League"
-    },
-    {
-      "desc": "33 Nico O'Reilly Man City Shop",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T02:30:47.582209+00:00",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQlZNUzZKRDl2LTQzTXJ5dUx2VXdHb3N4OHJDZ0JlbFlqOE81eFdBd1FhaW9BcE9UdjVSY0V1bEY3YTZmSGhwbFFYRjA0bGhiOWV4bURmSHViN29wb0xpcGwyVWowSlNXZXlxdE9zdzRsc2YxVS1VaHNYd0dUWFV5WldHb1RUb3k1M3hQbERDbnByMWczU2RtUzNIN3IybmlYZHB0YUVpM0RBRzFMOFpoVlhfWWdiRlVBamRPdUgtRHBZajFaN19HeklLZ0MzUQ?oc=5",
-      "published": "2026-12-31T19:15:08+00:00",
-      "publisher": "https://shop.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "33 Nico O'Reilly - Man City Shop"
-    },
-    {
-      "desc": "Everton offer to pay Roberto Fernandez release clause as Man Utd, Arsenal chances of hijack revealed Football365",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T20:00:53.461332+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRDdSY2RjN19nS21tOGE3UXl2c2pNSFJBVldXU0s0bW81NDJiZFJTeU5XQTlRZlVFRk9mY0VXVGJMNWNlMlNOUldTY29Vdm5obm5iTHVTcXQ2TmRTR2drUktHWEtxd3RESlI3OGlsVFNxWXBkRUlEa3RFdGljeDRqa2JlQktjX1VnX3dER3lSaWIyR1cwTjl6dU9ENmNqZXpsR3hDblFxVlYyTmV0Z2tIVmxSYTR4QQ?oc=5",
-      "published": "2026-12-31T19:13:20+00:00",
-      "publisher": "https://www.football365.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Everton offer to pay Roberto Fernandez release clause as Man Utd, Arsenal chances of hijack revealed - Football365"
-    },
-    {
-      "desc": "'Everything I dreamed of' - Giovanni Leoni shares emotions after Liverpool return Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T23:00:54.925731+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFRKU1l4bU5MUVE5M016LVMwbl90VHZsa1BTeC1UM0E4TXRjcVZjT29jR2RkYjlzNlQ1UnF1VTZHSHBfazFwdVdwTWpmVV8xczRFQnQ2UUpBRFU0aFFEWjRoQ1o2SElWbkpwb1NrMEdGZ3d5SExiT3BIS2tlMEdSVEdMcnFNYjAzNEQxQ3NaUnY0dw?oc=5",
-      "published": "2026-12-31T19:09:50+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "'Everything I dreamed of' - Giovanni Leoni shares emotions after Liverpool return - Liverpool FC"
-    },
-    {
-      "desc": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-31T19:30:40.915275+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T19:07:30+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "The men's footballers who could be on the move in January"
     }
   ],
   "processed_urls": [
