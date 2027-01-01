@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 38,
+        "calls": 39,
         "errors": 0,
-        "requests": 38
+        "requests": 39
       }
     },
-    "calls": 38,
+    "calls": 39,
     "date": "2027-01-01",
     "errors": 0,
-    "input_tokens": 225660,
-    "output_tokens": 29655,
-    "requests": 38
+    "input_tokens": 231078,
+    "output_tokens": 30363,
+    "requests": 39
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -1242,6 +1242,41 @@
       "telegram_message_id": 485,
       "title": "曼城财务违规上诉听证结束，裁决预计明年1月出炉",
       "updated_at": "2026-12-21T22:01:25.140867+00:00"
+    },
+    "2f6b301247a0": {
+      "article_title": "Romano: Man Utd Hold Talks With Agent of Champions League Captain Over January Move - GiveMeSport",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "a59949c515e37b0f",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 555
+        }
+      ],
+      "created_at": "2027-01-01T09:30:45.829327+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "b8f4654724efdb2e",
+      "event_id": "2f6b301247a0",
+      "evidence_refs": [
+        {
+          "added_at": "2027-01-01T09:30:45.829327+00:00",
+          "origin": "created",
+          "title": "Romano: Man Utd Hold Talks With Agent of Champions League Captain Over January Move - GiveMeSport",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0xaWTk4VnJLdFRVckNFTldRWEd3NUtNV0YzUjFZZmFPSnVnbVpNU1dLekhZMGNUWlJUZ3drM3ZCX3paVXhIVXlRQmZScXNMUHJDcmNXRktjaVE4RmtvN21DMDVKQk82a1hmNTQ3QXo3OU0wN1ZJa0ZLY1F6LTNYQWhnWVZhcWU0ZHBWVHpZd1VOUQ"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0xaWTk4VnJLdFRVckNFTldRWEd3NUtNV0YzUjFZZmFPSnVnbVpNU1dLekhZMGNUWlJUZ3drM3ZCX3paVXhIVXlRQmZScXNMUHJDcmNXRktjaVE4RmtvN21DMDVKQk82a1hmNTQ3QXo3OU0wN1ZJa0ZLY1F6LTNYQWhnWVZhcWU0ZHBWVHpZd1VOUQ",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 555,
+      "title": "罗马诺：曼联就一月转会与欧冠队长经纪人展开谈判",
+      "updated_at": "2027-01-01T09:30:46.647929+00:00"
     },
     "30bdaccc7165": {
       "article_title": "Man Utd WILL get relegated predicts Premier League supercomputer but there’s a silver lining for Pochettino’s flops",
@@ -4813,41 +4848,6 @@
       "title": "切尔西3-0利物浦：凯塞多破门，巴尔科拉9分钟两黄被罚下",
       "updated_at": "2026-12-05T15:00:57.949316+00:00"
     },
-    "b15a864646e7": {
-      "article_title": "Gary Neville: How Man Utd can improve and what they need in January",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "bb4daed50c4f66fa",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 291
-        }
-      ],
-      "created_at": "2026-11-30T12:01:00.173245+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "7dbfdfaba1c6a2c6",
-      "event_id": "b15a864646e7",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-30T12:01:00.173245+00:00",
-          "origin": "created",
-          "title": "Gary Neville: How Man Utd can improve and what they need in January",
-          "url": "https://www.skysports.com/football/news/12040/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.skysports.com/football/news/12040/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 291,
-      "title": "加里·内维尔：曼联需在1月签后卫，波切蒂诺面临防守难题",
-      "updated_at": "2026-11-30T12:01:01.036339+00:00"
-    },
     "b2593026b037": {
       "article_title": "Norwich to appoint Tomasson as interim head coach",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2027-01-01",
-  "last_scan_at": "2027-01-01T09:00:56.872233+00:00",
+  "last_scan_at": "2027-01-01T09:30:41.602306+00:00",
   "last_summary_sent_at": "2026-12-31T22:01:23.782685+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,56 @@
     "updated_at": "2026-12-31T22:01:23.764516+00:00"
   },
   "news_pool": [
+    {
+      "desc": "A DRIVER of one of the two speedboats rented by Brazilian goalkeeper Diogenes Vinicius da Silva made a chilling warning ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2027-01-01T09:30:41.604949+00:00",
+      "link": "https://www.thesun.co.uk/sport/41577309/speedboat-driver-warning-before-fatal-crash/",
+      "published": "2027-01-01T09:27:45+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Speedboat driver’s chilling warning before accident killed footballer, 25, & baby as family’s desperate calls revealed"
+    },
+    {
+      "desc": "Romano: Man Utd Hold Talks With Agent of Champions League Captain Over January Move GiveMeSport",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T09:30:41.604976+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0xaWTk4VnJLdFRVckNFTldRWEd3NUtNV0YzUjFZZmFPSnVnbVpNU1dLekhZMGNUWlJUZ3drM3ZCX3paVXhIVXlRQmZScXNMUHJDcmNXRktjaVE4RmtvN21DMDVKQk82a1hmNTQ3QXo3OU0wN1ZJa0ZLY1F6LTNYQWhnWVZhcWU0ZHBWVHpZd1VOUQ?oc=5",
+      "published": "2027-01-01T09:16:09+00:00",
+      "publisher": "https://www.givemesport.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano: Man Utd Hold Talks With Agent of Champions League Captain Over January Move - GiveMeSport"
+    },
+    {
+      "desc": "FPL GW19 Deadline Day: Haaland Captain, Virgil to Bench Before 18:30 (1 January) The False 9",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T09:30:41.604996+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pR0xvMGtDQXR0Ty02Tk9WdDVGejd2N0Q2QjFraHlBaDhqcEhMRXZMd1lQN2Z5VHNQSFRjMlc2OGtqc2xHWDVhVG8yd0gwTlpGYWhCM0g2b2hBYmgwQVNIcnFFWmdnNlU?oc=5",
+      "published": "2027-01-01T09:14:05+00:00",
+      "publisher": "https://thefalse9.com",
+      "source": "https://rsshub.app/twitter/user/SamLee",
+      "title": "FPL GW19 Deadline Day: Haaland Captain, Virgil to Bench Before 18:30 (1 January) - The False 9"
+    },
+    {
+      "desc": "JACK GREALISH revealed in an emotional Instagram post that 2026 was his \"toughest year yet\". But the struggling Everton ",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2027-01-01T09:30:41.605016+00:00",
+      "link": "https://www.thesun.co.uk/sport/41577290/jack-grealish-instagram-everton-manchester-city-news/",
+      "published": "2027-01-01T09:09:04+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "‘Toughest year yet’ – Jack Grealish celebrates end of 2026 with emotional New Year’s Instagram post to fans"
+    },
+    {
+      "desc": "MANCHESTER CITY are looking to return to winning ways when hosting Tottenham in the Premier League on Sunday. To kicksta",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2027-01-01T09:30:41.605034+00:00",
+      "link": "https://www.thesun.co.uk/sport/41563206/man-city-tottenham-goal-betting-offer/",
+      "published": "2027-01-01T09:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Man City vs Tottenham: Get 50/1 for a goal to be scored in Premier League Super Sunday match | Sky Bet"
+    },
     {
       "desc": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading in",
       "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -7102,6 +7152,16 @@
       "title": "Romano: Liverpool Open Talks With Club to Sign £60m Star for Iraola - GiveMeSport"
     },
     {
+      "desc": "Vote for your December Goal of the Month Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T09:30:41.605160+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPemx6Ql9NcmFYQUZGQmk3RzVnTjlOUmlES3BZZUNNTDZpdkg4N1ZjWFFKc0JERHJCanhzT09lWlQ3REdmNDk4cXhhT0hKTWhzNVp3OVFpaXkxZ3ZlaGFxc2VpN1NhRUZ0T1ZNamV6NVIzY1lxb08zLUkwdElaZ0QwaXQydVhrSW1HM3NFM1pBNA?oc=5",
+      "published": "2027-01-01T07:16:15+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Vote for your December Goal of the Month - Premier League"
+    },
+    {
       "desc": "Winnable fixtures, FA Cup run, and more: Everything that could happen at Chelsea this month The Pride of London",
       "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2027-01-01T07:00:47.753121+00:00",
@@ -7150,6 +7210,16 @@
       "publisher": "https://www.manutd.com",
       "source": "https://rsshub.app/twitter/user/ManUtd",
       "title": "Hero Amad's FA Cup hopes - Manchester United"
+    },
+    {
+      "desc": "Real Madrid reaches an agreement with Manchester United to sign 16-year-old striker JJ Gabriel Gulf Today",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-01T09:30:41.605234+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSXZ4TUhDLVRDejFGcnQwTWE0N0JmdjR6ZWVpMFlNcEh5ZzFfQ1hvUnRsYVZLLWpaRUtFWUJkUE9IZV84YTl5Y2NVR2kzYzdJYWY4QTh1WWUtaTlWZGJqQXpwZmQ1Sk5HSWR6OVo3OURBTnEtakxxajNmOTVHT1h0Y2c0TDI5Q3VCYnY0cmRUd1ZYNHRmU1N2SGZyX0JLWGc5NTdWd2V3NGRINjMxcDFRek5pdFd4MHJDT0lGbWRHeGRpQXVwd0RHWHQ3eGxvVU5XaVE?oc=5",
+      "published": "2027-01-01T04:42:21+00:00",
+      "publisher": "https://www.gulftoday.ae",
+      "source": "https://www.thefa.com/rss",
+      "title": "Real Madrid reaches an agreement with Manchester United to sign 16-year-old striker JJ Gabriel - Gulf Today"
     },
     {
       "desc": "Hong Kong, China Fantasy Premier League",
@@ -8470,80 +8540,9 @@
       "publisher": "",
       "source": "https://www.skysports.com/rss/12040",
       "title": "Dev's Digest: Team of the Season race heats up"
-    },
-    {
-      "desc": "City v Spurs - 2 Jan 2027 Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T13:01:10.772161+00:00",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX0U4ZExFYVByYnVNeE9vb2FFQ0tibWVtMFhEZlpYUC04NS1pbnZmak5GRlJaczlnRVp1WGVKU2hUcnZTSDRJQjZ5TXVvbk5YZXFRX3U5emdFajZTMFZ3UGpCQjJxeUhIWFc1b1NjZGtPaGxSM3lZTEJVV1B2VWdpRkRzVHc5OWdHWnU1ZWdGVE9lSjFEcGNFU0p3?oc=5",
-      "published": "2026-12-31T12:17:49+00:00",
-      "publisher": "https://www.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "City v Spurs - 2 Jan 2027 - Manchester City FC"
-    },
-    {
-      "desc": "Carroll made the revelation on a new podcast with Teasdale, where the former Newcastle, Liverpool star detailed his rela",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2026-12-31T13:01:10.772182+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16403649/Andy-Carroll-37-booze-sessions-candid-alcohol-confession-teetotal-girlfriend-Lou-Teasdale-43.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2026-12-31T12:17:13+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Andy Carroll reveals how booze sessions on yachts and private jets turned 'dark' in candid alcohol confession - as ex-England star launches "
-    },
-    {
-      "desc": "Max Dowman signs long-term professional contract Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T13:31:05.741399+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG53SFQ1S2MtaGRKZUxGN2lPVnJvRWI4NEhqYXRMOWJKNGxfQjhaN0pJZkJkVncxVG1OQVRuSVRBZUF1TmVROVBnSExqaFZDcUxJRkxrS3NfMDdMT1ZPdFdxbUQwalNVQnZESGJhMW9PWVNDLUt6c0xJNEZUWEN0eVp2WklsWGN6dUtCNUx4VldPSlZD?oc=5",
-      "published": "2026-12-31T12:15:00+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Max Dowman signs long-term professional contract - Arsenal.com"
-    },
-    {
-      "desc": "Max Dowman’s new Arsenal contract contains option to extend Yahoo Sports",
-      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T13:01:10.772199+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMi1YaE5vOVE1V0NtNjc0WmFZUWZFYkh4U0FfN0tsM2pCcURRdWZzT2F2VkJFM2IwOEFSdmZia0l4NWQ0ak9iUHZkbVFMZjNtX3U1OU1rY3RtUkF4M3ZGTnI5dTVOZU1Senc0THNYYWNsSmN0dElQV04wQkFPRG1yQUw2WHlxazc0RWpqWU5Da0U0SU8tdDFF?oc=5",
-      "published": "2026-12-31T12:11:00+00:00",
-      "publisher": "https://sports.yahoo.com",
-      "source": "https://rsshub.app/twitter/user/David_Ornstein",
-      "title": "Max Dowman’s new Arsenal contract contains option to extend - Yahoo Sports"
-    },
-    {
-      "desc": "Romano drops bombshell on Man Utd signing Lukaku after transfer greenlit TEAMtalk",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2026-12-31T13:01:10.772216+00:00",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd0U0eXJjSjlOMzhlRkY1WlIyaVdFLU9LQ2RSMHVydXZ1dXNVVzNNNnFjVDl2OUNfM3N3WFdCYkpNbDZhbDFjTjZ4T05FSE5YcTViLUtCbFhQMFNfSkxoZDNNQUtXcVVUS1hrOGsxM1Fiem9NVWZYSHV2NlE5WWhJb3Vzd01qU0lPc1ZOczNicU5nd2hkWU0zUU5VcE1WTFVGR0JaZ0xhQk5XN084ZjhFN3RzZEhEUHE5emt2dWZnWGNfMmFBSUVFUXhuSUU4SUk?oc=5",
-      "published": "2026-12-31T12:09:41+00:00",
-      "publisher": "https://www.teamtalk.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano drops bombshell on Man Utd signing Lukaku after transfer greenlit - TEAMtalk"
-    },
-    {
-      "desc": "WHAT a year it has been for the Premier League. Arsenal returned to the top of the mountain for the first time in over 2",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2026-12-31T13:01:10.772233+00:00",
-      "link": "https://www.thesun.co.uk/sport/41570197/best-premier-league-team-2026-fernandes-rice-haaland/",
-      "published": "2026-12-31T12:05:13+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Best Premier League XI of 2026 including Man Utd, Arsenal and Chelsea stars… as well as surprise 35-year-old baller"
-    },
-    {
-      "desc": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2026-12-31T13:01:10.772251+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T12:01:21+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Arsenal's Dowman signs first professional contract"
     }
   ],
   "processed_urls": [
-    "https://www.skysports.com/football/news/12040/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window",
     "https://www.thesun.co.uk/sport/41208420/premier-league-leuven-champions-league-dirk-kuyt",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjZKYzlWZmNJbFVpX2NXVWxXRzZqUVdSc2c1eXV1OG5QdzluMDJOQ0tJRUlRa00yMWE0d2Y2SnJSMHBVNVY3NkEyZ0d3ZmxkeGE3eXlGX2owTE52Rk1CNks0LWZPN1ZGeUZQdXJNOEhNUWlFeEpUaFBnb2sxVkU1QzQxbjRNRmVUTzQtWEJTWQ",
     "https://www.thesun.co.uk/sport/41212146/man-city-demand-answers-arsenal-calls-proref",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo",
     "https://www.dailymail.com/sport/football/article-16404267/alexis-sanchez-mls-contract-terminated.html",
     "https://www.dailymail.com/sport/football/article-16404669/hull-robinio-vaz-sergej-jakirovic.html",
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HSF91X1BLRHNvNjVIRm9nN3dlTEpnNk5KWXZFU1dobnZnc2xMblFFZjVkS2xqV05OZW5XVWJrU3AzMUxmNXpZcTFrSzhySk0"
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HSF91X1BLRHNvNjVIRm9nN3dlTEpnNk5KWXZFU1dobnZnc2xMblFFZjVkS2xqV05OZW5XVWJrU3AzMUxmNXpZcTFrSzhySk0",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0xaWTk4VnJLdFRVckNFTldRWEd3NUtNV0YzUjFZZmFPSnVnbVpNU1dLekhZMGNUWlJUZ3drM3ZCX3paVXhIVXlRQmZScXNMUHJDcmNXRktjaVE4RmtvN21DMDVKQk82a1hmNTQ3QXo3OU0wN1ZJa0ZLY1F6LTNYQWhnWVZhcWU0ZHBWVHpZd1VOUQ"
   ],
   "s_overflow": {},
   "schema_version": 4
