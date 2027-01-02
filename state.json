@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 20,
+        "calls": 21,
         "errors": 0,
-        "requests": 20
+        "requests": 21
       }
     },
-    "calls": 20,
+    "calls": 21,
     "date": "2027-01-02",
     "errors": 0,
-    "input_tokens": 118306,
-    "output_tokens": 11713,
-    "requests": 20
+    "input_tokens": 124637,
+    "output_tokens": 12370,
+    "requests": 21
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -683,6 +683,41 @@
       "title": "利物浦主场1-2遭波尔图逆转，欧冠晋级形势告急",
       "updated_at": "2026-12-10T00:01:19.956375+00:00"
     },
+    "15d6f51bf0e2": {
+      "article_title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "bb3b46ec88269f01",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 562
+        }
+      ],
+      "created_at": "2027-01-02T01:00:50.110922+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "a155926ed8a088f5",
+      "event_id": "15d6f51bf0e2",
+      "evidence_refs": [
+        {
+          "added_at": "2027-01-02T01:00:50.110922+00:00",
+          "origin": "created",
+          "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 562,
+      "title": "埃弗顿九轮不胜，莫耶斯承认处境艰难，球迷倒戈",
+      "updated_at": "2027-01-02T01:00:50.662312+00:00"
+    },
     "15d81217d3a2": {
       "article_title": "Kilmarnock sack manager McCann after 'falling short of required standard'",
       "attempts": 1,
@@ -1242,41 +1277,6 @@
       "telegram_message_id": 555,
       "title": "罗马诺：曼联就一月转会与欧冠队长经纪人展开谈判",
       "updated_at": "2027-01-01T09:30:46.647929+00:00"
-    },
-    "30bdaccc7165": {
-      "article_title": "Man Utd WILL get relegated predicts Premier League supercomputer but there’s a silver lining for Pochettino’s flops",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "a915534553161917",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 298
-        }
-      ],
-      "created_at": "2026-12-01T08:01:05.755110+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "89ca83dd2b77b472",
-      "event_id": "30bdaccc7165",
-      "evidence_refs": [
-        {
-          "added_at": "2026-12-01T08:01:05.755110+00:00",
-          "origin": "created",
-          "title": "Man Utd WILL get relegated predicts Premier League supercomputer but there’s a silver lining for Pochettino’s flops",
-          "url": "https://www.thesun.co.uk/sport/41215222/premier-league-supercomputer-man-utd-relegated-arsenal-win-title"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41215222/premier-league-supercomputer-man-utd-relegated-arsenal-win-title",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 298,
-      "title": "超级计算机预测曼联本赛季将降级",
-      "updated_at": "2026-12-01T08:01:06.547637+00:00"
     },
     "3225d3f70179": {
       "article_title": "Mauricio Pochettino pleads for 'special player' Marcus Rashford to stay at Manchester United amid Bayern Munich interest - as boss insists u",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2027-01-02",
-  "last_scan_at": "2027-01-02T00:37:38.410232+00:00",
+  "last_scan_at": "2027-01-02T01:00:45.251668+00:00",
   "last_summary_sent_at": "2027-01-01T22:01:16.385452+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,16 @@
     "updated_at": "2027-01-01T22:01:16.361813+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Selangor given seven days to respond to three FAM disciplinary charges NST Online",
+      "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-02T01:00:45.254090+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPclV3S3Nwakk5X3VPbXZ3NDl3YnJwa1JkWDJ5LUhFclNUSjd4YzIzV2xRWjB2T211RFRpUlo4R0ZlZGl4QXRyU2oxdHBycHpQTXUxQ1VDT2p3elhpWlY5MjBSUjNlc2JubTczWWJ1c3FKWWRWak9CX1MtSF9rUEpFRTc5LWI2bW5vejNkSFc0aWxHdzBpZ1ZyVXZzTlM5cDU4eS1xOUs2ZDB6ekMzS2lZSlZ6a01rWTVtYWdz0gHAAUFVX3lxTE91VTY5QVNhWk44SWJOX241TjJzdVhOMHJhQzF1N2E4MGhiRVJzOG42aWRFMXd6X0ZrN01PZTJhR3RpX1RQcXFuY3dobkpwak5PcG83ay1CME1jbmlERTBLS2h3T1ZNOTRLNXlPXy1VeVpLRkRTTHM2QVZ6a2xyUW82VTA0RUdINVpwWTNCU3FiZy1sQ2t3MjZDVXpmVE5NMnZ4eDF2NFlvaENXZE9hNkZOUGFDTzRzRExqSDJaRnZQNA?oc=5",
+      "published": "2027-01-02T00:51:14+00:00",
+      "publisher": "https://www.nst.com.my",
+      "source": "https://www.thefa.com/rss",
+      "title": "Selangor given seven days to respond to three FAM disciplinary charges - NST Online"
+    },
     {
       "desc": "Arsenal News Today: Rice 'Thermostat' Praise, Dowman Contract and Saka Training (2 January) The False 9",
       "feed_origin": "https://news.google.com/rss/search?q=%22Charles+Watts%22+Arsenal+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -8530,20 +8540,9 @@
       "publisher": "https://www.livescore.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "“Direct calls” held as Fabrizio Romano names potential transfer destinations for Chelsea misfit - LiveScore"
-    },
-    {
-      "desc": "Liverpool: Fabrizio Romano drops bombshell on Virgil van Dijk future TEAMtalk",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T10:00:50.132288+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNalplR1lkRS1GZlRqRkcwRGVnZENHV1ZBX19xOFpSdU5GSFdYMmlKX3FzZ295bkdWczdwNFRQa0E3Q1k1VDNrTzB2WjBJYTV3QU1QSU9tUzdzc01xdWxKZjNPaTZiZWdwQUc1RFhDcXNMUU1sQkl6QjFkR0tycEpvRktKUzU0eEJ1MDhMZlFCMktaWVk?oc=5",
-      "published": "2027-01-01T09:29:41+00:00",
-      "publisher": "https://www.teamtalk.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Liverpool: Fabrizio Romano drops bombshell on Virgil van Dijk future - TEAMtalk"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41215222/premier-league-supercomputer-man-utd-relegated-arsenal-win-title",
     "https://www.skysports.com/football/news/12040/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone",
     "https://www.thesun.co.uk/sport/41222155/man-utd-overhaul-staff-jason-wilcox-exit",
     "https://www.thesun.co.uk/sport/41221467/jason-wilcox-blames-jim-ratcliffe-man-utd-exit",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41590272/liverpool-win-lamine-camara-transfer-battle-chelsea",
     "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o",
     "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
-    "https://www.thesun.co.uk/sport/41590884/man-city-news-enzo-maresca-pep-guardiola-manager-chat"
+    "https://www.thesun.co.uk/sport/41590884/man-city-news-enzo-maresca-pep-guardiola-manager-chat",
+    "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o"
   ],
   "s_overflow": {},
   "schema_version": 4
