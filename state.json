@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 25,
+        "calls": 26,
         "errors": 0,
-        "requests": 25
+        "requests": 26
       }
     },
-    "calls": 25,
+    "calls": 26,
     "date": "2027-01-02",
     "errors": 0,
-    "input_tokens": 149751,
-    "output_tokens": 14996,
-    "requests": 25
+    "input_tokens": 155931,
+    "output_tokens": 15693,
+    "requests": 26
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -4183,6 +4183,41 @@
       "title": "切尔西新帅阿隆索的圣诞愿望清单：两笔关键引援+帕尔默回归最佳状态",
       "updated_at": "2026-12-25T15:00:56.076006+00:00"
     },
+    "95cbf384acc0": {
+      "article_title": "Cracking defence, question marks in midfield & unbalanced attack.. can Arteta get Arsenal machine firing once again?",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "22ebfde475494fec",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 565
+        }
+      ],
+      "created_at": "2027-01-02T03:30:48.494063+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "a4db690ba68b3240",
+      "event_id": "95cbf384acc0",
+      "evidence_refs": [
+        {
+          "added_at": "2027-01-02T03:30:48.494063+00:00",
+          "origin": "created",
+          "title": "Cracking defence, question marks in midfield & unbalanced attack.. can Arteta get Arsenal machine firing once again?",
+          "url": "https://www.thesun.co.uk/sport/41579980/mikel-arteta-arsenal-squad-management-lewis-skelly"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.thesun.co.uk/sport/41579980/mikel-arteta-arsenal-squad-management-lewis-skelly",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 565,
+      "title": "阿森纳新年魔鬼赛程前，太阳报质疑阿尔特塔阵容平衡",
+      "updated_at": "2027-01-02T03:30:49.271229+00:00"
+    },
     "95de50571a86": {
       "article_title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
       "attempts": 1,
@@ -5442,41 +5477,6 @@
       "telegram_message_id": 490,
       "title": "切尔西球星科尔·帕尔默豪宅遭入室盗窃，女友在场",
       "updated_at": "2026-12-23T02:00:59.134917+00:00"
-    },
-    "c84a569e80ef": {
-      "article_title": "Jason Wilcox blames Sir Jim Ratcliffe for Man Utd exit and believes INEOS chief killed certain transfers",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "bd134057b079fb52",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 301
-        }
-      ],
-      "created_at": "2026-12-01T18:01:06.052749+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "79f70022f50585d0",
-      "event_id": "c84a569e80ef",
-      "evidence_refs": [
-        {
-          "added_at": "2026-12-01T18:01:06.052749+00:00",
-          "origin": "created",
-          "title": "Jason Wilcox blames Sir Jim Ratcliffe for Man Utd exit and believes INEOS chief killed certain transfers",
-          "url": "https://www.thesun.co.uk/sport/41221467/jason-wilcox-blames-jim-ratcliffe-man-utd-exit"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41221467/jason-wilcox-blames-jim-ratcliffe-man-utd-exit",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 301,
-      "title": "Jason Wilcox 被曼联解雇后指责拉特克利夫",
-      "updated_at": "2026-12-01T18:01:06.557319+00:00"
     },
     "c91054ee3bc7": {
       "article_title": "Ipswich sack manager O'Neil after just six months",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2027-01-02",
-  "last_scan_at": "2027-01-02T03:00:54.161146+00:00",
+  "last_scan_at": "2027-01-02T03:30:43.517607+00:00",
   "last_summary_sent_at": "2027-01-01T22:01:16.385452+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -8543,7 +8543,6 @@
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41221467/jason-wilcox-blames-jim-ratcliffe-man-utd-exit",
     "https://www.dailymail.com/sport/football/article-16335691/Man-United-chief-Jason-Wilcox-position-threat-scrutiny-rises-director-football.html",
     "https://www.thesun.co.uk/sport/41210695/brentford-arsenal-predictions",
     "https://www.thesun.co.uk/sport/41234391/arsenal-max-dowman-loan-transfer-news-west-ham",
@@ -8742,7 +8741,8 @@
     "https://www.thesun.co.uk/sport/41590884/man-city-news-enzo-maresca-pep-guardiola-manager-chat",
     "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
     "https://www.thesun.co.uk/sport/41579626/mikel-arteta-calls-declan-rice-thermostat-arsenal",
-    "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats"
+    "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+    "https://www.thesun.co.uk/sport/41579980/mikel-arteta-arsenal-squad-management-lewis-skelly"
   ],
   "s_overflow": {},
   "schema_version": 4
