@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 17,
+        "calls": 18,
         "errors": 0,
-        "requests": 17
+        "requests": 18
       }
     },
-    "calls": 17,
+    "calls": 18,
     "date": "2027-01-02",
     "errors": 0,
-    "input_tokens": 100410,
-    "output_tokens": 9825,
-    "requests": 17
+    "input_tokens": 106323,
+    "output_tokens": 10461,
+    "requests": 18
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -4988,6 +4988,41 @@
       "title": "卡尔弗特-勒温披露家人遭死亡威胁",
       "updated_at": "2027-01-01T23:00:54.073555+00:00"
     },
+    "ba0c712b8c29": {
+      "article_title": "Leeds beat struggling Everton to jump into top four",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "241c5658b8669ae2",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 559
+        }
+      ],
+      "created_at": "2027-01-02T00:00:51.575004+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "9a0c7adc83b890d1",
+      "event_id": "ba0c712b8c29",
+      "evidence_refs": [
+        {
+          "added_at": "2027-01-02T00:00:51.575004+00:00",
+          "origin": "created",
+          "title": "Leeds beat struggling Everton to jump into top four",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 559,
+      "title": "利兹联3-1埃弗顿：卡尔弗特-勒温弑旧主，埃弗顿九轮不胜",
+      "updated_at": "2027-01-02T00:00:52.917983+00:00"
+    },
     "bb237c84b7a0": {
       "article_title": "Arsenal thrash Bournemouth to go six points clear",
       "attempts": 1,
@@ -6982,45 +7017,10 @@
       "telegram_message_id": 461,
       "title": "利兹联3-0十人富勒姆，卡尔弗特-勒温双响升至第五",
       "updated_at": "2026-12-19T22:00:55.655557+00:00"
-    },
-    "fb357cb6a5d6": {
-      "article_title": "Man City demand explanations over FIVE key calls vs Arsenal with club frustrated they didn’t get Man Utd treatment",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "3ec60428c8b18b64",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 294
-        }
-      ],
-      "created_at": "2026-11-30T20:00:57.499488+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "03a79a8a17b43792",
-      "event_id": "fb357cb6a5d6",
-      "evidence_refs": [
-        {
-          "added_at": "2026-11-30T20:00:57.499488+00:00",
-          "origin": "created",
-          "title": "Man City demand explanations over FIVE key calls vs Arsenal with club frustrated they didn’t get Man Utd treatment",
-          "url": "https://www.thesun.co.uk/sport/41212146/man-city-demand-answers-arsenal-calls-proref"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41212146/man-city-demand-answers-arsenal-calls-proref",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 294,
-      "title": "曼城就战平阿森纳五次关键判罚向裁判机构讨要说法",
-      "updated_at": "2026-11-30T20:00:58.259091+00:00"
     }
   },
   "last_morning_report_date": "2027-01-02",
-  "last_scan_at": "2027-01-01T23:30:40.325795+00:00",
+  "last_scan_at": "2027-01-02T00:00:46.504239+00:00",
   "last_summary_sent_at": "2027-01-01T22:01:16.385452+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7041,6 +7041,16 @@
     "updated_at": "2027-01-01T22:01:16.361813+00:00"
   },
   "news_pool": [
+    {
+      "desc": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Mo",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2027-01-02T00:00:46.507730+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T23:51:39+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Moyes 'knows Everton DNA' - but can he stop their slump?"
+    },
     {
       "desc": "Andoni Iraola Press Conference | Liverpool vs Coventry City | Premier League Liverpool FC",
       "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -7262,6 +7272,16 @@
       "title": "1968 Suite - Manchester United"
     },
     {
+      "desc": "Centennial Boxes Manchester United",
+      "feed_origin": "https://news.google.com/rss/search?q=site:manutd.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-02T00:00:46.508254+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85WmViYzZrN0FtdFN3c3Ytb1NsLTZSWkJDRFFPM3JLZEEyRDdBc1NWYm9OZ3g4eHlic0hsNGZ6eWRpYS1pakEzbnN5WWVLVlEycUF2bml0WFltM3R0UTM0?oc=5",
+      "published": "2027-01-01T21:18:05+00:00",
+      "publisher": "https://events.manutd.com",
+      "source": "https://rsshub.app/twitter/user/ManUtd",
+      "title": "Centennial Boxes - Manchester United"
+    },
+    {
       "desc": "Tottenham must react fast as Everton trigger Roberto Fernadnez release clause Spurs Web",
       "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2027-01-01T22:30:43.512137+00:00",
@@ -7280,6 +7300,26 @@
       "publisher": "https://thefalse9.com",
       "source": "https://rsshub.app/twitter/user/SamLee",
       "title": "FPL GW20 Wildcard Draft: Haaland, Fernandes, Barnes for the 5 January Deadline - thefalse9.com"
+    },
+    {
+      "desc": "Who was in contention for Player of the Matchweek? Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-02T00:00:46.508382+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeXNsVklMbWJlbWhaM0d0STAtYkJ6UU00N2VzbUlhMndwSVVGdUxXLW51TVdWVVlBRFUyQzVzcHpBdjFUNGtGUW1CQ2plYVd3Rnl1Rm5RbERES0tVUWVwblc2TzQ4Rm9sWWlNTjNLVk44SWZtOEZFUWJaSzM2T1pZMHBERHVoQTZmeVMyM2hlU2lieXRnZmREN3c3UQ?oc=5",
+      "published": "2027-01-01T21:12:48+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Who was in contention for Player of the Matchweek? - Premier League"
+    },
+    {
+      "desc": "Ornstein: Nottingham Forest Table £20m+ Bid to Sign Leif Davis Alongside Araujo Yardbarker",
+      "feed_origin": "https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-02T00:00:46.508419+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaFJyVGNvZnBWeHAwbncycG1GOF9BOFdYVFFpWkYxX2c1ZlhiTHZPRUZGcm1SaXlMa1lCb0tiVnY0WG1YWHZNTWV2QkNZaGsyOUpJQlQyYW5qOHN1WnhRM3RtX2RDS3Q3WGV2SjV3ZW84LVVINmxyME5INHdZNDk5bjNpWlFqNVlHcnNmOFAxa3ROTEpaakQ0Rmp3eGVOMV82VzFzb29lTk1IQUIwcFNYbmFPWW9Zd2dfd3hwdlRaYU5CTUhuQTBhci1jMEhvN2R6SG1v?oc=5",
+      "published": "2027-01-01T21:11:08+00:00",
+      "publisher": "https://www.yardbarker.com",
+      "source": "https://rsshub.app/twitter/user/David_Ornstein",
+      "title": "Ornstein: Nottingham Forest Table £20m+ Bid to Sign Leif Davis Alongside Araujo - Yardbarker"
     },
     {
       "desc": "EX-footballer Joey Barton has been handed a “public protection order” after being repeatedly found with phones in jail. ",
@@ -8500,50 +8540,9 @@
       "publisher": "https://shop.tottenhamhotspur.com",
       "source": "https://rsshub.app/twitter/user/SpursOfficial",
       "title": "Spurs Nike Kids White Back Print T-Shirt 2026/27 - Tottenham Hotspur"
-    },
-    {
-      "desc": "Romano: Man Utd Hold Talks With Agent of Champions League Captain Over January Move GiveMeSport",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T09:30:41.604976+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0xaWTk4VnJLdFRVckNFTldRWEd3NUtNV0YzUjFZZmFPSnVnbVpNU1dLekhZMGNUWlJUZ3drM3ZCX3paVXhIVXlRQmZScXNMUHJDcmNXRktjaVE4RmtvN21DMDVKQk82a1hmNTQ3QXo3OU0wN1ZJa0ZLY1F6LTNYQWhnWVZhcWU0ZHBWVHpZd1VOUQ?oc=5",
-      "published": "2027-01-01T09:16:09+00:00",
-      "publisher": "https://www.givemesport.com",
-      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
-      "title": "Romano: Man Utd Hold Talks With Agent of Champions League Captain Over January Move - GiveMeSport"
-    },
-    {
-      "desc": "FPL GW19 Deadline Day: Haaland Captain, Virgil to Bench Before 18:30 (1 January) The False 9",
-      "feed_origin": "https://news.google.com/rss/search?q=%22Sam+Lee%22+Manchester+City+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T09:30:41.604996+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pR0xvMGtDQXR0Ty02Tk9WdDVGejd2N0Q2QjFraHlBaDhqcEhMRXZMd1lQN2Z5VHNQSFRjMlc2OGtqc2xHWDVhVG8yd0gwTlpGYWhCM0g2b2hBYmgwQVNIcnFFWmdnNlU?oc=5",
-      "published": "2027-01-01T09:14:05+00:00",
-      "publisher": "https://thefalse9.com",
-      "source": "https://rsshub.app/twitter/user/SamLee",
-      "title": "FPL GW19 Deadline Day: Haaland Captain, Virgil to Bench Before 18:30 (1 January) - The False 9"
-    },
-    {
-      "desc": "JACK GREALISH revealed in an emotional Instagram post that 2026 was his \"toughest year yet\". But the struggling Everton ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2027-01-01T09:30:41.605016+00:00",
-      "link": "https://www.thesun.co.uk/sport/41577290/jack-grealish-instagram-everton-manchester-city-news/",
-      "published": "2027-01-01T09:09:04+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "‘Toughest year yet’ – Jack Grealish celebrates end of 2026 with emotional New Year’s Instagram post to fans"
-    },
-    {
-      "desc": "Phil Foden, his Manchester City team-mate Enzo Fernandez and Neymar Jr were all seen enjoying the final day of 2026 with",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2027-01-01T11:00:50.025583+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16405277/Sports-stars-New-Year-Phil-Foden-Neymar.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2027-01-01T09:00:12+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Sports stars and their WAGs celebrate the New Year: Phil Foden hosts family party while World Cup villain Enzo Fernandez poses with his chil"
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41212146/man-city-demand-answers-arsenal-calls-proref",
     "https://www.thesun.co.uk/sport/41213541/europa-league-violence-attempted-murder-probe",
     "https://www.dailymail.com/sport/football/article-16332689/Premier-League-Referees-Manchester-City.html",
     "https://www.thesun.co.uk/sport/41215222/premier-league-supercomputer-man-utd-relegated-arsenal-win-title",
@@ -8742,7 +8741,8 @@
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HSF91X1BLRHNvNjVIRm9nN3dlTEpnNk5KWXZFU1dobnZnc2xMblFFZjVkS2xqV05OZW5XVWJrU3AzMUxmNXpZcTFrSzhySk0",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0xaWTk4VnJLdFRVckNFTldRWEd3NUtNV0YzUjFZZmFPSnVnbVpNU1dLekhZMGNUWlJUZ3drM3ZCX3paVXhIVXlRQmZScXNMUHJDcmNXRktjaVE4RmtvN21DMDVKQk82a1hmNTQ3QXo3OU0wN1ZJa0ZLY1F6LTNYQWhnWVZhcWU0ZHBWVHpZd1VOUQ",
     "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no",
-    "https://www.thesun.co.uk/sport/41590272/liverpool-win-lamine-camara-transfer-battle-chelsea"
+    "https://www.thesun.co.uk/sport/41590272/liverpool-win-lamine-camara-transfer-battle-chelsea",
+    "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o"
   ],
   "s_overflow": {},
   "schema_version": 4
