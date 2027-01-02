@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 22,
+        "calls": 23,
         "errors": 0,
-        "requests": 22
+        "requests": 23
       }
     },
-    "calls": 22,
+    "calls": 23,
     "date": "2027-01-02",
     "errors": 0,
-    "input_tokens": 131108,
-    "output_tokens": 13277,
-    "requests": 22
+    "input_tokens": 137531,
+    "output_tokens": 13933,
+    "requests": 23
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -6703,6 +6703,41 @@
       "title": "波切蒂诺之子称父亲能扭转曼联赛季",
       "updated_at": "2026-12-11T14:00:57.444647+00:00"
     },
+    "eda55d73cd58": {
+      "article_title": "Calvert-Lewin: Scoring against Everton was about more than football",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "9cac927bcbd6c522",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 564
+        }
+      ],
+      "created_at": "2027-01-02T02:00:50.182180+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "93f39c69ddf9688b",
+      "event_id": "eda55d73cd58",
+      "evidence_refs": [
+        {
+          "added_at": "2027-01-02T02:00:50.182180+00:00",
+          "origin": "created",
+          "title": "Calvert-Lewin: Scoring against Everton was about more than football",
+          "url": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 564,
+      "title": "卡尔弗特-勒温：对埃弗顿进球超越足球，曾遭死亡威胁",
+      "updated_at": "2027-01-02T02:00:50.814890+00:00"
+    },
     "efad1723743d": {
       "article_title": "Norwich boss Clement to take medical leave from club",
       "attempts": 1,
@@ -6842,41 +6877,6 @@
       "telegram_message_id": 524,
       "title": "韦斯利·福法纳就争议采访向切尔西及球迷道歉",
       "updated_at": "2026-12-29T14:01:07.993454+00:00"
-    },
-    "f5411f7a57c1": {
-      "article_title": "Man Utd to overhaul backroom staff after Jason Wilcox departure with second bigwig set to follow him out of exit door",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "fe3dacbb751d86cf",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 300
-        }
-      ],
-      "created_at": "2026-12-01T17:01:12.472125+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "e8e5749051904b30",
-      "event_id": "f5411f7a57c1",
-      "evidence_refs": [
-        {
-          "added_at": "2026-12-01T17:01:12.472125+00:00",
-          "origin": "created",
-          "title": "Man Utd to overhaul backroom staff after Jason Wilcox departure with second bigwig set to follow him out of exit door",
-          "url": "https://www.thesun.co.uk/sport/41222155/man-utd-overhaul-staff-jason-wilcox-exit"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.thesun.co.uk/sport/41222155/man-utd-overhaul-staff-jason-wilcox-exit",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 300,
-      "title": "曼联足球总监杰森·威尔科克斯离任，俱乐部将重组管理层",
-      "updated_at": "2026-12-01T17:01:13.224123+00:00"
     },
     "f88d2f6190a4": {
       "article_title": "David Ornstein Reveals Arsenal's Stance on Antonio Nusa Ahead of January Window - roundtable.io",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2027-01-02",
-  "last_scan_at": "2027-01-02T01:30:39.089220+00:00",
+  "last_scan_at": "2027-01-02T02:00:45.582407+00:00",
   "last_summary_sent_at": "2027-01-01T22:01:16.385452+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -8543,7 +8543,6 @@
     }
   ],
   "processed_urls": [
-    "https://www.thesun.co.uk/sport/41222155/man-utd-overhaul-staff-jason-wilcox-exit",
     "https://www.thesun.co.uk/sport/41221467/jason-wilcox-blames-jim-ratcliffe-man-utd-exit",
     "https://www.dailymail.com/sport/football/article-16335691/Man-United-chief-Jason-Wilcox-position-threat-scrutiny-rises-director-football.html",
     "https://www.thesun.co.uk/sport/41210695/brentford-arsenal-predictions",
@@ -8742,7 +8741,8 @@
     "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
     "https://www.thesun.co.uk/sport/41590884/man-city-news-enzo-maresca-pep-guardiola-manager-chat",
     "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
-    "https://www.thesun.co.uk/sport/41579626/mikel-arteta-calls-declan-rice-thermostat-arsenal"
+    "https://www.thesun.co.uk/sport/41579626/mikel-arteta-calls-declan-rice-thermostat-arsenal",
+    "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats"
   ],
   "s_overflow": {},
   "schema_version": 4
