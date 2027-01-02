@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 19,
+        "calls": 20,
         "errors": 0,
-        "requests": 19
+        "requests": 20
       }
     },
-    "calls": 19,
+    "calls": 20,
     "date": "2027-01-02",
     "errors": 0,
-    "input_tokens": 112281,
-    "output_tokens": 11019,
-    "requests": 19
+    "input_tokens": 118306,
+    "output_tokens": 11713,
+    "requests": 20
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -2047,6 +2047,41 @@
       "telegram_message_id": 369,
       "title": "曼城高管哈勒杜恩与索里亚诺现身诺坎普，958页报告风波后首次公开露面",
       "updated_at": "2026-12-09T07:01:08.120580+00:00"
+    },
+    "4e5683a84ef9": {
+      "article_title": "Enzo Maresca reveals secret manager chat and claims replacing Pep Guardiola at Man City like following Fergie at Man Utd",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "d22aee3207322cb6",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 561
+        }
+      ],
+      "created_at": "2027-01-02T00:37:43.063072+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "e30829c1d4f5b563",
+      "event_id": "4e5683a84ef9",
+      "evidence_refs": [
+        {
+          "added_at": "2027-01-02T00:37:43.063072+00:00",
+          "origin": "created",
+          "title": "Enzo Maresca reveals secret manager chat and claims replacing Pep Guardiola at Man City like following Fergie at Man Utd",
+          "url": "https://www.thesun.co.uk/sport/41590884/man-city-news-enzo-maresca-pep-guardiola-manager-chat"
+        }
+      ],
+      "evidence_status": "OFFICIAL_CONFIRMED",
+      "evidence_url": "https://www.thesun.co.uk/sport/41590884/man-city-news-enzo-maresca-pep-guardiola-manager-chat",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 561,
+      "title": "马雷斯卡自曝接班瓜帅如接替弗格森，曼城帅位暗流涌动",
+      "updated_at": "2027-01-02T00:37:43.846064+00:00"
     },
     "4e9f04097578": {
       "article_title": "Mauricio Pochettino gives Marcus Rashford stern reminder after night out as Man Utd boss reveals talks over ‘discipline’",
@@ -5443,41 +5478,6 @@
       "title": "伊普斯维奇解雇主帅加里·奥尼尔，执教仅六个月",
       "updated_at": "2026-12-20T20:00:57.820084+00:00"
     },
-    "c99d4fd0ed04": {
-      "article_title": "The 20 errors made by Premier League refs this season: After furore over Viktor Gyokeres 'handball' that enraged Man City, here are the ones",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "dc7f80e30d7c9d11",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 297
-        }
-      ],
-      "created_at": "2026-12-01T00:01:06.263232+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "cd22f09e45ae2d47",
-      "event_id": "c99d4fd0ed04",
-      "evidence_refs": [
-        {
-          "added_at": "2026-12-01T00:01:06.263232+00:00",
-          "origin": "created",
-          "title": "The 20 errors made by Premier League refs this season: After furore over Viktor Gyokeres 'handball' that enraged Man City, here are the ones",
-          "url": "https://www.dailymail.com/sport/football/article-16332689/Premier-League-Referees-Manchester-City.html"
-        }
-      ],
-      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16332689/Premier-League-Referees-Manchester-City.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 297,
-      "title": "英超本赛季裁判20大误判盘点：曼城遭争议手球未判点",
-      "updated_at": "2026-12-01T00:01:06.810901+00:00"
-    },
     "c9d527ac8dac": {
       "article_title": "Man Utd’s Old Trafford to host Nations League final… but only if England beat Erling Haaland’s Norway",
       "attempts": 1,
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2027-01-02",
-  "last_scan_at": "2027-01-02T00:30:40.610258+00:00",
+  "last_scan_at": "2027-01-02T00:37:38.410232+00:00",
   "last_summary_sent_at": "2027-01-01T22:01:16.385452+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7110,6 +7110,16 @@
       "publisher": "https://fantasy.premierleague.com",
       "source": "https://www.premierleague.com/rss/news",
       "title": "عرض نقاط الجولة الأخيرة - Fantasy Premier League"
+    },
+    {
+      "desc": "Every word of Mikel Arteta's pre-Ipswich Town presser Arsenal.com",
+      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-02T00:37:38.412882+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX1JtcFZjX2RRR1Q1R1VhSjJ6NjM2Y291d2dia2kzRW51azZKdGdVVVk5bkRQSFdienBLUDVIcHcxRHdUMGcySnc1aUZWdWhleU0taXpIbHpCbmJsalIyRGY1Y2ZmVXEtVmtSSlV1TUQ0UVc3S0VRVHFIOHBTaEpyVnBoT0Y3Q2JVT25wSmRPZC02X1hEWndLRm9n?oc=5",
+      "published": "2027-01-01T22:57:54+00:00",
+      "publisher": "https://www.arsenal.com",
+      "source": "https://rsshub.app/twitter/user/Arsenal",
+      "title": "Every word of Mikel Arteta's pre-Ipswich Town presser - Arsenal.com"
     },
     {
       "desc": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
@@ -8530,20 +8540,9 @@
       "publisher": "https://www.teamtalk.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Liverpool: Fabrizio Romano drops bombshell on Virgil van Dijk future - TEAMtalk"
-    },
-    {
-      "desc": "A DRIVER of one of the two speedboats rented by Brazilian goalkeeper Diogenes Vinicius da Silva made a chilling warning ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2027-01-01T09:30:41.604949+00:00",
-      "link": "https://www.thesun.co.uk/sport/41577309/speedboat-driver-warning-before-fatal-crash/",
-      "published": "2027-01-01T09:27:45+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Speedboat driver’s chilling warning before accident killed footballer, 25, & baby as family’s desperate calls revealed"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16332689/Premier-League-Referees-Manchester-City.html",
     "https://www.thesun.co.uk/sport/41215222/premier-league-supercomputer-man-utd-relegated-arsenal-win-title",
     "https://www.skysports.com/football/news/12040/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone",
     "https://www.thesun.co.uk/sport/41222155/man-utd-overhaul-staff-jason-wilcox-exit",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no",
     "https://www.thesun.co.uk/sport/41590272/liverpool-win-lamine-camara-transfer-battle-chelsea",
     "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o",
-    "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday"
+    "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+    "https://www.thesun.co.uk/sport/41590884/man-city-news-enzo-maresca-pep-guardiola-manager-chat"
   ],
   "s_overflow": {},
   "schema_version": 4
