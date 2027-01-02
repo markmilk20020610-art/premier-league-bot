@@ -2,17 +2,17 @@
   "ai_stats": {
     "by_provider": {
       "deepseek": {
-        "calls": 42,
+        "calls": 43,
         "errors": 0,
-        "requests": 42
+        "requests": 43
       }
     },
-    "calls": 42,
+    "calls": 43,
     "date": "2027-01-02",
     "errors": 0,
-    "input_tokens": 241591,
-    "output_tokens": 26442,
-    "requests": 42
+    "input_tokens": 247824,
+    "output_tokens": 27268,
+    "requests": 43
   },
   "circuit_breakers": {
     "deepseek": {}
@@ -5268,6 +5268,41 @@
       "title": "热刺同意以约1000万镑将理查利森出售至特拉布宗体育",
       "updated_at": "2026-12-21T11:00:55.820490+00:00"
     },
+    "c0a8e8735088": {
+      "article_title": "Benitez appointed new Ipswich boss",
+      "attempts": 1,
+      "chunks": [
+        {
+          "attempts": 1,
+          "chunk_hash": "eebe4fa3cb862bbf",
+          "chunk_index": 1,
+          "chunk_total": 1,
+          "delivery_status": "DELIVERED",
+          "last_error": "",
+          "telegram_message_id": 566
+        }
+      ],
+      "created_at": "2027-01-02T11:30:50.903233+00:00",
+      "delivery_status": "COMMITTED",
+      "event_fingerprint": "bce54ed6f6f5f335",
+      "event_id": "c0a8e8735088",
+      "evidence_refs": [
+        {
+          "added_at": "2027-01-02T11:30:50.903233+00:00",
+          "origin": "created",
+          "title": "Benitez appointed new Ipswich boss",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o"
+        }
+      ],
+      "evidence_status": "MULTIPLE_INDEPENDENT_SOURCES",
+      "evidence_url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o",
+      "last_error": "",
+      "next_retry_at": "",
+      "pending_text": "",
+      "telegram_message_id": 566,
+      "title": "伊普斯维奇官宣拉法·贝尼特斯出任主帅，签约至2029年",
+      "updated_at": "2027-01-02T11:30:51.652563+00:00"
+    },
     "c20760bd8332": {
       "article_title": "Phil Foden Man City Exit: The Sun Says He Might Leave in January Window - The False 9",
       "attempts": 1,
@@ -5967,41 +6002,6 @@
       "telegram_message_id": 492,
       "title": "博尔顿后卫理查德·泰勒被控强奸，俱乐部召回租借并停赛",
       "updated_at": "2026-12-23T15:00:57.542713+00:00"
-    },
-    "d87fff69bda7": {
-      "article_title": "Jason Wilcox SACKED by Man United as director of football: New details emerge on damning performance reviews - with Omar Berrada on 'THIN IC",
-      "attempts": 1,
-      "chunks": [
-        {
-          "attempts": 1,
-          "chunk_hash": "af4108aa952cafb6",
-          "chunk_index": 1,
-          "chunk_total": 1,
-          "delivery_status": "DELIVERED",
-          "last_error": "",
-          "telegram_message_id": 303
-        }
-      ],
-      "created_at": "2026-12-01T19:00:58.718344+00:00",
-      "delivery_status": "COMMITTED",
-      "event_fingerprint": "5ad3f1e16f778858",
-      "event_id": "d87fff69bda7",
-      "evidence_refs": [
-        {
-          "added_at": "2026-12-01T19:00:58.718344+00:00",
-          "origin": "created",
-          "title": "Jason Wilcox SACKED by Man United as director of football: New details emerge on damning performance reviews - with Omar Berrada on 'THIN IC",
-          "url": "https://www.dailymail.com/sport/football/article-16335691/Man-United-chief-Jason-Wilcox-position-threat-scrutiny-rises-director-football.html"
-        }
-      ],
-      "evidence_status": "OFFICIAL_CONFIRMED",
-      "evidence_url": "https://www.dailymail.com/sport/football/article-16335691/Man-United-chief-Jason-Wilcox-position-threat-scrutiny-rises-director-football.html",
-      "last_error": "",
-      "next_retry_at": "",
-      "pending_text": "",
-      "telegram_message_id": 303,
-      "title": "曼联足球总监杰森·威尔科克斯被解雇",
-      "updated_at": "2026-12-01T19:00:59.592447+00:00"
     },
     "da154b0dc6ef": {
       "article_title": "Nottingham Forest pushing to win Dougie Freedman race with Man Utd yet to move for transfer guru",
@@ -7020,7 +7020,7 @@
     }
   },
   "last_morning_report_date": "2027-01-02",
-  "last_scan_at": "2027-01-02T11:00:47.480407+00:00",
+  "last_scan_at": "2027-01-02T11:30:45.180747+00:00",
   "last_summary_sent_at": "2027-01-01T22:01:16.385452+00:00",
   "morning_delivery": {
     "attempts": 1,
@@ -7042,6 +7042,56 @@
   },
   "news_pool": [
     {
+      "desc": "IPSWICH have appointed Rafa Benitez as their shock new boss on a two-and-a-half-year deal. The Tractor Boys ruthlessly s",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2027-01-02T11:30:45.184263+00:00",
+      "link": "https://www.thesun.co.uk/sport/41593853/ipswich-appoint-rafa-benitez-replace-gary-oneil/",
+      "published": "2027-01-02T11:21:11+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "Ipswich sensationally appoint RAFA BENITEZ to replace Gary O’Neil months after Liverpool legend was sacked"
+    },
+    {
+      "desc": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2027-01-02T11:30:45.184305+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T11:19:28+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Benitez appointed new Ipswich boss"
+    },
+    {
+      "desc": "Ipswich Town reject Nottingham Forest's bid of more than £20m for defender Leif Davis.",
+      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "first_seen": "2027-01-02T11:30:45.184339+00:00",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T11:11:40+00:00",
+      "publisher": "",
+      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "title": "Ipswich reject Forest's bid for defender Davis"
+    },
+    {
+      "desc": "WORLD CUP star Jordy Alcivar has been left heartbroken after his wife was brutally shot dead in a violent attack. Georka",
+      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
+      "first_seen": "2027-01-02T11:30:45.184366+00:00",
+      "link": "https://www.thesun.co.uk/sport/41593509/world-cup-jordy-alcivar-wife-shot-dead-armed-attack/",
+      "published": "2027-01-02T11:10:46+00:00",
+      "publisher": "",
+      "source": "https://www.thesun.co.uk/sport/football/feed/",
+      "title": "World Cup star heartbroken as wife, 24, is shot dead in armed attack just weeks after wedding"
+    },
+    {
+      "desc": "Ipswich have appointed Rafa Benitez as their new manager.",
+      "feed_origin": "https://www.skysports.com/rss/12040",
+      "first_seen": "2027-01-02T11:30:45.184388+00:00",
+      "link": "https://www.skysports.com/football/news/12040/13626924/rafa-benitez-appointed-ipswich-head-coach-on-contract-until-2029-following-gary-oneil-sacking",
+      "published": "2027-01-02T11:00:00+00:00",
+      "publisher": "",
+      "source": "https://www.skysports.com/rss/12040",
+      "title": "Ipswich appoint Benitez as manager"
+    },
+    {
       "desc": "Fleetwood release statement amid fresh allegations from banished player’s ex-teammate talkSPORT",
       "feed_origin": "https://news.google.com/rss/search?q=%22The+FA%22+statement+OR+disciplinary+when:1d&hl=en-US&gl=US&ceid=US:en",
       "first_seen": "2027-01-02T11:00:47.482863+00:00",
@@ -7050,6 +7100,16 @@
       "publisher": "https://talksport.com",
       "source": "https://www.thefa.com/rss",
       "title": "Fleetwood release statement amid fresh allegations from banished player’s ex-teammate - talkSPORT"
+    },
+    {
+      "desc": "Fabrizio Romano with latest on Marcus Rashford www.soccernews.com",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-02T11:30:45.184439+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc0p3VUZULU5HMFoybGtqVVRFTnFfWHNONHZZV0NaWHFXQnVDR29wTnpMR0F2TFVaU2RaS2gwUlhnclpvQTBSV0pQU292MTltRk9PN3lrSkRqeUlJNTRxRVlPcGZId3M5Mm5BU2hGNHZaUWpRSDkyS2VuQkZwMC1rZ3JNR3NoQmNw?oc=5",
+      "published": "2027-01-02T10:36:50+00:00",
+      "publisher": "https://www.soccernews.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Fabrizio Romano with latest on Marcus Rashford - www.soccernews.com"
     },
     {
       "desc": "A Further Update from Fleetwood Town Fleetwood Town Football Club",
@@ -7090,6 +7150,16 @@
       "publisher": "https://www.shieldsgazette.com",
       "source": "https://rsshub.app/twitter/user/FabrizioRomano",
       "title": "Fabrizio Romano makes his first NUFC January transfer claim - here we go again - Shields Gazette"
+    },
+    {
+      "desc": "Marcus Rashford expected to stay at Manchester United Yahoo Sports",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-02T11:30:45.184565+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUzViVXI4aHVGQUpFYWFtN181QXRaZ2JvWVFqMjBYcF9lRUg2NkJrSGdCQ3M2TC15OHl2Q09SUUVISlYxUzVWYkhIdkhfUXBsZ3pOc3BBYWJpb1JLVkRmcjRsZUNtc3NCVWNJMUZSMF9WNVZjenZvWGlWclgtQmp5c1Bnd1ZSZ2FqemF3TE82UXdiOGFhTzFjVlZhY0k?oc=5",
+      "published": "2027-01-02T09:55:00+00:00",
+      "publisher": "https://sports.yahoo.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Marcus Rashford expected to stay at Manchester United - Yahoo Sports"
     },
     {
       "desc": "Fabrizio Romano shares superb Liverpool update The Empire of The Kop",
@@ -7182,6 +7252,16 @@
       "title": "My Account | Tickets - Man City - Manchester City FC"
     },
     {
+      "desc": "Romano reveals Man Utd decision on selling Rashford to Bayern Munich with second transfer 'advancing' TEAMtalk",
+      "feed_origin": "https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-02T11:30:45.184809+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQUhXZjBGME9qU1o4LUExcy1IVWo3bUFyNmlwRFFpOGl4ZGhwLUN2X0Q1NFZIdVVMa0JudmlfYjVmN29PUEF5Sm9PSmdrVUVMVFE3dm1YdlRvUjI4ay1zeldfSU9VLUxPY05ZcVZpUlZPY3J3QzZnMGJfTl92ZjBwem51ZWpCVm5WWmowWmgxaWRFektGRmtjVUcxMEItU215LUh0T3lKejV1MG5xMXd5YUFxcVc?oc=5",
+      "published": "2027-01-02T08:13:47+00:00",
+      "publisher": "https://www.teamtalk.com",
+      "source": "https://rsshub.app/twitter/user/FabrizioRomano",
+      "title": "Romano reveals Man Utd decision on selling Rashford to Bayern Munich with second transfer 'advancing' - TEAMtalk"
+    },
+    {
       "desc": "THE final tragic words of a Brazilian goalkeeper who was killed alongside his family in a speedboat accident have been r",
       "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
       "first_seen": "2027-01-02T08:30:59.656710+00:00",
@@ -7190,6 +7270,16 @@
       "publisher": "",
       "source": "https://www.thesun.co.uk/sport/football/feed/",
       "title": "Heartbreaking final words of footballer, 25, killed alongside family in speedboat accident – as cause of death announced"
+    },
+    {
+      "desc": "City v Spurs - 2 Jan 2027 Manchester City FC",
+      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-02T11:30:45.184857+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX0U4ZExFYVByYnVNeE9vb2FFQ0tibWVtMFhEZlpYUC04NS1pbnZmak5GRlJaczlnRVp1WGVKU2hUcnZTSDRJQjZ5TXVvbk5YZXFRX3U5emdFajZTMFZ3UGpCQjJxeUhIWFc1b1NjZGtPaGxSM3lZTEJVV1B2VWdpRkRzVHc5OWdHWnU1ZWdGVE9lSjFEcGNFU0p3?oc=5",
+      "published": "2027-01-02T08:02:44+00:00",
+      "publisher": "https://www.mancity.com",
+      "source": "https://rsshub.app/twitter/user/ManCity",
+      "title": "City v Spurs - 2 Jan 2027 - Manchester City FC"
     },
     {
       "desc": "BOURNEMOUTH and Aston Villa go into Saturday night's late kick-off stuck in mid-table, looking for a quick start to 2027",
@@ -7320,6 +7410,16 @@
       "publisher": "https://buttondown.com",
       "source": "https://rsshub.app/twitter/user/CharlesWatts",
       "title": "[Jan 2] Saka set to return, Rice body language, Alex Scott interest, and more - Buttondown"
+    },
+    {
+      "desc": "Calum McFarlane confirms coaching plan against Fulham Premier League",
+      "feed_origin": "https://news.google.com/rss/search?q=site:premierleague.com+%22Premier+League%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "first_seen": "2027-01-02T11:30:45.185019+00:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ1lDTHRYR3plSERXaU9BMkY5bDR4NTJad1hGdXh2VFNpcTJlTW5vYWVTbXZzc3hTb09xSjZsTzc1ZXozYldKbWltWDktb1V5Y3VmaFREaTVyTGVxRWVaYlQ0RGRRNGgwbUxyaDRCOE0zbUVHQ3JOSDZFWC1ZdGVjTkJjN0c1VzZvUFhaZFViSmhOeGtCWEI0YUdlVGR3Zkgt?oc=5",
+      "published": "2027-01-02T06:38:38+00:00",
+      "publisher": "https://www.premierleague.com",
+      "source": "https://www.premierleague.com/rss/news",
+      "title": "Calum McFarlane confirms coaching plan against Fulham - Premier League"
     },
     {
       "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -8440,110 +8540,9 @@
       "publisher": "https://store.chelseafc.com",
       "source": "https://rsshub.app/twitter/user/ChelseaFC",
       "title": "Chelsea Nike Strike Training Drill Top - Pitch Blue - Official Chelsea Store"
-    },
-    {
-      "desc": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priori",
-      "feed_origin": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "first_seen": "2027-01-01T14:30:40.378415+00:00",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T14:09:28+00:00",
-      "publisher": "",
-      "source": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino"
-    },
-    {
-      "desc": "SIMON JONES: The 25-year-old has fallen out of favour under coach Enzo Maresca and is expected to leave this window.",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2027-01-01T14:30:40.378441+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16405611/Rayan-Ait-Nouri-Man-City-Saudi-Arabia.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2027-01-01T14:05:25+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "The transfer window is OPEN as the race for Rayan Ait-Nouri heats up and former Brighton star Solly March secures surprise move to Champions"
-    },
-    {
-      "desc": "Vote for your December men's Player of the Month! Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T16:00:45.290832+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVDd0VmdMRG5NZ2ZzbTI3Umg2a0Q1NV9nb0o2LVJLaTNFZjRpUTNLenlCdDAtMld4VXRIMTF6dmlFNm5GQmVZMVktV1JzX1NvTE9mMlY5ZnFpcllNU0QzLXlxU1o0SGtDRUxqU09XNnd2eGlyZzE2RzVpanFxZnFlaXJlcnQ5dzl1bHdOX2RMNEhkTTA?oc=5",
-      "published": "2027-01-01T14:04:31+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://www.arsenal.com/rss/news",
-      "title": "Vote for your December men's Player of the Month! - Arsenal.com"
-    },
-    {
-      "desc": "LEWIS STEELE: The Dutchman's intital injury was hoped to be only a minor issue, but he has now missed six games and that",
-      "feed_origin": "https://www.dailymail.com/sport/football/index.rss",
-      "first_seen": "2027-01-01T14:30:40.378482+00:00",
-      "link": "https://www.dailymail.com/sport/football/article-16405359/Virgil-van-Dijk-fitness-issue-Liverpool-captain.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "published": "2027-01-01T14:01:02+00:00",
-      "publisher": "",
-      "source": "https://www.dailymail.com/sport/football/index.rss",
-      "title": "Mystery surrounding Virgil van Dijk's fitness grows with Liverpool captain set to miss SEVENTH game with troublesome knee issue"
-    },
-    {
-      "desc": "Player of the Month Poll | December 2026 Arsenal.com",
-      "feed_origin": "https://news.google.com/rss/search?q=site:arsenal.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T15:30:41.322977+00:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EQllNeTFiSld1Sk1Xa1djVHlrX0lxV1QzVVdSVG5ESDdRX19rcGpSYnV4YlFqRUozYWlDMkdnSnBVSXF6LWZzdl9uUmpNVkpsVXZyVDFsTEM4SVZ2TmZjY1BQbjNLcHoxQmp0SndOUQ?oc=5",
-      "published": "2027-01-01T13:39:59+00:00",
-      "publisher": "https://www.arsenal.com",
-      "source": "https://rsshub.app/twitter/user/Arsenal",
-      "title": "Player of the Month Poll | December 2026 - Arsenal.com"
-    },
-    {
-      "desc": "Manchester City FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:mancity.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T16:00:45.290964+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HRktVZ0dQVGRlWEhfWjc1ekhRVS1sQ1ZYbEFreFh2NjVsVDZJTzRYd2VjbldTVDRyU080MUdJdzJORlRES1FxUUZ6UXhqYWc?oc=5",
-      "published": "2027-01-01T13:39:05+00:00",
-      "publisher": "https://tickets.mancity.com",
-      "source": "https://rsshub.app/twitter/user/ManCity",
-      "title": "- Manchester City FC"
-    },
-    {
-      "desc": "",
-      "feed_origin": "https://www.skysports.com/rss/12040",
-      "first_seen": "2027-01-01T14:00:59.583610+00:00",
-      "link": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "published": "2027-01-01T13:31:00+00:00",
-      "publisher": "",
-      "source": "https://www.skysports.com/rss/12040",
-      "title": "Villa latest: Emery hopeful club can continue progression in 2027"
-    },
-    {
-      "desc": "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more Liverpool FC",
-      "feed_origin": "https://news.google.com/rss/search?q=site:liverpoolfc.com+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "first_seen": "2027-01-01T14:00:59.583648+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTlRRMWpWQW5tU0VSbnB0OVcwcEZHVkE5VXowek45Vnhvb0VmTHJ5TE5vYXBXZGs1a19sMVNzRk5OSnhYS3RZUEh4LUhKTjRpNXBqWmdwWDAwNFlKTUo2cUV4Z01BcXNmNGd3ZW9YWUF4SGwtYzNHbFhfWUpxNG9pV0NtQUtFVzZXQ1k4Uw?oc=5",
-      "published": "2027-01-01T13:30:46+00:00",
-      "publisher": "https://www.liverpoolfc.com",
-      "source": "https://rsshub.app/twitter/user/LFC",
-      "title": "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more - Liverpool FC"
-    },
-    {
-      "desc": "TWO Manchester rivals celebrated side-by-side as sports stars toasted the New Year. Manchester United defender Lisandro ",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2027-01-01T13:30:40.052140+00:00",
-      "link": "https://www.thesun.co.uk/sport/41578040/karius-leotta-foden-haaland-ronaldo-lewandowski-leclerc-rooney-stokes/",
-      "published": "2027-01-01T13:25:54+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "How sports stars rang in New Year from Diletta Leotta’s snog with Karius to Man Utd & Man City stars partying together"
-    },
-    {
-      "desc": "WAYNE ROONEY shared a wholesome picture alongside wife Coleen as he hailed a 'special year.' The Manchester United legen",
-      "feed_origin": "https://www.thesun.co.uk/sport/football/feed/",
-      "first_seen": "2027-01-01T13:30:40.052167+00:00",
-      "link": "https://www.thesun.co.uk/sport/41578586/wayne-rooney-shares-loved-up-snap-with-coleen/",
-      "published": "2027-01-01T13:18:39+00:00",
-      "publisher": "",
-      "source": "https://www.thesun.co.uk/sport/football/feed/",
-      "title": "Wayne Rooney shares loved-up snap with wife Coleen as Man Utd legend celebrates ‘special year’ ahead of New Year’s Day"
     }
   ],
   "processed_urls": [
-    "https://www.dailymail.com/sport/football/article-16335691/Man-United-chief-Jason-Wilcox-position-threat-scrutiny-rises-director-football.html",
     "https://www.thesun.co.uk/sport/41210695/brentford-arsenal-predictions",
     "https://www.thesun.co.uk/sport/41234391/arsenal-max-dowman-loan-transfer-news-west-ham",
     "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo",
@@ -8742,7 +8741,8 @@
     "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
     "https://www.thesun.co.uk/sport/41579626/mikel-arteta-calls-declan-rice-thermostat-arsenal",
     "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
-    "https://www.thesun.co.uk/sport/41579980/mikel-arteta-arsenal-squad-management-lewis-skelly"
+    "https://www.thesun.co.uk/sport/41579980/mikel-arteta-arsenal-squad-management-lewis-skelly",
+    "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o"
   ],
   "s_overflow": {},
   "schema_version": 4
